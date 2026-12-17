@@ -1,0 +1,38 @@
+{
+  "checkpoints": [
+    0.100754709,
+    0.510776625,
+    1.532486,
+    2.022675
+  ],
+  "errors": 0,
+  "muted": true,
+  "rate": 1,
+  "seeks": [
+    [
+      7,
+      7,
+      7.5295305
+    ],
+    [
+      31.4,
+      31.4,
+      31.929514541
+    ],
+    [
+      36,
+      36,
+      36.530492458
+    ],
+    [
+      42,
+      42,
+      42.531439916
+    ]
+  ],
+  "status": "passed",
+  "tool": "macOS AVFoundation AVPlayer",
+  "sha256": "0a212c6000df19d0874e792fffefabd20d1193c77fbbee7d605aefd6f8ed1bcc",
+  "run_id": "RUN_1b8434af8e2d42faa974be243f29908e",
+  "preserved_aac_packets": 1850
+}

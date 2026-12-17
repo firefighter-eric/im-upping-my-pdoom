@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "XQC_001",
+  "slug": "xqc-sonnet",
+  "title": "xQc：我从来没说过 Sonnet！",
+  "created_at": "2026-12-17T16:12:06.528478+00:00",
+  "type": "code-video",
+  "sources": [
+    {
+      "id": "XQC_001_VIDEO",
+      "path": "sources/video-v001.mp4",
+      "sha256": "dffb09ec9d480ad5f9d0e4fbc46da6e185c39274221b21fc0505aa46b7fcea61",
+      "size_bytes": 30423221,
+      "origin": "https://www.youtube.com/watch?v=cDvkGrQkSs4 · 299 bytes 221655347-252077825",
+      "version": "v001",
+      "rights": {
+        "status": "TBD"
+      },
+      "type": "source-video",
+      "format": "H264 1920x1080 60fps"
+    },
+    {
+      "id": "XQC_001_RAW",
+      "path": "sources/audio-v001.mp4",
+      "sha256": "3c2e07a9ee689c04036ac4004843ddda8b15e8fbe036d91168681e77a0146465",
+      "size_bytes": 1454363,
+      "origin": "https://www.youtube.com/watch?v=cDvkGrQkSs4 · 140 bytes 10182888-11636527",
+      "version": "v001",
+      "rights": {
+        "status": "TBD"
+      },
+      "type": "source-audio",
+      "format": "AAC stereo 44100 Hz"
+    },
+    {
+      "id": "XQC_001_AUDIO",
+      "path": "sources/clip-v001.m4a",
+      "sha256": "cbf6ce2e4cabeb9bafdcf9f29a0d932424bf63f7b5b207b879896342b25936b9",
+      "size_bytes": 1048748,
+      "origin": "https://www.youtube.com/watch?v=cDvkGrQkSs4 · XQC_001_RAW FFmpeg stream copy",
+      "version": "v001",
+      "rights": {
+        "status": "TBD"
+      },
+      "type": "source-audio",
+      "format": "AAC stereo 44100 Hz"
+    },
+    {
+      "id": "XQC_001_AUDIO_R001",
+      "path": "sources/clip-v002.m4a",
+      "sha256": "dd9f1743e237139435a17dc4e530d032ebb3176c3330d9cbfb63f8cace167fdf",
+      "size_bytes": 695434,
+      "origin": "XQC_001_AUDIO · v001.1/production/audio.sh",
+      "version": "v002",
+      "rights": {
+        "status": "TBD"
+      },
+      "type": "source-audio",
+      "format": "AAC stereo 44100 Hz"
+    }
+  ],
+  "rights": {
+    "status": "TBD"
+  }
+}

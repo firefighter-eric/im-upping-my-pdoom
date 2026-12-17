@@ -1,0 +1,148 @@
+{
+  "project_id": "XQC_001",
+  "version": "v001.1",
+  "request": [
+    "剪掉中间试听和调整机器人音效的部分，保留最后纠正 swarm it 的反应。"
+  ],
+  "settings": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_seconds": 42.956916,
+    "target_frames": 2578,
+    "source_start_frame": 38569,
+    "crf": 16,
+    "removed_frames": [
+      1902,
+      3211
+    ]
+  },
+  "data_hashes": {
+    "treatment": "4ff9804cbd54698aa323d3ed4f6737d7b514e1c2b8b931b37b1666ea79ff4efa",
+    "srt": "ec0b8c18ddca1461ecc36ecdcd741355ce3d59f50b57ab068559e56d1993b2e6",
+    "dialogue": "e3f251e635ce7416e87803742bd84731c3d760a093574e7c58f816dcc109775d",
+    "timing": "373c90404918214d7e7c024da58d0b4f96cd326c7b47c5b94448b67f37281c98",
+    "playback": "ad16579017a9a00325d5a821770b15adbb0c797c460c74a83a58c058e1a64f60",
+    "audio_edit": "3b15244bba4048071be10b73f3552006ae87a3e5b689fc68f89b6afc847abba5"
+  },
+  "inputs": {
+    "video": {
+      "source_id": "XQC_001_VIDEO",
+      "path": "sources/video-v001.mp4",
+      "sha256": "dffb09ec9d480ad5f9d0e4fbc46da6e185c39274221b21fc0505aa46b7fcea61"
+    },
+    "raw": {
+      "source_id": "XQC_001_RAW",
+      "path": "sources/audio-v001.mp4",
+      "sha256": "3c2e07a9ee689c04036ac4004843ddda8b15e8fbe036d91168681e77a0146465"
+    },
+    "audio": {
+      "path": "sources/clip-v002.m4a",
+      "source_id": "XQC_001_AUDIO_R001",
+      "sha256": "dd9f1743e237139435a17dc4e530d032ebb3176c3330d9cbfb63f8cace167fdf"
+    },
+    "parent_audio": {
+      "source_id": "XQC_001_AUDIO",
+      "path": "sources/clip-v001.m4a",
+      "sha256": "cbf6ce2e4cabeb9bafdcf9f29a0d932424bf63f7b5b207b879896342b25936b9"
+    }
+  },
+  "method": "yt-dlp 2026.12.12, FFmpeg 8.1.2, Pillow 12.3.0",
+  "id": "RUN_1b8434af8e2d42faa974be243f29908e",
+  "purpose": "full-render",
+  "started_at": "2026-12-17T16:15:47.557992+00:00",
+  "outputs": [
+    {
+      "path": "outputs/XQC_001_V001_R001_001_bili_v001.1.mp4",
+      "variant": "bili",
+      "sha256": "0a212c6000df19d0874e792fffefabd20d1193c77fbbee7d605aefd6f8ed1bcc",
+      "command": [
+        "ffmpeg",
+        "-nostdin",
+        "-n",
+        "-v",
+        "error",
+        "-i",
+        "../../sources/video-v001.mp4",
+        "-i",
+        "../../sources/clip-v002.m4a",
+        "-f",
+        "rawvideo",
+        "-pix_fmt",
+        "rgba",
+        "-s",
+        "1920x108",
+        "-r",
+        "60",
+        "-i",
+        "pipe:0",
+        "-filter_complex",
+        "[0:v]trim=start_frame=965:end_frame=4852,select=not(between(n\\,1902\\,3210)),setpts=N/(60*TB)[v];[v][2:v]overlay=0:930:shortest=1[o]",
+        "-map",
+        "[o]",
+        "-map",
+        "1:a",
+        "-c:a",
+        "copy",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-crf",
+        "16",
+        "-pix_fmt",
+        "yuv420p",
+        "-r",
+        "60",
+        "-movflags",
+        "+faststart",
+        "outputs/XQC_001_V001_R001_001_bili_v001.1.mp4"
+      ]
+    },
+    {
+      "path": "outputs/XQC_001_V001_R001_002_clean_v001.1.mp4",
+      "variant": "clean",
+      "sha256": "3eccd886ac55c0d94f07496144994e9f4ca7e8819cd2c9eb9e09af0bf2e6a433",
+      "command": [
+        "ffmpeg",
+        "-nostdin",
+        "-n",
+        "-v",
+        "error",
+        "-i",
+        "../../sources/video-v001.mp4",
+        "-i",
+        "../../sources/clip-v002.m4a",
+        "-filter_complex",
+        "[0:v]trim=start_frame=965:end_frame=4852,select=not(between(n\\,1902\\,3210)),setpts=N/(60*TB)[o]",
+        "-map",
+        "[o]",
+        "-map",
+        "1:a",
+        "-c:a",
+        "copy",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-crf",
+        "16",
+        "-pix_fmt",
+        "yuv420p",
+        "-r",
+        "60",
+        "-movflags",
+        "+faststart",
+        "outputs/XQC_001_V001_R001_002_clean_v001.1.mp4"
+      ]
+    }
+  ],
+  "status": "completed",
+  "renderer_sha256": "fc0428cd4f1124aab46f1a875a14ce64dd7fbc69a81fea8165486abd5836bd38",
+  "renderer_files": {
+    "production/export.py": "fc0428cd4f1124aab46f1a875a14ce64dd7fbc69a81fea8165486abd5836bd38"
+  },
+  "audio_sha256": "dd9f1743e237139435a17dc4e530d032ebb3176c3330d9cbfb63f8cace167fdf",
+  "treatment_sha256": "4ff9804cbd54698aa323d3ed4f6737d7b514e1c2b8b931b37b1666ea79ff4efa",
+  "ended_at": "2026-12-17T16:15:53.739994+00:00"
+}

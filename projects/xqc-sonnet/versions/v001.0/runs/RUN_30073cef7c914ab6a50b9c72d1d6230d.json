@@ -1,0 +1,138 @@
+{
+  "project_id": "XQC_001",
+  "version": "v001.0",
+  "request": [
+    "截取 xQc 从第一次提 Sonnet 到最后纠正 swarm it，保留原声，加简体中文字幕供 B 站投稿前本地审看。"
+  ],
+  "settings": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_seconds": 64.783673,
+    "target_frames": 3888,
+    "source_start_frame": 38569,
+    "crf": 16
+  },
+  "data_hashes": {
+    "treatment": "d069364967fd7045352a0008dddbf56d8c9954daa365f934f497297ff0d72a3d",
+    "srt": "a0b20c2bda3b16c78fa1c0067b195e635bb8027c659daac1072d1806a16fe1a2",
+    "dialogue": "7147ae2a490c8f4a137a9fa06e491d61732764cf83595ebd7677bdb4e5799b69",
+    "timing": "373c90404918214d7e7c024da58d0b4f96cd326c7b47c5b94448b67f37281c98",
+    "playback": "512ed12ef7e8af0b2e4d8c705a448e8698a305f27b4392330ccaf770e5b22859"
+  },
+  "inputs": {
+    "video": {
+      "source_id": "XQC_001_VIDEO",
+      "path": "sources/video-v001.mp4",
+      "sha256": "dffb09ec9d480ad5f9d0e4fbc46da6e185c39274221b21fc0505aa46b7fcea61"
+    },
+    "raw": {
+      "source_id": "XQC_001_RAW",
+      "path": "sources/audio-v001.mp4",
+      "sha256": "3c2e07a9ee689c04036ac4004843ddda8b15e8fbe036d91168681e77a0146465"
+    },
+    "audio": {
+      "source_id": "XQC_001_AUDIO",
+      "path": "sources/clip-v001.m4a",
+      "sha256": "cbf6ce2e4cabeb9bafdcf9f29a0d932424bf63f7b5b207b879896342b25936b9"
+    }
+  },
+  "method": "yt-dlp 2026.12.12, FFmpeg 8.1.2, Pillow 12.3.0",
+  "id": "RUN_30073cef7c914ab6a50b9c72d1d6230d",
+  "purpose": "full-render",
+  "started_at": "2026-12-17T16:12:07.353312+00:00",
+  "outputs": [
+    {
+      "path": "outputs/XQC_001_V001_R000_001_bili_v001.0.mp4",
+      "variant": "bili",
+      "sha256": "79ffb51b548870955f520d57edd4ed2c633f275b06554a0c6ebdd87d1ae559f0",
+      "command": [
+        "ffmpeg",
+        "-nostdin",
+        "-n",
+        "-v",
+        "error",
+        "-i",
+        "../../sources/video-v001.mp4",
+        "-i",
+        "../../sources/clip-v001.m4a",
+        "-f",
+        "rawvideo",
+        "-pix_fmt",
+        "rgba",
+        "-s",
+        "1920x108",
+        "-r",
+        "60",
+        "-i",
+        "pipe:0",
+        "-filter_complex",
+        "[0:v]trim=start_frame=965:end_frame=4853,setpts=N/(60*TB)[v];[v][2:v]overlay=0:930:shortest=1[o]",
+        "-map",
+        "[o]",
+        "-map",
+        "1:a",
+        "-c:a",
+        "copy",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-crf",
+        "16",
+        "-pix_fmt",
+        "yuv420p",
+        "-r",
+        "60",
+        "-movflags",
+        "+faststart",
+        "outputs/XQC_001_V001_R000_001_bili_v001.0.mp4"
+      ]
+    },
+    {
+      "path": "outputs/XQC_001_V001_R000_002_clean_v001.0.mp4",
+      "variant": "clean",
+      "sha256": "3969ff3dabeb382c94abeadfbc9d71c2d47481e1b3e3021e55c08319be120c5a",
+      "command": [
+        "ffmpeg",
+        "-nostdin",
+        "-n",
+        "-v",
+        "error",
+        "-i",
+        "../../sources/video-v001.mp4",
+        "-i",
+        "../../sources/clip-v001.m4a",
+        "-filter_complex",
+        "[0:v]trim=start_frame=965:end_frame=4853,setpts=N/(60*TB)[o]",
+        "-map",
+        "[o]",
+        "-map",
+        "1:a",
+        "-c:a",
+        "copy",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-crf",
+        "16",
+        "-pix_fmt",
+        "yuv420p",
+        "-r",
+        "60",
+        "-movflags",
+        "+faststart",
+        "outputs/XQC_001_V001_R000_002_clean_v001.0.mp4"
+      ]
+    }
+  ],
+  "status": "completed",
+  "renderer_sha256": "f5aa7d55994c80655a226046de07140d4e90d51dd22b95398b5a682f09a9a325",
+  "renderer_files": {
+    "production/export.py": "f5aa7d55994c80655a226046de07140d4e90d51dd22b95398b5a682f09a9a325"
+  },
+  "audio_sha256": "cbf6ce2e4cabeb9bafdcf9f29a0d932424bf63f7b5b207b879896342b25936b9",
+  "treatment_sha256": "d069364967fd7045352a0008dddbf56d8c9954daa365f934f497297ff0d72a3d",
+  "ended_at": "2026-12-17T16:12:15.451035+00:00"
+}
