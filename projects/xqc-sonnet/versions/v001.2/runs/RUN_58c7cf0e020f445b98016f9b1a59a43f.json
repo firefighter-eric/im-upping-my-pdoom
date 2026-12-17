@@ -1,0 +1,111 @@
+{
+  "project_id": "XQC_001",
+  "version": "v001.2",
+  "request": [
+    "核对第 29 秒 Sonnet 与 swarm 的语序，仅修订第 16 条中文字幕。"
+  ],
+  "settings": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "duration_seconds": 42.956916,
+    "target_frames": 2578,
+    "source_start_frame": 38569,
+    "crf": 16,
+    "removed_frames": [
+      1902,
+      3211
+    ]
+  },
+  "data_hashes": {
+    "treatment": "fb55f6a1bcc943ece73f7b904f72aaec3c7d9325d1755973d8ce44d301ba80c3",
+    "srt": "1d3cee79d8352e71f6a6adfaf1fc4f341b66f3002c887bf79bfeb7e262dc22ba",
+    "dialogue": "5bcf3513e725018a6378b71daac8f0583b338d77a58ddf44b0193e9f497d5fe7",
+    "timing": "373c90404918214d7e7c024da58d0b4f96cd326c7b47c5b94448b67f37281c98",
+    "playback": "ad16579017a9a00325d5a821770b15adbb0c797c460c74a83a58c058e1a64f60",
+    "audio_edit": "3b15244bba4048071be10b73f3552006ae87a3e5b689fc68f89b6afc847abba5"
+  },
+  "inputs": {
+    "video": {
+      "source_id": "XQC_001_VIDEO",
+      "path": "sources/video-v001.mp4",
+      "sha256": "dffb09ec9d480ad5f9d0e4fbc46da6e185c39274221b21fc0505aa46b7fcea61"
+    },
+    "raw": {
+      "source_id": "XQC_001_RAW",
+      "path": "sources/audio-v001.mp4",
+      "sha256": "3c2e07a9ee689c04036ac4004843ddda8b15e8fbe036d91168681e77a0146465"
+    },
+    "audio": {
+      "path": "sources/clip-v002.m4a",
+      "source_id": "XQC_001_AUDIO_R001",
+      "sha256": "dd9f1743e237139435a17dc4e530d032ebb3176c3330d9cbfb63f8cace167fdf"
+    },
+    "parent_audio": {
+      "source_id": "XQC_001_AUDIO",
+      "path": "sources/clip-v001.m4a",
+      "sha256": "cbf6ce2e4cabeb9bafdcf9f29a0d932424bf63f7b5b207b879896342b25936b9"
+    }
+  },
+  "method": "yt-dlp 2026.12.12, FFmpeg 8.1.2, Pillow 12.3.0",
+  "id": "RUN_58c7cf0e020f445b98016f9b1a59a43f",
+  "purpose": "full-render",
+  "started_at": "2026-12-17T16:18:31.374566+00:00",
+  "outputs": [
+    {
+      "path": "outputs/XQC_001_V001_R002_001_bili_v001.2.mp4",
+      "variant": "bili",
+      "sha256": "ddad8f36dd3d89bfd6396b11d46e2733bb418b6fdc9bcaff7db60f9b97e03ee3",
+      "command": [
+        "ffmpeg",
+        "-nostdin",
+        "-n",
+        "-v",
+        "error",
+        "-i",
+        "../../sources/video-v001.mp4",
+        "-i",
+        "../../sources/clip-v002.m4a",
+        "-f",
+        "rawvideo",
+        "-pix_fmt",
+        "rgba",
+        "-s",
+        "1920x108",
+        "-r",
+        "60",
+        "-i",
+        "pipe:0",
+        "-filter_complex",
+        "[0:v]trim=start_frame=965:end_frame=4852,select=not(between(n\\,1902\\,3210)),setpts=N/(60*TB)[v];[v][2:v]overlay=0:930:shortest=1[o]",
+        "-map",
+        "[o]",
+        "-map",
+        "1:a",
+        "-c:a",
+        "copy",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "veryfast",
+        "-crf",
+        "16",
+        "-pix_fmt",
+        "yuv420p",
+        "-r",
+        "60",
+        "-movflags",
+        "+faststart",
+        "outputs/XQC_001_V001_R002_001_bili_v001.2.mp4"
+      ]
+    }
+  ],
+  "status": "completed",
+  "renderer_sha256": "42d52cc450d6c7a144fbd0adad6c80c6b3a6b7873a3f4e1de7c08b5608cfded5",
+  "renderer_files": {
+    "production/export.py": "42d52cc450d6c7a144fbd0adad6c80c6b3a6b7873a3f4e1de7c08b5608cfded5"
+  },
+  "audio_sha256": "dd9f1743e237139435a17dc4e530d032ebb3176c3330d9cbfb63f8cace167fdf",
+  "treatment_sha256": "fb55f6a1bcc943ece73f7b904f72aaec3c7d9325d1755973d8ce44d301ba80c3",
+  "ended_at": "2026-12-17T16:18:34.532157+00:00"
+}
