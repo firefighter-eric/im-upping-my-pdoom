@@ -1,0 +1,153 @@
+{
+  "unit": "s",
+  "score": "32 beats per excerpt, no time stretch",
+  "fps": 30,
+  "max_edit_error_seconds": 0.03333333333333333,
+  "human_review": "pending",
+  "anchors": [
+    {
+      "song": "voxel",
+      "beat": 0,
+      "source_seconds": 7.868852459016393,
+      "video_seconds": 0.0,
+      "event": "10 ct",
+      "role": "instrumental"
+    },
+    {
+      "song": "voxel",
+      "beat": 4,
+      "source_seconds": 9.836065573770492,
+      "video_seconds": 1.9672131147540983,
+      "event": "unit cost",
+      "role": "instrumental"
+    },
+    {
+      "song": "voxel",
+      "beat": 8,
+      "source_seconds": 11.80327868852459,
+      "video_seconds": 3.9344262295081966,
+      "event": "shelf price",
+      "role": "instrumental"
+    },
+    {
+      "song": "voxel",
+      "beat": 16,
+      "source_seconds": 15.737704918032787,
+      "video_seconds": 7.868852459016393,
+      "event": "SOLD",
+      "role": "instrumental"
+    },
+    {
+      "song": "voxel",
+      "beat": 24,
+      "source_seconds": 19.672131147540984,
+      "video_seconds": 11.80327868852459,
+      "event": "one more zero",
+      "role": "instrumental"
+    },
+    {
+      "song": "voxel",
+      "beat": 28,
+      "source_seconds": 21.639344262295083,
+      "video_seconds": 13.770491803278688,
+      "event": "closing glyph",
+      "role": "instrumental"
+    },
+    {
+      "song": "brain",
+      "beat": 0,
+      "source_seconds": 25.161290322580644,
+      "video_seconds": 16.0,
+      "event": "10 ct",
+      "role": "instrumental"
+    },
+    {
+      "song": "brain",
+      "beat": 4,
+      "source_seconds": 27.096774193548388,
+      "video_seconds": 17.935483870967744,
+      "event": "unit cost",
+      "role": "instrumental"
+    },
+    {
+      "song": "brain",
+      "beat": 8,
+      "source_seconds": 29.032258064516128,
+      "video_seconds": 19.870967741935484,
+      "event": "shelf price",
+      "role": "instrumental"
+    },
+    {
+      "song": "brain",
+      "beat": 16,
+      "source_seconds": 32.903225806451616,
+      "video_seconds": 23.741935483870968,
+      "event": "SOLD",
+      "role": "instrumental"
+    },
+    {
+      "song": "brain",
+      "beat": 24,
+      "source_seconds": 36.774193548387096,
+      "video_seconds": 27.612903225806452,
+      "event": "one more zero",
+      "role": "instrumental"
+    },
+    {
+      "song": "brain",
+      "beat": 28,
+      "source_seconds": 38.70967741935484,
+      "video_seconds": 29.548387096774192,
+      "event": "closing glyph",
+      "role": "instrumental"
+    },
+    {
+      "song": "galactic",
+      "beat": 0,
+      "source_seconds": 86.0,
+      "video_seconds": 32.0,
+      "event": "10 ct",
+      "role": "instrumental"
+    },
+    {
+      "song": "galactic",
+      "beat": 4,
+      "source_seconds": 88.0,
+      "video_seconds": 34.0,
+      "event": "unit cost",
+      "role": "instrumental"
+    },
+    {
+      "song": "galactic",
+      "beat": 8,
+      "source_seconds": 90.0,
+      "video_seconds": 36.0,
+      "event": "shelf price",
+      "role": "instrumental"
+    },
+    {
+      "song": "galactic",
+      "beat": 16,
+      "source_seconds": 94.0,
+      "video_seconds": 40.0,
+      "event": "SOLD",
+      "role": "instrumental"
+    },
+    {
+      "song": "galactic",
+      "beat": 24,
+      "source_seconds": 98.0,
+      "video_seconds": 44.0,
+      "event": "one more zero",
+      "role": "instrumental"
+    },
+    {
+      "song": "galactic",
+      "beat": 28,
+      "source_seconds": 100.0,
+      "video_seconds": 46.0,
+      "event": "closing glyph",
+      "role": "instrumental"
+    }
+  ]
+}

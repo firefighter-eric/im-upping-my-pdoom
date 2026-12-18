@@ -1,0 +1,124 @@
+{
+  "id": "RUN_82efbea9-6cf8-4bde-acc0-f7e1aff53a38",
+  "purpose": "full-render",
+  "scope": "48 s music comparison only",
+  "status": "completed",
+  "started_at": "2026-12-18T16:09:39.766Z",
+  "project_id": "ASTRA_ZERO_001",
+  "version": "v001.0",
+  "variant": "audition",
+  "renderer_sha256": "7b246726adcf82109af87d02d432d91baa07e46d14efff2d2f353e9964f70b1a",
+  "renderer_files": {
+    "production/zero.cpp": "7b246726adcf82109af87d02d432d91baa07e46d14efff2d2f353e9964f70b1a"
+  },
+  "audio_sha256": "a1f27580e9725a607dbabe9d06746c8a6efb9458104f421d3d914e0b5cf3345f",
+  "treatment_sha256": "c3bc20fd47ea582bb61dfbc03c24f070117cf9432a3e6dec4c563c75e5d2d33d",
+  "settings": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration_seconds": 48,
+    "target_frames": 1440,
+    "sampling": {
+      "mode": "fixed",
+      "samples": 4,
+      "shutter": 0.2
+    },
+    "crf": 16,
+    "preset": "fast"
+  },
+  "request": [
+    "基于 Andon Labs 的售货机评测文章制作类似 I’m Upping My P(doom) 的视频。",
+    "网上寻找适合的配乐，先讨论长度与方向。"
+  ],
+  "model": "Codex GPT-6",
+  "data_hashes": {
+    "score": "851ed9c81569e5ee52fd7753a0d5a6e03f4e551351a0b121aa6dbad32ae8b39c",
+    "audio_edits": "270a1f1b8a7c01b02f83a17e1d326b6fe7cd01f92f62dc5809bde503bd5a4ecf",
+    "mix": "f1b03202757ac4224f9ba936b2ab28fbcb2ff9dbfddbe34ff4a2dcde949a73bb",
+    "build": "fc95fffebf872f4c4070527b685998ab938c31795d5c7c287b0d625b33254cc8",
+    "prepare": "cfed60913ab80a44ad65dd916b8e152a5e8766b24dfa6142d66fbcea6707cfd5",
+    "exporter": "5ae515750349d180cae75f1787c0c3f020a42bb320ebd91720382f544d5db734",
+    "timing": "1ab0ab046fc7ebd409cb32e38e5c5b76593386cc85825bb12f3e76418d61cf45",
+    "playback": "73197d6420bd7b2e7c0ec928645ea8904b0fbc8f0ba99765485ce609a6a00c53"
+  },
+  "inputs": {
+    "report": {
+      "source_id": "ASTRA_ZERO_001_REPORT_001",
+      "path": "sources/references/report-v001.md",
+      "sha256": "0df2aca6738a5468cf4aaf4078d7f6818b2e126bceb7cb4cf16939f651e597aa"
+    },
+    "audio": {
+      "source_id": "ASTRA_ZERO_001_MIX_001",
+      "path": "sources/audio/ASTRA_ZERO_001_audition_v001.m4a",
+      "sha256": "a1f27580e9725a607dbabe9d06746c8a6efb9458104f421d3d914e0b5cf3345f"
+    }
+  },
+  "toolchain": {
+    "cpp": "Apple clang version 21.0.0 (clang-2100.5.3.3)",
+    "binary": "17cc842bc1b0aae1c126e984a20d7207640e15de018bd9feb73891e7a98d4920",
+    "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+    "node": "v25.8.2"
+  },
+  "flags": [
+    "-n",
+    "-v",
+    "error",
+    "-f",
+    "rawvideo",
+    "-pix_fmt",
+    "rgba",
+    "-framerate",
+    "30",
+    "-s",
+    "1920x1080",
+    "-i",
+    "pipe:0",
+    "-i",
+    "../../sources/audio/ASTRA_ZERO_001_audition_v001.m4a",
+    "-map",
+    "0:v",
+    "-map",
+    "1:a",
+    "-map_metadata",
+    "1",
+    "-c:v",
+    "libx264",
+    "-pix_fmt",
+    "yuv420p",
+    "-vf",
+    "scale=out_color_matrix=bt709",
+    "-color_primaries",
+    "bt709",
+    "-colorspace",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-crf",
+    "16",
+    "-preset",
+    "fast",
+    "-threads",
+    "5",
+    "-g",
+    "60",
+    "-c:a",
+    "copy",
+    "-metadata",
+    "title=再加一个零 / 配乐对比",
+    "-movflags",
+    "+faststart",
+    "outputs/ASTRA_ZERO_001_V001_R000_001_audition_v001.0.partial.mp4"
+  ],
+  "outputs": [
+    {
+      "variant": "audition",
+      "path": "outputs/ASTRA_ZERO_001_V001_R000_001_audition_v001.0.mp4",
+      "sha256": "5c00b9abc8eea6f94beba4175038cfa967bc25e60702658ecea62dc75a05404c",
+      "size_bytes": 294278104,
+      "full_decode": "passed",
+      "audio_packet_hash": "SHA256=37391f3c3e3c8a224242eb05622d71ce33afe1bababd8a9956818d06faf12ee4"
+    }
+  ],
+  "ended_at": "2026-12-18T16:10:48.822Z"
+}

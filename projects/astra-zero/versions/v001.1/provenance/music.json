@@ -1,0 +1,20 @@
+{
+  "key": "voxel",
+  "title": "Voxel Revolution",
+  "artist": "Kevin MacLeod",
+  "isrc": "USUAN2000025",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Voxel%20Revolution.mp3",
+  "bpm": 122,
+  "start": 0,
+  "clipSeconds": 43.28,
+  "gainDb": -6.2,
+  "fadeSeconds": 0.44,
+  "sha256": "9977d93c698abacc29e5da7ff0bccee2b8f6de47ed7e567cb0f1ed9b7564f74e",
+  "source_id": "ASTRA_ZERO_001_MUSIC_001",
+  "filters": "atrim=start=0:duration=43.28,aresample=48000,volume=-6.2dB,afade=t=out:st=42.840:d=0.44",
+  "excerpt_duration": 43.28,
+  "temporary": true,
+  "aacSHA256": "71d9dbfab995fff678c596eec70ef2ac5329bd4c93bbc98de02393e214d83177",
+  "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers"
+}

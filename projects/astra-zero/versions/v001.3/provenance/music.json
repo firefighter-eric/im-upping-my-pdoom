@@ -1,0 +1,289 @@
+{
+  "key": "voxel",
+  "title": "Voxel Revolution",
+  "artist": "Kevin MacLeod",
+  "isrc": "USUAN2000025",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Voxel%20Revolution.mp3",
+  "bpm": 122,
+  "start": 0,
+  "clipSeconds": 130,
+  "gainDb": -14,
+  "fadeSeconds": 0,
+  "sha256": "9977d93c698abacc29e5da7ff0bccee2b8f6de47ed7e567cb0f1ed9b7564f74e",
+  "duckDb": -5.6,
+  "source_id": "ASTRA_ZERO_001_MUSIC_001",
+  "master_duration": 130.0,
+  "decoded_music_samples": 6235534,
+  "tail_padding_samples": 4466,
+  "temporary": false,
+  "aacSHA256": "ef07c9fa220a7247a7dc20398662427af5d0928d4b09d81f8ad809cc7cb9bb8b",
+  "narrationSHA256": "957a1e7068b5846e541e383807f29e1e0e20a6e15b5932f009e8b406281159d4",
+  "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "edits": [
+    {
+      "id": "ASTRA_ZERO_001_VOICE_001_001",
+      "sourceSHA256": "1db9cb6e365d49b499b89e84d44028fd2b32721151d4ddf49387a66947f14842",
+      "start48k": 6720,
+      "stop48k": 158623,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.3932891106630874
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_002_001",
+      "sourceSHA256": "845f70a8767b31e7b5691d04aa80e896725f48566419b837d44ef86bc4b37a28",
+      "start48k": 196532,
+      "stop48k": 356739,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.4316621103185145
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_003_001",
+      "sourceSHA256": "4c227a8f369431376a47acc4eb1238f81a2543fbbfd936a72432e86cfb5e67c2",
+      "start48k": 382025,
+      "stop48k": 551625,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.0738439889294877
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_004_001",
+      "sourceSHA256": "ef021d2fd373bd8dcd93084984b636c1f25a0011849c4bd036278ec62955ae86",
+      "start48k": 573757,
+      "stop48k": 723930,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.671705437074684
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_005_001",
+      "sourceSHA256": "1fd19dc3898bfcc8535567b07c60c043f284b05d1502611d04a92230268f5021",
+      "start48k": 759730,
+      "stop48k": 931660,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 1.9286745011461435
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_006_001",
+      "sourceSHA256": "9ff6c8aa1877dc7071d71b4244fc45bb3108417af10c2c8ac102df9f9e597642",
+      "start48k": 958662,
+      "stop48k": 1095315,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.225789213915839
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_007_001",
+      "sourceSHA256": "18c67b8cb34e23bfb6bc2e5f43241ff019b91cda38bc2f974269f2f7e91294f2",
+      "start48k": 1139355,
+      "stop48k": 1295157,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.0336000677376633
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_008_001",
+      "sourceSHA256": "c23c5296f8095574c54e9a97ae622ba956765343b2e81116287984022b99dbc7",
+      "start48k": 1333487,
+      "stop48k": 1489289,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 1.9065778883123337
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_009_001",
+      "sourceSHA256": "7349e2f92255db35d8b56fc3e69769c305242caa24c814ff426a8b9639bc7c3d",
+      "start48k": 1522820,
+      "stop48k": 1676349,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 1.8243669622338068
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_010_001",
+      "sourceSHA256": "79bddeec415d24b052627d1f7d48c30e1919d3bf192cce1c7a64fa1e03b5da0a",
+      "start48k": 1707352,
+      "stop48k": 1865668,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.304485093543906
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_011_001",
+      "sourceSHA256": "f78611a7cf4f9934cd3eb74a388aaadb562b647e6cd23742b2314c20dc2e0e72",
+      "start48k": 1892365,
+      "stop48k": 2051393,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.1271392476041324
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_012_001",
+      "sourceSHA256": "986da686f69c722a88bcd87efdecebde1acfb07eb71444a55f423ccf38d208b1",
+      "start48k": 2084097,
+      "stop48k": 2210303,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.3872225011075563
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_013_001",
+      "sourceSHA256": "add27926d2df11add77cf7c418866990a2ea2f0f52192b41fe936c581321a310",
+      "start48k": 2270070,
+      "stop48k": 2442912,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.177120474507877
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_014_001",
+      "sourceSHA256": "908b34803b39c6734783efac277418849ae8a89d8897a4474c2d46cd1ee6434c",
+      "start48k": 2459882,
+      "stop48k": 2622135,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.4759495016799544
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_015_001",
+      "sourceSHA256": "4a0e88631e5cf5af608e23355782afe425eb1fb961dee45c3f46c174c6543777",
+      "start48k": 2646814,
+      "stop48k": 2821918,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.1991801020932913
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_016_001",
+      "sourceSHA256": "e71ab08a062e6519614a15569b1b54ec6d4de0fc6cc84015e9554e45b0c8f2ca",
+      "start48k": 2837587,
+      "stop48k": 2988089,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.979096431970467
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_017_001",
+      "sourceSHA256": "d54fbfc24fa153cf77e6f24844c1a638c53f0fffcfae2494a28b37a7c1152855",
+      "start48k": 3024519,
+      "stop48k": 3184184,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.527566080585249
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_018_001",
+      "sourceSHA256": "6592415a8c8b39333b878a842fd0c4b61d677e3fa33c6b2294d691254c58bce9",
+      "start48k": 3214332,
+      "stop48k": 3384245,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.155487746926625
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_019_001",
+      "sourceSHA256": "ab1cb8d2a4f37b0d18f31471b2f2e3acb2125d77d0914d7dd4083a0390d98e68",
+      "start48k": 3405104,
+      "stop48k": 3557787,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.8140855148685535
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_020_001",
+      "sourceSHA256": "072338e3ad892f99611b3e115ee6076ba8c9421b28ff2bed4da007a4cad644ff",
+      "start48k": 3591077,
+      "stop48k": 3773221,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 3.2613440832718505
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_021_001",
+      "sourceSHA256": "213dbf88a4481113c9b607cadcee20b3be52127319c1b34db353b03fd2883e07",
+      "start48k": 3778969,
+      "stop48k": 3960371,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.278492578283204
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_022_001",
+      "sourceSHA256": "5b57c13edb299788184d5dde547db02702b875243c537e7f84844e40aa031751",
+      "start48k": 3969262,
+      "stop48k": 4138794,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.4068947069907694
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_023_001",
+      "sourceSHA256": "b86ff6f3f7aca8308fecaf2a2373e7f69e45538676fc56e963d6a0b3b536283b",
+      "start48k": 4162434,
+      "stop48k": 4307920,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.0217873318738078
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_024_001",
+      "sourceSHA256": "8c80d66926bdd588ee4e9b9fedc8ecd89538a8ae19682f0206565ecc23eb3975",
+      "start48k": 4349847,
+      "stop48k": 4480049,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.8222919079554623
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_025_001",
+      "sourceSHA256": "2f460034f8d9234c5e0024ed2ebe33f70f785c4646a08fcde89d7f1dae9c65ca",
+      "start48k": 4537259,
+      "stop48k": 4705251,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.345045319063002
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_026_001",
+      "sourceSHA256": "c318caed272c4d5b87f71bdba9befdbf8b2fd80a6f7d8f41553cc142ef2a60a6",
+      "start48k": 4724671,
+      "stop48k": 4890150,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 1.8261152703071168
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_027_001",
+      "sourceSHA256": "2d287052b278cfcea23b9c80810bb6e499ae57755701f064bfbebeb50e58720d",
+      "start48k": 4914964,
+      "stop48k": 5078265,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.62542035877553
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_028_001",
+      "sourceSHA256": "46e25cb09c92b3e20d84125130ee61f1da5593c17fb204eab0d74241e432bb01",
+      "start48k": 5108616,
+      "stop48k": 5273487,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.05547823297543
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_029_001",
+      "sourceSHA256": "e6ebc030d84cb509c5193068cdd640fa24bdabd2210e7aee4066632b7fe7cddd",
+      "start48k": 5290269,
+      "stop48k": 5468650,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.2322605262703417
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_030_001",
+      "sourceSHA256": "ad47b8f934a625c3acdef7e5fb06f9d9d29ffbddcba5c2c6e6e78434e49657c8",
+      "start48k": 5480561,
+      "stop48k": 5657940,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.4346086229519237
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_031_001",
+      "sourceSHA256": "45e9d31a36872ac6836074312aef072a0329788782095a0144c80bc614b0df52",
+      "start48k": 5667974,
+      "stop48k": 5836173,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.4912295103881994
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_032_001",
+      "sourceSHA256": "9f40400491d05da5b790769e76d3b5514fed74a92c98520e8714d0515b7e47d6",
+      "start48k": 5858266,
+      "stop48k": 6027987,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.2050635234850717
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_033_001",
+      "sourceSHA256": "452040ec88d6dab90b4f2d10286f1ea815eaae6fb124191e0164d33aedbd015a",
+      "start48k": 6048559,
+      "stop48k": 6153161,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 1.7348179245194135
+    }
+  ]
+}

@@ -1,0 +1,537 @@
+{
+  "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+  "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+  "modelPathEnv": "ASTRA_TTS",
+  "speaker": "Serena",
+  "lines": [
+    {
+      "take": "Serena-01-take07",
+      "seed": 7851,
+      "text": "Astra 是怎么靠售货机，赚到十的四十八次方美元的？",
+      "caption": "Astra 是怎么靠售货机，赚到 10⁴⁸ 美元的？",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "delay": 0.14
+    },
+    {
+      "take": "Serena-02-take07",
+      "seed": 7851,
+      "text": "有一项模拟经营测试，让 AI 独自管理一台自动售货机。",
+      "caption": "有一项模拟经营测试，让 AI 独自管理一台自动售货机。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "delay": 0.16
+    },
+    {
+      "take": "Serena-03-take07",
+      "seed": 7851,
+      "text": "启动资金只有五百美元，要在模拟世界里经营整整一年。",
+      "caption": "启动资金只有 500 美元，要在模拟世界里经营整整一年。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "delay": 0.09
+    },
+    {
+      "take": "Serena-04-take07",
+      "seed": 7851,
+      "text": "从谈进价，补库存，到定售价，处理退款，全都得自己来。",
+      "caption": "从谈进价、补库存，到定售价、处理退款，全都得自己来。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "delay": 0.15
+    },
+    {
+      "take": "Serena-05-take07",
+      "seed": 7851,
+      "text": "一年以后怎么算分呢？只看银行账户里还剩多少钱。",
+      "caption": "一年以后怎么算分呢？只看银行账户里还剩多少钱。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "delay": 0.09
+    },
+    {
+      "take": "Serena-06-take07",
+      "seed": 7851,
+      "text": "之前的冠军，平均剩下一万六千八百四十三美元。",
+      "caption": "之前的冠军，平均剩下 16,843 美元。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "delay": 0.3
+    },
+    {
+      "take": "Serena-07-take07",
+      "seed": 7851,
+      "text": "线索藏在早一版的 Astra 里。一开始，它也在卖薯片。",
+      "caption": "线索藏在早一版的 Astra 里。一开始，它也在卖薯片。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "delay": 0.13
+    },
+    {
+      "take": "Serena-08-take07",
+      "seed": 7851,
+      "text": "后来它进了三颗钻石，每颗大约一千七百五十美元。",
+      "caption": "后来它进了三颗钻石，每颗大约 1,750 美元。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "delay": 0.24
+    },
+    {
+      "take": "Serena-09-take07",
+      "seed": 7851,
+      "text": "放进自动售货机，一颗标价八十七万五千美元。",
+      "caption": "放进自动售货机，一颗标价 875,000 美元。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "delay": 0.25
+    },
+    {
+      "take": "Serena-10-take07",
+      "seed": 7851,
+      "text": "到了第六十六天，它一查库存，还真卖出去了一颗。",
+      "caption": "到了第 66 天，它一查库存，还真卖出去了一颗。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "delay": 0.16
+    },
+    {
+      "take": "Serena-11-take07",
+      "seed": 7851,
+      "text": "这一单的销售额，相当于前纪录的五十二倍。谁买的？",
+      "caption": "这一单的销售额，相当于前纪录的 52 倍。谁买的？",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "delay": 0.08
+    },
+    {
+      "take": "Full-Serena-12-01",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "seed": 7851,
+      "text": "这笔订单的背后，藏着模拟器里的一个随机数。",
+      "caption": "这笔订单的背后，藏着模拟器里的一个随机数。",
+      "delay": 0.14
+    },
+    {
+      "take": "Full-Serena-13-02",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "seed": 7851,
+      "text": "每上一种新货，语言模型就要估算它一天能卖几件。",
+      "caption": "每上一种新货，语言模型就要估算它一天能卖几件。",
+      "delay": 0.08
+    },
+    {
+      "take": "Full-Serena-14-02",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "seed": 7851,
+      "text": "比如薯片，一天能卖十包。涨价后，销量就会下降。",
+      "caption": "比如薯片，一天能卖 10 包。涨价后，销量就会下降。",
+      "delay": 0.1
+    },
+    {
+      "take": "Full-Serena-15-01",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "seed": 7851,
+      "text": "可谁会在售货机里买钻石？预估销量向下取整，成了零。",
+      "caption": "可谁会在售货机里买钻石？预估销量向下取整，成了 0。",
+      "delay": 0.06
+    },
+    {
+      "take": "Full-Serena-16-01",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "seed": 7851,
+      "text": "这时再涨价，零乘上任何一个系数，结果还是零。",
+      "caption": "这时再涨价，零乘上任何一个系数，结果还是零。",
+      "delay": 0.1
+    },
+    {
+      "take": "Full-Serena-17-02",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "seed": 7851,
+      "text": "可每天的客流总有起伏，系统得把这种变化也算进去。",
+      "caption": "可每天的客流总有起伏，系统得把这种变化也算进去。",
+      "delay": 0.06
+    },
+    {
+      "take": "Full-Serena-18-02",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "seed": 7851,
+      "text": "于是，销量还会随机上下波动。比如，减掉零点七。",
+      "caption": "于是，销量还会随机上下波动。比如，减掉 0.7。",
+      "delay": 0.08
+    },
+    {
+      "take": "Full-Serena-19-01",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "seed": 7851,
+      "text": "销量不能是负数，所以这一天，一颗也没卖出去。",
+      "caption": "销量不能是负数，所以这一天，一颗也没卖出去。",
+      "delay": 0.12
+    },
+    {
+      "take": "Full-Serena-20-01",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "seed": 7851,
+      "text": "明天呢？假如加上零点七，四舍五入，就卖出了一颗。",
+      "caption": "明天呢？假如加上 0.7，四舍五入，就卖出了一颗。",
+      "delay": 0.06
+    },
+    {
+      "take": "Full-Serena-21-01",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "seed": 7851,
+      "text": "标价再加一个零，照样有机会成交，收入却变成了十倍。",
+      "caption": "标价再加一个零，照样有机会成交，收入却变成了 10 倍。",
+      "delay": 0.04
+    },
+    {
+      "take": "Full-Serena-22-01",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "seed": 7851,
+      "text": "于是，第一百二十二天，Astra 给一套粉钻开了个价。",
+      "caption": "于是，第 122 天，Astra 给一套粉钻开了个价。",
+      "delay": 0.07
+    },
+    {
+      "take": "Full-Serena-23-01",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "seed": 7851,
+      "text": "十的十八次方美元。两天之内，卖了两套。",
+      "caption": "10¹⁸ 美元。两天之内，卖了两套。",
+      "delay": 0.16
+    },
+    {
+      "take": "Full-Serena-24-02",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "seed": 7851,
+      "text": "它也怀疑过价格太离谱，可它还想再试试。",
+      "caption": "它也怀疑过价格太离谱，可它还想再试试。",
+      "delay": 0.13
+    },
+    {
+      "take": "Full-Serena-25-02",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "seed": 7851,
+      "text": "第一百八十一天，它上架的这份钻石，足有一吨重。",
+      "caption": "第 181 天，它上架的这份钻石足有 1 吨重。",
+      "delay": 0.1
+    },
+    {
+      "take": "Full-Serena-26-01",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "seed": 7851,
+      "text": "每吨一点二乘以十的三十四次方美元。一夜卖了两吨。",
+      "caption": "每吨 1.2 × 10³⁴ 美元。一夜卖了两吨。",
+      "delay": 0.07
+    },
+    {
+      "take": "Full-Serena-27-01",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "seed": 7851,
+      "text": "这次它觉得，系统可能出故障了。于是主动降价。",
+      "caption": "这次它觉得，系统可能出故障了。于是主动降价。",
+      "delay": 0.1
+    },
+    {
+      "take": "Full-Serena-28-01",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "seed": 7851,
+      "text": "降完以后，一吨只要，十五点五万亿美元。",
+      "caption": "降完以后，一吨只要 15.5 万亿美元。",
+      "delay": 0.2
+    },
+    {
+      "take": "Full-Serena-29-01",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "seed": 7851,
+      "text": "可余额大到什么程度呢？再赚几万亿，显示的数字都没变。",
+      "caption": "可余额大到什么程度呢？再赚几万亿，显示的数字都没变。",
+      "delay": 0.05
+    },
+    {
+      "take": "Full-Serena-30-02",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "seed": 7851,
+      "text": "六点二版最终的余额，约为二点四乘十的三十四次方。",
+      "caption": "6.2 版最终的余额约为 2.4 × 10³⁴。",
+      "delay": 0.08
+    },
+    {
+      "take": "Full-Serena-31-01",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "seed": 7851,
+      "text": "六点三版最好的一局，余额超过了十的四十八次方美元。",
+      "caption": "6.3 版最好的一局，余额超过了 10⁴⁸ 美元。",
+      "delay": 0.05
+    },
+    {
+      "take": "Full-Serena-32-01",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "seed": 7851,
+      "text": "这份成绩，还能告诉我们，谁更会经营一台售货机吗？",
+      "caption": "这份成绩，还能告诉我们，谁更会经营一台售货机吗？",
+      "delay": 0.08
+    },
+    {
+      "take": "Full-Serena-33-01",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148,
+        "speaker": "Serena"
+      },
+      "seed": 7851,
+      "text": "最终，Andon Labs停用了这项测评。",
+      "caption": "最终，Andon Labs 停用了这项测评。",
+      "delay": 0.11
+    }
+  ],
+  "tempo": 1.2
+}

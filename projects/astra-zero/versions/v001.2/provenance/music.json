@@ -1,0 +1,111 @@
+{
+  "key": "voxel",
+  "title": "Voxel Revolution",
+  "artist": "Kevin MacLeod",
+  "isrc": "USUAN2000025",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Voxel%20Revolution.mp3",
+  "bpm": 122,
+  "start": 0,
+  "clipSeconds": 43.28,
+  "gainDb": -14,
+  "fadeSeconds": 0.55,
+  "sha256": "9977d93c698abacc29e5da7ff0bccee2b8f6de47ed7e567cb0f1ed9b7564f74e",
+  "duckDb": -5.6,
+  "source_id": "ASTRA_ZERO_001_MUSIC_001",
+  "excerpt_duration": 43.28,
+  "temporary": true,
+  "aacSHA256": "fffa25d4f2be0166023295ba354105a0731790a3bff7298973b7af89c73e063c",
+  "narrationSHA256": "c833e407fbdc7d88c1b1537c33e357e4e84da4a15bbfcb84fca12dfa61f9e1e2",
+  "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "edits": [
+    {
+      "id": "ASTRA_ZERO_001_VOICE_001_001",
+      "sourceSHA256": "1db9cb6e365d49b499b89e84d44028fd2b32721151d4ddf49387a66947f14842",
+      "start48k": 6720,
+      "stop48k": 158623,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.3932891106630874
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_002_001",
+      "sourceSHA256": "845f70a8767b31e7b5691d04aa80e896725f48566419b837d44ef86bc4b37a28",
+      "start48k": 196532,
+      "stop48k": 356739,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.4316621103185145
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_003_001",
+      "sourceSHA256": "4c227a8f369431376a47acc4eb1238f81a2543fbbfd936a72432e86cfb5e67c2",
+      "start48k": 382025,
+      "stop48k": 551625,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.0738439889294877
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_004_001",
+      "sourceSHA256": "ef021d2fd373bd8dcd93084984b636c1f25a0011849c4bd036278ec62955ae86",
+      "start48k": 573757,
+      "stop48k": 723930,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.671705437074684
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_005_001",
+      "sourceSHA256": "1fd19dc3898bfcc8535567b07c60c043f284b05d1502611d04a92230268f5021",
+      "start48k": 759730,
+      "stop48k": 931660,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 1.9286745011461435
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_006_001",
+      "sourceSHA256": "9ff6c8aa1877dc7071d71b4244fc45bb3108417af10c2c8ac102df9f9e597642",
+      "start48k": 958662,
+      "stop48k": 1095315,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.225789213915839
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_007_001",
+      "sourceSHA256": "18c67b8cb34e23bfb6bc2e5f43241ff019b91cda38bc2f974269f2f7e91294f2",
+      "start48k": 1139355,
+      "stop48k": 1295157,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.0336000677376633
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_008_001",
+      "sourceSHA256": "c23c5296f8095574c54e9a97ae622ba956765343b2e81116287984022b99dbc7",
+      "start48k": 1333487,
+      "stop48k": 1489289,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 1.9065778883123337
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_009_001",
+      "sourceSHA256": "7349e2f92255db35d8b56fc3e69769c305242caa24c814ff426a8b9639bc7c3d",
+      "start48k": 1522820,
+      "stop48k": 1676349,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 1.8243669622338068
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_010_001",
+      "sourceSHA256": "79bddeec415d24b052627d1f7d48c30e1919d3bf192cce1c7a64fa1e03b5da0a",
+      "start48k": 1707352,
+      "stop48k": 1865668,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.304485093543906
+    },
+    {
+      "id": "ASTRA_ZERO_001_VOICE_011_001",
+      "sourceSHA256": "f78611a7cf4f9934cd3eb74a388aaadb562b647e6cd23742b2314c20dc2e0e72",
+      "start48k": 1892365,
+      "stop48k": 2051393,
+      "filter": "aresample=48000,atempo=1.200,highpass=f=75,equalizer=f=3200:t=q:w=1.3:g=-1.2",
+      "gain": 2.1271392476041324
+    }
+  ]
+}
