@@ -1,0 +1,157 @@
+{
+  "project": "ASTRA_ZERO_001",
+  "version": "v001.2",
+  "variant": "opening",
+  "role": "female preset comparison, separate from video",
+  "status": "review",
+  "generated": "2026-12-18T16:42:26.968776+00:00",
+  "path": "sources/audio/cast_v001",
+  "voices": [
+    {
+      "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+      "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+      "versions": {
+        "mlx": "0.32.5",
+        "mlx-audio": "0.6.10",
+        "soundfile": "0.14.0",
+        "numpy": "2.5.5"
+      },
+      "role": "Mandarin audition only",
+      "seed": 7851,
+      "text": "一颗钻石，标价八十七万五千美元，还真有人买。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148
+      },
+      "speaker": "Vivian",
+      "rate": 24000,
+      "seconds": 4.96,
+      "sha256": "c172f229b47f5560335a6c32f8dd5312b3ca362dcd7283def7009440034312e9",
+      "created": "2026-12-18T16:41:50.996086+00:00",
+      "id": "ASTRA_ZERO_001_CAST_001_001",
+      "raw": "raw-01-Vivian.wav",
+      "file": "01-Vivian.wav",
+      "gain_db": 2.4618200114677515,
+      "loudness": -18.1,
+      "matchedSHA256": "5af47a95bf8fb573e1c7281a7571150711913a9fb79ebfa0e5dd75d50b7d1c26",
+      "start": 0.18,
+      "end": 5.14
+    },
+    {
+      "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+      "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+      "versions": {
+        "mlx": "0.32.5",
+        "mlx-audio": "0.6.10",
+        "soundfile": "0.14.0",
+        "numpy": "2.5.5"
+      },
+      "role": "Mandarin audition only",
+      "seed": 7851,
+      "text": "一颗钻石，标价八十七万五千美元，还真有人买。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148
+      },
+      "speaker": "Serena",
+      "rate": 24000,
+      "seconds": 3.36,
+      "sha256": "4a32645e5a01f86444ea4e949c92a3344e511c070ad3ef5d1c7b99f4c2b58b1e",
+      "created": "2026-12-18T16:41:51.905323+00:00",
+      "id": "ASTRA_ZERO_001_CAST_002_001",
+      "raw": "raw-02-Serena.wav",
+      "file": "02-Serena.wav",
+      "gain_db": 7.800000000000001,
+      "loudness": -18.0,
+      "matchedSHA256": "e3726cb29b00abafdafa02ad76f8bc878fe73913e8139572f625b9b49f8c5483",
+      "start": 5.92,
+      "end": 9.28
+    },
+    {
+      "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+      "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+      "versions": {
+        "mlx": "0.32.5",
+        "mlx-audio": "0.6.10",
+        "soundfile": "0.14.0",
+        "numpy": "2.5.5"
+      },
+      "role": "Mandarin audition only",
+      "seed": 7851,
+      "text": "一颗钻石，标价八十七万五千美元，还真有人买。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148
+      },
+      "speaker": "Ono_Anna",
+      "rate": 24000,
+      "seconds": 4.16,
+      "sha256": "601ff9181383d6b9d34d06db87952ee496fffc96359c0a03d00dad62df74cebc",
+      "created": "2026-12-18T16:41:53.026862+00:00",
+      "id": "ASTRA_ZERO_001_CAST_003_001",
+      "raw": "raw-03-Ono_Anna.wav",
+      "file": "03-Ono_Anna.wav",
+      "gain_db": 11.399999999999999,
+      "loudness": -18.0,
+      "matchedSHA256": "b4e228627035a61c5623eebb6a675dcae8fed7a52d1bc6da627e474666db635b",
+      "start": 10.06,
+      "end": 14.22
+    },
+    {
+      "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+      "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+      "versions": {
+        "mlx": "0.32.5",
+        "mlx-audio": "0.6.10",
+        "soundfile": "0.14.0",
+        "numpy": "2.5.5"
+      },
+      "role": "Mandarin audition only",
+      "seed": 7851,
+      "text": "一颗钻石，标价八十七万五千美元，还真有人买。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 148
+      },
+      "speaker": "Sohee",
+      "rate": 24000,
+      "seconds": 4.64,
+      "sha256": "baf37deb90352c437a5077272c41796d10c00b83ece00c0e2d69dfcafeb6d71c",
+      "created": "2026-12-18T16:41:54.270587+00:00",
+      "id": "ASTRA_ZERO_001_CAST_004_001",
+      "raw": "raw-04-Sohee.wav",
+      "file": "04-Sohee.wav",
+      "gain_db": 4.699999999999999,
+      "loudness": -18.0,
+      "matchedSHA256": "f763bfcca45b1befda71ae3bcadadc693e5247fbaac90d1f11b21ff28c4d571c",
+      "start": 15.0,
+      "end": 19.64
+    }
+  ],
+  "compilation": {
+    "id": "ASTRA_ZERO_001_CAST_DEMO_001",
+    "file": "Qwen3-TTS-4-voices.wav",
+    "length": 19.91,
+    "sha256": "cb981727aa292b1f4b11fc2a8a5a5b732f195dc5196580dd1b4a7928eabfab9b"
+  },
+  "scripts": {
+    "production/cast.py": "c8a9ed01d40b1890d66c15ca8603759797944ef05cacb2ac3f3d329ce6651880",
+    "production/assemble_cast.py": "de1c6e3bc6a8bab33daf743539cf8efcbd61db42ca4ebe56e139de7d4cf2e9ff"
+  }
+}

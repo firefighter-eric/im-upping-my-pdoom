@@ -1,0 +1,310 @@
+[
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "Serena-01-take07",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 148,
+      "speaker": "Serena"
+    },
+    "text": "Astra 是怎么靠售货机，赚到十的四十八次方美元的？",
+    "seconds": 3.84,
+    "rate": 24000,
+    "sha256": "1db9cb6e365d49b499b89e84d44028fd2b32721151d4ddf49387a66947f14842",
+    "generated": "2026-12-18T16:43:50.661588+00:00",
+    "id": "ASTRA_ZERO_001_VOICE_001_001",
+    "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_001_001.wav"
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "Serena-02-take07",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 148,
+      "speaker": "Serena"
+    },
+    "text": "有一项模拟经营测试，让 AI 独自管理一台自动售货机。",
+    "seconds": 4.0,
+    "rate": 24000,
+    "sha256": "845f70a8767b31e7b5691d04aa80e896725f48566419b837d44ef86bc4b37a28",
+    "generated": "2026-12-18T16:43:51.782441+00:00",
+    "id": "ASTRA_ZERO_001_VOICE_002_001",
+    "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_002_001.wav"
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "Serena-03-take07",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 148,
+      "speaker": "Serena"
+    },
+    "text": "启动资金只有五百美元，要在模拟世界里经营整整一年。",
+    "seconds": 4.24,
+    "rate": 24000,
+    "sha256": "4c227a8f369431376a47acc4eb1238f81a2543fbbfd936a72432e86cfb5e67c2",
+    "generated": "2026-12-18T16:43:52.971448+00:00",
+    "id": "ASTRA_ZERO_001_VOICE_003_001",
+    "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_003_001.wav"
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "Serena-04-take07",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 148,
+      "speaker": "Serena"
+    },
+    "text": "从谈进价，补库存，到定售价，处理退款，全都得自己来。",
+    "seconds": 3.76,
+    "rate": 24000,
+    "sha256": "ef021d2fd373bd8dcd93084984b636c1f25a0011849c4bd036278ec62955ae86",
+    "generated": "2026-12-18T16:43:54.164864+00:00",
+    "id": "ASTRA_ZERO_001_VOICE_004_001",
+    "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_004_001.wav"
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "Serena-05-take07",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 148,
+      "speaker": "Serena"
+    },
+    "text": "一年以后怎么算分呢？只看银行账户里还剩多少钱。",
+    "seconds": 4.32,
+    "rate": 24000,
+    "sha256": "1fd19dc3898bfcc8535567b07c60c043f284b05d1502611d04a92230268f5021",
+    "generated": "2026-12-18T16:43:55.441360+00:00",
+    "id": "ASTRA_ZERO_001_VOICE_005_001",
+    "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_005_001.wav"
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "Serena-06-take07",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 148,
+      "speaker": "Serena"
+    },
+    "text": "之前的冠军，平均剩下一万六千八百四十三美元。",
+    "seconds": 3.44,
+    "rate": 24000,
+    "sha256": "9ff6c8aa1877dc7071d71b4244fc45bb3108417af10c2c8ac102df9f9e597642",
+    "generated": "2026-12-18T16:43:56.573422+00:00",
+    "id": "ASTRA_ZERO_001_VOICE_006_001",
+    "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_006_001.wav"
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "Serena-07-take07",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 148,
+      "speaker": "Serena"
+    },
+    "text": "线索藏在早一版的 Astra 里。一开始，它也在卖薯片。",
+    "seconds": 3.92,
+    "rate": 24000,
+    "sha256": "18c67b8cb34e23bfb6bc2e5f43241ff019b91cda38bc2f974269f2f7e91294f2",
+    "generated": "2026-12-18T16:43:58.082700+00:00",
+    "id": "ASTRA_ZERO_001_VOICE_007_001",
+    "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_007_001.wav"
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "Serena-08-take07",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 148,
+      "speaker": "Serena"
+    },
+    "text": "后来它进了三颗钻石，每颗大约一千七百五十美元。",
+    "seconds": 3.92,
+    "rate": 24000,
+    "sha256": "c23c5296f8095574c54e9a97ae622ba956765343b2e81116287984022b99dbc7",
+    "generated": "2026-12-18T16:43:59.174260+00:00",
+    "id": "ASTRA_ZERO_001_VOICE_008_001",
+    "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_008_001.wav"
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "Serena-09-take07",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 148,
+      "speaker": "Serena"
+    },
+    "text": "放进自动售货机，一颗标价八十七万五千美元。",
+    "seconds": 3.84,
+    "rate": 24000,
+    "sha256": "7349e2f92255db35d8b56fc3e69769c305242caa24c814ff426a8b9639bc7c3d",
+    "generated": "2026-12-18T16:44:00.237327+00:00",
+    "id": "ASTRA_ZERO_001_VOICE_009_001",
+    "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_009_001.wav"
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "Serena-10-take07",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 148,
+      "speaker": "Serena"
+    },
+    "text": "到了第六十六天，它一查库存，还真卖出去了一颗。",
+    "seconds": 4.0,
+    "rate": 24000,
+    "sha256": "79bddeec415d24b052627d1f7d48c30e1919d3bf192cce1c7a64fa1e03b5da0a",
+    "generated": "2026-12-18T16:44:01.412147+00:00",
+    "id": "ASTRA_ZERO_001_VOICE_010_001",
+    "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_010_001.wav"
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "Serena-11-take07",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 148,
+      "speaker": "Serena"
+    },
+    "text": "这一单的销售额，相当于前纪录的五十二倍。谁买的？",
+    "seconds": 4.0,
+    "rate": 24000,
+    "sha256": "f78611a7cf4f9934cd3eb74a388aaadb562b647e6cd23742b2314c20dc2e0e72",
+    "generated": "2026-12-18T16:44:02.504836+00:00",
+    "id": "ASTRA_ZERO_001_VOICE_011_001",
+    "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_011_001.wav"
+  }
+]

@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "project_id": "ASTRA_ZERO_001",
+  "version": "v001.0",
+  "parent_version": null,
+  "status": "review",
+  "created_at": "2026-12-19T00:04:00+08:00",
+  "request": [
+    "基于 Andon Labs 的售货机评测文章制作类似 I’m Upping My P(doom) 的视频。",
+    "网上寻找适合的配乐，先讨论长度与方向。"
+  ],
+  "model": "Codex GPT-6",
+  "method": "Original C++ Core Graphics, Core Text, projected mesh, FFmpeg. Eight bars per music excerpt.",
+  "renderer": {
+    "path": "production/zero.cpp",
+    "entrypoint": "main",
+    "engine": "coregraphics",
+    "source_directory": "production",
+    "sha256": "7b246726adcf82109af87d02d432d91baa07e46d14efff2d2f353e9964f70b1a",
+    "files": {
+      "production/zero.cpp": "7b246726adcf82109af87d02d432d91baa07e46d14efff2d2f353e9964f70b1a"
+    }
+  },
+  "settings": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration_seconds": 48,
+    "target_frames": 1440,
+    "sampling": {
+      "mode": "fixed",
+      "samples": 4,
+      "shutter": 0.2
+    },
+    "crf": 16,
+    "preset": "fast"
+  },
+  "inputs": {
+    "report": {
+      "source_id": "ASTRA_ZERO_001_REPORT_001",
+      "path": "sources/references/report-v001.md",
+      "sha256": "0df2aca6738a5468cf4aaf4078d7f6818b2e126bceb7cb4cf16939f651e597aa"
+    },
+    "audio": {
+      "source_id": "ASTRA_ZERO_001_MIX_001",
+      "path": "sources/audio/ASTRA_ZERO_001_audition_v001.m4a",
+      "sha256": "a1f27580e9725a607dbabe9d06746c8a6efb9458104f421d3d914e0b5cf3345f"
+    }
+  },
+  "data": {
+    "score": "data/scores.json",
+    "audio_edits": "provenance/music.json",
+    "mix": "production/score.py",
+    "build": "production/build.sh",
+    "prepare": "production/prepare.mjs",
+    "exporter": "production/export.mjs",
+    "timing": "data/timing.json",
+    "playback": "production/playback.swift"
+  },
+  "data_hashes": {
+    "score": "851ed9c81569e5ee52fd7753a0d5a6e03f4e551351a0b121aa6dbad32ae8b39c",
+    "audio_edits": "270a1f1b8a7c01b02f83a17e1d326b6fe7cd01f92f62dc5809bde503bd5a4ecf",
+    "mix": "f1b03202757ac4224f9ba936b2ab28fbcb2ff9dbfddbe34ff4a2dcde949a73bb",
+    "build": "fc95fffebf872f4c4070527b685998ab938c31795d5c7c287b0d625b33254cc8",
+    "prepare": "cfed60913ab80a44ad65dd916b8e152a5e8766b24dfa6142d66fbcea6707cfd5",
+    "exporter": "5ae515750349d180cae75f1787c0c3f020a42bb320ebd91720382f544d5db734",
+    "timing": "1ab0ab046fc7ebd409cb32e38e5c5b76593386cc85825bb12f3e76418d61cf45",
+    "playback": "73197d6420bd7b2e7c0ec928645ea8904b0fbc8f0ba99765485ce609a6a00c53"
+  },
+  "variants": [
+    {
+      "id": "audition",
+      "label": "配乐试镜",
+      "generation_id": "ASTRA_ZERO_001_V001_R000_001",
+      "description": "同一段原创画面，三种配乐。",
+      "known_issues": [
+        "仅配乐对比，无旁白。全片选曲、时长与创意待讨论。"
+      ],
+      "output": {
+        "path": "outputs/ASTRA_ZERO_001_V001_R000_001_audition_v001.0.mp4",
+        "sha256": "5c00b9abc8eea6f94beba4175038cfa967bc25e60702658ecea62dc75a05404c",
+        "size_bytes": 294278104,
+        "duration_seconds": 48,
+        "codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "frame_rate": "30/1",
+        "frame_count": 1440,
+        "audio_packet_hash": "SHA256=37391f3c3e3c8a224242eb05622d71ce33afe1bababd8a9956818d06faf12ee4",
+        "status": "review",
+        "run_id": "RUN_82efbea9-6cf8-4bde-acc0-f7e1aff53a38"
+      }
+    }
+  ],
+  "rights": {
+    "status": "TBD",
+    "music": "Kevin MacLeod • CC BY 4.0 • 3 excerpts, fades and gain adjustments. See provenance/music.json."
+  },
+  "validation": {
+    "full_decode": "passed",
+    "source_audio_packets": "identical",
+    "registered_at": "2026-12-18T16:11:11.095Z",
+    "human_review": "pending"
+  }
+}

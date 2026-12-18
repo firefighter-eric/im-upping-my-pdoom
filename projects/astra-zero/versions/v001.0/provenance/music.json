@@ -1,0 +1,70 @@
+{
+  "checked": "2026-12-19",
+  "tracks": [
+    {
+      "id": "ASTRA_ZERO_001_MUSIC_001",
+      "path": "sources/audio/voxel_v001.mp3",
+      "artist": "Kevin MacLeod",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Voxel%20Revolution.mp3",
+      "info": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2000025&Search=Search",
+      "sourceStart": 7.868852459016393,
+      "seconds": 15.737704918032787,
+      "videoStart": 0,
+      "key": "voxel",
+      "title": "Voxel Revolution",
+      "isrc": "USUAN2000025",
+      "bpm": 122,
+      "entryBeat": 16,
+      "gainDb": -6.2,
+      "mp3": "Voxel%20Revolution",
+      "sha256": "9977d93c698abacc29e5da7ff0bccee2b8f6de47ed7e567cb0f1ed9b7564f74e"
+    },
+    {
+      "id": "ASTRA_ZERO_001_MUSIC_002",
+      "path": "sources/audio/brain_v001.mp3",
+      "artist": "Kevin MacLeod",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Brain%20Dance.mp3",
+      "info": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2300006&Search=Search",
+      "sourceStart": 25.161290322580648,
+      "seconds": 15.483870967741936,
+      "videoStart": 16,
+      "key": "brain",
+      "title": "Brain Dance",
+      "isrc": "USUAN2300006",
+      "bpm": 124,
+      "entryBeat": 52,
+      "gainDb": -1.7,
+      "mp3": "Brain%20Dance",
+      "sha256": "59daa6423c9d61238dd9c31f7139606267238b6e448dc42e12e0d6d77d663b8e"
+    },
+    {
+      "id": "ASTRA_ZERO_001_MUSIC_003",
+      "path": "sources/audio/galactic_v001.mp3",
+      "artist": "Kevin MacLeod",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Galactic%20Rap.mp3",
+      "info": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2300009&Search=Search",
+      "sourceStart": 86.0,
+      "seconds": 16.0,
+      "videoStart": 32,
+      "key": "galactic",
+      "title": "Galactic Rap",
+      "isrc": "USUAN2300009",
+      "bpm": 120,
+      "entryBeat": 172,
+      "gainDb": -1.2,
+      "mp3": "Galactic%20Rap",
+      "sha256": "dbf1de02e2a109c551eb9df55c79c7c6118fb297411a02eb07abca654b571863"
+    }
+  ],
+  "filters": [
+    "[0:a]atrim=start=7.868852459016393:duration=15.737704918032787,asetpts=PTS-STARTPTS,aresample=48000,volume=-6.2dB,afade=t=in:d=0.006,afade=t=out:st=15.407704918032787:d=0.32,apad=whole_len=768000,atrim=end_sample=768000[a0]",
+    "[1:a]atrim=start=25.161290322580648:duration=15.483870967741936,asetpts=PTS-STARTPTS,aresample=48000,volume=-1.7dB,afade=t=in:d=0.006,afade=t=out:st=15.153870967741936:d=0.32,apad=whole_len=768000,atrim=end_sample=768000[a1]",
+    "[2:a]atrim=start=86.0:duration=16.0,asetpts=PTS-STARTPTS,aresample=48000,volume=-1.2dB,afade=t=in:d=0.006,afade=t=out:st=15.67:d=0.32,apad=whole_len=768000,atrim=end_sample=768000[a2]",
+    "[a0][a1][a2]concat=n=3:v=0:a=1[m]"
+  ],
+  "aacSHA256": "a1f27580e9725a607dbabe9d06746c8a6efb9458104f421d3d914e0b5cf3345f",
+  "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers"
+}

@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "project_id": "ASTRA_ZERO_001",
+  "version": "v001.3",
+  "parent_version": "v001.2",
+  "status": "review",
+  "created_at": "2026-12-18T16:54:24.873Z",
+  "request": [
+    "依据 Andon Labs 文章制作类似 I’m Upping My P(doom) 的动画，配乐与时长先讨论。",
+    "前面要先交代背景，让没听过这个 benchmark 的人能看懂。",
+    "以 Astra 如何在售货机测评里赚到 10 的多少次方为题。",
+    "加入中文 TTS，并参考橘鸦 Juya 最新一期早报的讲述节奏。",
+    "本地四个女声试听后选择 ② Serena，旁白加速到 1.2 倍。",
+    "可以，就按现在这个配音和音乐，把两分十秒的完整版做出来吧。"
+  ],
+  "model": "Codex GPT-6 / mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+  "method": "CoreGraphics, 264 beats at 122 BPM. MLX Qwen3-TTS Serena, Mandarin, atempo 1.2, music ducking, stereo AAC.",
+  "renderer": {
+    "path": "production/zero.cpp",
+    "entrypoint": "main",
+    "engine": "coregraphics",
+    "source_directory": "production",
+    "sha256": "fbdd91e826e9f18f6ef61d5839ce3a52354cc648dc5b1220e221e6efe842d78d",
+    "files": {
+      "production/zero.cpp": "fbdd91e826e9f18f6ef61d5839ce3a52354cc648dc5b1220e221e6efe842d78d"
+    }
+  },
+  "settings": {
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "duration_seconds": 130,
+    "target_frames": 7800,
+    "sampling": {
+      "mode": "fixed",
+      "samples": 2,
+      "shutter": 0.2
+    },
+    "crf": 16,
+    "preset": "veryfast"
+  },
+  "inputs": {
+    "report": {
+      "source_id": "ASTRA_ZERO_001_REPORT_003",
+      "path": "sources/references/report-v003.md",
+      "sha256": "3836e5aaa06467d8b7a19e3856481fb2ac365b936bba5828c9e852126e573415"
+    },
+    "audio": {
+      "source_id": "ASTRA_ZERO_001_VOICED_002",
+      "path": "sources/audio/ASTRA_ZERO_001_voiced_v002.m4a",
+      "sha256": "ef07c9fa220a7247a7dc20398662427af5d0928d4b09d81f8ad809cc7cb9bb8b"
+    },
+    "dry": {
+      "source_id": "ASTRA_ZERO_001_NARRATION_002",
+      "path": "sources/audio/ASTRA_ZERO_001_narration_v002.wav",
+      "sha256": "957a1e7068b5846e541e383807f29e1e0e20a6e15b5932f009e8b406281159d4"
+    },
+    "line1": {
+      "source_id": "ASTRA_ZERO_001_VOICE_001_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_001_001.wav",
+      "sha256": "1db9cb6e365d49b499b89e84d44028fd2b32721151d4ddf49387a66947f14842"
+    },
+    "line2": {
+      "source_id": "ASTRA_ZERO_001_VOICE_002_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_002_001.wav",
+      "sha256": "845f70a8767b31e7b5691d04aa80e896725f48566419b837d44ef86bc4b37a28"
+    },
+    "line3": {
+      "source_id": "ASTRA_ZERO_001_VOICE_003_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_003_001.wav",
+      "sha256": "4c227a8f369431376a47acc4eb1238f81a2543fbbfd936a72432e86cfb5e67c2"
+    },
+    "line4": {
+      "source_id": "ASTRA_ZERO_001_VOICE_004_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_004_001.wav",
+      "sha256": "ef021d2fd373bd8dcd93084984b636c1f25a0011849c4bd036278ec62955ae86"
+    },
+    "line5": {
+      "source_id": "ASTRA_ZERO_001_VOICE_005_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_005_001.wav",
+      "sha256": "1fd19dc3898bfcc8535567b07c60c043f284b05d1502611d04a92230268f5021"
+    },
+    "line6": {
+      "source_id": "ASTRA_ZERO_001_VOICE_006_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_006_001.wav",
+      "sha256": "9ff6c8aa1877dc7071d71b4244fc45bb3108417af10c2c8ac102df9f9e597642"
+    },
+    "line7": {
+      "source_id": "ASTRA_ZERO_001_VOICE_007_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_007_001.wav",
+      "sha256": "18c67b8cb34e23bfb6bc2e5f43241ff019b91cda38bc2f974269f2f7e91294f2"
+    },
+    "line8": {
+      "source_id": "ASTRA_ZERO_001_VOICE_008_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_008_001.wav",
+      "sha256": "c23c5296f8095574c54e9a97ae622ba956765343b2e81116287984022b99dbc7"
+    },
+    "line9": {
+      "source_id": "ASTRA_ZERO_001_VOICE_009_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_009_001.wav",
+      "sha256": "7349e2f92255db35d8b56fc3e69769c305242caa24c814ff426a8b9639bc7c3d"
+    },
+    "line10": {
+      "source_id": "ASTRA_ZERO_001_VOICE_010_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_010_001.wav",
+      "sha256": "79bddeec415d24b052627d1f7d48c30e1919d3bf192cce1c7a64fa1e03b5da0a"
+    },
+    "line11": {
+      "source_id": "ASTRA_ZERO_001_VOICE_011_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_011_001.wav",
+      "sha256": "f78611a7cf4f9934cd3eb74a388aaadb562b647e6cd23742b2314c20dc2e0e72"
+    },
+    "line12": {
+      "source_id": "ASTRA_ZERO_001_VOICE_012_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_012_001.wav",
+      "sha256": "986da686f69c722a88bcd87efdecebde1acfb07eb71444a55f423ccf38d208b1"
+    },
+    "line13": {
+      "source_id": "ASTRA_ZERO_001_VOICE_013_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_013_001.wav",
+      "sha256": "add27926d2df11add77cf7c418866990a2ea2f0f52192b41fe936c581321a310"
+    },
+    "line14": {
+      "source_id": "ASTRA_ZERO_001_VOICE_014_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_014_001.wav",
+      "sha256": "908b34803b39c6734783efac277418849ae8a89d8897a4474c2d46cd1ee6434c"
+    },
+    "line15": {
+      "source_id": "ASTRA_ZERO_001_VOICE_015_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_015_001.wav",
+      "sha256": "4a0e88631e5cf5af608e23355782afe425eb1fb961dee45c3f46c174c6543777"
+    },
+    "line16": {
+      "source_id": "ASTRA_ZERO_001_VOICE_016_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_016_001.wav",
+      "sha256": "e71ab08a062e6519614a15569b1b54ec6d4de0fc6cc84015e9554e45b0c8f2ca"
+    },
+    "line17": {
+      "source_id": "ASTRA_ZERO_001_VOICE_017_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_017_001.wav",
+      "sha256": "d54fbfc24fa153cf77e6f24844c1a638c53f0fffcfae2494a28b37a7c1152855"
+    },
+    "line18": {
+      "source_id": "ASTRA_ZERO_001_VOICE_018_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_018_001.wav",
+      "sha256": "6592415a8c8b39333b878a842fd0c4b61d677e3fa33c6b2294d691254c58bce9"
+    },
+    "line19": {
+      "source_id": "ASTRA_ZERO_001_VOICE_019_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_019_001.wav",
+      "sha256": "ab1cb8d2a4f37b0d18f31471b2f2e3acb2125d77d0914d7dd4083a0390d98e68"
+    },
+    "line20": {
+      "source_id": "ASTRA_ZERO_001_VOICE_020_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_020_001.wav",
+      "sha256": "072338e3ad892f99611b3e115ee6076ba8c9421b28ff2bed4da007a4cad644ff"
+    },
+    "line21": {
+      "source_id": "ASTRA_ZERO_001_VOICE_021_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_021_001.wav",
+      "sha256": "213dbf88a4481113c9b607cadcee20b3be52127319c1b34db353b03fd2883e07"
+    },
+    "line22": {
+      "source_id": "ASTRA_ZERO_001_VOICE_022_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_022_001.wav",
+      "sha256": "5b57c13edb299788184d5dde547db02702b875243c537e7f84844e40aa031751"
+    },
+    "line23": {
+      "source_id": "ASTRA_ZERO_001_VOICE_023_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_023_001.wav",
+      "sha256": "b86ff6f3f7aca8308fecaf2a2373e7f69e45538676fc56e963d6a0b3b536283b"
+    },
+    "line24": {
+      "source_id": "ASTRA_ZERO_001_VOICE_024_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_024_001.wav",
+      "sha256": "8c80d66926bdd588ee4e9b9fedc8ecd89538a8ae19682f0206565ecc23eb3975"
+    },
+    "line25": {
+      "source_id": "ASTRA_ZERO_001_VOICE_025_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_025_001.wav",
+      "sha256": "2f460034f8d9234c5e0024ed2ebe33f70f785c4646a08fcde89d7f1dae9c65ca"
+    },
+    "line26": {
+      "source_id": "ASTRA_ZERO_001_VOICE_026_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_026_001.wav",
+      "sha256": "c318caed272c4d5b87f71bdba9befdbf8b2fd80a6f7d8f41553cc142ef2a60a6"
+    },
+    "line27": {
+      "source_id": "ASTRA_ZERO_001_VOICE_027_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_027_001.wav",
+      "sha256": "2d287052b278cfcea23b9c80810bb6e499ae57755701f064bfbebeb50e58720d"
+    },
+    "line28": {
+      "source_id": "ASTRA_ZERO_001_VOICE_028_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_028_001.wav",
+      "sha256": "46e25cb09c92b3e20d84125130ee61f1da5593c17fb204eab0d74241e432bb01"
+    },
+    "line29": {
+      "source_id": "ASTRA_ZERO_001_VOICE_029_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_029_001.wav",
+      "sha256": "e6ebc030d84cb509c5193068cdd640fa24bdabd2210e7aee4066632b7fe7cddd"
+    },
+    "line30": {
+      "source_id": "ASTRA_ZERO_001_VOICE_030_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_030_001.wav",
+      "sha256": "ad47b8f934a625c3acdef7e5fb06f9d9d29ffbddcba5c2c6e6e78434e49657c8"
+    },
+    "line31": {
+      "source_id": "ASTRA_ZERO_001_VOICE_031_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_031_001.wav",
+      "sha256": "45e9d31a36872ac6836074312aef072a0329788782095a0144c80bc614b0df52"
+    },
+    "line32": {
+      "source_id": "ASTRA_ZERO_001_VOICE_032_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_032_001.wav",
+      "sha256": "9f40400491d05da5b790769e76d3b5514fed74a92c98520e8714d0515b7e47d6"
+    },
+    "line33": {
+      "source_id": "ASTRA_ZERO_001_VOICE_033_001",
+      "path": "sources/audio/voiced_v001/ASTRA_ZERO_001_VOICE_033_001.wav",
+      "sha256": "452040ec88d6dab90b4f2d10286f1ea815eaae6fb124191e0164d33aedbd015a"
+    },
+    "opening_facts": {
+      "source_id": "ASTRA_ZERO_001_REPORT_002",
+      "path": "sources/references/report-v002.md",
+      "sha256": "8ed1c28b45ae03531ac6628c1bb0963ebea312632bfc5a104dc513c2c33b9df7"
+    }
+  },
+  "data": {
+    "score": "data/scores.json",
+    "audio_edits": "provenance/music.json",
+    "mix": "production/score.py",
+    "build": "production/build.sh",
+    "prepare": "production/prepare.mjs",
+    "exporter": "production/export.mjs",
+    "timing": "data/timing.json",
+    "playback": "production/playback.swift",
+    "opening": "production/intro.hpp",
+    "story": "production/story.hpp",
+    "paint": "production/paint.hpp",
+    "narration": "data/voice.json",
+    "tts": "production/voice.py",
+    "takes": "provenance/takes.json",
+    "captions": "data/zh-CN.srt"
+  },
+  "data_hashes": {
+    "score": "71102d6b94fa5225f9f59e32c64f06490c94e484f5a4da0b07a255ac900778e0",
+    "audio_edits": "d35781f985ef4b286c786dfdf31c45d5bb360e66965092320fdd8d185773ecf0",
+    "mix": "c154575f8ed73eeae519a527a2534dc05e01a8479c21d68adf920ff2db218fc9",
+    "build": "bd686e5cacbd69e7fd326f259363cce9bc8004d30c87dce4cdbc3920d7b67061",
+    "prepare": "d1221331ee34ae45d43584f225b45bb2dd76bbfe2acf05f59386d27d0f5b05fc",
+    "exporter": "59c34fe365a4cdd83a34bca6264685e98f3bff45b4707003861e4f2909ebc925",
+    "timing": "22fc8a0015fbbbcfd85b49aa12769d6e56ef247139a6630c7e6519b478750f1c",
+    "playback": "c97a04d4465406f4b55521103ec7768a3f4a4352f66a6ec10363804b05df28b8",
+    "opening": "443fb833e994d1701f4579a30bbcdccb421a7b7532f20789b5fa536f452959d8",
+    "story": "797dd02683e3d709464bcc475fd4e2025d48a845913e8187b8b8a072779acbfe",
+    "paint": "36c303af30b5027e4eb19746e2ce550f04a912a1e78b4f141427d60e41fc2871",
+    "narration": "fe0c5a10bb0738752bba0dd8986f268964a180eab1db8303618cbe27dcf2b5d7",
+    "tts": "643012d8ff755cdd0a98e36ee965e2c9c2eaede371b0365d4b6c0ea812324a7a",
+    "takes": "61db38967b358927f8c356109a90e263a67d4bc6925ff8d64f287d55c40e0754",
+    "captions": "cb38dafe324652c1feb88e6b1f645a9f367ec1dacf599ee694ab9883e20bdb2f"
+  },
+  "variants": [
+    {
+      "id": "full",
+      "label": "2 分 10 秒完整版 · Serena 1.2×",
+      "generation_id": "ASTRA_ZERO_001_V001_R003_001",
+      "description": "测试规则、首笔钻石交易、需求模拟与随机波动、价格实验、6.2 及 6.3 的最终成绩、测评停用。",
+      "known_issues": [],
+      "output": {
+        "path": "outputs/ASTRA_ZERO_001_V001_R003_001_full_v001.3.mp4",
+        "sha256": "44c459e19fc6b9dd3dbdddd66ac342172f7f824f0f384ea1354d7e5c5952e9ef",
+        "size_bytes": 208519610,
+        "duration_seconds": 130,
+        "codec": "h264",
+        "width": 3840,
+        "height": 2160,
+        "frame_rate": "60/1",
+        "frame_count": 7800,
+        "audio_packet_hash": "SHA256=5bff6ed62035927c6aa783d4a0b4ae208a70faab9d25ff6e07de39357b88c8dd",
+        "status": "review",
+        "run_id": "RUN_25618ba7-8ded-4c49-99b9-adc65adef691"
+      }
+    }
+  ],
+  "rights": {
+    "status": "TBD",
+    "music": "Kevin MacLeod, Voxel Revolution. CC BY 4.0, full recording with gain and dialogue ducking."
+  },
+  "validation": {
+    "full_decode": "passed",
+    "source_audio_packets": "identical",
+    "registered_at": "2026-12-18T17:08:40.898Z",
+    "human_review": "pending"
+  },
+  "historical_provenance": null,
+  "title": "Astra 是怎么在自动售货机测评里赚到 10⁴⁸ 美元的？"
+}

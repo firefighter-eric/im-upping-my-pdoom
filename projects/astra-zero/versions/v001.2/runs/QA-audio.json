@@ -1,0 +1,24 @@
+{
+  "generation_id": "ASTRA_ZERO_001_V001_R002_001",
+  "sha256": "ecd416e768f80de873c28285453a919911dda8584165029048476223c4460976",
+  "speaker": "Serena",
+  "speed": 1.2,
+  "dialogue_lines_checked": 11,
+  "captions_within_shot": true,
+  "atempo_render_error_ms": [
+    -35.35,
+    4.31,
+    -0.0,
+    -4.73,
+    -18.13,
+    -19.73,
+    -20.79,
+    -20.79,
+    -1.48,
+    -35.08,
+    -20.25
+  ],
+  "integrated_lufs": -16.0,
+  "true_peak_dbtp": -1.7,
+  "audio_packet_hash": "SHA256=d1b4b420647e7d0c5d7bfbfcd878f18a5210eee5779a03771c9216c21d0b8365"
+}

@@ -1,0 +1,5 @@
+[
+  {"key":"voxel","title":"Voxel Revolution","isrc":"USUAN2000025","bpm":122,"entryBeat":16,"gainDb":-6.2,"mp3":"Voxel%20Revolution","sha256":"9977d93c698abacc29e5da7ff0bccee2b8f6de47ed7e567cb0f1ed9b7564f74e"},
+  {"key":"brain","title":"Brain Dance","isrc":"USUAN2300006","bpm":124,"entryBeat":52,"gainDb":-1.7,"mp3":"Brain%20Dance","sha256":"59daa6423c9d61238dd9c31f7139606267238b6e448dc42e12e0d6d77d663b8e"},
+  {"key":"galactic","title":"Galactic Rap","isrc":"USUAN2300009","bpm":120,"entryBeat":172,"gainDb":-1.2,"mp3":"Galactic%20Rap","sha256":"dbf1de02e2a109c551eb9df55c79c7c6118fb297411a02eb07abca654b571863"}
+]

@@ -1,0 +1,126 @@
+{
+  "id": "RUN_5fdb9c3c-e593-4523-86a6-d2a5b50b4e2e",
+  "purpose": "full-render",
+  "scope": "43.28 s opening preview, temporary score",
+  "status": "completed",
+  "started_at": "2026-12-18T16:25:44.953Z",
+  "project_id": "ASTRA_ZERO_001",
+  "version": "v001.1",
+  "variant": "opening",
+  "renderer_sha256": "42d66c3f62e57eddadba9457f093611744aa0bbbfacf755218125757404bfb75",
+  "renderer_files": {
+    "production/zero.cpp": "42d66c3f62e57eddadba9457f093611744aa0bbbfacf755218125757404bfb75"
+  },
+  "audio_sha256": "71d9dbfab995fff678c596eec70ef2ac5329bd4c93bbc98de02393e214d83177",
+  "treatment_sha256": "801cae1ee1f4563113228a70ed4bdb703798e3e95e97581d0ba25bfa7170ce4c",
+  "settings": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration_seconds": 43.28,
+    "target_frames": 1299,
+    "sampling": {
+      "mode": "fixed",
+      "samples": 4,
+      "shutter": 0.2
+    },
+    "crf": 17,
+    "preset": "fast"
+  },
+  "request": [
+    "依据 Andon Labs 文章制作类似 I’m Upping My P(doom) 的动画，配乐与时长先讨论。",
+    "前面要先交代背景，让没听过这个 benchmark 的人能看懂。",
+    "以 Astra 如何在售货机测评里赚到 10 的多少次方为题。"
+  ],
+  "model": "Codex GPT-6",
+  "data_hashes": {
+    "score": "380f76417a71649305b319efd68e3b8499a9211369014502325aa20af18f8cda",
+    "audio_edits": "1255d4e4ffbd8640ff8066d35e9d04b3fce1283e06fe33fb9cc12ac9b70e0905",
+    "mix": "ad8c3c243ebffa334dfc8afc8b9a7ace235de5d90db3a54c856f9852d6ebd9af",
+    "build": "fc95fffebf872f4c4070527b685998ab938c31795d5c7c287b0d625b33254cc8",
+    "prepare": "6f9548a1c3ea110cfd946a6a0eaa14b0f724eecfb834edb025c95ab2370a7455",
+    "exporter": "d40eef97e43c5a49c6b791fcca8230e2944bcbf0b0e909e7f5762772839f4de3",
+    "timing": "d355e6fe2c9a9486cf448c75bd7f366d8b25b929d28ba33ca1c5acb53ef0d207",
+    "playback": "4572c2d5cee2cadf4b8f590ea1faa3c7bb2e5998d2f09f957a0656955e6cdbf0",
+    "opening": "e6cc99dc8b8589e3fc36defe257b3defece6e2b7b837c5c0c909ccf171513649"
+  },
+  "inputs": {
+    "report": {
+      "source_id": "ASTRA_ZERO_001_REPORT_002",
+      "path": "sources/references/report-v002.md",
+      "sha256": "8ed1c28b45ae03531ac6628c1bb0963ebea312632bfc5a104dc513c2c33b9df7"
+    },
+    "audio": {
+      "source_id": "ASTRA_ZERO_001_OPENING_001",
+      "path": "sources/audio/ASTRA_ZERO_001_opening_v001.m4a",
+      "sha256": "71d9dbfab995fff678c596eec70ef2ac5329bd4c93bbc98de02393e214d83177"
+    }
+  },
+  "toolchain": {
+    "cpp": "Apple clang version 21.0.0 (clang-2100.5.3.3)",
+    "binary": "08541f340ff85eea106e59ce4c98894ff5c9468b5193375b95b056da6148060a",
+    "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+    "node": "v25.8.2"
+  },
+  "flags": [
+    "-n",
+    "-v",
+    "error",
+    "-f",
+    "rawvideo",
+    "-pix_fmt",
+    "rgba",
+    "-framerate",
+    "30",
+    "-s",
+    "1920x1080",
+    "-i",
+    "pipe:0",
+    "-i",
+    "../../sources/audio/ASTRA_ZERO_001_opening_v001.m4a",
+    "-map",
+    "0:v",
+    "-map",
+    "1:a",
+    "-map_metadata",
+    "1",
+    "-c:v",
+    "libx264",
+    "-pix_fmt",
+    "yuv420p",
+    "-vf",
+    "scale=out_color_matrix=bt709",
+    "-color_primaries",
+    "bt709",
+    "-colorspace",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-crf",
+    "17",
+    "-preset",
+    "fast",
+    "-threads",
+    "5",
+    "-g",
+    "60",
+    "-c:a",
+    "copy",
+    "-metadata",
+    "title=Astra 是怎么在自动售货机测评里赚到 10⁴⁸ 美元的？ / 开场预览",
+    "-movflags",
+    "+faststart",
+    "outputs/ASTRA_ZERO_001_V001_R001_001_opening_v001.1.partial.mp4"
+  ],
+  "outputs": [
+    {
+      "variant": "opening",
+      "path": "outputs/ASTRA_ZERO_001_V001_R001_001_opening_v001.1.mp4",
+      "sha256": "92dad51437cf9acfb504db5b844b63248ccd0225e1b634039b7cd4c2dd1b48e1",
+      "size_bytes": 32100850,
+      "full_decode": "passed",
+      "audio_packet_hash": "SHA256=e3f3723237a58c8fb59453d61e8f77800fdc018c706bedf0535a9e18f9f3a758"
+    }
+  ],
+  "ended_at": "2026-12-18T16:26:08.649Z"
+}
