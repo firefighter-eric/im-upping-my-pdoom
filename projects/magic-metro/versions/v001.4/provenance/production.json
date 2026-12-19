@@ -1,0 +1,585 @@
+{
+  "project_id": "MAGIC_METRO_001",
+  "version": "v001.4",
+  "variant": "film",
+  "generation_id": "MAGIC_METRO_001_V001_R004_001",
+  "recorded_at": "2026-12-15T02:10:21.868Z",
+  "rights": "TBD",
+  "artwork": {
+    "tool": "built-in imagegen",
+    "model_version": "TBD",
+    "seed": "TBD",
+    "prompt": "provenance/sky-prompt.txt",
+    "background": "assets/pudong.png",
+    "usage": "Reused fixed background from v001.3 for the platform and cylindrical city panorama. Actors, trains, props and scenic animation use separate geometry.",
+    "adjustments": "No motion generated from the matte"
+  },
+  "tools": {
+    "python": "3.12.13",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "soundfile": "0.14.0",
+    "pillow": "12.3.0",
+    "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+    "node": "v25.8.2",
+    "blender": "5.2.1 LTS Cycles Metal"
+  },
+  "voice": {
+    "tool": "mlx-audio 0.6.10",
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "weights_sha256": "b696f4bf45f54497b6de758981e76f1410bd68af05a657477dee466b0202df1a",
+    "speech_tokenizer_sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258",
+    "speaker": {
+      "narrator": "Ryan",
+      "mother": "Serena",
+      "pa": "Vivian"
+    },
+    "instructions_and_parameters": [
+      "../v001.3/production/voice.py",
+      "production/voice.py",
+      "production/diction.py"
+    ],
+    "takes": [
+      {
+        "path": "audio/lines/06-0.wav",
+        "sha256": "bc0bf12543907add9de7505006a810eb6469c82620e2039308127cc3ea01782b"
+      },
+      {
+        "path": "audio/lines/07-0.diction.wav",
+        "sha256": "addcf4c0bea53758a61d16c8daf4b08c560546478841b965081e06d20be9e56e"
+      },
+      {
+        "path": "audio/lines/07-0.wav",
+        "sha256": "5ccebbe2fbc74f1c01d26771bcca755b1278c55b64d1d5c68f633eb6c3f10c56"
+      },
+      {
+        "path": "audio/lines/08-0.wav",
+        "sha256": "2f8ca5ac216d7f344ae5ec8cc2d2b9fbf3e53faa546ed3a0a22dab2121637ba9"
+      },
+      {
+        "path": "audio/lines/09-0.wav",
+        "sha256": "376266565a58c2fc5cf01eed5bb994085f92a449871ebafd16df1a09ef631638"
+      },
+      {
+        "path": "audio/lines/10-0.wav",
+        "sha256": "19e16878944f820c2cb513fb0814759ef745980cb931c1bb89e42c32df4073d4"
+      },
+      {
+        "path": "audio/lines/11-0.alt.wav",
+        "sha256": "6d0f342e816d349e9b417ead973b672811600a86d5513fec3c6813dcf4124050"
+      },
+      {
+        "path": "audio/lines/11-0.wav",
+        "sha256": "acd8abfe4b340707d16a0210d50609e94000e07a5e95228051b2248374cb1297"
+      },
+      {
+        "path": "audio/lines/12-0.alt.wav",
+        "sha256": "cf20cdf4ee5fe03ba3070ec3da6467e413c146336c65a8463ad6c52b42a28cae"
+      },
+      {
+        "path": "audio/lines/12-0.wav",
+        "sha256": "a42bc9278fb6c157346590567e8e0f06f7a704bf7fe032f5a22e75ea74817964"
+      },
+      {
+        "path": "audio/lines/13-0.wav",
+        "sha256": "3ccf44ac06181bcf52cb41f190f33abfe77a6ff4f35955fb632b038166f53430"
+      },
+      {
+        "path": "audio/lines/14-0.alt.wav",
+        "sha256": "8a6b3e92117f186f5a003fcd022709dc9b87a53c1c63dcf4fd2a0a8723e289da"
+      },
+      {
+        "path": "audio/lines/14-0.wav",
+        "sha256": "f446084a8acd12e9a78c2eef2e2d6dd7d7a7ea60ad70173b1805f9c2abdb4b24"
+      },
+      {
+        "path": "audio/lines/15-0.wav",
+        "sha256": "f286dde801d02b7563de10a2f2ad5cb7aa23528416b55be62a158e4eb81ba07c"
+      },
+      {
+        "path": "audio/lines/15-1.wav",
+        "sha256": "ff660cb7f517774fe7c7301ba2799e776182d590377ae5b9523c0ca36be18d93"
+      },
+      {
+        "path": "audio/lines/16-0.alt.wav",
+        "sha256": "8e4f85b583fad89c2b6dea817fa61deb37785eb2265b91e9d83b0332b2f4fa43"
+      },
+      {
+        "path": "audio/lines/16-0.diction.wav",
+        "sha256": "1040b39a08e68bd59c94ae448e6d52e342fd5290a647e9bda75fc83dff6e7819"
+      },
+      {
+        "path": "audio/lines/16-0.wav",
+        "sha256": "7aa5465a4a35f1978d81992bef40a29abdf375e2a61a2aa8aaef40be04365f94"
+      },
+      {
+        "path": "audio/lines/17-0.wav",
+        "sha256": "aa2bb2ec3b063467cab4d389ee068717fd239a6683bb2b721976c9709d7de803"
+      },
+      {
+        "path": "audio/lines/18-0.wav",
+        "sha256": "6ee74e36bd7437296ff2790d55b92290d8cd0c12233fdcc05169bbb4bda5ee7a"
+      },
+      {
+        "path": "audio/lines/19-0.wav",
+        "sha256": "9ee2e5396745fa2f5c80db49ecd1a45a8da13fd07f83d3155e9f599262d62cd9"
+      },
+      {
+        "path": "audio/lines/19-1.wav",
+        "sha256": "8f8450262cd7d5118cc65fcdcf50efd605ab6cce8de097b84bc94a6175b98aba"
+      },
+      {
+        "path": "audio/lines/20-0.wav",
+        "sha256": "5dd6d3ccc659190eb464d5e6a08ef30e9326683f6a7e692deed19f1375bfb0ab"
+      },
+      {
+        "path": "audio/lines/20-1.wav",
+        "sha256": "0f7b2725be9acacd6524a56f09370d915d348772e9c8feb65ef5082355a22925"
+      },
+      {
+        "path": "audio/lines/21-0.alt.wav",
+        "sha256": "cd509213d063cd0c05ff4c669fdd55a1a865741616b6f8a41bd424caf214d412"
+      },
+      {
+        "path": "audio/lines/21-0.wav",
+        "sha256": "6eef0784a45bc599a2e348ef1389a6235935fb70181b7c1ffdeccbd90738e5ce"
+      },
+      {
+        "path": "audio/lines/21-1.wav",
+        "sha256": "bdcd1b650796bb46918ea5b0cd6afb500c0f02617c72a89c5bf761ef0faf1f64"
+      },
+      {
+        "path": "audio/lines/22-0.wav",
+        "sha256": "6375fab05d748e2e89437d250f93f3487de0296e88a4774981dedd90456e71c7"
+      },
+      {
+        "path": "audio/lines/23-0.wav",
+        "sha256": "48eb53c247aad96a99264944b432f494cadb8d150590b73a3b3328c788074ab5"
+      },
+      {
+        "path": "audio/lines/23-1.wav",
+        "sha256": "18699489484f9f586fb06fc5206584223493c9fa767588803f341dc63ed5daac"
+      },
+      {
+        "path": "audio/lines/24-0.alt.wav",
+        "sha256": "be060c1d49203bc8515576a3f8aa451cd1791ea0b39b62c0bd7bce393abbe510"
+      },
+      {
+        "path": "audio/lines/24-0.wav",
+        "sha256": "287fac8658aab60cdce82a7139fe714e824446f052b0b3e6841d3d8d2fb6b999"
+      },
+      {
+        "path": "audio/lines/24-1.wav",
+        "sha256": "76a471951dc4f0c4a922a3b4a696d449e851626d54cf69d290242e6d1f9410ec"
+      },
+      {
+        "path": "audio/lines/25-0.wav",
+        "sha256": "21a5f47316a686e4a119cc3b41737c501ce3f361fb70bda35fcac10e00ed8108"
+      },
+      {
+        "path": "audio/lines/25-1.wav",
+        "sha256": "9366737fa22905135fd51ed509ff89ecc6f940c422606079766b2a9b39a1713c"
+      },
+      {
+        "path": "audio/lines/26-0.wav",
+        "sha256": "40121ed0996aa81401962392d41f4a44df9edf8d0b3aef9ef53beedd1580703a"
+      },
+      {
+        "path": "audio/lines/26-1.wav",
+        "sha256": "dcad0e108654249de356f247b655b57d34fb668f39e5115c82d90855c9e72393"
+      },
+      {
+        "path": "audio/lines/27-0.wav",
+        "sha256": "5222338d09eeeb307506fc6e450ca962a0cc3edd28c723c54b72cf7f2a87de3a"
+      },
+      {
+        "path": "audio/lines/27-1.wav",
+        "sha256": "258ec66c8fc33358e285f637253262a21f7229ec3183f741109fb0938ab70c7a"
+      },
+      {
+        "path": "audio/lines/28-0.wav",
+        "sha256": "5e4d9e38538a25187eb09dd3310d358ed208e687aca16cebd42afb4b63155ce5"
+      },
+      {
+        "path": "audio/lines/28-1.wav",
+        "sha256": "da7382442a61f69db02373714e0da6309603d8d04635903e64426aaee27c401e"
+      },
+      {
+        "path": "audio/lines/29-0.wav",
+        "sha256": "2c1c12c2e8b2d6baf244622cb8ee430bfd173016f2607e2bd83ed88cc585e6c8"
+      },
+      {
+        "path": "audio/lines/29-1.wav",
+        "sha256": "049bc00d58adc53a858aae5ecdee7ede22ac4b62323d2597cdd0c4c0cb9488f2"
+      },
+      {
+        "path": "audio/lines/30-0.wav",
+        "sha256": "cc5810d3711de7a90cccd30b7cd08e60f28bcf95dc4210797f154c1114a9fc46"
+      },
+      {
+        "path": "audio/lines/30-1.wav",
+        "sha256": "c60bd32de86a23db841fcbb18fbf103e5433618d1e49cb834ad3fa5527093df7"
+      },
+      {
+        "path": "audio/lines/31-0.alt.wav",
+        "sha256": "d9d6e9d73ccceb0e96990b70ec74d43b9f017a6e9e72812aab0895e3c390d9b9"
+      },
+      {
+        "path": "audio/lines/31-0.wav",
+        "sha256": "ac57fb7581b77d9e6f912dd02784534422a608cf2a4aaa26c2fba81fa364961b"
+      },
+      {
+        "path": "audio/lines/32-0.wav",
+        "sha256": "782d7c922cc8356102a4742bbecff610165cc9870b6f62bfe528e6322fa881ac"
+      },
+      {
+        "path": "audio/lines/32-1.wav",
+        "sha256": "f3f68463daa51d8729fd53feda9b6a12bd464029fab448ca10b999d477631413"
+      },
+      {
+        "path": "audio/lines/33-0.wav",
+        "sha256": "240f3150fd66cb2ed099c0a08dc1c2e57e73301a361e306f927e4982644a3ae8"
+      },
+      {
+        "path": "audio/lines/33-1.wav",
+        "sha256": "38e3f704f981bf96d142d55d587fae31b33864ac39e0c5aeb08ec7a9e6aef945"
+      },
+      {
+        "path": "audio/lines/34-0.wav",
+        "sha256": "c5c3b89d75eba7071936bc8c5cc7b097a7245ceb4ccb573066335a2272f00430"
+      },
+      {
+        "path": "audio/lines/35-0.wav",
+        "sha256": "03166d28bb37dcd79249f2688baf87ce0f312c718bdc06898bfbf4faa1aa12ac"
+      },
+      {
+        "path": "audio/lines/35-1.wav",
+        "sha256": "f51ba31a95c43c5e5ecec4834d3e38c1efecba95b896a25647ba912e2d051bee"
+      },
+      {
+        "path": "audio/lines/36-0.wav",
+        "sha256": "a9b6c264a4d8acee1df74585af4aa014f2788f58a3638d986cfc92c674952ab1"
+      },
+      {
+        "path": "audio/lines/37-0.wav",
+        "sha256": "5dcf8120c5aa3eb32a6513d7d5bfc77386a19617dbb0bc453810093a2fb7091b"
+      },
+      {
+        "path": "audio/lines/38-0.wav",
+        "sha256": "7c44fde6116b0e358d157bb7b79f5f978bff2a97cbb5618ac7fa8c6c12b90d3d"
+      },
+      {
+        "path": "audio/lines/39-0.wav",
+        "sha256": "9f5b2faedd20946255ca67bfa8e233d19859c8f20ea6a93c6643efcf4bb9f8a0"
+      },
+      {
+        "path": "audio/lines/40-0.wav",
+        "sha256": "64b9d00b4240f40d9dbbb6a8ec7277e98e0bcaa941e9bb284c7eb8b73d2d4761"
+      },
+      {
+        "path": "audio/lines/40-1.wav",
+        "sha256": "44ceafb4ce52a70e044861bda27fc0a18952f167ab18c84111dc9541b4f8e464"
+      },
+      {
+        "path": "audio/lines/41-0.wav",
+        "sha256": "b61aceaf863519c72531d351ef5c7047b92d6063175da762b74f639e8759b366"
+      },
+      {
+        "path": "audio/lines/42-0.wav",
+        "sha256": "b5adf9a7d832bc23d002c2c7a2f5a803247fead2c22aaaa79e5d33ec701fb087"
+      },
+      {
+        "path": "audio/lines/43-0.wav",
+        "sha256": "5604bb16d02665e4471972791b330ee08b24c9cf8f4e83155be55fad5d6bd596"
+      },
+      {
+        "path": "audio/lines/44-0.alt.wav",
+        "sha256": "595d61f8a1460b9a11ef5a1f7ac6d4de03efd85e244cbb81b47c125456c668b2"
+      },
+      {
+        "path": "audio/lines/44-0.wav",
+        "sha256": "9da4cde097a95ba54d013fdd27517f7b9094a4610a33a0570b0519de392348b5"
+      },
+      {
+        "path": "audio/lines/45-0.wav",
+        "sha256": "ea19935b77efb91d0c325bcf4e5d641c7228115d1bc98f1739955c30ef68fbef"
+      },
+      {
+        "path": "audio/lines/46-0.wav",
+        "sha256": "868698eb0bb6419e0b99fb307bfae81eb02044fbeb25aedcf5c70aba94018fae"
+      },
+      {
+        "path": "audio/lines/47-0.wav",
+        "sha256": "fdce01d6c6cd3cb90ea9a310ab9621a7a80fcffc9f14cc100d02e65cd017dac4"
+      },
+      {
+        "path": "audio/lines/48-0.wav",
+        "sha256": "e26ac1b5db385791d9ac79bfb3966ea375bd3aade771556c4403762b1a2b1ae8"
+      },
+      {
+        "path": "audio/lines/48-1.alt.wav",
+        "sha256": "8a8b37e2ba4992fa7b6ea653e4114440221e982fdc34e75e3550fa0e2813cdc0"
+      },
+      {
+        "path": "audio/lines/48-1.diction.wav",
+        "sha256": "5c2be103d078a46dc0bf13d6c43d68f01c89bad39bd70881a19efc274b72ee9a"
+      },
+      {
+        "path": "audio/lines/48-1.wav",
+        "sha256": "aa4ab9fa0ca3d39c36643b0d979c424fd7d62d122e03b939af8983d8bfd9d315"
+      },
+      {
+        "path": "audio/lines/49-0.wav",
+        "sha256": "a1070921fd98054636ae1790b7a7e3ef95c417f20b8fbf377fbd3b54ed0718b3"
+      },
+      {
+        "path": "audio/lines/49-1.diction.wav",
+        "sha256": "c980b93456e80fec76551cdbc746579f975aeebe4345cd710267f229e70c7693"
+      },
+      {
+        "path": "audio/lines/49-1.wav",
+        "sha256": "402ae07854bfd394926ec84fe727d8b97d1377701c6d65db1f45c8296a50a669"
+      },
+      {
+        "path": "audio/lines/50-0.alt.wav",
+        "sha256": "dffeaa31d7a0fb574e7875a2a9ad06e0174303c756010442f2c505b333b64e0d"
+      },
+      {
+        "path": "audio/lines/50-0.wav",
+        "sha256": "33b2af6b6f0213503a6724afcb5f1799ae30fd6b5c17b6a7cef42a9cb2409546"
+      },
+      {
+        "path": "audio/lines/51-0.wav",
+        "sha256": "27ddf1db8c15109ee88e5b96284557f617140040e7dfc46355b0e26ff75b04f7"
+      },
+      {
+        "path": "audio/lines/52-0.wav",
+        "sha256": "36d85b7c45354a85c438006510cd42fa8565c369ae5764beba281cb4d684d6a5"
+      },
+      {
+        "path": "audio/lines/53-0.wav",
+        "sha256": "297e55f461617abc53bf167a8155f2df9167507348eacbaedd28ee3fadf20453"
+      },
+      {
+        "path": "audio/lines/54-0.wav",
+        "sha256": "d2e52cbf1dd38915941bc90a377cd3879f1d5265525870d967cde4f3139bddfc"
+      },
+      {
+        "path": "audio/lines/55-0.wav",
+        "sha256": "54afbb85592ab029caa1bdc5f8760458a135cc6220d501585f773ec339f8b66d"
+      },
+      {
+        "path": "audio/lines/55-1.wav",
+        "sha256": "6b02dca16223d2ef67d25a13b2537c6915b7da08fdb53f1043f1bacff992b9bc"
+      },
+      {
+        "path": "audio/lines/56-0.wav",
+        "sha256": "d1d26623afae969a74d8a133936cb79f68efcd16288a85c34afe999a974a3d70"
+      },
+      {
+        "path": "audio/lines/57-0.alt.wav",
+        "sha256": "c69ddaf22acaf51c6fb133ceb863cd1781b1d2cbea495677858ce7802b1c9ea9"
+      },
+      {
+        "path": "audio/lines/57-0.wav",
+        "sha256": "94b795d77311409d3397a33d3a08b20ff52f03ba5204be688c26d67ccd7e2168"
+      },
+      {
+        "path": "audio/lines/58-0.wav",
+        "sha256": "e0980ac3e05462ac64a6cfdef3fe4b8b6327c53b6752b50d1c1874e4be6e13c1"
+      },
+      {
+        "path": "audio/lines/59-0.wav",
+        "sha256": "de7b20ac9c43630b8a7de08d5894ef51c3d6ed97c3c04a2025ff1461a187e826"
+      },
+      {
+        "path": "audio/lines/60-0.wav",
+        "sha256": "2fa192a149755cf58061dd08c99945c57ea543c93e9aaea7e9c6303127e515d7"
+      },
+      {
+        "path": "audio/lines/61-0.wav",
+        "sha256": "e08658c5a506d0a36d8f3936e2f34097f08c047d7f4769954d6228dacec06f12"
+      },
+      {
+        "path": "audio/lines/62-0.wav",
+        "sha256": "1b52d0d23b47aece91f6e36f9f4ea45e6b04c79c9e3cd4488017c6667be2b4dd"
+      },
+      {
+        "path": "audio/lines/63-0.wav",
+        "sha256": "4c92ef2a0830282c89a475259cbbe8838b4dd24a3f0ee8e9ce32e40ab7bf5f0b"
+      },
+      {
+        "path": "audio/lines/64-0.wav",
+        "sha256": "65f66dea07cb19fe11f3ec78ffe90885662e89c112fb7b4a74f9605fcb6f5033"
+      },
+      {
+        "path": "audio/lines/65-0.wav",
+        "sha256": "cc837b926dc05aac594ecf1d63e66fd36c00bc135c7a8043909a6f32b03c1149"
+      },
+      {
+        "path": "audio/lines/66-0.wav",
+        "sha256": "8ecedf6e7e4dfc2e4728c6f97ca33fa33d5a8ce21d3815e8a366158aec317898"
+      },
+      {
+        "path": "audio/lines/67-0.wav",
+        "sha256": "cee24d77b0d4aaa7fe04f4ec0e8b6ef07d91dcf21c1e3f6d07c5fb95fe2e9706"
+      },
+      {
+        "path": "audio/lines/68-0.wav",
+        "sha256": "674ecdf8788e376c95ccb14bc5d9674bd80839b5ce59c2ec952cb048c07ccc26"
+      },
+      {
+        "path": "audio/lines/69-0.wav",
+        "sha256": "a8ec885a7c0c815886498526da2c1a73c2a0ce50b352925d9e91aa25e3d435f6"
+      },
+      {
+        "path": "audio/lines/line0.wav",
+        "sha256": "14bab92d9a7e7551f437a825342a03ff00d6178f4ecb0275edcb71a4fadce12e"
+      },
+      {
+        "path": "audio/lines/line1.wav",
+        "sha256": "46c0ba8f71560240ffb36caf4c67bf08859e7b5bbe5b989a42c2aaae29ed140b"
+      },
+      {
+        "path": "audio/lines/line2.wav",
+        "sha256": "2014098e76cc9698c0c8a823457540aa3d1306d9e1e6cd1eb396fb9f413362ac"
+      },
+      {
+        "path": "audio/lines/line3.wav",
+        "sha256": "559e84a3d06dd56f1e2a3d507ddfa334c09475fd45cc86b8f5d7377baad0266c"
+      },
+      {
+        "path": "audio/lines/line4.wav",
+        "sha256": "4886c57df679b9b214b6b75a0bab2a301e0e7bdc0f55b998ce48194b63195485"
+      }
+    ],
+    "original_opening_script_sha256": "a7d621e23191c80bd2075472b1e14ca55f0feacd6643efd987245be9b3f56855",
+    "selected_lines": "data/storyboard.json",
+    "pitch_preserving_edit": "production/edit.py",
+    "diction": "Render 奇 in 奇数 and 奇偶数 as jī using homophones. Keep the original characters in captions. Original two chime notes precede the final announcement."
+  },
+  "mix": {
+    "source": {
+      "source_id": "MAGIC_METRO_001_V001_R004_MIX",
+      "path": "sources/audio/MAGIC_METRO_001_V001_R004_MIX_v002.m4a",
+      "sha256": "79ab0f50bb2419891b6d7843006ec766fcddc751ceaf4fffde53c0f41602bdfe"
+    },
+    "script": "production/mix.py",
+    "seed": 286,
+    "pcm_sha256": "a0d43d597a351511b33152935922b61b7a0629942d9717497509320a707ddb6f",
+    "dry_sha256": "460e0868df945aacae6f002358e42fd93846361109db2659fc23f1337010dee9",
+    "selected_aac": {
+      "integrated_lufs": -14.8,
+      "true_peak_dbtp": -4.2,
+      "rate_hz": 48000,
+      "channels": 2,
+      "bitrate": 256000,
+      "movie_timescale": 48000
+    },
+    "preliminary_mix": {
+      "project_relative_path": "sources/audio/MAGIC_METRO_001_V001_R004_MIX_v001.m4a",
+      "sha256": "828bb565bf3c53bc53b5a4466538e92e6dee13793f5af12fbcd6e2d7f8814496",
+      "status": "superseded"
+    }
+  },
+  "speech_check": {
+    "model": "mlx-community/whisper-large-v3-turbo",
+    "revision": "a4aaeec0636e6fef84abdcbe3544cb2bf7e9f6fb",
+    "language": "zh",
+    "human_listen": "pending",
+    "full_asr_sha256": "1309a05df253f197f0c7d2bd5fb2bab6caef975fb94c65a7de9a4ee586609cd8",
+    "isolation_asr_sha256": "b116c3c02b8288b78da5b00977ebb63567acb0f371911e870844399f1452df98",
+    "result": "Full automatic transcript matches 390, 1.88, 230, 270, 345, 474, 15919.74 and zero displacement. One 90 次 was interpreted as 94, but isolated passage, dry track and raw take each returned 90 次. Homophones remain uncertain. Spurious ASR repetitions in the silent tail excluded. PCM verified silent from 159.6 s onward."
+  },
+  "picture": {
+    "edit": "production/finish.py",
+    "seed": 291,
+    "source_plates": "provenance/opening.json",
+    "timing": "data/cuts.json",
+    "fps": 30,
+    "duration": 160,
+    "tempo": "240 s board / 160 s film = 1.5. Per-take atempo and pauses in data/storyboard.json.",
+    "caption_count": 109,
+    "custom_animation": "Physical miniatures and puppets keyed on stepped exposures. Composite and titles timed on the 30 fps clock. Cycles JPEG quality 99, AgX, 8 spp, Metal, OIDN. Opening plates PNG.",
+    "station": "No new platform render after failed preflight. Reuse the existing platform negative with alternate framing, a change in grade, and animated confetti and laurels. The upward arm gesture is not included.",
+    "setup": "Stage studies are not final inputs. Only successful exposure receipts and verified opening frames are used."
+  },
+  "calculations": {
+    "assumptions": {
+      "days": 30,
+      "lineKm": 58.962,
+      "loopKm": 33.6,
+      "gateMinutes": 230,
+      "legMinutes": 57,
+      "fares": {
+        "35": 190,
+        "45": 210,
+        "60": 270,
+        "90": 390
+      }
+    },
+    "fullUseYuan": {
+      "35": 5.43,
+      "45": 4.67,
+      "60": 4.5,
+      "90": 4.33
+    },
+    "simple": {
+      "uses": 90,
+      "legsPerUse": 1,
+      "dailyUses": 3,
+      "dailyLegs": 3,
+      "yuan": 390,
+      "km": 5306.58,
+      "equivalentLoops": 157.93,
+      "fenPerKm": 7.35,
+      "yuanPer100Km": 7.35,
+      "gateHours": 345,
+      "fenPerGateMinute": 1.88,
+      "fenPerTrainMinute": 7.6,
+      "minutesLeftPerUse": 173,
+      "nightsAway": 15,
+      "lastStop": "龙阳路"
+    },
+    "smaller": {
+      "uses": 60,
+      "legsPerUse": 3,
+      "dailyUses": 2,
+      "dailyLegs": 6,
+      "yuan": 270,
+      "km": 10613.16,
+      "equivalentLoops": 315.87,
+      "fenPerKm": 2.54,
+      "yuanPer100Km": 2.54,
+      "gateHours": 230,
+      "fenPerGateMinute": 1.96,
+      "fenPerTrainMinute": 2.63,
+      "minutesLeftPerUse": 59,
+      "nightsAway": 0,
+      "lastStop": "龙阳路"
+    },
+    "large": {
+      "uses": 90,
+      "legsPerUse": 3,
+      "dailyUses": 3,
+      "dailyLegs": 9,
+      "yuan": 390,
+      "km": 15919.74,
+      "equivalentLoops": 473.8,
+      "fenPerKm": 2.45,
+      "yuanPer100Km": 2.45,
+      "gateHours": 345,
+      "fenPerGateMinute": 1.88,
+      "fenPerTrainMinute": 2.53,
+      "minutesLeftPerUse": 59,
+      "nightsAway": 15,
+      "lastStop": "龙阳路"
+    },
+    "diff": {
+      "extraYuan": 120,
+      "extraGateHours": 115,
+      "fenSavedPer100Km": 9.42
+    }
+  }
+}

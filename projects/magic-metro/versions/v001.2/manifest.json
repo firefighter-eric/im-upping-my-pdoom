@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "project_id": "MAGIC_METRO_001",
+  "version": "v001.2",
+  "parent_version": "v001.1",
+  "status": "draft",
+  "created_at": "2026-12-14T17:28:10.566Z",
+  "request": [
+    "需要阳光。也不要很沉闷。"
+  ],
+  "model": "Codex (GPT-6)",
+  "method": "基于父版口播与分镜，调整人物、表演、光线、色彩与声音。内置 imagegen 改绘气氛图，XeLaTeX 排版。保留渲染器模板。",
+  "renderer": {
+    "path": "renderer/index.html",
+    "entrypoint": "renderFrame",
+    "engine": "three-webgl",
+    "build": "vite",
+    "source_directory": "renderer",
+    "sha256": "0125661886c83878a15845b9d8b8354e056afb839fc4121f498232473b17091b",
+    "files": {
+      "renderer/index.html": "0125661886c83878a15845b9d8b8354e056afb839fc4121f498232473b17091b",
+      "renderer/src/main.ts": "5f87f826cf8ddd11a30dadae493c305f1e9116e134625147a25d84849db64a54",
+      "renderer/tsconfig.json": "95cae50ff50c065832305bdb3ebf4df63799e29c2d431f723b402147ea05894e"
+    }
+  },
+  "settings": {
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "duration_seconds": null,
+    "target_frames": null,
+    "frame_transport": "rgba-websocket"
+  },
+  "inputs": {
+    "audio": {
+      "source_id": "TBD",
+      "path": "TBD",
+      "sha256": "TBD"
+    },
+    "brief": {
+      "source_id": "MAGIC_METRO_001_BRIEF",
+      "path": "sources/references/MAGIC_METRO_001_BRIEF_v001.docx",
+      "sha256": "818e8f19bebf1538987a1bcb7144357a0d7f7a14fd217b7d5d2a9ebc20b2583b"
+    }
+  },
+  "data": {
+    "calculator": "data/calculate.mjs",
+    "script": "SCRIPT.md",
+    "storyboard": "STORYBOARD.md",
+    "shots": "data/storyboard.json",
+    "direction": "TREATMENT.md",
+    "lookbook": "boards/lookbook-v002.png",
+    "lookbook_prompt": "provenance/lookbook-prompt.txt",
+    "lookbook_record": "provenance/lookbook.json",
+    "book": "boards/Magic-Metro-Storyboard.pdf"
+  },
+  "variants": [
+    {
+      "id": "main",
+      "label": "第九趟",
+      "generation_id": "MAGIC_METRO_001_V001_R002_001",
+      "description": "夏日轻喜剧，母子斗趣，原地举手夺冠。",
+      "known_issues": [
+        "站景与换向动线尚未实证。四分钟为预排，未录音或渲染。"
+      ],
+      "output": null,
+      "poster": null
+    }
+  ],
+  "rights": {
+    "status": "TBD"
+  },
+  "validation": {
+    "planning": {
+      "spoken_lines": 88,
+      "shots": 69,
+      "script_match": true,
+      "continuous_timeline_seconds": 240,
+      "pdf_pages": 15,
+      "pdf_visual_check": "15 pages",
+      "audio_sync": "TBD"
+    }
+  },
+  "title": "上海地铁，390 元能坐多远？（晴天版）",
+  "type": "animated-explainer",
+  "production_stage": "storyboard-draft",
+  "proposed_duration_seconds": 240,
+  "data_hashes": {
+    "calculator": "fe76aefdfdcdc517184348b45c21c2d845020854aa558f49c3127b839f53502b",
+    "script": "94a258a42f7b6f0753ebeb81c1f675e0493dbe3683a6670378503f573b014b09",
+    "storyboard": "0714ef55f6e5362f62c0fa7632fba73d2852573de124e39c37fcda3ee68fc3e5",
+    "shots": "76825a13a86f34181532089cc9a2e431e84d3f7963bf4d67a90dd3c76adac710",
+    "direction": "33a13e8d8eaf6eda82495304eb2e6359da7687108505c93f32ef26c5b0effe5b",
+    "lookbook": "6d042d18b402901974e13a7ac99d4d0a864eb4cc0d1d0d64e6ab8e480dd1b8f1",
+    "lookbook_prompt": "c7b1b4a7c94edb9d6f94c6e82449f6b18b76334b08c431d1438bdb036b26184e",
+    "lookbook_record": "305909e402f2e7fc23f6c6afb1b67d938dfea2b2ab9ddd19fec738d0a3bdafac",
+    "book": "b9b2e8b659550d9da43887504bc338c05ca1dc0cdabdcafc91d2efd9e34aa1ac"
+  },
+  "script": "SCRIPT.md",
+  "historical_provenance": null,
+  "storyboard": "STORYBOARD.md"
+}

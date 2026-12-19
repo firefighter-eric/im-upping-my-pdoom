@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "project_id": "MAGIC_METRO_001",
+  "version": "v001.4",
+  "parent_version": "v001.3",
+  "status": "review",
+  "created_at": "2026-12-15T01:45:24.467Z",
+  "request": [
+    "按晴天样片风格，制作七段完整动画。节奏约 1.5 倍。"
+  ],
+  "model": "Codex (GPT-6)",
+  "method": "Blender 5.2.1 Cycles Metal, Qwen3-TTS 1.7B CustomVoice 8bit, original score, FFmpeg",
+  "renderer": {
+    "path": "production/export.mjs",
+    "entrypoint": "node",
+    "engine": "blender-cycles-metal",
+    "source_directory": "production",
+    "sha256": "3187ca86c33d889c9f35056c56021880996fac5e17dd8e3d30f838b83250a5cd",
+    "files": {
+      "production/export.mjs": "3187ca86c33d889c9f35056c56021880996fac5e17dd8e3d30f838b83250a5cd"
+    }
+  },
+  "settings": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration_seconds": 160,
+    "target_frames": 4800,
+    "sampling": {
+      "mode": "cycles-keyed-exposures",
+      "samples": 8,
+      "shutter": 0.68,
+      "opening_shutter": 0.52
+    },
+    "crf": 15,
+    "preset": "fast"
+  },
+  "inputs": {
+    "brief": {
+      "source_id": "MAGIC_METRO_001_BRIEF",
+      "path": "sources/references/MAGIC_METRO_001_BRIEF_v001.docx",
+      "sha256": "818e8f19bebf1538987a1bcb7144357a0d7f7a14fd217b7d5d2a9ebc20b2583b"
+    },
+    "audio": {
+      "source_id": "MAGIC_METRO_001_V001_R004_MIX",
+      "path": "sources/audio/MAGIC_METRO_001_V001_R004_MIX_v002.m4a",
+      "sha256": "79ab0f50bb2419891b6d7843006ec766fcddc751ceaf4fffde53c0f41602bdfe"
+    }
+  },
+  "data": {
+    "script": "SCRIPT.md",
+    "direction": "TREATMENT.md",
+    "geometry": "production/summer.py",
+    "miniatures": "production/map.py",
+    "map": "assets/summer-map.png",
+    "sky": "assets/pudong.png",
+    "sky_prompt": "provenance/sky-prompt.txt",
+    "print": "production/print.py",
+    "voice": "production/voice.py",
+    "calculator": "data/calculate.mjs",
+    "note": "assets/note.png",
+    "board": "data/board.json",
+    "shots": "data/storyboard.json",
+    "cuts": "data/cuts.json",
+    "subtitles": "data/film.srt",
+    "chapters": "data/chapters.ffmeta",
+    "source_frames": "provenance/opening.json",
+    "record": "provenance/production.json",
+    "production_beats": "production/beats.py",
+    "production_city": "production/city.py",
+    "production_desk": "production/desk.py",
+    "production_diction": "production/diction.py",
+    "production_draw": "production/draw.py",
+    "production_edit": "production/edit.py",
+    "production_face": "production/face.py",
+    "production_finish": "production/finish.py",
+    "production_mix": "production/mix.py",
+    "production_paper": "production/paper.py",
+    "production_plates": "production/plates.py",
+    "production_playback": "production/playback.swift",
+    "production_qa": "production/qa.py"
+  },
+  "variants": [
+    {
+      "id": "film",
+      "label": "晴天全片",
+      "generation_id": "MAGIC_METRO_001_V001_R004_001",
+      "description": "七段完整口播，含黑场报站。",
+      "output": {
+        "path": "outputs/MAGIC_METRO_001_V001_R004_001_film_v001.4.mp4",
+        "sha256": "2c00703d88768a7626dd0535c2091f229476f07d64e6d9933e0e78c0e1b27a40",
+        "size_bytes": 200619233,
+        "duration_seconds": 160,
+        "codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "frame_rate": "30/1",
+        "frame_count": 4800,
+        "audio_packet_hash": "SHA256=b9cd854bcac6c8e1bed5808e924af35cc45a6d092767ad101d7c6ecec164e9a4",
+        "status": "review",
+        "run_id": "RUN_9b9e4132-8c5d-4ac4-9c51-173f05e10aa1"
+      },
+      "known_issues": [
+        "晴天版全片审看稿，1080p30。微缩模型按定格节奏分次曝光，部分动态曲线未计算运动模糊。",
+        "正式录音、口型与有声审校待定。拍摄示意，换向和排班假设未实测。",
+        "沿用开头已核验的站台素材，片尾动画改为彩纸和桂冠。"
+      ],
+      "poster": null
+    }
+  ],
+  "rights": {
+    "status": "TBD"
+  },
+  "validation": {
+    "full_decode": "passed",
+    "source_audio_packets": "identical",
+    "registered_at": "2026-12-15T02:18:22.076Z",
+    "human_review": "pending"
+  },
+  "title": "上海地铁，390 元能坐多远？ · 晴天全片",
+  "type": "animated-explainer",
+  "production_stage": "full-film-preview",
+  "proposed_duration_seconds": 160,
+  "data_hashes": {
+    "script": "94a258a42f7b6f0753ebeb81c1f675e0493dbe3683a6670378503f573b014b09",
+    "direction": "7ba7e55a8a5a448a1e41e73ee879ffabb5b3cdff680e72031a48bebb34369bb9",
+    "geometry": "03635b87b4ad59104ec75cc5eeb08858119683e520e5bc4058de25cf5b7bddfa",
+    "miniatures": "7abd8a4e89d4e62925d24de3117069fab5e1ef856665b35622093bd97b863a50",
+    "map": "2c56dba918619a0de5038816e1013207f5de864cdce9575ee9e5fa3473c48f42",
+    "sky": "f1145879256a53a0977310e90a37cea076296cc223b4aa6f48a97f7d9262c609",
+    "sky_prompt": "1cb71a43e80abf8e46b8f1e4b9808e6277f44a901c63b0fb6974a2c842a17aa5",
+    "print": "62fedf6df5e314195e23258a54a0171c10ef9b45133c7816d36a9a29cc83011b",
+    "voice": "83e0cdbe932eb14c42b82a1651102baab449eb7332ecdcd8022d10ce8ca659d3",
+    "calculator": "fe76aefdfdcdc517184348b45c21c2d845020854aa558f49c3127b839f53502b",
+    "note": "98c0788f6273f92e8e5573ec334a6925cb328971e83727b3cea5b58e1ade6e90",
+    "board": "76825a13a86f34181532089cc9a2e431e84d3f7963bf4d67a90dd3c76adac710",
+    "shots": "340140fa9c64d064dd6a05980dbcd884f61f72c482db848df804375968b1a666",
+    "cuts": "1475b088c908145cad0a80b5cc41d09f307999c2b8c3003c26d2ea1094a25e17",
+    "subtitles": "f6367b9971c5ff72244a481b13e9f2a2d9978a3035a1f3b7aec70c141fb4a0e2",
+    "chapters": "77e465b7d0c2d4664bb70f462ff68e2dbbf680f9f8f9cc2aaf4c497ceaa1eec9",
+    "source_frames": "ca7ce93d7eb88d1ec486dedacc1d45459d213fe0ca3e011123e66204da0f5f83",
+    "record": "7b070c5c2a093c8f13cdba4d8c06cd6bbb0f048cbd5f1da83fa52ead32319cca",
+    "production_beats": "8baec124bfb704dddbb25291426a82b090d52bdf0e3b752bc20d1e1614265b94",
+    "production_city": "f7e19419add211075434960faaca524262f3e4833c6c6053893bc68017345937",
+    "production_desk": "5d2de589bbe0dc202d1c95e2eeaa3d73545597568ec80ff8fda96afb3bd1ff94",
+    "production_diction": "cd71cff6fa7f62d0d2ba4ae46515a2043b476399b838eae661beb9d65e61f969",
+    "production_draw": "f5e46d33e5776141523274c10b738d3dcbdd8f4ea5c03720297dd4c811f03518",
+    "production_edit": "6529df16e7ce56f60b01b38538f928321a52caa3bb18e17244cad6a7f4a17b3f",
+    "production_face": "00ca7f6f5fd123a153ddf1566bafab6777fdf30cdbc64e65c167d5c66fbd4b80",
+    "production_finish": "b1e54e165fa14e9b37385c3103003ade0e96a9124c5f550181c4c59ea1f2ec82",
+    "production_mix": "d3a8b70efd7361c3e60b615c6e9c716c19aedf0eca87373e331bf6b470af4967",
+    "production_paper": "d54420740739533b3b31391fc0cf8bd3c77ec1173d817fd03fbdd6bbed44bad4",
+    "production_plates": "6155f0a3d25eb2a307865dd5f6762f717c414829346d0e591513fc200214435d",
+    "production_playback": "866f1241ed69ffdf52366840795e17247a2d85a1b64f8676643f5eac8c3d200c",
+    "production_qa": "540ebab0277f95e0fbfaff46f680856153b0bcf90888bde8e7af40d20234fe00"
+  },
+  "script": "SCRIPT.md",
+  "historical_provenance": null,
+  "storyboard": "data/storyboard.json"
+}

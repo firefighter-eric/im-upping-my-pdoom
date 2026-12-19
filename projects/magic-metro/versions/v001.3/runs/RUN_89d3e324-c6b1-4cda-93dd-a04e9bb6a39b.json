@@ -1,0 +1,77 @@
+{
+  "id": "RUN_89d3e324-c6b1-4cda-93dd-a04e9bb6a39b",
+  "project_id": "MAGIC_METRO_001",
+  "version": "v001.3",
+  "started_at": "2026-12-14T18:29:31.302Z",
+  "status": "completed",
+  "purpose": "full-render",
+  "renderer_sha256": "262b8b6ff387c216ce5239c1d2d6b128fcbf41ffe75f905b7e1bc239568986bf",
+  "renderer_files": {
+    "production/export.mjs": "262b8b6ff387c216ce5239c1d2d6b128fcbf41ffe75f905b7e1bc239568986bf"
+  },
+  "audio_sha256": "2cff0c19cc59eb3123b95414eccbac02e3406f5c8b8c9092028c4aaf1578273a",
+  "data_hashes": {
+    "script": "94a258a42f7b6f0753ebeb81c1f675e0493dbe3683a6670378503f573b014b09",
+    "shots": "4961bf2f4738a4ced71b26d14105cad1726e88dbba3ca5543228c7812079c30c",
+    "direction": "2b925a461c09fbfe196673a276b6388857d085be5311a372a848dac40666fc9d",
+    "geometry": "4b44acde285c7abbeb992b39351645a994652d6c6790d8fc4baef685b584ccbd",
+    "miniatures": "7abd8a4e89d4e62925d24de3117069fab5e1ef856665b35622093bd97b863a50",
+    "drawing": "3c6a7b6fa01fc1d7a268de0efa8283e1b1e24fffa1cd81a8c88f8a07242905b8",
+    "plates": "eee23f2ca05a5fcefbabb5afe2188532127e5829391c14c772d311af04e1c965",
+    "map": "2c56dba918619a0de5038816e1013207f5de864cdce9575ee9e5fa3473c48f42",
+    "sky": "f1145879256a53a0977310e90a37cea076296cc223b4aa6f48a97f7d9262c609",
+    "sky_prompt": "1cb71a43e80abf8e46b8f1e4b9808e6277f44a901c63b0fb6974a2c842a17aa5",
+    "print": "62fedf6df5e314195e23258a54a0171c10ef9b45133c7816d36a9a29cc83011b",
+    "voice": "a7d621e23191c80bd2075472b1e14ca55f0feacd6643efd987245be9b3f56855",
+    "calculator": "fe76aefdfdcdc517184348b45c21c2d845020854aa558f49c3127b839f53502b",
+    "mix": "cbed75bdbd1e679a42218265fd100adbbf0199ab8f2387d8409decf1c3660847",
+    "beats": "8baec124bfb704dddbb25291426a82b090d52bdf0e3b752bc20d1e1614265b94",
+    "production_record": "fad2d0c67d57907f61b0c85b8dc38c6bfe6d5f4ac4ff143132251810e6501361",
+    "beat-3": "8ae8c9b6a86b0d07727cbad97fda29126a8197ca89cad12bef55710644076cdd",
+    "beat-5": "73697311fd9f0168a0194c5d8339838fe7efce0595e78c0831c281e83a0ebc0f",
+    "caption-0": "9834742bc08ad94bf3ae40fe0555e2018d8bad7d458a1012b23bd1e3676188d6",
+    "caption-1": "8cda56523c1d8758d00499b4cd52d24d8b53afb1c32bd812862fff431d660d00",
+    "caption-2": "a76c082074cdf0837fda63d0cb0e2fe5fcfc9e55ade703920a6405736c08e3cc",
+    "caption-3": "66f827592772a50731b4d569b4bf336f41362a12c28aae451bd7dc563ee6302b",
+    "caption-4": "b57eb6e4b3c8fbe79e9f54f02f0cbfd58d0e5090720d5c6e493f973c2e33fcbd",
+    "caption-5": "8a4230627787a6d8ce18700134f6ec814a37801624e2809030add7f6c93ca596",
+    "note": "98c0788f6273f92e8e5573ec334a6925cb328971e83727b3cea5b58e1ade6e90"
+  },
+  "settings": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "duration_seconds": 13.5,
+    "target_frames": 405,
+    "sampling": {
+      "mode": "cycles-fixed",
+      "samples": 8,
+      "shutter": 0.52
+    },
+    "crf": 15,
+    "preset": "fast"
+  },
+  "request": [
+    "按照晴天版风格把第一段动画做出来，质量要电影级别。"
+  ],
+  "treatment_sha256": "2b925a461c09fbfe196673a276b6388857d085be5311a372a848dac40666fc9d",
+  "tools": {
+    "blender": "Blender 5.2.1 LTS",
+    "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "variants": [
+    "opening"
+  ],
+  "plates_id": "PLATES_6218113abc8c405db11620cfe8f523ca",
+  "outputs": [
+    {
+      "variant": "opening",
+      "path": "outputs/MAGIC_METRO_001_V001_R003_001_opening_v001.3.mp4",
+      "sha256": "8b5ac0b08a66b572cd5b4865d25f03b08be29cb44bd799266337f2ad5e62a146",
+      "size_bytes": 21880105,
+      "full_decode": "passed",
+      "audio_packet_hash": "SHA256=0920204a86e2ac3466f0f772556bdccd33d350445546d266c6aa2128d9925430"
+    }
+  ],
+  "ended_at": "2026-12-14T18:29:39.373Z"
+}

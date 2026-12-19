@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "project_id": "MAGIC_METRO_001",
+  "version": "v001",
+  "parent_version": null,
+  "status": "draft",
+  "created_at": "2026-12-14T15:58:42.429Z",
+  "request": [
+    "参考用户提供的次卡计算稿，策划独立的 Magic 系列上海地铁 Bilibili 视频。",
+    "以次数最多的计次票为例，呈现里程、每分钟和每公里成本的矛盾。",
+    "串联等车、地铁上班、汽车对比、妈妈来电和零位移五个笑点，先写完整口播，最后落在龙阳路。"
+  ],
+  "model": "Codex (GPT-6)",
+  "method": "纸上推演，Node.js 算术复核。拟用原创线路动画和第一人称口播，Three.js 仅保留项目模板。",
+  "renderer": {
+    "path": "renderer/index.html",
+    "entrypoint": "renderFrame",
+    "engine": "three-webgl",
+    "build": "vite",
+    "source_directory": "renderer",
+    "sha256": "0125661886c83878a15845b9d8b8354e056afb839fc4121f498232473b17091b",
+    "files": {
+      "renderer/index.html": "0125661886c83878a15845b9d8b8354e056afb839fc4121f498232473b17091b",
+      "renderer/src/main.ts": "5f87f826cf8ddd11a30dadae493c305f1e9116e134625147a25d84849db64a54",
+      "renderer/tsconfig.json": "95cae50ff50c065832305bdb3ebf4df63799e29c2d431f723b402147ea05894e"
+    }
+  },
+  "settings": {
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "duration_seconds": null,
+    "target_frames": null,
+    "frame_transport": "rgba-websocket"
+  },
+  "inputs": {
+    "audio": {
+      "source_id": "TBD",
+      "path": "TBD",
+      "sha256": "TBD"
+    },
+    "brief": {
+      "source_id": "MAGIC_METRO_001_BRIEF",
+      "path": "sources/references/MAGIC_METRO_001_BRIEF_v001.docx",
+      "sha256": "818e8f19bebf1538987a1bcb7144357a0d7f7a14fd217b7d5d2a9ebc20b2583b"
+    }
+  },
+  "data": {
+    "calculator": "data/calculate.mjs"
+  },
+  "variants": [
+    {
+      "id": "main",
+      "label": "第九趟",
+      "generation_id": "MAGIC_METRO_001_V001_001",
+      "description": "虚构乘客在地图上排满三十天，用第九趟离家铺垫，最后回到龙阳路。",
+      "known_issues": [
+        "两端站内换向与逐班衔接未实证，非实测。",
+        "仅策划，录音、音乐、分镜制作与时长未定。"
+      ],
+      "output": null
+    }
+  ],
+  "rights": {
+    "status": "TBD"
+  },
+  "validation": {},
+  "title": "上海地铁，390 元能坐多远？",
+  "type": "animated-explainer",
+  "production_stage": "script-draft",
+  "proposed_duration_seconds": 120,
+  "data_hashes": {
+    "calculator": "fe76aefdfdcdc517184348b45c21c2d845020854aa558f49c3127b839f53502b"
+  },
+  "script": "SCRIPT.md"
+}

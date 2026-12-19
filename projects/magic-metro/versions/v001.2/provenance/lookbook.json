@@ -1,0 +1,34 @@
+{
+  "project_id": "MAGIC_METRO_001",
+  "version": "v001.2",
+  "variant_id": "main",
+  "generation_id": "MAGIC_METRO_001_V001_R002_001_LOOKBOOK_001",
+  "local_date": "2026-12-15",
+  "purpose": "夏日轻喜剧气氛参考，站景与人物虚构。",
+  "status": "review",
+  "tool": "image_gen.imagegen",
+  "model": "TBD",
+  "parameters": {
+    "transparent_background": false,
+    "seed": "TBD"
+  },
+  "input_images": [
+    {
+      "version": "v001.1",
+      "generation_id": "MAGIC_METRO_001_V001_R001_001_LOOKBOOK_001",
+      "path": "../v001.1/boards/lookbook-v001.png",
+      "sha256": "abc41c812f2491cfb8c4d3705c53435d24f85d8a7a95ee87cbc99299c9595a3c"
+    }
+  ],
+  "prompt": "provenance/lookbook-prompt.txt",
+  "prompt_sha256": "c7b1b4a7c94edb9d6f94c6e82449f6b18b76334b08c431d1438bdb036b26184e",
+  "output": {
+    "path": "boards/lookbook-v002.png",
+    "width": 1345,
+    "height": 1169,
+    "sha256": "6d042d18b402901974e13a7ac99d4d0a864eb4cc0d1d0d64e6ab8e480dd1b8f1"
+  },
+  "rights": {
+    "status": "TBD"
+  }
+}

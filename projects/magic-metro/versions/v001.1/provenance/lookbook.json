@@ -1,0 +1,27 @@
+{
+  "project_id": "MAGIC_METRO_001",
+  "version": "v001.1",
+  "variant_id": "main",
+  "generation_id": "MAGIC_METRO_001_V001_R001_001_LOOKBOOK_001",
+  "local_date": "2026-12-15",
+  "purpose": "六格概念图，用于分镜参考。站景和人物虚构，非视频帧。",
+  "status": "review",
+  "tool": "image_gen.imagegen",
+  "model": "TBD",
+  "parameters": {
+    "transparent_background": false,
+    "seed": "TBD"
+  },
+  "input_images": [],
+  "prompt": "provenance/lookbook-prompt.txt",
+  "prompt_sha256": "3d8e2dc1e11966b3c133011c02a7cdf132fa750534fd2be5de4d351fe22798e8",
+  "output": {
+    "path": "boards/lookbook-v001.png",
+    "width": 1345,
+    "height": 1169,
+    "sha256": "abc41c812f2491cfb8c4d3705c53435d24f85d8a7a95ee87cbc99299c9595a3c"
+  },
+  "rights": {
+    "status": "TBD"
+  }
+}

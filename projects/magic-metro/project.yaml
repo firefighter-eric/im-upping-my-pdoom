@@ -1,0 +1,39 @@
+schema_version: 1
+id: MAGIC_METRO_001
+slug: magic-metro
+title: Magic Metro · 上海地铁次卡实验
+created_at: 2026-12-14T15:58:42.427Z
+type: code-video
+sources:
+  - id: MAGIC_METRO_001_BRIEF
+    version: v001
+    type: user-provided-reference-document
+    local_only: true
+    origin: 用户提供《上海地铁次卡计算逻辑与口播稿.docx》，仅用于本地策划参考
+    path: sources/references/MAGIC_METRO_001_BRIEF_v001.docx
+    size_bytes: 42763
+    sha256: 818e8f19bebf1538987a1bcb7144357a0d7f7a14fd217b7d5d2a9ebc20b2583b
+    rights:
+      status: TBD
+  - id: MAGIC_METRO_001_V001_R003_MIX
+    version: v001
+    type: source-audio
+    origin: v001.3 opening · 本地 Ryan 合成试配、原创配乐与拟音
+    path: sources/audio/MAGIC_METRO_001_V001_R003_MIX_v001.m4a
+    size_bytes: 436459
+    format: AAC stereo 48000 Hz 13.500 s
+    sha256: 2cff0c19cc59eb3123b95414eccbac02e3406f5c8b8c9092028c4aaf1578273a
+    rights:
+      status: TBD
+  - id: MAGIC_METRO_001_V001_R004_MIX
+    version: v002
+    type: source-audio
+    origin: v001.4 film · 88 句分角色离线试配，原创合成配乐和拟音，包含校音
+    path: sources/audio/MAGIC_METRO_001_V001_R004_MIX_v002.m4a
+    size_bytes: 5095977
+    format: AAC stereo 48000 Hz 160.000 s
+    sha256: 79ab0f50bb2419891b6d7843006ec766fcddc751ceaf4fffde53c0f41602bdfe
+    rights:
+      status: TBD
+rights:
+  status: TBD
