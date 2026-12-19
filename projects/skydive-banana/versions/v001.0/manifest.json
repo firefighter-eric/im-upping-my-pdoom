@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "project_id": "SKYDIVE_001",
+  "version": "v001.0",
+  "parent_version": null,
+  "status": "review",
+  "created_at": "2026-12-15T16:49:11.269283+00:00",
+  "request": [
+    "当我用 Skydive 疯狂点击 Nano Banana",
+    "保留原始录屏，项目内交付哔哩哔哩视频，截取等长 Monkeys Spinning Monkeys，附署名要求。"
+  ],
+  "model": "Codex GPT-6",
+  "method": "FFmpeg 8.1.2 + Pillow",
+  "renderer": {
+    "path": "production/export.py",
+    "entrypoint": "python3",
+    "engine": "ffmpeg",
+    "sha256": "a461bd81c7358102ebc19c1e16de7d11770e6d1bf8caaa5922595238c00140b5",
+    "files": {
+      "production/export.py": "a461bd81c7358102ebc19c1e16de7d11770e6d1bf8caaa5922595238c00140b5"
+    }
+  },
+  "settings": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60,
+    "duration_seconds": 27.415,
+    "target_frames": 1645,
+    "crf": 16,
+    "preset": "veryfast"
+  },
+  "inputs": {
+    "video": {
+      "source_id": "SKYDIVE_001_VIDEO",
+      "path": "sources/capture-v001.mp4",
+      "sha256": "66c883c79215b56fae0ccb946d4b6334269d8800774a8a2df63079e1837e7d7d"
+    },
+    "audio": {
+      "source_id": "SKYDIVE_001_AUDIO",
+      "path": "sources/score-v001.m4a",
+      "sha256": "ac83685f286f49e655809336027812bdec5420168663d9badb17040bfaa35086"
+    }
+  },
+  "data": {
+    "TREATMENT_md": "TREATMENT.md",
+    "PUBLISHING_md": "PUBLISHING.md",
+    "card0_png": "production/card0.png",
+    "card1_png": "production/card1.png",
+    "card2_png": "production/card2.png",
+    "card3_png": "production/card3.png",
+    "cards_py": "production/cards.py",
+    "music_sh": "production/music.sh",
+    "playback_swift": "production/playback.swift",
+    "music_md": "provenance/music.md",
+    "originals_json": "provenance/originals.json"
+  },
+  "data_hashes": {
+    "TREATMENT_md": "64f9211e125d42f50023a0840f05a11ef4b8dd441865ecfde27011dd5308263d",
+    "PUBLISHING_md": "f2fd3e054fa391f18c76f7b836e43cc0475b23712d11e4762fbe416fc9b23777",
+    "card0_png": "2d27f33fe34768ac671444bb341c0e06ce476d00049a38149042ec49943968a9",
+    "card1_png": "ca5a3e5ffa815de68de9b521c5849c69fdea3fc37797474dd517ca4a0330f685",
+    "card2_png": "9f91f004960360597b91ff9839842007bebb8e4082a1c37764c8c03307ddcad5",
+    "card3_png": "7858b484784c13d41ec8bdc5c38766ab113c9170f58ae2d8be9ecaee7cebaedd",
+    "cards_py": "65df7cdc60780deff4391f21ff186b7efe16714003e29d029beb305e8d992bf7",
+    "music_sh": "0ec65dd027236e5af8afa8382a41c88bd16a62a583ff6770e193223ae4ebcfa4",
+    "playback_swift": "19196fe897af8b05d676f70cf2da44d82a5ed7e1e3265eb8b45afc3e9eb43f87",
+    "music_md": "186c922153ab8b5bb33d0c9addddbafb6cf75a158848f7aff9d9eaf760764218",
+    "originals_json": "f467cd6232298fd86d490bd8c09068f04b7b69dc637783ece941a4a23d76910b"
+  },
+  "variants": [
+    {
+      "id": "bili",
+      "generation_id": "SKYDIVE_001_V001_R000_001",
+      "label": "当我用 Skydive 疯狂点击 Nano Banana",
+      "output": {
+        "path": "outputs/SKYDIVE_001_V001_R000_001_bili_v001.0.mp4",
+        "sha256": "2dc44176b15d4a924b37af5ecb05ec6e690cb315bd3a89eef961805033fbdba2",
+        "size_bytes": 100807200,
+        "duration_seconds": 27.416667,
+        "codec": "h264",
+        "width": 2560,
+        "height": 1440,
+        "frame_rate": "60/1",
+        "frame_count": 1645,
+        "audio_packet_hash": "SHA256=2e86696b1deae82b2ec419bd8e202752d7dfc08794368f2190d22643cea2f7cc",
+        "status": "review",
+        "run_id": "RUN_2159c7c2fd6e448fa8aa3b13223d8646"
+      }
+    }
+  ],
+  "validation": {
+    "full_decode": "passed",
+    "source_audio_packets": "identical",
+    "registered_at": "2026-12-15T16:49:46.461Z",
+    "human_review": "pending"
+  }
+}

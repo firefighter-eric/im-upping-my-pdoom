@@ -1,0 +1,68 @@
+{
+  "parent": {
+    "path": "outputs/SKYDIVE_001_V001_R000_001_bili_v001.0.mp4",
+    "sha256": "2dc44176b15d4a924b37af5ecb05ec6e690cb315bd3a89eef961805033fbdba2",
+    "size_bytes": 100807200,
+    "duration_seconds": 27.416667,
+    "codec": "h264",
+    "width": 2560,
+    "height": 1440,
+    "frame_rate": "60/1",
+    "frame_count": 1645,
+    "audio_packet_hash": "SHA256=2e86696b1deae82b2ec419bd8e202752d7dfc08794368f2190d22643cea2f7cc",
+    "status": "review",
+    "run_id": "RUN_2159c7c2fd6e448fa8aa3b13223d8646"
+  },
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+  "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+  "runtime": "Python 3.12.12 mlx 0.32.5 mlx-audio 0.6.10",
+  "takes": [
+    {
+      "settings": {
+        "text": "当我用 Skydive 疯狂点击 Nano Banana 会发生什么",
+        "language": "chinese",
+        "instruct": "用标准普通话，像跟身边的朋友随口提问，语气轻松，带一点好奇。正常语速，一口气连贯地说完，中英文切换自然，英文产品名清晰，结尾轻轻上扬。",
+        "temperature": 0.58,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 144
+      },
+      "speaker": "Serena",
+      "seed": 1216,
+      "seconds": 3.84,
+      "rate": 24000,
+      "elapsed": 1.1988910000072792,
+      "mlx_peak_bytes": 5890486701,
+      "sha256": "a1f04f71c36728a73032b8ea5800dce23081cb6618c122f7282f9d2b01c467aa"
+    },
+    {
+      "settings": {
+        "text": "当我用 Skydive 疯狂点击 Nano Banana 会发生什么",
+        "language": "chinese",
+        "instruct": "用标准普通话，像跟身边的朋友随口提问，语气轻松，带一点好奇。正常语速，一口气连贯地说完，中英文切换自然，英文产品名清晰，结尾轻轻上扬。",
+        "temperature": 0.58,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 144
+      },
+      "speaker": "Vivian",
+      "seed": 1217,
+      "seconds": 4.72,
+      "rate": 24000,
+      "elapsed": 1.6872594999149442,
+      "mlx_peak_bytes": 6161540557,
+      "sha256": "0c34fc28a8be89e455ba77dc24f490b2537ae8d476adbd49a5e3e24e4c0ea690"
+    }
+  ],
+  "load_seconds": 2.011,
+  "peak_footprint_bytes": 9590050152,
+  "selected": "Serena",
+  "processing": "FFmpeg 8.1.2 atempo=1.1 pcm_s24le",
+  "approval": {
+    "by": "user",
+    "date": "2026-12-16",
+    "scope": "仅批准使用 Serena 1.1 倍配音",
+    "sha256": "65c6f7b3e00778e7d1c0d822e9c7c47c9c3cc86f2d5fdb5906a90ce625b2a7f5"
+  },
+  "recorded": "2026-12-15T17:01:05.799752+00:00"
+}

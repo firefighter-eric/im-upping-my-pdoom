@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "project_id": "SKYDIVE_001",
+  "version": "v001.1",
+  "parent_version": "v001.0",
+  "status": "review",
+  "created_at": "2026-12-15T16:51:12.556Z",
+  "request": [
+    "用已试听确认的 Serena 1.1 倍独立音频在开头配音，音乐全程播放，配音时压低、之后平滑恢复，保留旧成片，不发布。"
+  ],
+  "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+  "method": "MLX Audio 0.6.10, NumPy, FFmpeg 8.1.2 stream copy",
+  "renderer": {
+    "path": "production/export.py",
+    "entrypoint": "python3",
+    "engine": "ffmpeg",
+    "sha256": "8f05217d091fc3fd9d13be86d47659a1bed8a3e2339822b501d5d779c44f16e6",
+    "files": {
+      "production/export.py": "8f05217d091fc3fd9d13be86d47659a1bed8a3e2339822b501d5d779c44f16e6"
+    },
+    "source_directory": "production"
+  },
+  "settings": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60,
+    "duration_seconds": 27.415,
+    "target_frames": 1645,
+    "video_codec": "copy",
+    "duck_db": -12,
+    "restore_ms": 720,
+    "voice_gain_db": 5.5
+  },
+  "inputs": {
+    "video": {
+      "source_id": "SKYDIVE_001_VIDEO",
+      "path": "sources/capture-v001.mp4",
+      "sha256": "66c883c79215b56fae0ccb946d4b6334269d8800774a8a2df63079e1837e7d7d"
+    },
+    "audio": {
+      "source_id": "SKYDIVE_001_V001_R001_AUDIO",
+      "path": "sources/serena-mix-v002.m4a",
+      "sha256": "1590c3e893e8c0cf6f0eb31626d4ca77a0161283c479a62585cda2e973c74a23"
+    },
+    "music": {
+      "source_id": "SKYDIVE_001_AUDIO",
+      "path": "sources/score-v001.m4a",
+      "sha256": "ac83685f286f49e655809336027812bdec5420168663d9badb17040bfaa35086"
+    },
+    "voice": {
+      "source_id": "SKYDIVE_001_V001_R001_VOICE",
+      "path": "sources/serena-110-v001.wav",
+      "sha256": "65c6f7b3e00778e7d1c0d822e9c7c47c9c3cc86f2d5fdb5906a90ce625b2a7f5"
+    }
+  },
+  "data": {
+    "treatment": "TREATMENT.md",
+    "playback": "production/playback.swift",
+    "publishing": "PUBLISHING.md",
+    "voice": "production/qwen_preview.py",
+    "mix": "production/mix.py",
+    "evidence": "provenance/voice.json"
+  },
+  "data_hashes": {
+    "treatment": "cd9dc6fc13d42e9e18c7e66f83b4f6d6ba164496837df346d3bdd42506a9150d",
+    "playback": "19196fe897af8b05d676f70cf2da44d82a5ed7e1e3265eb8b45afc3e9eb43f87",
+    "publishing": "8e927a815d932815752821ff860f4bbf3d7300ad7c91c52b0db6e5efe80afd95",
+    "voice": "30f5b03873627695bec4478f1b2d8d9a09e38cf88a90160ff9b70f0eddf24213",
+    "mix": "74fe6403b094611a0b7f448f9e830dbf0b4986890fb2eced2c86299aea4d639f",
+    "evidence": "8f30b6f3d9bba2f745febd1223d57185778edc7dba17f7853591b0fe4c53f6cc"
+  },
+  "variants": [
+    {
+      "id": "bili",
+      "generation_id": "SKYDIVE_001_V001_R001_001",
+      "label": "当我用 Skydive 疯狂点击 Nano Banana",
+      "output": {
+        "path": "outputs/SKYDIVE_001_V001_R001_001_bili_v001.1.mp4",
+        "sha256": "5128eef06b2b31b406afa5821ebf65af25369b37860aa998b770a6c40dddb6dd",
+        "size_bytes": 100808096,
+        "duration_seconds": 27.416667,
+        "codec": "h264",
+        "width": 2560,
+        "height": 1440,
+        "frame_rate": "60/1",
+        "frame_count": 1645,
+        "audio_packet_hash": "SHA256=d4312ff88ab019a01f67bce0411ea4449ce288c0b8f67e895251b514c2794daa",
+        "status": "review",
+        "run_id": "RUN_95c58c5c5d0a47918f0b6d79cb0f5568"
+      },
+      "poster": null,
+      "known_issues": []
+    }
+  ],
+  "validation": {
+    "full_decode": "passed",
+    "source_audio_packets": "identical",
+    "registered_at": "2026-12-15T17:01:18.861Z",
+    "human_review": "pending"
+  },
+  "historical_provenance": null
+}

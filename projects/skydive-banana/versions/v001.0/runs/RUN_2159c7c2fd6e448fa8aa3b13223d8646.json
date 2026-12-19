@@ -1,0 +1,111 @@
+{
+  "project_id": "SKYDIVE_001",
+  "version": "v001.0",
+  "settings": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60,
+    "duration_seconds": 27.415,
+    "target_frames": 1645,
+    "crf": 16,
+    "preset": "veryfast"
+  },
+  "request": [
+    "当我用 Skydive 疯狂点击 Nano Banana",
+    "保留原始录屏，项目内交付哔哩哔哩视频，截取等长 Monkeys Spinning Monkeys，附署名要求。"
+  ],
+  "inputs": {
+    "video": {
+      "source_id": "SKYDIVE_001_VIDEO",
+      "path": "sources/capture-v001.mp4",
+      "sha256": "66c883c79215b56fae0ccb946d4b6334269d8800774a8a2df63079e1837e7d7d"
+    },
+    "audio": {
+      "source_id": "SKYDIVE_001_AUDIO",
+      "path": "sources/score-v001.m4a",
+      "sha256": "ac83685f286f49e655809336027812bdec5420168663d9badb17040bfaa35086"
+    }
+  },
+  "data_hashes": {
+    "TREATMENT_md": "64f9211e125d42f50023a0840f05a11ef4b8dd441865ecfde27011dd5308263d",
+    "PUBLISHING_md": "f2fd3e054fa391f18c76f7b836e43cc0475b23712d11e4762fbe416fc9b23777",
+    "card0_png": "2d27f33fe34768ac671444bb341c0e06ce476d00049a38149042ec49943968a9",
+    "card1_png": "ca5a3e5ffa815de68de9b521c5849c69fdea3fc37797474dd517ca4a0330f685",
+    "card2_png": "9f91f004960360597b91ff9839842007bebb8e4082a1c37764c8c03307ddcad5",
+    "card3_png": "7858b484784c13d41ec8bdc5c38766ab113c9170f58ae2d8be9ecaee7cebaedd",
+    "cards_py": "65df7cdc60780deff4391f21ff186b7efe16714003e29d029beb305e8d992bf7",
+    "music_sh": "0ec65dd027236e5af8afa8382a41c88bd16a62a583ff6770e193223ae4ebcfa4",
+    "playback_swift": "19196fe897af8b05d676f70cf2da44d82a5ed7e1e3265eb8b45afc3e9eb43f87",
+    "music_md": "186c922153ab8b5bb33d0c9addddbafb6cf75a158848f7aff9d9eaf760764218",
+    "originals_json": "f467cd6232298fd86d490bd8c09068f04b7b69dc637783ece941a4a23d76910b"
+  },
+  "id": "RUN_2159c7c2fd6e448fa8aa3b13223d8646",
+  "started_at": "2026-12-15T16:49:11.613798+00:00",
+  "purpose": "full-render",
+  "renderer_sha256": "a461bd81c7358102ebc19c1e16de7d11770e6d1bf8caaa5922595238c00140b5",
+  "renderer_files": {
+    "production/export.py": "a461bd81c7358102ebc19c1e16de7d11770e6d1bf8caaa5922595238c00140b5"
+  },
+  "treatment_sha256": "64f9211e125d42f50023a0840f05a11ef4b8dd441865ecfde27011dd5308263d",
+  "audio_sha256": "ac83685f286f49e655809336027812bdec5420168663d9badb17040bfaa35086",
+  "command": [
+    "ffmpeg",
+    "-n",
+    "-v",
+    "error",
+    "-i",
+    "../../sources/capture-v001.mp4",
+    "-i",
+    "../../sources/score-v001.m4a",
+    "-i",
+    "production/card0.png",
+    "-i",
+    "production/card1.png",
+    "-i",
+    "production/card2.png",
+    "-i",
+    "production/card3.png",
+    "-filter_complex",
+    "[0:v]fps=60,tpad=stop_mode=clone:stop=2,split=10[s0][s1][s2][s3][s4][s5][s6][s7][s8][s9];[s0]trim=start_frame=0:end_frame=300,setpts=PTS-STARTPTS,crop=2880:1620:16:54,scale=2560:1440:flags=lanczos,setsar=1[v0];[s1]trim=start_frame=300:end_frame=400,setpts=PTS-STARTPTS,crop=1600:900:0:724,scale=2560:1440:flags=lanczos,setsar=1[v1];[s2]trim=start_frame=400:end_frame=600,setpts=PTS-STARTPTS,crop=2880:1620:16:54,scale=2560:1440:flags=lanczos,setsar=1[v2];[s3]trim=start_frame=600:end_frame=700,setpts=PTS-STARTPTS,crop=1792:1008:604:70,scale=2560:1440:flags=lanczos,setsar=1[v3];[s4]trim=start_frame=700:end_frame=900,setpts=PTS-STARTPTS,crop=2880:1620:16:54,scale=2560:1440:flags=lanczos,setsar=1[v4];[s5]trim=start_frame=900:end_frame=1000,setpts=PTS-STARTPTS,crop=1440:810:0:812,scale=2560:1440:flags=lanczos,setsar=1[v5];[s6]trim=start_frame=1000:end_frame=1050,setpts=PTS-STARTPTS,crop=1152:648:0:898,scale=2560:1440:flags=lanczos,setsar=1[v6];[s7]trim=start_frame=1050:end_frame=1200,setpts=PTS-STARTPTS,crop=2880:1620:16:54,scale=2560:1440:flags=lanczos,setsar=1[v7];[s8]trim=start_frame=1200:end_frame=1300,setpts=PTS-STARTPTS,crop=1920:1080:480:322,scale=2560:1440:flags=lanczos,setsar=1[v8];[s9]trim=start_frame=1300:end_frame=1645,setpts=PTS-STARTPTS,crop=2880:1620:16:54,scale=2560:1440:flags=lanczos,setsar=1[v9];[v0][v1][v2][v3][v4][v5][v6][v7][v8][v9]concat=n=10:v=1:a=0,settb=1/60,setpts=N[c0];[c0][2:v]overlay=380:990:enable='between(n,0,199)'[c1];[c1][3:v]overlay=380:990:enable='between(n,400,524)'[c2];[c2][4:v]overlay=380:990:enable='between(n,700,824)'[c3];[c3][5:v]overlay=380:990:enable='between(n,1400,1644)'[c4]",
+    "-map",
+    "[c4]",
+    "-map",
+    "1:a",
+    "-map_metadata",
+    "-1",
+    "-metadata",
+    "title=当我用 Skydive 疯狂点击 Nano Banana",
+    "-metadata",
+    "comment=Monkeys Spinning Monkeys by Kevin MacLeod (incompetech.com), https://creativecommons.org/licenses/by/4.0/ excerpt, gain and fades",
+    "-c:v",
+    "libx264",
+    "-preset",
+    "veryfast",
+    "-crf",
+    "16",
+    "-pix_fmt",
+    "yuv420p",
+    "-colorspace",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-color_primaries",
+    "bt709",
+    "-r",
+    "60",
+    "-c:a",
+    "copy",
+    "-movflags",
+    "+faststart",
+    "outputs/SKYDIVE_001_V001_R000_001_bili_v001.0.mp4"
+  ],
+  "outputs": [
+    {
+      "variant": "bili",
+      "path": "outputs/SKYDIVE_001_V001_R000_001_bili_v001.0.mp4",
+      "sha256": "2dc44176b15d4a924b37af5ecb05ec6e690cb315bd3a89eef961805033fbdba2"
+    }
+  ],
+  "status": "completed",
+  "ended_at": "2026-12-15T16:49:19.374337+00:00"
+}

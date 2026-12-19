@@ -1,0 +1,89 @@
+{
+  "project_id": "SKYDIVE_001",
+  "version": "v001.1",
+  "settings": {
+    "width": 2560,
+    "height": 1440,
+    "fps": 60,
+    "duration_seconds": 27.415,
+    "target_frames": 1645,
+    "video_codec": "copy",
+    "duck_db": -12,
+    "restore_ms": 720,
+    "voice_gain_db": 5.5
+  },
+  "request": [
+    "用已试听确认的 Serena 1.1 倍独立音频在开头配音，音乐全程播放，配音时压低、之后平滑恢复，保留旧成片，不发布。"
+  ],
+  "inputs": {
+    "video": {
+      "source_id": "SKYDIVE_001_VIDEO",
+      "path": "sources/capture-v001.mp4",
+      "sha256": "66c883c79215b56fae0ccb946d4b6334269d8800774a8a2df63079e1837e7d7d"
+    },
+    "audio": {
+      "source_id": "SKYDIVE_001_V001_R001_AUDIO",
+      "path": "sources/serena-mix-v002.m4a",
+      "sha256": "1590c3e893e8c0cf6f0eb31626d4ca77a0161283c479a62585cda2e973c74a23"
+    },
+    "music": {
+      "source_id": "SKYDIVE_001_AUDIO",
+      "path": "sources/score-v001.m4a",
+      "sha256": "ac83685f286f49e655809336027812bdec5420168663d9badb17040bfaa35086"
+    },
+    "voice": {
+      "source_id": "SKYDIVE_001_V001_R001_VOICE",
+      "path": "sources/serena-110-v001.wav",
+      "sha256": "65c6f7b3e00778e7d1c0d822e9c7c47c9c3cc86f2d5fdb5906a90ce625b2a7f5"
+    }
+  },
+  "data_hashes": {
+    "treatment": "cd9dc6fc13d42e9e18c7e66f83b4f6d6ba164496837df346d3bdd42506a9150d",
+    "playback": "19196fe897af8b05d676f70cf2da44d82a5ed7e1e3265eb8b45afc3e9eb43f87",
+    "publishing": "8e927a815d932815752821ff860f4bbf3d7300ad7c91c52b0db6e5efe80afd95",
+    "voice": "30f5b03873627695bec4478f1b2d8d9a09e38cf88a90160ff9b70f0eddf24213",
+    "mix": "74fe6403b094611a0b7f448f9e830dbf0b4986890fb2eced2c86299aea4d639f",
+    "evidence": "8f30b6f3d9bba2f745febd1223d57185778edc7dba17f7853591b0fe4c53f6cc"
+  },
+  "id": "RUN_95c58c5c5d0a47918f0b6d79cb0f5568",
+  "started_at": "2026-12-15T17:01:05.952160+00:00",
+  "purpose": "full-render",
+  "renderer_sha256": "8f05217d091fc3fd9d13be86d47659a1bed8a3e2339822b501d5d779c44f16e6",
+  "renderer_files": {
+    "production/export.py": "8f05217d091fc3fd9d13be86d47659a1bed8a3e2339822b501d5d779c44f16e6"
+  },
+  "treatment_sha256": "cd9dc6fc13d42e9e18c7e66f83b4f6d6ba164496837df346d3bdd42506a9150d",
+  "audio_sha256": "1590c3e893e8c0cf6f0eb31626d4ca77a0161283c479a62585cda2e973c74a23",
+  "command": [
+    "ffmpeg",
+    "-v",
+    "error",
+    "-n",
+    "-i",
+    "../v001.0/outputs/SKYDIVE_001_V001_R000_001_bili_v001.0.mp4",
+    "-i",
+    "../../sources/serena-mix-v002.m4a",
+    "-map",
+    "0:v:0",
+    "-map",
+    "1:a:0",
+    "-c",
+    "copy",
+    "-map_metadata",
+    "0",
+    "-metadata",
+    "comment=Monkeys Spinning Monkeys by Kevin MacLeod (incompetech.com), https://creativecommons.org/licenses/by/4.0/ excerpt, gain, ducking and fades. Qwen3-TTS Serena 1.1x.",
+    "-movflags",
+    "+faststart",
+    "outputs/SKYDIVE_001_V001_R001_001_bili_v001.1.mp4"
+  ],
+  "outputs": [
+    {
+      "variant": "bili",
+      "path": "outputs/SKYDIVE_001_V001_R001_001_bili_v001.1.mp4",
+      "sha256": "5128eef06b2b31b406afa5821ebf65af25369b37860aa998b770a6c40dddb6dd"
+    }
+  ],
+  "status": "completed",
+  "ended_at": "2026-12-15T17:01:06.065479+00:00"
+}
