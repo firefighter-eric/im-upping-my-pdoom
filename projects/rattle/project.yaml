@@ -1,0 +1,668 @@
+schema_version: 1
+id: RATTLE_001
+slug: rattle
+title: Rattle｜AI 把程序改快了，怎么证明它没少干活？
+created_at: 2026-12-19T04:51:15.388Z
+type: code-video
+rights:
+  status: TBD
+  narration: Qwen3-TTS stock Serena, rights TBD
+  music: Original procedural arrangement for Rattle
+  source: https://github.com/anthropics/rattle/tree/3237c1496bb7566637d2bacf51c67d8c984d4e56
+sources:
+  - path: sources/references/brief-v001.md
+    id: RATTLE_001_BRIEF_001
+    kind: fact-notes
+    sha256: 53be5f2b7bd1e7793b87361da48eb55053cad7870af785533eb14aa4fa35cfb3
+  - path: sources/references/research-v001.md
+    id: RATTLE_001_RESEARCH_001
+    kind: fact-notes
+    sha256: 8f2810c7ed0c5dd63f8216259c93202d17c2b0fdb7b4ef4bd50302e532413d83
+  - id: RATTLE_001_TAKE_01_V001
+    path: sources/audio/RATTLE_001_TAKE_01_v001.wav
+    kind: tts-take
+    sha256: 013e3d10008fbfebc5583c78438ecc659cfb99a1f938c6b5d0080725b2d89ef6
+    duration_seconds: 4.8
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_02_V001
+    path: sources/audio/RATTLE_001_TAKE_02_v001.wav
+    kind: tts-take
+    sha256: c63a92e0397067359b1f611cabad65e9c33118c221687a0ca683e749e3173190
+    duration_seconds: 1.76
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_03_V001
+    path: sources/audio/RATTLE_001_TAKE_03_v001.wav
+    kind: tts-take
+    sha256: 2e91a56acf72d1096e885dc179a00e6075216e9e0f64449593f205a19f5c6ab1
+    duration_seconds: 4.64
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_04_V001
+    path: sources/audio/RATTLE_001_TAKE_04_v001.wav
+    kind: tts-take
+    sha256: 0e0abeabd1e94368f290ea2244666dc0fa948b1ed5b95a625eb539ead916e28f
+    duration_seconds: 2.88
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_05_V001
+    path: sources/audio/RATTLE_001_TAKE_05_v001.wav
+    kind: tts-take
+    sha256: 0534d78d0308246aeee3c2f21b515b4eed56ee00e1f3538d3c67dc319ede9385
+    duration_seconds: 5.44
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_06_V001
+    path: sources/audio/RATTLE_001_TAKE_06_v001.wav
+    kind: tts-take
+    sha256: f9ae84f79eb05b3f9e606e8ceb5ea20661ab3942af002627969bc6397dca681a
+    duration_seconds: 2.48
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_07_V001
+    path: sources/audio/RATTLE_001_TAKE_07_v001.wav
+    kind: tts-take
+    sha256: f210885f2aa1802291fa821aa9a7dadb153b2991f749e041acf8e03346e945bb
+    duration_seconds: 4.72
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_08_V001
+    path: sources/audio/RATTLE_001_TAKE_08_v001.wav
+    kind: tts-take
+    sha256: 3f6cc53dbf6e59684236b396a74d5acbb11b46a4f8954145f33b26ff4aac168b
+    duration_seconds: 2.72
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_09_V001
+    path: sources/audio/RATTLE_001_TAKE_09_v001.wav
+    kind: tts-take
+    sha256: 41de435297fa8c55df55e2270a6613a31e2a2b239b820594aa00e8a858ac7f0e
+    duration_seconds: 4.96
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_10_V001
+    path: sources/audio/RATTLE_001_TAKE_10_v001.wav
+    kind: tts-take
+    sha256: 78cbad1a45567ac06b580f68a9a03b09f595939e85f7fde5d50f1446b34eea9d
+    duration_seconds: 4.16
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_11_V001
+    path: sources/audio/RATTLE_001_TAKE_11_v001.wav
+    kind: tts-take
+    sha256: adb41c6f0380ea24729ac559f55d8ca0a92815e456ade53c93685f4ce1d439c1
+    duration_seconds: 5.2
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_12_V001
+    path: sources/audio/RATTLE_001_TAKE_12_v001.wav
+    kind: tts-take
+    sha256: 403fe985b664fe2e4d207fcca49feab471def1d6a42a64616fdc69bec8e4c12f
+    duration_seconds: 1.68
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_13_V001
+    path: sources/audio/RATTLE_001_TAKE_13_v001.wav
+    kind: tts-take
+    sha256: 869c140a2350aa346c38917d5347fee6a355bd571cb2703d359169bcef59a168
+    duration_seconds: 1.84
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_14_V001
+    path: sources/audio/RATTLE_001_TAKE_14_v001.wav
+    kind: tts-take
+    sha256: 73b954b140cb04d5573f019a5f5539133813ef5f6659c2fae430ce1696dfd58d
+    duration_seconds: 2.4
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_15_V001
+    path: sources/audio/RATTLE_001_TAKE_15_v001.wav
+    kind: tts-take
+    sha256: 2fdf217c97242d5dcd3f981f01e269f3d55716a5eccb655ecfb01b7a6650057c
+    duration_seconds: 2.88
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_16_V001
+    path: sources/audio/RATTLE_001_TAKE_16_v001.wav
+    kind: tts-take
+    sha256: d997eb93affd82ffadae7f1b5cdf1bf7d2bdd8717b82f55d83e5dafa43530cde
+    duration_seconds: 2.24
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_MIX_V001
+    path: sources/audio/RATTLE_001_mix_v001.m4a
+    kind: narrated-mix
+    sha256: ca90c618a70999abd098484d05420dcd44d524029b6b475deb02c907421fe5dd
+    duration_seconds: 55
+    codec: aac
+    channels: 2
+    sample_rate: 48000
+  - id: RATTLE_001_NARRATION_V001
+    path: sources/audio/RATTLE_001_narration_v001.wav
+    kind: voice-stem
+    sha256: 57a15a96986c036f929bdfb1440a049c6b1ee1bdf3f1dce8693daa87c4b36c69
+    duration_seconds: 55
+    codec: pcm_s24le
+    channels: 1
+    sample_rate: 48000
+  - id: RATTLE_001_SCORE_V001
+    path: sources/audio/RATTLE_001_score_v001.wav
+    kind: score-stem
+    sha256: e582bc47266fc98841e2e23528d94a549e9d464ba2b85c5be0bccd73a7592200
+    duration_seconds: 55
+    codec: pcm_s24le
+    channels: 2
+    sample_rate: 48000
+  - id: RATTLE_001_TAKE_01_V003
+    path: sources/audio/RATTLE_001_TAKE_01_v003.wav
+    kind: tts-take
+    sha256: b2eeaf5da6e2a374dd2091210a44eb4b703e3c0da2e12b1a60afaf0b0d86f099
+    duration_seconds: 3.84
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_02_V003
+    path: sources/audio/RATTLE_001_TAKE_02_v003.wav
+    kind: tts-take
+    sha256: 7e20d8243a8d26b13b39beffe5ec1d2329a740a776e2b1be28ef25909bef504c
+    duration_seconds: 2.0
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_03_V003
+    path: sources/audio/RATTLE_001_TAKE_03_v003.wav
+    kind: tts-take
+    sha256: 321f259126476eabbf984724c6ebdb72104af0164fa2313a97817f38c1c31149
+    duration_seconds: 5.04
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_04_V003
+    path: sources/audio/RATTLE_001_TAKE_04_v003.wav
+    kind: tts-take
+    sha256: 6406a98edccb9dc098bac469fe1abdd0697e86429a32d8a46d908f53bd394d4e
+    duration_seconds: 2.72
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_05_V003
+    path: sources/audio/RATTLE_001_TAKE_05_v003.wav
+    kind: tts-take
+    sha256: 56438a8787f74c2f3dd73928608386f9cd7732b268f66a5a9e34ba02a8e1c8ed
+    duration_seconds: 4.4
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_06_V003
+    path: sources/audio/RATTLE_001_TAKE_06_v003.wav
+    kind: tts-take
+    sha256: d892b2dad0c15820182dbf54723c67a5234b4b0d0e875ed307c18b5656f598ee
+    duration_seconds: 4.32
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_07_V003
+    path: sources/audio/RATTLE_001_TAKE_07_v003.wav
+    kind: tts-take
+    sha256: 27b1b039e1989f33a2ec614d4b84cf702a2c32433b164d2dfd962691569103ac
+    duration_seconds: 3.04
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_08_V003
+    path: sources/audio/RATTLE_001_TAKE_08_v003.wav
+    kind: tts-take
+    sha256: a3e9a97c1656e0c44a3d03298bad5b0e7b8fad3a68b63f117a5613ea6de50084
+    duration_seconds: 1.92
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_09_V003
+    path: sources/audio/RATTLE_001_TAKE_09_v003.wav
+    kind: tts-take
+    sha256: 7dd9b9ff885553f03929c09ec24b61feb9e100584025b297eb316eb7fdaa7899
+    duration_seconds: 1.6
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_10_V003
+    path: sources/audio/RATTLE_001_TAKE_10_v003.wav
+    kind: tts-take
+    sha256: 472342cbc09d9b9b76172e462b7d5527f5e017797105ef0aeea058a574b14422
+    duration_seconds: 3.92
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_11_V003
+    path: sources/audio/RATTLE_001_TAKE_11_v003.wav
+    kind: tts-take
+    sha256: 17b4ddfd78aa364c283585e7f66f142f9057e46e25dc4b7a5ddb88858dc85e4f
+    duration_seconds: 2.32
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_12_V003
+    path: sources/audio/RATTLE_001_TAKE_12_v003.wav
+    kind: tts-take
+    sha256: 7b82199550047b352f4162f3478c51079dfb61761c8fd84d71e5c018cf4919ff
+    duration_seconds: 2.64
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_13_V003
+    path: sources/audio/RATTLE_001_TAKE_13_v003.wav
+    kind: tts-take
+    sha256: fb812fc5d767da58eb44f41344de61b7ed437218c6de0899ebd70362f6af4da6
+    duration_seconds: 5.04
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_14_V003
+    path: sources/audio/RATTLE_001_TAKE_14_v003.wav
+    kind: tts-take
+    sha256: e115a8b22820aa7998620b0c45b7bc4f4dcffee74250643dc02f2ac377661cea
+    duration_seconds: 0.88
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_15_V003
+    path: sources/audio/RATTLE_001_TAKE_15_v003.wav
+    kind: tts-take
+    sha256: 55f318b451d671ef068b16bdc13ded820b3570b2a55ba4adf0728e1b466794d1
+    duration_seconds: 2.08
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_16_V003
+    path: sources/audio/RATTLE_001_TAKE_16_v003.wav
+    kind: tts-take
+    sha256: 28c24669fa6d17feaa9e9ef3237ffd128c5bcdb35ea6f1fbc1bed6ae5e96ee60
+    duration_seconds: 4.08
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_17_V003
+    path: sources/audio/RATTLE_001_TAKE_17_v003.wav
+    kind: tts-take
+    sha256: 01941196cc40a05596cce94c046d0d90b43cdcc9df53c4189949ddb176f73151
+    duration_seconds: 3.6
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_18_V003
+    path: sources/audio/RATTLE_001_TAKE_18_v003.wav
+    kind: tts-take
+    sha256: 25e556b08905597d615efee608b8d70e4ce3962440e5a3500778faf4e6be25a4
+    duration_seconds: 3.44
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_19_V003
+    path: sources/audio/RATTLE_001_TAKE_19_v003.wav
+    kind: tts-take
+    sha256: e64750d3af3102fba8647a335029cf42d8258f3f454544ccce774c255b066fcd
+    duration_seconds: 3.28
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_20_V003
+    path: sources/audio/RATTLE_001_TAKE_20_v003.wav
+    kind: tts-take
+    sha256: 8d88cbab68d0860623415b7b644601bfe88de207c4375d6a3ea62cfb9be6545a
+    duration_seconds: 1.92
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_21_V003
+    path: sources/audio/RATTLE_001_TAKE_21_v003.wav
+    kind: tts-take
+    sha256: e5fd6874a36c2f36c65678eb4a7558434445e4f61efe0f224c230c05e4b0a59e
+    duration_seconds: 4.24
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_22_V003
+    path: sources/audio/RATTLE_001_TAKE_22_v003.wav
+    kind: tts-take
+    sha256: 872b6732ccb59f1797fa45bb3131a02d59b6fe3940e1630e796f289561a5a752
+    duration_seconds: 3.2
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_23_V003
+    path: sources/audio/RATTLE_001_TAKE_23_v003.wav
+    kind: tts-take
+    sha256: 6bcdc8b511be8df1c44089b79c5548c527c13dfc720196ab7c6fcf5f82b0c688
+    duration_seconds: 1.68
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_24_V003
+    path: sources/audio/RATTLE_001_TAKE_24_v003.wav
+    kind: tts-take
+    sha256: 56dabf95954519f6bde8cee29056ddf8ebab18b3cf9ec4ff1ed0b39a05430793
+    duration_seconds: 1.6
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_MIX_V003
+    path: sources/audio/RATTLE_001_mix_v003.m4a
+    kind: narrated-mix
+    sha256: b146c042d34be83726299256b6f91d85fd2adcb7d17595606d95c21de51b8837
+    duration_seconds: 69.0
+    codec: aac
+    channels: 2
+    sample_rate: 48000
+  - id: RATTLE_001_NARRATION_V003
+    path: sources/audio/RATTLE_001_narration_v003.wav
+    kind: voice-stem
+    sha256: b94516cb8f0c9c2b22ed72c6d8bcb9dd39761f7aa3aba148271759549d0071b5
+    duration_seconds: 69.0
+    codec: pcm_s24le
+    channels: 1
+    sample_rate: 48000
+  - id: RATTLE_001_SCORE_V003
+    path: sources/audio/RATTLE_001_score_v003.wav
+    kind: score-stem
+    sha256: d7b5e8cf4c6922b4bb87773531861d2f9d0135d027978bd0f11b4408a467f120
+    duration_seconds: 69.0
+    codec: pcm_s24le
+    channels: 2
+    sample_rate: 48000
+  - id: RATTLE_001_TAKE_01_V004
+    path: sources/audio/RATTLE_001_TAKE_01_v004.wav
+    kind: tts-take
+    sha256: b2eeaf5da6e2a374dd2091210a44eb4b703e3c0da2e12b1a60afaf0b0d86f099
+    duration_seconds: 3.84
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_02_V004
+    path: sources/audio/RATTLE_001_TAKE_02_v004.wav
+    kind: tts-take
+    sha256: 909b1652614fcadabd475ff700dad43b00f18c54a4ac2f0e291f2a5d76881f89
+    duration_seconds: 2.88
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_03_V004
+    path: sources/audio/RATTLE_001_TAKE_03_v004.wav
+    kind: tts-take
+    sha256: 5058e07a11c13df0298613d9451dfd648e21297a9b5f11f8a7655f85c60f8509
+    duration_seconds: 2.8
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_04_V004
+    path: sources/audio/RATTLE_001_TAKE_04_v004.wav
+    kind: tts-take
+    sha256: c14b7ead91411c189f3d1c3d7d29b49f15b408e9c67d7a8b114b833a94f9e07b
+    duration_seconds: 4.16
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_05_V004
+    path: sources/audio/RATTLE_001_TAKE_05_v004.wav
+    kind: tts-take
+    sha256: 5bb6076b7db4617bdb764af4395e088d59a259397c1862480351e787ee79d4be
+    duration_seconds: 2.8
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_06_V004B
+    path: sources/audio/RATTLE_001_TAKE_06_v004b.wav
+    kind: tts-take
+    sha256: 1dfb5f8a0ee006c2075a76aa7b60572c578ed27eaaddad557c5f46849dd9c2ef
+    duration_seconds: 2.32
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_07_V004
+    path: sources/audio/RATTLE_001_TAKE_07_v004.wav
+    kind: tts-take
+    sha256: bea726aacca27eb7c2e53640a82a1d51c4b192ab5f57d673ffc376eba5f6a74e
+    duration_seconds: 2.88
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_08_V004
+    path: sources/audio/RATTLE_001_TAKE_08_v004.wav
+    kind: tts-take
+    sha256: 02515179e35e0f26c6e319223bfe445888a53242f6940e05dbf15b40a412b8e7
+    duration_seconds: 3.04
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_09_V004
+    path: sources/audio/RATTLE_001_TAKE_09_v004.wav
+    kind: tts-take
+    sha256: 9089b3001c5a7b6013efe4a04a66174332746d2e2d2b02da6118b2d614ce5678
+    duration_seconds: 2.8
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_10_V004B
+    path: sources/audio/RATTLE_001_TAKE_10_v004b.wav
+    kind: tts-take
+    sha256: a17ffe213d1fd9f3ed151c2be46a682f7cb680e8ab8c31addc68b40570c9db13
+    duration_seconds: 4.4
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_11_V004
+    path: sources/audio/RATTLE_001_TAKE_11_v004.wav
+    kind: tts-take
+    sha256: cb65bbb476cea178816371e200bd5d8fb85f991f5cb372b54186abb8606e72a7
+    duration_seconds: 3.52
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_12_V004
+    path: sources/audio/RATTLE_001_TAKE_12_v004.wav
+    kind: tts-take
+    sha256: 17920132363dca68aff1b7dbba5d472b7c39c60e6a1ba1155b7181ce3c047acc
+    duration_seconds: 3.36
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_13_V004
+    path: sources/audio/RATTLE_001_TAKE_13_v004.wav
+    kind: tts-take
+    sha256: 3e389407e1c959e70a7d38d3c335521e0726866aadc7188cd03176ae771584ee
+    duration_seconds: 1.68
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_14_V004
+    path: sources/audio/RATTLE_001_TAKE_14_v004.wav
+    kind: tts-take
+    sha256: fb812fc5d767da58eb44f41344de61b7ed437218c6de0899ebd70362f6af4da6
+    duration_seconds: 5.04
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_15_V004
+    path: sources/audio/RATTLE_001_TAKE_15_v004.wav
+    kind: tts-take
+    sha256: e115a8b22820aa7998620b0c45b7bc4f4dcffee74250643dc02f2ac377661cea
+    duration_seconds: 0.88
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_16_V004
+    path: sources/audio/RATTLE_001_TAKE_16_v004.wav
+    kind: tts-take
+    sha256: 48ac4dc907eecbe6cdd7d2fd50eb8548bcd80681857e25b5e563b63c2add318e
+    duration_seconds: 3.84
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_17_V004B
+    path: sources/audio/RATTLE_001_TAKE_17_v004b.wav
+    kind: tts-take
+    sha256: 690b8f758d7f41dc35df49ff2f72066f4376c05d11c953745fb30011291501d1
+    duration_seconds: 3.84
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_18_V004B
+    path: sources/audio/RATTLE_001_TAKE_18_v004b.wav
+    kind: tts-take
+    sha256: 66bf9f999b7417f0bd5d7df07deac3a2ab41aa1540c9e00a7e1aae5e50c8dd27
+    duration_seconds: 2.8
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_19_V004
+    path: sources/audio/RATTLE_001_TAKE_19_v004.wav
+    kind: tts-take
+    sha256: ff1ecdaa6b38c4d09720c31e3ff4ba1ab146ba99a8332169614744dfd91dfce4
+    duration_seconds: 2.72
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_20_V004
+    path: sources/audio/RATTLE_001_TAKE_20_v004.wav
+    kind: tts-take
+    sha256: b5d520972ae2e8518fb549b843019a5b3f3aaedd78ebcfc2dbef80eba0612fac
+    duration_seconds: 2.8
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_21_V004
+    path: sources/audio/RATTLE_001_TAKE_21_v004.wav
+    kind: tts-take
+    sha256: 4f732fa283ae49c0001cc839631aec9330af2c094e46296d68cba8d82fdcd7e1
+    duration_seconds: 1.92
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_22_V004
+    path: sources/audio/RATTLE_001_TAKE_22_v004.wav
+    kind: tts-take
+    sha256: d2ac058859d03c9e710161dc3271be184587f409487b0df67e1082934ea83668
+    duration_seconds: 3.84
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_23_V004
+    path: sources/audio/RATTLE_001_TAKE_23_v004.wav
+    kind: tts-take
+    sha256: 438c8158aab818b71a7ef33574938cc816f0763f351e221e15c07e78c943eb2e
+    duration_seconds: 3.28
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_24_V004
+    path: sources/audio/RATTLE_001_TAKE_24_v004.wav
+    kind: tts-take
+    sha256: b68e6c72d86f28e23692dc16d51b5702c6760e8e6013a4ee564db2eb5adb3860
+    duration_seconds: 2.56
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_25_V004
+    path: sources/audio/RATTLE_001_TAKE_25_v004.wav
+    kind: tts-take
+    sha256: 8d88cbab68d0860623415b7b644601bfe88de207c4375d6a3ea62cfb9be6545a
+    duration_seconds: 1.92
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_26_V004
+    path: sources/audio/RATTLE_001_TAKE_26_v004.wav
+    kind: tts-take
+    sha256: 1cc80d63c79d4ec2d1587f14768f6223c65ab4e1e70af4a2313458bb5f90afb0
+    duration_seconds: 3.44
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_27_V004
+    path: sources/audio/RATTLE_001_TAKE_27_v004.wav
+    kind: tts-take
+    sha256: 19f091c4b17bdc35357a0a803188ac1ad7d338bbd1ff492d22e3ae61c1c84604
+    duration_seconds: 4.16
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_28_V004
+    path: sources/audio/RATTLE_001_TAKE_28_v004.wav
+    kind: tts-take
+    sha256: 0b1917c22142e270e4e65244f751323d91ee054625d73c997d9f771925d47e3f
+    duration_seconds: 6.0
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_29_V004
+    path: sources/audio/RATTLE_001_TAKE_29_v004.wav
+    kind: tts-take
+    sha256: 7734d57449ad17f252193a5e715f3fda574343dc432cf9233f756bca44dfd7e9
+    duration_seconds: 6.24
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_30_V004
+    path: sources/audio/RATTLE_001_TAKE_30_v004.wav
+    kind: tts-take
+    sha256: b9356c9df060b1735aa0478f1ea2c6791a001e3d362237e2a01bc52fb852ded4
+    duration_seconds: 3.6
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_31_V004
+    path: sources/audio/RATTLE_001_TAKE_31_v004.wav
+    kind: tts-take
+    sha256: e990695100dee4a03559114d3a926796f058c39d6a999ac5237dc24dc86f964c
+    duration_seconds: 0.88
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_TAKE_32_V004
+    path: sources/audio/RATTLE_001_TAKE_32_v004.wav
+    kind: tts-take
+    sha256: d8415e0496451ff6fe7ec82678446013e900ba87c28975dca81ba5a4df0c91e9
+    duration_seconds: 2.88
+    codec: pcm_s16le
+    channels: 1
+    sample_rate: 24000
+  - id: RATTLE_001_MIX_V004
+    path: sources/audio/RATTLE_001_mix_v004.m4a
+    kind: narrated-mix
+    sha256: b8c36754f4fa16676a44c8c286cf90fd5a06261578bafbef2937308a0c580940
+    duration_seconds: 91.0
+    codec: aac
+    channels: 2
+    sample_rate: 48000
+  - id: RATTLE_001_NARRATION_V004
+    path: sources/audio/RATTLE_001_narration_v004.wav
+    kind: voice-stem
+    sha256: f6567f221d1767c600b997e0c827ab444a19488132dad3f6fa358a69c651470b
+    duration_seconds: 91.0
+    codec: pcm_s24le
+    channels: 1
+    sample_rate: 48000
+  - id: RATTLE_001_SCORE_V004
+    path: sources/audio/RATTLE_001_score_v004.wav
+    kind: score-stem
+    sha256: cccda8ea2f9d7645b61ccf9b4ffe900e29dbca5438519ae52006b7b0b8b45e7b
+    duration_seconds: 91.0
+    codec: pcm_s24le
+    channels: 2
+    sample_rate: 48000

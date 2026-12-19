@@ -1,0 +1,385 @@
+{
+  "sha256": "02c8cc03822e9dbf1270df8e35a33def9c3e04d0b35e8348230b7f0d162b21ac",
+  "videoPTSCount": 2070,
+  "maxErrorSeconds": 3.333333467026023e-07,
+  "evidence": [
+    {
+      "caption": "Anthropic 开源了一门新的编程语言",
+      "frames": [
+        24,
+        26,
+        28
+      ],
+      "sampleOffsetMs": -13.333
+    },
+    {
+      "caption": "叫 Rattle",
+      "frames": [
+        88,
+        90,
+        92
+      ],
+      "sampleOffsetMs": 10.0
+    },
+    {
+      "caption": "它有两个特别有意思的地方",
+      "frames": [
+        119,
+        121,
+        123
+      ],
+      "sampleOffsetMs": 3.333
+    },
+    {
+      "caption": "第一，它支持形式化验证",
+      "frames": [
+        196,
+        198,
+        200
+      ],
+      "sampleOffsetMs": 10.0
+    },
+    {
+      "caption": "可以用数学证明程序符合要求",
+      "frames": [
+        265,
+        267,
+        269
+      ],
+      "sampleOffsetMs": 0.0
+    },
+    {
+      "caption": "第二，在官方的一组解压测试中",
+      "frames": [
+        312,
+        314,
+        316
+      ],
+      "sampleOffsetMs": 16.667
+    },
+    {
+      "caption": "用它写的程序",
+      "frames": [
+        377,
+        379,
+        381
+      ],
+      "sampleOffsetMs": 13.333
+    },
+    {
+      "caption": "每秒能多处理约 50% 的数据",
+      "frames": [
+        429,
+        431,
+        433
+      ],
+      "sampleOffsetMs": 6.667
+    },
+    {
+      "caption": "但问题来了",
+      "frames": [
+        496,
+        498,
+        500
+      ],
+      "sampleOffsetMs": -10.0
+    },
+    {
+      "caption": "如果 AI 把你的程序改快了",
+      "frames": [
+        567,
+        569,
+        571
+      ],
+      "sampleOffsetMs": 6.667
+    },
+    {
+      "caption": "你怎么知道",
+      "frames": [
+        605,
+        607,
+        609
+      ],
+      "sampleOffsetMs": 3.333
+    },
+    {
+      "caption": "它没有顺手把结果也改了？",
+      "frames": [
+        645,
+        647,
+        649
+      ],
+      "sampleOffsetMs": -3.333
+    },
+    {
+      "caption": "假设你正在解压一条弹幕",
+      "frames": [
+        700,
+        702,
+        704
+      ],
+      "sampleOffsetMs": -10.0
+    },
+    {
+      "caption": "里面一共写了七个「加油」",
+      "frames": [
+        751,
+        753,
+        755
+      ],
+      "sampleOffsetMs": 10.0
+    },
+    {
+      "caption": "一般的办法",
+      "frames": [
+        791,
+        793,
+        795
+      ],
+      "sampleOffsetMs": 3.333
+    },
+    {
+      "caption": "是先写一个",
+      "frames": [
+        826,
+        828,
+        830
+      ],
+      "sampleOffsetMs": 0.0
+    },
+    {
+      "caption": "再重复复制六次",
+      "frames": [
+        869,
+        871,
+        873
+      ],
+      "sampleOffsetMs": 13.333
+    },
+    {
+      "caption": "但 AI 想到了一个更省事的办法",
+      "frames": [
+        914,
+        916,
+        918
+      ],
+      "sampleOffsetMs": 13.333
+    },
+    {
+      "caption": "每次直接复制已经写好的全部内容",
+      "frames": [
+        1000,
+        1002,
+        1004
+      ],
+      "sampleOffsetMs": 0.0
+    },
+    {
+      "caption": "一个变两个",
+      "frames": [
+        1038,
+        1040,
+        1042
+      ],
+      "sampleOffsetMs": 6.667
+    },
+    {
+      "caption": "两个变四个",
+      "frames": [
+        1079,
+        1081,
+        1083
+      ],
+      "sampleOffsetMs": -6.667
+    },
+    {
+      "caption": "四个变……",
+      "frames": [
+        1128,
+        1130,
+        1132
+      ],
+      "sampleOffsetMs": 16.667
+    },
+    {
+      "caption": "八个！",
+      "frames": [
+        1156,
+        1158,
+        1160
+      ],
+      "sampleOffsetMs": 0.0
+    },
+    {
+      "caption": "等等，是不是多了一个？",
+      "frames": [
+        1220,
+        1222,
+        1224
+      ],
+      "sampleOffsetMs": -16.667
+    },
+    {
+      "caption": "那我们加一条规则",
+      "frames": [
+        1272,
+        1274,
+        1276
+      ],
+      "sampleOffsetMs": 16.667
+    },
+    {
+      "caption": "每次复制，都不能超过还缺的数量",
+      "frames": [
+        1329,
+        1331,
+        1333
+      ],
+      "sampleOffsetMs": 6.667
+    },
+    {
+      "caption": "现在有四个",
+      "frames": [
+        1373,
+        1375,
+        1377
+      ],
+      "sampleOffsetMs": 13.333
+    },
+    {
+      "caption": "还差三个",
+      "frames": [
+        1398,
+        1400,
+        1402
+      ],
+      "sampleOffsetMs": 16.667
+    },
+    {
+      "caption": "那就只复制三个",
+      "frames": [
+        1444,
+        1446,
+        1448
+      ],
+      "sampleOffsetMs": -10.0
+    },
+    {
+      "caption": "这样，每次数量都会增加",
+      "frames": [
+        1497,
+        1499,
+        1501
+      ],
+      "sampleOffsetMs": -3.333
+    },
+    {
+      "caption": "又永远不会超过目标",
+      "frames": [
+        1546,
+        1548,
+        1550
+      ],
+      "sampleOffsetMs": 10.0
+    },
+    {
+      "caption": "无论你要七个",
+      "frames": [
+        1575,
+        1577,
+        1579
+      ],
+      "sampleOffsetMs": 6.667
+    },
+    {
+      "caption": "还是七百零一个",
+      "frames": [
+        1600,
+        1602,
+        1604
+      ],
+      "sampleOffsetMs": -10.0
+    },
+    {
+      "caption": "这套逻辑都成立",
+      "frames": [
+        1637,
+        1639,
+        1641
+      ],
+      "sampleOffsetMs": 3.333
+    },
+    {
+      "caption": "这就是形式化验证的思路",
+      "frames": [
+        1685,
+        1687,
+        1689
+      ],
+      "sampleOffsetMs": 3.333
+    },
+    {
+      "caption": "AI 可以把这样的数学推理写成证明",
+      "frames": [
+        1772,
+        1774,
+        1776
+      ],
+      "sampleOffsetMs": -6.667
+    },
+    {
+      "caption": "再由机器逐步检查",
+      "frames": [
+        1813,
+        1815,
+        1817
+      ],
+      "sampleOffsetMs": 10.0
+    },
+    {
+      "caption": "未来，当 AI 告诉你",
+      "frames": [
+        1862,
+        1864,
+        1866
+      ],
+      "sampleOffsetMs": 13.333
+    },
+    {
+      "caption": "它把程序优化好了",
+      "frames": [
+        1905,
+        1907,
+        1909
+      ],
+      "sampleOffsetMs": -13.333
+    },
+    {
+      "caption": "你或许可以直接问它一句",
+      "frames": [
+        1958,
+        1960,
+        1962
+      ],
+      "sampleOffsetMs": 3.333
+    },
+    {
+      "caption": "快了多少？",
+      "frames": [
+        1988,
+        1990,
+        1992
+      ],
+      "sampleOffsetMs": -16.667
+    },
+    {
+      "caption": "证明呢？",
+      "frames": [
+        2015,
+        2017,
+        2019
+      ],
+      "sampleOffsetMs": 13.333
+    }
+  ]
+}

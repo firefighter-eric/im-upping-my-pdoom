@@ -1,0 +1,31 @@
+{
+  "finite_test_cases": 21845,
+  "input": [
+    3,
+    1,
+    3,
+    2
+  ],
+  "ordered": [
+    [
+      1,
+      2,
+      3,
+      3
+    ],
+    [
+      1,
+      2,
+      3
+    ],
+    []
+  ],
+  "counts_preserved": [
+    true,
+    false,
+    false
+  ],
+  "throughput_ratio": 1.51,
+  "gain_percent": 51,
+  "scope": "Python illustration only. No Rattle build."
+}

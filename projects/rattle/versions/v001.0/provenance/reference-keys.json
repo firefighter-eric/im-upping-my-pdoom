@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-19T04:59:48.356Z",
+  "reason": "Restore the source_id lookup key for the two reference texts. No input, path, hash, program, configuration or media changed. The original run receipt retains id.",
+  "run": "RUN_8e129b71-1d66-4465-b412-8a7ae5144088",
+  "inputs": {
+    "brief": {
+      "path": "sources/references/brief-v001.md",
+      "id": "RATTLE_001_BRIEF_001",
+      "kind": "fact-notes",
+      "sha256": "53be5f2b7bd1e7793b87361da48eb55053cad7870af785533eb14aa4fa35cfb3",
+      "source_id": "RATTLE_001_BRIEF_001"
+    },
+    "research": {
+      "path": "sources/references/research-v001.md",
+      "id": "RATTLE_001_RESEARCH_001",
+      "kind": "fact-notes",
+      "sha256": "8f2810c7ed0c5dd63f8216259c93202d17c2b0fdb7b4ef4bd50302e532413d83",
+      "source_id": "RATTLE_001_RESEARCH_001"
+    }
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+  "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+  "modelPathEnv": "RATTLE_TTS",
+  "speaker": "Serena",
+  "lines": [
+    {
+      "take": "RATTLE_001_TAKE_01_v003",
+      "seed": 7851,
+      "text": "Anthropic 开源了一门新的编程语言，叫 Rattle。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_02_v003",
+      "seed": 7851,
+      "text": "它有两个特别有意思的地方。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_03_v003",
+      "seed": 7851,
+      "text": "第一，它支持形式化验证，可以用数学证明程序符合要求。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_04_v003",
+      "seed": 7851,
+      "text": "第二，在官方的一组解压测试中，",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_05_v003",
+      "seed": 7851,
+      "text": "用它写的程序，每秒能多处理约百分之五十的数据。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_06_v003",
+      "seed": 7851,
+      "text": "但问题来了。如果 AI 把你的程序改快了，",
+      "params": {
+        "language": "chinese",
+        "instruct": "像讲科学故事一样，清晰自然，语气轻快，带一点悬念。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_07_v003",
+      "seed": 7851,
+      "text": "你怎么知道，它没有顺手把结果也改了？",
+      "params": {
+        "language": "chinese",
+        "instruct": "像讲科学故事一样，清晰自然，语气轻快，带一点悬念。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_08_v003",
+      "seed": 7851,
+      "text": "假设你正在解压一条弹幕。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_09_v003",
+      "seed": 7851,
+      "text": "里面一共写了七个加油。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_10_v003",
+      "seed": 7851,
+      "text": "一般的办法，是先写一个，再重复复制六次。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_11_v003",
+      "seed": 7851,
+      "text": "但 AI 想到了一个更省事的办法。",
+      "params": {
+        "language": "chinese",
+        "instruct": "像讲科学故事一样，清晰自然，语气轻快，带一点悬念。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_12_v003",
+      "seed": 7851,
+      "text": "每次直接复制已经写好的全部内容。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_13_v003",
+      "seed": 7851,
+      "text": "一个变两个，两个变四个，四个变……",
+      "params": {
+        "language": "chinese",
+        "instruct": "像讲科学故事一样，清晰自然，语气轻快，带一点悬念。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_14_v003",
+      "seed": 7851,
+      "text": "八个！",
+      "params": {
+        "language": "chinese",
+        "instruct": "像讲科学故事一样，清晰自然，语气轻快，带一点悬念。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_15_v003",
+      "seed": 7851,
+      "text": "等等，是不是多了一个？",
+      "params": {
+        "language": "chinese",
+        "instruct": "像讲科学故事一样，清晰自然，语气轻快，带一点悬念。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_16_v003",
+      "seed": 7851,
+      "text": "那我们加一条规则。每次复制，都不能超过还缺的数量。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_17_v003",
+      "seed": 7851,
+      "text": "现在有四个，还差三个，那就只复制三个。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_18_v003",
+      "seed": 7851,
+      "text": "这样，每次数量都会增加，又永远不会超过目标。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_19_v003",
+      "seed": 7851,
+      "text": "无论你要七个，还是七百零一个，这套逻辑都成立。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_20_v003",
+      "seed": 7851,
+      "text": "这就是形式化验证的思路。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_21_v003",
+      "seed": 7851,
+      "text": "AI 可以把这样的数学推理写成证明，再由机器逐步检查。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_22_v003",
+      "seed": 7851,
+      "text": "未来，当 AI 告诉你，它把程序优化好了，",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_23_v003",
+      "seed": 7851,
+      "text": "你或许可以直接问它一句。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_24_v003",
+      "seed": 7851,
+      "text": "快了多少？证明呢？",
+      "params": {
+        "language": "chinese",
+        "instruct": "像讲科学故事一样，清晰自然，语气轻快，带一点悬念。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    }
+  ],
+  "tempo": 1.2
+}

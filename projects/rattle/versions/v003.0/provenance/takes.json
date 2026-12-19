@@ -1,0 +1,722 @@
+[
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_01_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "Anthropic 开源了一门新的编程语言，叫 Rattle。",
+    "seconds": 3.84,
+    "rate": 24000,
+    "sha256": "b2eeaf5da6e2a374dd2091210a44eb4b703e3c0da2e12b1a60afaf0b0d86f099",
+    "generated": "2026-12-19T05:33:06.001426+00:00",
+    "start": 0.12,
+    "end": 3.4368125,
+    "fx": "aresample=48000,atempo=1.16,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 1.6914997292790563
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_02_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "它有两个特别有意思的地方。",
+    "seconds": 2.0,
+    "rate": 24000,
+    "sha256": "7e20d8243a8d26b13b39beffe5ec1d2329a740a776e2b1be28ef25909bef504c",
+    "generated": "2026-12-19T05:33:06.565057+00:00",
+    "start": 3.5,
+    "end": 5.2277708333333335,
+    "fx": "aresample=48000,atempo=1.16,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 2.228803403466733
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_03_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "第一，它支持形式化验证，可以用数学证明程序符合要求。",
+    "seconds": 5.04,
+    "rate": 24000,
+    "sha256": "321f259126476eabbf984724c6ebdb72104af0164fa2313a97817f38c1c31149",
+    "generated": "2026-12-19T05:33:07.980706+00:00",
+    "start": 5.25,
+    "end": 9.45075,
+    "fx": "aresample=48000,atempo=1.2,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 2.124151890340834
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_04_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "第二，在官方的一组解压测试中，",
+    "seconds": 2.72,
+    "rate": 24000,
+    "sha256": "6406a98edccb9dc098bac469fe1abdd0697e86429a32d8a46d908f53bd394d4e",
+    "generated": "2026-12-19T05:33:08.742259+00:00",
+    "start": 9.5,
+    "end": 11.826625,
+    "fx": "aresample=48000,atempo=1.16,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 1.668028256553088
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_05_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "用它写的程序，每秒能多处理约百分之五十的数据。",
+    "seconds": 4.4,
+    "rate": 24000,
+    "sha256": "56438a8787f74c2f3dd73928608386f9cd7732b268f66a5a9e34ba02a8e1c8ed",
+    "generated": "2026-12-19T05:33:09.948778+00:00",
+    "start": 11.9,
+    "end": 15.676,
+    "fx": "aresample=48000,atempo=1.16,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 2.237517294239373
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_06_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "像讲科学故事一样，清晰自然，语气轻快，带一点悬念。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "但问题来了。如果 AI 把你的程序改快了，",
+    "seconds": 4.32,
+    "rate": 24000,
+    "sha256": "d892b2dad0c15820182dbf54723c67a5234b4b0d0e875ed307c18b5656f598ee",
+    "generated": "2026-12-19T05:33:11.617365+00:00",
+    "start": 15.75,
+    "end": 19.424875,
+    "fx": "aresample=48000,atempo=1.17,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 1.8467821486590155
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_07_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "像讲科学故事一样，清晰自然，语气轻快，带一点悬念。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "你怎么知道，它没有顺手把结果也改了？",
+    "seconds": 3.04,
+    "rate": 24000,
+    "sha256": "27b1b039e1989f33a2ec614d4b84cf702a2c32433b164d2dfd962691569103ac",
+    "generated": "2026-12-19T05:33:12.858712+00:00",
+    "start": 19.5,
+    "end": 22.195729166666666,
+    "fx": "aresample=48000,atempo=1.13,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 1.7026290824188393
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_08_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "假设你正在解压一条弹幕。",
+    "seconds": 1.92,
+    "rate": 24000,
+    "sha256": "a3e9a97c1656e0c44a3d03298bad5b0e7b8fad3a68b63f117a5613ea6de50084",
+    "generated": "2026-12-19T05:33:13.723317+00:00",
+    "start": 22.25,
+    "end": 23.943875,
+    "fx": "aresample=48000,atempo=1.12,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 1.6687170609422446
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_09_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "里面一共写了七个加油。",
+    "seconds": 1.6,
+    "rate": 24000,
+    "sha256": "7dd9b9ff885553f03929c09ec24b61feb9e100584025b297eb316eb7fdaa7899",
+    "generated": "2026-12-19T05:33:14.250084+00:00",
+    "start": 24,
+    "end": 25.597895833333332,
+    "fx": "aresample=48000,atempo=1.0,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 2.2101380711166008
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_10_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "一般的办法，是先写一个，再重复复制六次。",
+    "seconds": 3.92,
+    "rate": 24000,
+    "sha256": "472342cbc09d9b9b76172e462b7d5527f5e017797105ef0aeea058a574b14422",
+    "generated": "2026-12-19T05:33:15.403229+00:00",
+    "start": 25.75,
+    "end": 29.1678125,
+    "fx": "aresample=48000,atempo=1.14,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 2.006663785438995
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_11_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "像讲科学故事一样，清晰自然，语气轻快，带一点悬念。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "但 AI 想到了一个更省事的办法。",
+    "seconds": 2.32,
+    "rate": 24000,
+    "sha256": "17b4ddfd78aa364c283585e7f66f142f9057e46e25dc4b7a5ddb88858dc85e4f",
+    "generated": "2026-12-19T05:33:16.415596+00:00",
+    "start": 29.25,
+    "end": 31.427333333333333,
+    "fx": "aresample=48000,atempo=1.06,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 2.546724996891473
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_12_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "每次直接复制已经写好的全部内容。",
+    "seconds": 2.64,
+    "rate": 24000,
+    "sha256": "7b82199550047b352f4162f3478c51079dfb61761c8fd84d71e5c018cf4919ff",
+    "generated": "2026-12-19T05:33:17.400726+00:00",
+    "start": 31.5,
+    "end": 33.94114583333333,
+    "fx": "aresample=48000,atempo=1.08,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 2.1682272738980113
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_13_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "像讲科学故事一样，清晰自然，语气轻快，带一点悬念。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "一个变两个，两个变四个，四个变……",
+    "seconds": 5.04,
+    "rate": 24000,
+    "sha256": "fb812fc5d767da58eb44f41344de61b7ed437218c6de0899ebd70362f6af4da6",
+    "generated": "2026-12-19T05:33:19.169315+00:00",
+    "start": 34,
+    "end": 38.382125,
+    "fx": "aresample=48000,atempo=1.15,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 2.663179375615951
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_14_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "像讲科学故事一样，清晰自然，语气轻快，带一点悬念。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "八个！",
+    "seconds": 0.88,
+    "rate": 24000,
+    "sha256": "e115a8b22820aa7998620b0c45b7bc4f4dcffee74250643dc02f2ac377661cea",
+    "generated": "2026-12-19T05:33:19.525207+00:00",
+    "start": 38.5,
+    "end": 39.37677083333333,
+    "fx": "aresample=48000,atempo=1.0,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 1.266182761082983
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_15_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "像讲科学故事一样，清晰自然，语气轻快，带一点悬念。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "等等，是不是多了一个？",
+    "seconds": 2.08,
+    "rate": 24000,
+    "sha256": "55f318b451d671ef068b16bdc13ded820b3570b2a55ba4adf0728e1b466794d1",
+    "generated": "2026-12-19T05:33:20.269377+00:00",
+    "start": 39.5,
+    "end": 41.3903125,
+    "fx": "aresample=48000,atempo=1.09,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 1.7267344628445405
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_16_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "那我们加一条规则。每次复制，都不能超过还缺的数量。",
+    "seconds": 4.08,
+    "rate": 24000,
+    "sha256": "28c24669fa6d17feaa9e9ef3237ffd128c5bcdb35ea6f1fbc1bed6ae5e96ee60",
+    "generated": "2026-12-19T05:33:21.900300+00:00",
+    "start": 41.5,
+    "end": 45.1645,
+    "fx": "aresample=48000,atempo=1.11,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 1.6111405000807262
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_17_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "现在有四个，还差三个，那就只复制三个。",
+    "seconds": 3.6,
+    "rate": 24000,
+    "sha256": "01941196cc40a05596cce94c046d0d90b43cdcc9df53c4189949ddb176f73151",
+    "generated": "2026-12-19T05:33:23.325867+00:00",
+    "start": 45.25,
+    "end": 48.635645833333335,
+    "fx": "aresample=48000,atempo=1.06,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 2.0175499979173988
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_18_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "这样，每次数量都会增加，又永远不会超过目标。",
+    "seconds": 3.44,
+    "rate": 24000,
+    "sha256": "25e556b08905597d615efee608b8d70e4ce3962440e5a3500778faf4e6be25a4",
+    "generated": "2026-12-19T05:33:24.433284+00:00",
+    "start": 48.75,
+    "end": 51.941833333333335,
+    "fx": "aresample=48000,atempo=1.08,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 1.8885345260289428
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_19_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "无论你要七个，还是七百零一个，这套逻辑都成立。",
+    "seconds": 3.28,
+    "rate": 24000,
+    "sha256": "e64750d3af3102fba8647a335029cf42d8258f3f454544ccce774c255b066fcd",
+    "generated": "2026-12-19T05:33:25.531189+00:00",
+    "start": 52,
+    "end": 55.1681875,
+    "fx": "aresample=48000,atempo=1.03,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 2.219721864194185
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_20_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "这就是形式化验证的思路。",
+    "seconds": 1.92,
+    "rate": 24000,
+    "sha256": "8d88cbab68d0860623415b7b644601bfe88de207c4375d6a3ea62cfb9be6545a",
+    "generated": "2026-12-19T05:33:26.249270+00:00",
+    "start": 55.25,
+    "end": 56.974270833333335,
+    "fx": "aresample=48000,atempo=1.12,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 2.1243673363920705
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_21_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "AI 可以把这样的数学推理写成证明，再由机器逐步检查。",
+    "seconds": 4.24,
+    "rate": 24000,
+    "sha256": "e5fd6874a36c2f36c65678eb4a7558434445e4f61efe0f224c230c05e4b0a59e",
+    "generated": "2026-12-19T05:33:27.633434+00:00",
+    "start": 57,
+    "end": 60.88672916666667,
+    "fx": "aresample=48000,atempo=1.08,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 1.9663359082282408
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_22_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "未来，当 AI 告诉你，它把程序优化好了，",
+    "seconds": 3.2,
+    "rate": 24000,
+    "sha256": "872b6732ccb59f1797fa45bb3131a02d59b6fe3940e1630e796f289561a5a752",
+    "generated": "2026-12-19T05:33:28.680716+00:00",
+    "start": 61,
+    "end": 63.915625,
+    "fx": "aresample=48000,atempo=1.09,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 2.039136255914295
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_23_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "你或许可以直接问它一句。",
+    "seconds": 1.68,
+    "rate": 24000,
+    "sha256": "6bcdc8b511be8df1c44089b79c5548c527c13dfc720196ab7c6fcf5f82b0c688",
+    "generated": "2026-12-19T05:33:29.223382+00:00",
+    "start": 64,
+    "end": 65.6758125,
+    "fx": "aresample=48000,atempo=1.0,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 1.9584889742160978
+  },
+  {
+    "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "packages": {
+      "mlx": "0.32.5",
+      "mlx-audio": "0.6.10",
+      "numpy": "2.5.5",
+      "soundfile": "0.14.0"
+    },
+    "take": "RATTLE_001_TAKE_24_v003",
+    "seed": 7851,
+    "params": {
+      "language": "chinese",
+      "instruct": "像讲科学故事一样，清晰自然，语气轻快，带一点悬念。",
+      "temperature": 0.55,
+      "top_p": 0.92,
+      "top_k": 40,
+      "max_tokens": 189,
+      "speaker": "Serena"
+    },
+    "text": "快了多少？证明呢？",
+    "seconds": 1.6,
+    "rate": 24000,
+    "sha256": "56dabf95954519f6bde8cee29056ddf8ebab18b3cf9ec4ff1ed0b39a05430793",
+    "generated": "2026-12-19T05:33:29.770658+00:00",
+    "start": 66,
+    "end": 67.64945833333333,
+    "fx": "aresample=48000,atempo=0.95,highpass=f=82,equalizer=f=3400:t=q:w=1.2:g=-1.25",
+    "gain": 2.200399481806552
+  }
+]

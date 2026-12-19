@@ -1,0 +1,638 @@
+{
+  "cues": [
+    {
+      "caption": "Anthropic 开源了一门新的编程语言",
+      "show": 0.09,
+      "target": 0.87,
+      "frame": 26,
+      "hit": "电路抬起，芯片展开",
+      "nearestBeat": 1.0,
+      "beatOffset": -0.13,
+      "end": 2.58
+    },
+    {
+      "caption": "叫 Rattle",
+      "show": 2.58,
+      "target": 2.96,
+      "frame": 89,
+      "hit": "名称接通信号",
+      "nearestBeat": 3.0,
+      "beatOffset": -0.04,
+      "end": 3.46
+    },
+    {
+      "caption": "它想让 AI 写完代码",
+      "show": 3.46,
+      "target": 4.48,
+      "frame": 134,
+      "hit": "代码纸带成形",
+      "nearestBeat": 4.5,
+      "beatOffset": -0.02,
+      "end": 4.76
+    },
+    {
+      "caption": "再交一份数学证明",
+      "show": 4.76,
+      "target": 5.56,
+      "frame": 167,
+      "hit": "证明纸从代码纸后展开",
+      "nearestBeat": 5.5,
+      "beatOffset": 0.06,
+      "end": 5.97
+    },
+    {
+      "caption": "证明什么？",
+      "show": 5.97,
+      "target": 6.31,
+      "frame": 189,
+      "hit": "双页锁合",
+      "nearestBeat": 6.5,
+      "beatOffset": -0.19,
+      "end": 7.0
+    },
+    {
+      "caption": "程序真的按要求做了",
+      "show": 7.0,
+      "target": 8.04,
+      "frame": 241,
+      "hit": "检查要求的印记",
+      "nearestBeat": 8.0,
+      "beatOffset": 0.04,
+      "end": 8.46
+    },
+    {
+      "caption": "平时，我们怎么知道代码写对了？",
+      "show": 8.46,
+      "target": 10.23,
+      "frame": 307,
+      "hit": "测试仪开始接收样本",
+      "nearestBeat": 10.0,
+      "beatOffset": 0.23,
+      "end": 11.02
+    },
+    {
+      "caption": "跑测试",
+      "show": 11.02,
+      "target": 11.41,
+      "frame": 342,
+      "hit": "机械计数器启动",
+      "nearestBeat": 11.5,
+      "beatOffset": -0.09,
+      "end": 11.71
+    },
+    {
+      "caption": "可就算测了一亿次",
+      "show": 11.71,
+      "target": 12.84,
+      "frame": 385,
+      "hit": "计数器滚至一亿",
+      "nearestBeat": 13.0,
+      "beatOffset": -0.16,
+      "end": 13.35
+    },
+    {
+      "caption": "全对",
+      "show": 13.35,
+      "target": 13.65,
+      "frame": 410,
+      "hit": "检验通过",
+      "nearestBeat": 13.5,
+      "beatOffset": 0.15,
+      "end": 13.96
+    },
+    {
+      "caption": "那第一亿零一次，能保证吗？",
+      "show": 13.96,
+      "target": 14.82,
+      "frame": 445,
+      "hit": "第九位变一，待测问号",
+      "nearestBeat": 15.0,
+      "beatOffset": -0.18,
+      "end": 16.2
+    },
+    {
+      "caption": "来看这条弹幕",
+      "show": 16.2,
+      "target": 16.95,
+      "frame": 508,
+      "hit": "镜头钻进解压流",
+      "nearestBeat": 17.0,
+      "beatOffset": -0.05,
+      "end": 17.35
+    },
+    {
+      "caption": "里面全是「加油」",
+      "show": 17.35,
+      "target": 18.04,
+      "frame": 541,
+      "hit": "词条连续飞过",
+      "nearestBeat": 18.0,
+      "beatOffset": 0.04,
+      "end": 18.46
+    },
+    {
+      "caption": "假设 AI 写了个解压程序",
+      "show": 18.46,
+      "target": 19.74,
+      "frame": 592,
+      "hit": "程序旋转接管",
+      "nearestBeat": 19.5,
+      "beatOffset": 0.24,
+      "end": 20.21
+    },
+    {
+      "caption": "先写一个「加油」",
+      "show": 20.21,
+      "target": 20.79,
+      "frame": 624,
+      "hit": "单张弹幕票",
+      "nearestBeat": 21.0,
+      "beatOffset": -0.21,
+      "end": 21.21
+    },
+    {
+      "caption": "然后整段复制",
+      "show": 21.21,
+      "target": 21.89,
+      "frame": 657,
+      "hit": "两页互印",
+      "nearestBeat": 22.0,
+      "beatOffset": -0.11,
+      "end": 22.48
+    },
+    {
+      "caption": "数量够了就停",
+      "show": 22.48,
+      "target": 23.35,
+      "frame": 700,
+      "hit": "检测数量",
+      "nearestBeat": 23.5,
+      "beatOffset": -0.15,
+      "end": 23.71
+    },
+    {
+      "caption": "测两个，正确",
+      "show": 23.71,
+      "target": 24.72,
+      "frame": 742,
+      "hit": "两张票通过",
+      "nearestBeat": 24.5,
+      "beatOffset": 0.22,
+      "end": 25.28
+    },
+    {
+      "caption": "再测四个和八个，全都正确",
+      "show": 25.28,
+      "target": 26.17,
+      "frame": 785,
+      "hit": "两次打勾",
+      "nearestBeat": 26.0,
+      "beatOffset": 0.17,
+      "end": 27.21
+    },
+    {
+      "caption": "1,024 个？也对",
+      "show": 27.21,
+      "target": 29.02,
+      "frame": 871,
+      "hit": "阵列铺满",
+      "nearestBeat": 29.0,
+      "beatOffset": 0.02,
+      "end": 29.45
+    },
+    {
+      "caption": "就连 1,048,576 个",
+      "show": 29.45,
+      "target": 31.64,
+      "frame": 949,
+      "hit": "百万计数大字压印",
+      "nearestBeat": 31.5,
+      "beatOffset": 0.14,
+      "end": 31.93
+    },
+    {
+      "caption": "都一个不差",
+      "show": 31.93,
+      "target": 32.37,
+      "frame": 971,
+      "hit": "五项通过",
+      "nearestBeat": 32.5,
+      "beatOffset": -0.13,
+      "end": 32.72
+    },
+    {
+      "caption": "现在，只要七个",
+      "show": 32.72,
+      "target": 33.9,
+      "frame": 1017,
+      "hit": "收拢为巨大的 7",
+      "nearestBeat": 34.0,
+      "beatOffset": -0.1,
+      "end": 34.47
+    },
+    {
+      "caption": "一个变两个",
+      "show": 34.47,
+      "target": 35.16,
+      "frame": 1055,
+      "hit": "一张分裂",
+      "nearestBeat": 35.0,
+      "beatOffset": 0.16,
+      "end": 35.91
+    },
+    {
+      "caption": "两个变四个",
+      "show": 35.91,
+      "target": 36.54,
+      "frame": 1096,
+      "hit": "两路复制",
+      "nearestBeat": 36.5,
+      "beatOffset": 0.04,
+      "end": 37.5
+    },
+    {
+      "caption": "四个变……",
+      "show": 37.5,
+      "target": 38.16,
+      "frame": 1145,
+      "hit": "悬停，停乐",
+      "nearestBeat": 38.0,
+      "beatOffset": 0.16,
+      "end": 38.98
+    },
+    {
+      "caption": "八个！",
+      "show": 38.98,
+      "target": 39.1,
+      "frame": 1173,
+      "hit": "第八张冲破终点",
+      "nearestBeat": 39.0,
+      "beatOffset": 0.1,
+      "end": 39.97
+    },
+    {
+      "caption": "一百多万个都能做对",
+      "show": 39.97,
+      "target": 41.15,
+      "frame": 1234,
+      "hit": "对准越界位置",
+      "nearestBeat": 41.0,
+      "beatOffset": 0.15,
+      "end": 41.8
+    },
+    {
+      "caption": "怎么偏偏栽在七个上？",
+      "show": 41.8,
+      "target": 42.77,
+      "frame": 1283,
+      "hit": "放大第八张",
+      "nearestBeat": 43.0,
+      "beatOffset": -0.23,
+      "end": 43.22
+    },
+    {
+      "caption": "刚才那些数",
+      "show": 43.22,
+      "target": 43.76,
+      "frame": 1313,
+      "hit": "测试点回放",
+      "nearestBeat": 44.0,
+      "beatOffset": -0.24,
+      "end": 44.02
+    },
+    {
+      "caption": "从一开始反复翻倍",
+      "show": 44.02,
+      "target": 45.15,
+      "frame": 1354,
+      "hit": "翻倍链展开",
+      "nearestBeat": 45.0,
+      "beatOffset": 0.15,
+      "end": 45.56
+    },
+    {
+      "caption": "每个都能碰到",
+      "show": 45.56,
+      "target": 46.12,
+      "frame": 1384,
+      "hit": "已测点高亮",
+      "nearestBeat": 46.0,
+      "beatOffset": 0.12,
+      "end": 46.47
+    },
+    {
+      "caption": "可从四直接翻到八",
+      "show": 46.47,
+      "target": 47.55,
+      "frame": 1426,
+      "hit": "缩入局部等距数轴",
+      "nearestBeat": 47.5,
+      "beatOffset": 0.05,
+      "end": 47.93
+    },
+    {
+      "caption": "刚好跳过了七",
+      "show": 47.93,
+      "target": 48.69,
+      "frame": 1461,
+      "hit": "七号空位显现",
+      "nearestBeat": 48.5,
+      "beatOffset": 0.19,
+      "end": 48.96
+    },
+    {
+      "caption": "怎么改？",
+      "show": 48.96,
+      "target": 49.34,
+      "frame": 1480,
+      "hit": "轨道倒放",
+      "nearestBeat": 49.5,
+      "beatOffset": -0.16,
+      "end": 49.87
+    },
+    {
+      "caption": "每次翻倍，最多补到目标",
+      "show": 49.87,
+      "target": 50.9,
+      "frame": 1527,
+      "hit": "缺口标注",
+      "nearestBeat": 51.0,
+      "beatOffset": -0.1,
+      "end": 51.45
+    },
+    {
+      "caption": "已经有四个，还差三个",
+      "show": 51.45,
+      "target": 52.59,
+      "frame": 1578,
+      "hit": "突出空位",
+      "nearestBeat": 52.5,
+      "beatOffset": 0.09,
+      "end": 53.02
+    },
+    {
+      "caption": "就只复制三个",
+      "show": 53.02,
+      "target": 53.71,
+      "frame": 1611,
+      "hit": "落地恰好七张",
+      "nearestBeat": 53.5,
+      "beatOffset": 0.21,
+      "end": 53.97
+    },
+    {
+      "caption": "接下来这一步，才是关键",
+      "show": 53.97,
+      "target": 55.37,
+      "frame": 1661,
+      "hit": "从测试转向证明",
+      "nearestBeat": 55.5,
+      "beatOffset": -0.13,
+      "end": 55.71
+    },
+    {
+      "caption": "只要没到目标",
+      "show": 55.71,
+      "target": 56.36,
+      "frame": 1691,
+      "hit": "阶梯起点",
+      "nearestBeat": 56.5,
+      "beatOffset": -0.14,
+      "end": 56.68
+    },
+    {
+      "caption": "每轮就至少多一个",
+      "show": 56.68,
+      "target": 57.6,
+      "frame": 1728,
+      "hit": "上升箭头",
+      "nearestBeat": 57.5,
+      "beatOffset": 0.1,
+      "end": 57.96
+    },
+    {
+      "caption": "又绝不会超过目标",
+      "show": 57.96,
+      "target": 58.66,
+      "frame": 1760,
+      "hit": "封顶标尺",
+      "nearestBeat": 58.5,
+      "beatOffset": 0.16,
+      "end": 59.22
+    },
+    {
+      "caption": "所以无论你要多少个",
+      "show": 59.22,
+      "target": 60.14,
+      "frame": 1804,
+      "hit": "同时展示多组不同目标",
+      "nearestBeat": 60.0,
+      "beatOffset": 0.14,
+      "end": 60.51
+    },
+    {
+      "caption": "最后都只能停在那个数上",
+      "show": 60.51,
+      "target": 61.36,
+      "frame": 1841,
+      "hit": "同一边界",
+      "nearestBeat": 61.5,
+      "beatOffset": -0.14,
+      "end": 62.21
+    },
+    {
+      "caption": "这一段推理，就覆盖了所有正整数",
+      "show": 62.21,
+      "target": 63.69,
+      "frame": 1911,
+      "hit": "单个样本变为任意正整数",
+      "nearestBeat": 63.5,
+      "beatOffset": 0.19,
+      "end": 64.46
+    },
+    {
+      "caption": "这就是形式化验证的思路",
+      "show": 64.46,
+      "target": 65.4,
+      "frame": 1962,
+      "hit": "形式化验证大字",
+      "nearestBeat": 65.5,
+      "beatOffset": -0.1,
+      "end": 66.21
+    },
+    {
+      "caption": "可数学证明早就有了",
+      "show": 66.21,
+      "target": 67.26,
+      "frame": 2018,
+      "hit": "纸张与公式进入画面",
+      "nearestBeat": 67.5,
+      "beatOffset": -0.24,
+      "end": 68.12
+    },
+    {
+      "caption": "为什么是现在？",
+      "show": 68.12,
+      "target": 68.62,
+      "frame": 2059,
+      "hit": "压低镜头，问句",
+      "nearestBeat": 68.5,
+      "beatOffset": 0.12,
+      "end": 69.2
+    },
+    {
+      "caption": "因为写证明太费工夫了",
+      "show": 69.2,
+      "target": 70.28,
+      "frame": 2108,
+      "hit": "证明页积叠",
+      "nearestBeat": 70.5,
+      "beatOffset": -0.22,
+      "end": 70.99
+    },
+    {
+      "caption": "现在，AI 能帮忙写了",
+      "show": 70.99,
+      "target": 71.86,
+      "frame": 2156,
+      "hit": "AI 自动排版",
+      "nearestBeat": 72.0,
+      "beatOffset": -0.14,
+      "end": 72.71
+    },
+    {
+      "caption": "用 Rattle，你可以把要求写进程序",
+      "show": 72.71,
+      "target": 74.29,
+      "frame": 2229,
+      "hit": "参考版与优化版入场",
+      "nearestBeat": 74.5,
+      "beatOffset": -0.21,
+      "end": 75.14
+    },
+    {
+      "caption": "让 AI 补上证明",
+      "show": 75.14,
+      "target": 75.98,
+      "frame": 2279,
+      "hit": "对齐输出",
+      "nearestBeat": 76.0,
+      "beatOffset": -0.02,
+      "end": 76.38
+    },
+    {
+      "caption": "再由机器逐步检查",
+      "show": 76.38,
+      "target": 77.43,
+      "frame": 2323,
+      "hit": "机器逐步核查",
+      "nearestBeat": 77.5,
+      "beatOffset": -0.07,
+      "end": 77.96
+    },
+    {
+      "caption": "速度呢？",
+      "show": 77.96,
+      "target": 78.47,
+      "frame": 2354,
+      "hit": "仪表翻转",
+      "nearestBeat": 78.5,
+      "beatOffset": -0.03,
+      "end": 78.95
+    },
+    {
+      "caption": "官方一组解压测试里",
+      "show": 78.95,
+      "target": 79.75,
+      "frame": 2392,
+      "hit": "测试条件",
+      "nearestBeat": 80.0,
+      "beatOffset": -0.25,
+      "end": 80.33
+    },
+    {
+      "caption": "验证过的程序",
+      "show": 80.33,
+      "target": 81.05,
+      "frame": 2432,
+      "hit": "光标沿数值轴前进",
+      "nearestBeat": 81.0,
+      "beatOffset": 0.05,
+      "end": 81.51
+    },
+    {
+      "caption": "每秒还多处理了五成数据",
+      "show": 81.51,
+      "target": 82.52,
+      "frame": 2476,
+      "hit": "1.51 倍",
+      "nearestBeat": 82.5,
+      "beatOffset": 0.02,
+      "end": 83.21
+    },
+    {
+      "caption": "未来，AI 写代码",
+      "show": 83.21,
+      "target": 84.05,
+      "frame": 2522,
+      "hit": "代码页",
+      "nearestBeat": 84.0,
+      "beatOffset": 0.05,
+      "end": 84.41
+    },
+    {
+      "caption": "AI 写证明",
+      "show": 84.41,
+      "target": 84.99,
+      "frame": 2550,
+      "hit": "证明页",
+      "nearestBeat": 85.0,
+      "beatOffset": -0.01,
+      "end": 85.29
+    },
+    {
+      "caption": "机器检查证明",
+      "show": 85.29,
+      "target": 86.09,
+      "frame": 2583,
+      "hit": "压印",
+      "nearestBeat": 86.0,
+      "beatOffset": 0.09,
+      "end": 86.46
+    },
+    {
+      "caption": "那人呢？",
+      "show": 86.46,
+      "target": 86.91,
+      "frame": 2607,
+      "hit": "只留问号",
+      "nearestBeat": 87.0,
+      "beatOffset": -0.09,
+      "end": 87.45
+    },
+    {
+      "caption": "我们得想清楚",
+      "show": 87.45,
+      "target": 88.23,
+      "frame": 2647,
+      "hit": "拉远思考",
+      "nearestBeat": 88.0,
+      "beatOffset": 0.23,
+      "end": 88.91
+    },
+    {
+      "caption": "到底要它证明什么？",
+      "show": 88.91,
+      "target": 89.79,
+      "frame": 2694,
+      "hit": "设定要求，最后留白",
+      "nearestBeat": 90.0,
+      "beatOffset": -0.21,
+      "end": 90.68
+    }
+  ],
+  "tempo": 120,
+  "clock": "Mix 0 s, no shift. Speech and effects drive primary hits. Beat animates the outer scales. Music rests after the hundred millionth test, at the eighth cheer and at the final questions.",
+  "words": "provenance/asr.json",
+  "review": "Automatic timing estimates plus phrase edits. ASR spellings for Anthropic and Rattle replaced with official ones in subtitles."
+}

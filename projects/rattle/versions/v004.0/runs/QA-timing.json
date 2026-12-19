@@ -1,0 +1,574 @@
+{
+  "sha256": "76d879d28a8871f9260dfe468339ff63330db27cda4beea7e3fdc69694db65a9",
+  "videoPTSCount": 2730,
+  "maxErrorSeconds": 3.333333467026023e-07,
+  "evidence": [
+    {
+      "caption": "Anthropic 开源了一门新的编程语言",
+      "frames": [
+        24,
+        26,
+        28
+      ],
+      "sampleOffsetMs": -3.333
+    },
+    {
+      "caption": "叫 Rattle",
+      "frames": [
+        87,
+        89,
+        91
+      ],
+      "sampleOffsetMs": 6.667
+    },
+    {
+      "caption": "它想让 AI 写完代码",
+      "frames": [
+        132,
+        134,
+        136
+      ],
+      "sampleOffsetMs": -13.333
+    },
+    {
+      "caption": "再交一份数学证明",
+      "frames": [
+        165,
+        167,
+        169
+      ],
+      "sampleOffsetMs": 6.667
+    },
+    {
+      "caption": "证明什么？",
+      "frames": [
+        187,
+        189,
+        191
+      ],
+      "sampleOffsetMs": -10.0
+    },
+    {
+      "caption": "程序真的按要求做了",
+      "frames": [
+        239,
+        241,
+        243
+      ],
+      "sampleOffsetMs": -6.667
+    },
+    {
+      "caption": "平时，我们怎么知道代码写对了？",
+      "frames": [
+        305,
+        307,
+        309
+      ],
+      "sampleOffsetMs": 3.333
+    },
+    {
+      "caption": "跑测试",
+      "frames": [
+        340,
+        342,
+        344
+      ],
+      "sampleOffsetMs": -10.0
+    },
+    {
+      "caption": "可就算测了一亿次",
+      "frames": [
+        383,
+        385,
+        387
+      ],
+      "sampleOffsetMs": -6.667
+    },
+    {
+      "caption": "全对",
+      "frames": [
+        408,
+        410,
+        412
+      ],
+      "sampleOffsetMs": 16.667
+    },
+    {
+      "caption": "那第一亿零一次，能保证吗？",
+      "frames": [
+        443,
+        445,
+        447
+      ],
+      "sampleOffsetMs": 13.333
+    },
+    {
+      "caption": "来看这条弹幕",
+      "frames": [
+        506,
+        508,
+        510
+      ],
+      "sampleOffsetMs": -16.667
+    },
+    {
+      "caption": "里面全是「加油」",
+      "frames": [
+        539,
+        541,
+        543
+      ],
+      "sampleOffsetMs": -6.667
+    },
+    {
+      "caption": "假设 AI 写了个解压程序",
+      "frames": [
+        590,
+        592,
+        594
+      ],
+      "sampleOffsetMs": -6.667
+    },
+    {
+      "caption": "先写一个「加油」",
+      "frames": [
+        622,
+        624,
+        626
+      ],
+      "sampleOffsetMs": 10.0
+    },
+    {
+      "caption": "然后整段复制",
+      "frames": [
+        655,
+        657,
+        659
+      ],
+      "sampleOffsetMs": 10.0
+    },
+    {
+      "caption": "数量够了就停",
+      "frames": [
+        698,
+        700,
+        702
+      ],
+      "sampleOffsetMs": -16.667
+    },
+    {
+      "caption": "测两个，正确",
+      "frames": [
+        740,
+        742,
+        744
+      ],
+      "sampleOffsetMs": 13.333
+    },
+    {
+      "caption": "再测四个和八个，全都正确",
+      "frames": [
+        783,
+        785,
+        787
+      ],
+      "sampleOffsetMs": -3.333
+    },
+    {
+      "caption": "1,024 个？也对",
+      "frames": [
+        869,
+        871,
+        873
+      ],
+      "sampleOffsetMs": 13.333
+    },
+    {
+      "caption": "就连 1,048,576 个",
+      "frames": [
+        947,
+        949,
+        951
+      ],
+      "sampleOffsetMs": -6.667
+    },
+    {
+      "caption": "都一个不差",
+      "frames": [
+        969,
+        971,
+        973
+      ],
+      "sampleOffsetMs": -3.333
+    },
+    {
+      "caption": "现在，只要七个",
+      "frames": [
+        1015,
+        1017,
+        1019
+      ],
+      "sampleOffsetMs": 0.0
+    },
+    {
+      "caption": "一个变两个",
+      "frames": [
+        1053,
+        1055,
+        1057
+      ],
+      "sampleOffsetMs": 6.667
+    },
+    {
+      "caption": "两个变四个",
+      "frames": [
+        1094,
+        1096,
+        1098
+      ],
+      "sampleOffsetMs": -6.667
+    },
+    {
+      "caption": "四个变……",
+      "frames": [
+        1143,
+        1145,
+        1147
+      ],
+      "sampleOffsetMs": 6.667
+    },
+    {
+      "caption": "八个！",
+      "frames": [
+        1171,
+        1173,
+        1175
+      ],
+      "sampleOffsetMs": 0.0
+    },
+    {
+      "caption": "一百多万个都能做对",
+      "frames": [
+        1232,
+        1234,
+        1236
+      ],
+      "sampleOffsetMs": -16.667
+    },
+    {
+      "caption": "怎么偏偏栽在七个上？",
+      "frames": [
+        1281,
+        1283,
+        1285
+      ],
+      "sampleOffsetMs": -3.333
+    },
+    {
+      "caption": "刚才那些数",
+      "frames": [
+        1311,
+        1313,
+        1315
+      ],
+      "sampleOffsetMs": 6.667
+    },
+    {
+      "caption": "从一开始反复翻倍",
+      "frames": [
+        1352,
+        1354,
+        1356
+      ],
+      "sampleOffsetMs": -16.667
+    },
+    {
+      "caption": "每个都能碰到",
+      "frames": [
+        1382,
+        1384,
+        1386
+      ],
+      "sampleOffsetMs": 13.333
+    },
+    {
+      "caption": "可从四直接翻到八",
+      "frames": [
+        1424,
+        1426,
+        1428
+      ],
+      "sampleOffsetMs": -16.667
+    },
+    {
+      "caption": "刚好跳过了七",
+      "frames": [
+        1459,
+        1461,
+        1463
+      ],
+      "sampleOffsetMs": 10.0
+    },
+    {
+      "caption": "怎么改？",
+      "frames": [
+        1478,
+        1480,
+        1482
+      ],
+      "sampleOffsetMs": -6.667
+    },
+    {
+      "caption": "每次翻倍，最多补到目标",
+      "frames": [
+        1525,
+        1527,
+        1529
+      ],
+      "sampleOffsetMs": 0.0
+    },
+    {
+      "caption": "已经有四个，还差三个",
+      "frames": [
+        1576,
+        1578,
+        1580
+      ],
+      "sampleOffsetMs": 10.0
+    },
+    {
+      "caption": "就只复制三个",
+      "frames": [
+        1609,
+        1611,
+        1613
+      ],
+      "sampleOffsetMs": -10.0
+    },
+    {
+      "caption": "接下来这一步，才是关键",
+      "frames": [
+        1659,
+        1661,
+        1663
+      ],
+      "sampleOffsetMs": -3.333
+    },
+    {
+      "caption": "只要没到目标",
+      "frames": [
+        1689,
+        1691,
+        1693
+      ],
+      "sampleOffsetMs": 6.667
+    },
+    {
+      "caption": "每轮就至少多一个",
+      "frames": [
+        1726,
+        1728,
+        1730
+      ],
+      "sampleOffsetMs": 0.0
+    },
+    {
+      "caption": "又绝不会超过目标",
+      "frames": [
+        1758,
+        1760,
+        1762
+      ],
+      "sampleOffsetMs": 6.667
+    },
+    {
+      "caption": "所以无论你要多少个",
+      "frames": [
+        1802,
+        1804,
+        1806
+      ],
+      "sampleOffsetMs": -6.667
+    },
+    {
+      "caption": "最后都只能停在那个数上",
+      "frames": [
+        1839,
+        1841,
+        1843
+      ],
+      "sampleOffsetMs": 6.667
+    },
+    {
+      "caption": "这一段推理，就覆盖了所有正整数",
+      "frames": [
+        1909,
+        1911,
+        1913
+      ],
+      "sampleOffsetMs": 10.0
+    },
+    {
+      "caption": "这就是形式化验证的思路",
+      "frames": [
+        1960,
+        1962,
+        1964
+      ],
+      "sampleOffsetMs": 0.0
+    },
+    {
+      "caption": "可数学证明早就有了",
+      "frames": [
+        2016,
+        2018,
+        2020
+      ],
+      "sampleOffsetMs": 6.667
+    },
+    {
+      "caption": "为什么是现在？",
+      "frames": [
+        2057,
+        2059,
+        2061
+      ],
+      "sampleOffsetMs": 13.333
+    },
+    {
+      "caption": "因为写证明太费工夫了",
+      "frames": [
+        2106,
+        2108,
+        2110
+      ],
+      "sampleOffsetMs": -13.333
+    },
+    {
+      "caption": "现在，AI 能帮忙写了",
+      "frames": [
+        2154,
+        2156,
+        2158
+      ],
+      "sampleOffsetMs": 6.667
+    },
+    {
+      "caption": "用 Rattle，你可以把要求写进程序",
+      "frames": [
+        2227,
+        2229,
+        2231
+      ],
+      "sampleOffsetMs": 10.0
+    },
+    {
+      "caption": "让 AI 补上证明",
+      "frames": [
+        2277,
+        2279,
+        2281
+      ],
+      "sampleOffsetMs": -13.333
+    },
+    {
+      "caption": "再由机器逐步检查",
+      "frames": [
+        2321,
+        2323,
+        2325
+      ],
+      "sampleOffsetMs": 3.333
+    },
+    {
+      "caption": "速度呢？",
+      "frames": [
+        2352,
+        2354,
+        2356
+      ],
+      "sampleOffsetMs": -3.333
+    },
+    {
+      "caption": "官方一组解压测试里",
+      "frames": [
+        2390,
+        2392,
+        2394
+      ],
+      "sampleOffsetMs": -16.667
+    },
+    {
+      "caption": "验证过的程序",
+      "frames": [
+        2430,
+        2432,
+        2434
+      ],
+      "sampleOffsetMs": 16.667
+    },
+    {
+      "caption": "每秒还多处理了五成数据",
+      "frames": [
+        2474,
+        2476,
+        2478
+      ],
+      "sampleOffsetMs": 13.333
+    },
+    {
+      "caption": "未来，AI 写代码",
+      "frames": [
+        2520,
+        2522,
+        2524
+      ],
+      "sampleOffsetMs": 16.667
+    },
+    {
+      "caption": "AI 写证明",
+      "frames": [
+        2548,
+        2550,
+        2552
+      ],
+      "sampleOffsetMs": 10.0
+    },
+    {
+      "caption": "机器检查证明",
+      "frames": [
+        2581,
+        2583,
+        2585
+      ],
+      "sampleOffsetMs": 10.0
+    },
+    {
+      "caption": "那人呢？",
+      "frames": [
+        2605,
+        2607,
+        2609
+      ],
+      "sampleOffsetMs": -10.0
+    },
+    {
+      "caption": "我们得想清楚",
+      "frames": [
+        2645,
+        2647,
+        2649
+      ],
+      "sampleOffsetMs": 3.333
+    },
+    {
+      "caption": "到底要它证明什么？",
+      "frames": [
+        2692,
+        2694,
+        2696
+      ],
+      "sampleOffsetMs": 10.0
+    }
+  ]
+}

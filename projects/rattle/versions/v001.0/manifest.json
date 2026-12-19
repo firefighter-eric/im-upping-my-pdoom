@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "project_id": "RATTLE_001",
+  "version": "v001.0",
+  "status": "review",
+  "parent_version": null,
+  "created_at": "2026-12-19T04:51:15.388Z",
+  "request": [
+    "复核第五稿，制作一段高质量、明亮的橙白风格视频初稿。先讲新闻，展开排序例子。"
+  ],
+  "model": "Codex GPT-6 / mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+  "method": "CoreGraphics / CoreText, MLX Serena, synthesized score and foley",
+  "renderer": {
+    "path": "production/rattle.cpp",
+    "source_directory": "production",
+    "engine": "coregraphics",
+    "entrypoint": "main",
+    "sha256": "815f5082fd518266f0db0704809520140e7cb8649cc9aa4e80a5b04f17c2ce68",
+    "files": {
+      "production/rattle.cpp": "815f5082fd518266f0db0704809520140e7cb8649cc9aa4e80a5b04f17c2ce68"
+    }
+  },
+  "settings": {
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "duration_seconds": 55,
+    "target_frames": 3300,
+    "sampling": {
+      "mode": "fixed",
+      "samples": 2,
+      "shutter": 0.2
+    },
+    "crf": 16,
+    "preset": "veryfast"
+  },
+  "rights": {
+    "status": "TBD",
+    "narration": "Qwen3-TTS stock Serena, rights TBD",
+    "music": "Original procedural arrangement for Rattle",
+    "source": "https://github.com/anthropics/rattle/tree/3237c1496bb7566637d2bacf51c67d8c984d4e56"
+  },
+  "inputs": {
+    "brief": {
+      "path": "sources/references/brief-v001.md",
+      "id": "RATTLE_001_BRIEF_001",
+      "kind": "fact-notes",
+      "sha256": "53be5f2b7bd1e7793b87361da48eb55053cad7870af785533eb14aa4fa35cfb3",
+      "source_id": "RATTLE_001_BRIEF_001"
+    },
+    "research": {
+      "path": "sources/references/research-v001.md",
+      "id": "RATTLE_001_RESEARCH_001",
+      "kind": "fact-notes",
+      "sha256": "8f2810c7ed0c5dd63f8216259c93202d17c2b0fdb7b4ef4bd50302e532413d83",
+      "source_id": "RATTLE_001_RESEARCH_001"
+    },
+    "RATTLE_001_TAKE_01_V001": {
+      "source_id": "RATTLE_001_TAKE_01_V001",
+      "path": "sources/audio/RATTLE_001_TAKE_01_v001.wav",
+      "sha256": "013e3d10008fbfebc5583c78438ecc659cfb99a1f938c6b5d0080725b2d89ef6"
+    },
+    "RATTLE_001_TAKE_02_V001": {
+      "source_id": "RATTLE_001_TAKE_02_V001",
+      "path": "sources/audio/RATTLE_001_TAKE_02_v001.wav",
+      "sha256": "c63a92e0397067359b1f611cabad65e9c33118c221687a0ca683e749e3173190"
+    },
+    "RATTLE_001_TAKE_03_V001": {
+      "source_id": "RATTLE_001_TAKE_03_V001",
+      "path": "sources/audio/RATTLE_001_TAKE_03_v001.wav",
+      "sha256": "2e91a56acf72d1096e885dc179a00e6075216e9e0f64449593f205a19f5c6ab1"
+    },
+    "RATTLE_001_TAKE_04_V001": {
+      "source_id": "RATTLE_001_TAKE_04_V001",
+      "path": "sources/audio/RATTLE_001_TAKE_04_v001.wav",
+      "sha256": "0e0abeabd1e94368f290ea2244666dc0fa948b1ed5b95a625eb539ead916e28f"
+    },
+    "RATTLE_001_TAKE_05_V001": {
+      "source_id": "RATTLE_001_TAKE_05_V001",
+      "path": "sources/audio/RATTLE_001_TAKE_05_v001.wav",
+      "sha256": "0534d78d0308246aeee3c2f21b515b4eed56ee00e1f3538d3c67dc319ede9385"
+    },
+    "RATTLE_001_TAKE_06_V001": {
+      "source_id": "RATTLE_001_TAKE_06_V001",
+      "path": "sources/audio/RATTLE_001_TAKE_06_v001.wav",
+      "sha256": "f9ae84f79eb05b3f9e606e8ceb5ea20661ab3942af002627969bc6397dca681a"
+    },
+    "RATTLE_001_TAKE_07_V001": {
+      "source_id": "RATTLE_001_TAKE_07_V001",
+      "path": "sources/audio/RATTLE_001_TAKE_07_v001.wav",
+      "sha256": "f210885f2aa1802291fa821aa9a7dadb153b2991f749e041acf8e03346e945bb"
+    },
+    "RATTLE_001_TAKE_08_V001": {
+      "source_id": "RATTLE_001_TAKE_08_V001",
+      "path": "sources/audio/RATTLE_001_TAKE_08_v001.wav",
+      "sha256": "3f6cc53dbf6e59684236b396a74d5acbb11b46a4f8954145f33b26ff4aac168b"
+    },
+    "RATTLE_001_TAKE_09_V001": {
+      "source_id": "RATTLE_001_TAKE_09_V001",
+      "path": "sources/audio/RATTLE_001_TAKE_09_v001.wav",
+      "sha256": "41de435297fa8c55df55e2270a6613a31e2a2b239b820594aa00e8a858ac7f0e"
+    },
+    "RATTLE_001_TAKE_10_V001": {
+      "source_id": "RATTLE_001_TAKE_10_V001",
+      "path": "sources/audio/RATTLE_001_TAKE_10_v001.wav",
+      "sha256": "78cbad1a45567ac06b580f68a9a03b09f595939e85f7fde5d50f1446b34eea9d"
+    },
+    "RATTLE_001_TAKE_11_V001": {
+      "source_id": "RATTLE_001_TAKE_11_V001",
+      "path": "sources/audio/RATTLE_001_TAKE_11_v001.wav",
+      "sha256": "adb41c6f0380ea24729ac559f55d8ca0a92815e456ade53c93685f4ce1d439c1"
+    },
+    "RATTLE_001_TAKE_12_V001": {
+      "source_id": "RATTLE_001_TAKE_12_V001",
+      "path": "sources/audio/RATTLE_001_TAKE_12_v001.wav",
+      "sha256": "403fe985b664fe2e4d207fcca49feab471def1d6a42a64616fdc69bec8e4c12f"
+    },
+    "RATTLE_001_TAKE_13_V001": {
+      "source_id": "RATTLE_001_TAKE_13_V001",
+      "path": "sources/audio/RATTLE_001_TAKE_13_v001.wav",
+      "sha256": "869c140a2350aa346c38917d5347fee6a355bd571cb2703d359169bcef59a168"
+    },
+    "RATTLE_001_TAKE_14_V001": {
+      "source_id": "RATTLE_001_TAKE_14_V001",
+      "path": "sources/audio/RATTLE_001_TAKE_14_v001.wav",
+      "sha256": "73b954b140cb04d5573f019a5f5539133813ef5f6659c2fae430ce1696dfd58d"
+    },
+    "RATTLE_001_TAKE_15_V001": {
+      "source_id": "RATTLE_001_TAKE_15_V001",
+      "path": "sources/audio/RATTLE_001_TAKE_15_v001.wav",
+      "sha256": "2fdf217c97242d5dcd3f981f01e269f3d55716a5eccb655ecfb01b7a6650057c"
+    },
+    "RATTLE_001_TAKE_16_V001": {
+      "source_id": "RATTLE_001_TAKE_16_V001",
+      "path": "sources/audio/RATTLE_001_TAKE_16_v001.wav",
+      "sha256": "d997eb93affd82ffadae7f1b5cdf1bf7d2bdd8717b82f55d83e5dafa43530cde"
+    },
+    "audio": {
+      "source_id": "RATTLE_001_MIX_V001",
+      "path": "sources/audio/RATTLE_001_mix_v001.m4a",
+      "sha256": "ca90c618a70999abd098484d05420dcd44d524029b6b475deb02c907421fe5dd"
+    },
+    "RATTLE_001_NARRATION_V001": {
+      "source_id": "RATTLE_001_NARRATION_V001",
+      "path": "sources/audio/RATTLE_001_narration_v001.wav",
+      "sha256": "57a15a96986c036f929bdfb1440a049c6b1ee1bdf3f1dce8693daa87c4b36c69"
+    },
+    "RATTLE_001_SCORE_V001": {
+      "source_id": "RATTLE_001_SCORE_V001",
+      "path": "sources/audio/RATTLE_001_score_v001.wav",
+      "sha256": "e582bc47266fc98841e2e23528d94a549e9d464ba2b85c5be0bccd73a7592200"
+    }
+  },
+  "data": {
+    "production_build_sh": "production/build.sh",
+    "production_captions_py": "production/captions.py",
+    "production_check_story_py": "production/check_story.py",
+    "production_export_mjs": "production/export.mjs",
+    "production_index_mjs": "production/index.mjs",
+    "production_playback_swift": "production/playback.swift",
+    "production_score_py": "production/score.py",
+    "production_timeline_hpp": "production/timeline.hpp",
+    "production_voice_py": "production/voice.py",
+    "data_timeline_json": "data/timeline.json",
+    "data_voice_json": "data/voice.json",
+    "data_zh_CN_srt": "data/zh-CN.srt",
+    "provenance_check_json": "provenance/check.json",
+    "provenance_takes_json": "provenance/takes.json"
+  },
+  "variants": [
+    {
+      "id": "short",
+      "generation_id": "RATTLE_001_V001_R000_001",
+      "label": "开场与排序短片",
+      "output": {
+        "path": "outputs/RATTLE_001_V001_R000_001_short_v001.0.mp4",
+        "sha256": "1f4addb03a1ae6779b91107c9b80bf5061d283eabe750cc0ab865518c507fe16",
+        "size_bytes": 41276572,
+        "duration_seconds": 55,
+        "codec": "h264",
+        "width": 3840,
+        "height": 2160,
+        "frame_rate": "60/1",
+        "frame_count": 3300,
+        "audio_packet_hash": "SHA256=e721bdad8889288196b273af4d0093b9e19de90cbc14a9442e385a965018e832",
+        "status": "review",
+        "run_id": "RUN_8e129b71-1d66-4465-b412-8a7ae5144088"
+      },
+      "known_issues": []
+    }
+  ],
+  "validation": {
+    "full_decode": "passed",
+    "source_audio_packets": "identical",
+    "registered_at": "2026-12-19T04:59:26.929Z",
+    "human_review": "pending"
+  },
+  "data_hashes": {
+    "production_build_sh": "06f442694463266b01ce0527a499d3852250d42c99e4f70f433e743d9ab54c7a",
+    "production_captions_py": "1780622e510e2dcad56d91a519fe92215d3629d1c3cece9591c9c13421b06174",
+    "production_check_story_py": "2a2ad229f59c763b3f00023bc372542465e5f2875d7859ecc049c394fce68247",
+    "production_export_mjs": "8a3be84715a93279354178a4ad5170e02ed99699f80067f5b07898d3b0c67c37",
+    "production_index_mjs": "cb245152955ddb8e19df113e83fcf849ff8b093f42bd753b163b1d003f253b1d",
+    "production_playback_swift": "ae477507be2fc1bfd781dab33baa3c5c70e4d1aa6082d1a5a4d781a845d3f296",
+    "production_score_py": "e624ae20a6872aa57da5a5e07b4ba4a4a216ac9ac8dde0b7e649f33077fac34c",
+    "production_timeline_hpp": "e57a9d5fb65b3abbd67f27dfff4e653378707dd84f9ecb49fb598acab365fa74",
+    "production_voice_py": "42970b140409a5b1cb0cb830d48e4444e8204e5cd194077c456032dac80e2a8c",
+    "data_timeline_json": "57ff3992f32925b7036bfeeb3d8463d581fb195f91fb29bd59098cb3f7b3d89f",
+    "data_voice_json": "5a5cdfe8757d376277595b95d628332d1ba9e44955b63978ddbd508870aeeff8",
+    "data_zh_CN_srt": "c739edd7b2b4c3e94f21376705d25ea97a5b2e6ec32cc0eb3da6271126652974",
+    "provenance_check_json": "0222455df65bc542a09fafbe22a5a16df8696f5d15bca6faa9230d90a593eacb",
+    "provenance_takes_json": "5eec04906a96e45d4812e70d7fe76aca8ad2fe0c5c8f3997a7e8462dd0425cb8"
+  }
+}
