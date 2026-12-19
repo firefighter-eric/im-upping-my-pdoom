@@ -1,0 +1,14 @@
+{
+  "project_id": "SKYDIVE_001",
+  "version": "v001.1",
+  "variant": "bili",
+  "purpose": "voice-preview",
+  "time": "2026-12-15T16:52:46.701591+00:00",
+  "path": "outputs/Tingting-preview.wav",
+  "sha256": "1a89e4d81a3c0d35fd656085167bc4aa00bdd2e138b1652c8f385976dbcaa193",
+  "voice": "Tingting zh_CN",
+  "rate": 178,
+  "sample_rate": 22050,
+  "script_sha256": "80c0bc9a654e44aafd0d5d00e5781430f007cc427049fffafbd8a498836993c2",
+  "status": "awaiting-audition"
+}

@@ -1,0 +1,89 @@
+{
+  "parent": {
+    "path": "outputs/SKYDIVE_001_V001_R001_001_bili_v001.1.mp4",
+    "sha256": "5128eef06b2b31b406afa5821ebf65af25369b37860aa998b770a6c40dddb6dd",
+    "size_bytes": 100808096,
+    "duration_seconds": 27.416667,
+    "codec": "h264",
+    "width": 2560,
+    "height": 1440,
+    "frame_rate": "60/1",
+    "frame_count": 1645,
+    "audio_packet_hash": "SHA256=d4312ff88ab019a01f67bce0411ea4449ce288c0b8f67e895251b514c2794daa",
+    "status": "review",
+    "run_id": "RUN_95c58c5c5d0a47918f0b6d79cb0f5568"
+  },
+  "cues": [
+    {
+      "start_frame": 400,
+      "stop_frame": 525,
+      "settings": {
+        "text": "再点一下。",
+        "language": "chinese",
+        "instruct": "用标准普通话，像跟身边的朋友随口说话，轻松自然，语气克制，带一点笑意。正常语速，英文产品名自然清楚。短句轻快干脆。",
+        "temperature": 0.58,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 96
+      },
+      "speaker": "Serena",
+      "seed": 1216,
+      "seconds": 0.8,
+      "rate": 24000,
+      "elapsed": 0.27644795808009803,
+      "mlx_peak_bytes": 3915016109,
+      "sha256": "adf196faf1549b653110040c29822323da9cb8863a238310bb24afc12e6821e1",
+      "path": "sources/serena-caption-1-v001.wav",
+      "processed_sha256": "d8ea594b1f6f75be67b2838314fce6295baaf3378032d0dc51c83135c081557f"
+    },
+    {
+      "start_frame": 700,
+      "stop_frame": 825,
+      "settings": {
+        "text": "最后一下。",
+        "language": "chinese",
+        "instruct": "用标准普通话，像跟身边的朋友随口说话，轻松自然，语气克制，带一点笑意。正常语速，英文产品名自然清楚。短句轻快干脆。",
+        "temperature": 0.58,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 96
+      },
+      "speaker": "Serena",
+      "seed": 1216,
+      "seconds": 0.88,
+      "rate": 24000,
+      "elapsed": 0.27219625003635883,
+      "mlx_peak_bytes": 4096404297,
+      "sha256": "0082242abe408cd48d8d5876178cdbd71dde4a82f3d3b801ce6821744ba7c5e2",
+      "path": "sources/serena-caption-2-v001.wav",
+      "processed_sha256": "1cddb9f3a095d82762b007e6b829b004341935c9c5e588cb44b190960f2b2596"
+    },
+    {
+      "start_frame": 1400,
+      "stop_frame": 1645,
+      "settings": {
+        "text": "问问 Gemini，香蕉怎么关？",
+        "language": "chinese",
+        "instruct": "用标准普通话，像跟身边的朋友随口说话，轻松自然，语气克制，带一点笑意。正常语速，英文产品名自然清楚。最后是个轻声的疑问。",
+        "temperature": 0.58,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 96
+      },
+      "speaker": "Serena",
+      "seed": 1228,
+      "seconds": 2.32,
+      "rate": 24000,
+      "elapsed": 0.6637549160514027,
+      "mlx_peak_bytes": 5183781661,
+      "sha256": "e753dded54adddbfdd8fcd0bef0acbe450939f420d4d92694ab5d1b706e6b94f",
+      "path": "sources/serena-caption-3-v001.wav",
+      "processed_sha256": "0ec26ecc94f1dbe5daa73a9db554ed52d945d5bbff008be6d780f8fecb496a60"
+    }
+  ],
+  "processing": "FFmpeg 8.1.2 atempo=1.1 PCM24",
+  "date": "2026-12-15T17:04:05.350968+00:00",
+  "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+  "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+  "runtime": "Python 3.12.12 mlx 0.32.5 mlx-audio 0.6.10"
+}

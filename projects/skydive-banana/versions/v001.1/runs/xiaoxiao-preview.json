@@ -1,0 +1,19 @@
+{
+  "project_id": "SKYDIVE_001",
+  "version": "v001.1",
+  "variant": "bili",
+  "purpose": "voice-preview",
+  "time": "2026-12-15T16:58:22.029058+00:00",
+  "text": "当我用 Skydive 疯狂点击 Nano Banana 会发生什么？",
+  "provider": "https://freetts.org/text-to-speech/chinese",
+  "voice": "晓晓 Xiaoxiao",
+  "rate": "正常",
+  "format": "MP3 24000 Hz mono 96 kbps",
+  "duration": 4.68,
+  "path": "outputs/Xiaoxiao-preview.mp3",
+  "sha256": "15f86a89d0d478fcfa36dd9ff74fdabe0c671244207c0e9693f6f0b87afbe2e0",
+  "playback": "Chrome player reached 0:04/0:04, replay started",
+  "status": "awaiting-audition",
+  "excluded": "Tingting",
+  "rights": "TBD"
+}

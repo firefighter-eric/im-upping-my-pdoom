@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "id": "SKYDIVE_001",
+  "slug": "skydive-banana",
+  "title": "当我用 Skydive 疯狂点击 Nano Banana",
+  "created_at": "2026-12-15T16:49:11.269283+00:00",
+  "type": "code-video",
+  "sources": [
+    {
+      "id": "SKYDIVE_001_VIDEO",
+      "version": "v001",
+      "path": "sources/capture-v001.mp4",
+      "type": "source-video",
+      "format": "H264 2910x1728",
+      "origin": "SKYDIVE_001_MOV · ffmpeg -map_metadata -1 -c copy",
+      "rights": {
+        "status": "TBD"
+      },
+      "sha256": "66c883c79215b56fae0ccb946d4b6334269d8800774a8a2df63079e1837e7d7d",
+      "size_bytes": 194161727
+    },
+    {
+      "id": "SKYDIVE_001_AUDIO",
+      "version": "v001",
+      "path": "sources/score-v001.m4a",
+      "type": "source-audio",
+      "format": "AAC 48000 Hz stereo 27.415 s",
+      "origin": "SKYDIVE_001_MP3 · Kevin MacLeod / Monkeys Spinning Monkeys · production/music.sh",
+      "rights": {
+        "status": "CC BY 4.0"
+      },
+      "sha256": "ac83685f286f49e655809336027812bdec5420168663d9badb17040bfaa35086",
+      "size_bytes": 880791
+    },
+    {
+      "id": "SKYDIVE_001_V001_R001_VOICE",
+      "type": "source-audio",
+      "version": "v001",
+      "path": "sources/serena-110-v001.wav",
+      "format": "PCM 24bit 24000Hz mono",
+      "origin": "Qwen3-TTS Serena, FFmpeg atempo=1.1",
+      "rights": {
+        "status": "TBD"
+      },
+      "sha256": "65c6f7b3e00778e7d1c0d822e9c7c47c9c3cc86f2d5fdb5906a90ce625b2a7f5",
+      "size_bytes": 251656
+    },
+    {
+      "id": "SKYDIVE_001_V001_R001_AUDIO",
+      "type": "source-audio",
+      "version": "v002",
+      "path": "sources/serena-mix-v002.m4a",
+      "format": "AAC 48000 Hz stereo 27.415 s",
+      "origin": "SKYDIVE_001_AUDIO CC BY 4.0 + SKYDIVE_001_V001_R001_VOICE",
+      "rights": {
+        "status": "TBD"
+      },
+      "sha256": "1590c3e893e8c0cf6f0eb31626d4ca77a0161283c479a62585cda2e973c74a23",
+      "size_bytes": 881654
+    },
+    {
+      "id": "SKYDIVE_001_V001_R002_AUDIO",
+      "type": "source-audio",
+      "version": "v003",
+      "path": "sources/serena-mix-v003.m4a",
+      "format": "AAC 48000 Hz stereo 27.415 s",
+      "origin": "SKYDIVE_001_AUDIO CC BY 4.0 + Serena · production/mix.py",
+      "rights": {
+        "status": "TBD"
+      },
+      "sha256": "50a140455af2c06ad831524e4982742078f02779b2746523c5d6d220acc3710d",
+      "size_bytes": 882299
+    },
+    {
+      "id": "SKYDIVE_001_V001_R002_CAPTION1",
+      "type": "source-audio",
+      "version": "v001",
+      "path": "sources/serena-caption-1-v001.wav",
+      "format": "PCM24 24000 Hz mono",
+      "origin": "Qwen3-TTS Serena 1.1x · provenance/voice.json",
+      "rights": {
+        "status": "TBD"
+      },
+      "sha256": "d8ea594b1f6f75be67b2838314fce6295baaf3378032d0dc51c83135c081557f",
+      "size_bytes": 52170
+    },
+    {
+      "id": "SKYDIVE_001_V001_R002_CAPTION2",
+      "type": "source-audio",
+      "version": "v001",
+      "path": "sources/serena-caption-2-v001.wav",
+      "format": "PCM24 24000 Hz mono",
+      "origin": "Qwen3-TTS Serena 1.1x · provenance/voice.json",
+      "rights": {
+        "status": "TBD"
+      },
+      "sha256": "1cddb9f3a095d82762b007e6b829b004341935c9c5e588cb44b190960f2b2596",
+      "size_bytes": 57868
+    },
+    {
+      "id": "SKYDIVE_001_V001_R002_CAPTION3",
+      "type": "source-audio",
+      "version": "v001",
+      "path": "sources/serena-caption-3-v001.wav",
+      "format": "PCM24 24000 Hz mono",
+      "origin": "Qwen3-TTS Serena 1.1x · provenance/voice.json",
+      "rights": {
+        "status": "TBD"
+      },
+      "sha256": "0ec26ecc94f1dbe5daa73a9db554ed52d945d5bbff008be6d780f8fecb496a60",
+      "size_bytes": 151866
+    }
+  ],
+  "originals": [
+    {
+      "id": "SKYDIVE_001_MOV",
+      "version": "v001",
+      "path": "sources/capture.mov",
+      "origin": "桌面录屏2026-12-16 00.43.56.mov",
+      "format": "2910x1728 H.264 silent 27.415 s",
+      "rights": "TBD",
+      "size_bytes": 194163566,
+      "sha256": "a67444aa71d8056d1a7263987d05021a50de3056228acdaf84ae9407633b78fd"
+    },
+    {
+      "id": "SKYDIVE_001_MP3",
+      "version": "v001",
+      "path": "sources/monkeys-v001.mp3",
+      "origin": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Monkeys%20Spinning%20Monkeys.mp3",
+      "format": "MP3 stereo 44100 Hz 125.0743 s",
+      "rights": "CC BY 4.0",
+      "size_bytes": 5005207,
+      "sha256": "a5bb345c23849ad0786aa0bc5157a9f2d4039660fe00282e55754d475f36dc14"
+    }
+  ],
+  "rights": {
+    "status": "TBD"
+  }
+}
