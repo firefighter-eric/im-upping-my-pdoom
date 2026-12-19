@@ -16,6 +16,9 @@ output/qa/
 .render.lock
 .audio.lock
 
+# User-provided planning document, retained only in the local workspace.
+/projects/magic-metro/sources/references/MAGIC_METRO_001_BRIEF_v001.docx
+
 # Batch diagnostic stills stay local; their run records and hashes remain tracked.
 projects/*/versions/*/stills/RUN_*/
 

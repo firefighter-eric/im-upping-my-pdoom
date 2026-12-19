@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "project_id": "MAGIC_METRO_001",
+  "version": "v001.1",
+  "parent_version": "v001",
+  "status": "draft",
+  "created_at": "2026-12-14T16:48:34.250Z",
+  "request": [
+    "保存用户选中的聊天展示版七段完整口播，保留旧稿。",
+    "先交付详细分镜脚本，电影级画面、动画、声音和转场。"
+  ],
+  "model": "Codex (GPT-6)",
+  "method": "完整口播逐句拆分，纸上推演。内置 imagegen 生成六格美术参考，XeLaTeX 排版分镜册。当前渲染器仍是空白模板。",
+  "renderer": {
+    "path": "renderer/index.html",
+    "entrypoint": "renderFrame",
+    "engine": "three-webgl",
+    "build": "vite",
+    "source_directory": "renderer",
+    "sha256": "0125661886c83878a15845b9d8b8354e056afb839fc4121f498232473b17091b",
+    "files": {
+      "renderer/index.html": "0125661886c83878a15845b9d8b8354e056afb839fc4121f498232473b17091b",
+      "renderer/src/main.ts": "5f87f826cf8ddd11a30dadae493c305f1e9116e134625147a25d84849db64a54",
+      "renderer/tsconfig.json": "95cae50ff50c065832305bdb3ebf4df63799e29c2d431f723b402147ea05894e"
+    }
+  },
+  "settings": {
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "duration_seconds": null,
+    "target_frames": null,
+    "frame_transport": "rgba-websocket"
+  },
+  "inputs": {
+    "audio": {
+      "source_id": "TBD",
+      "path": "TBD",
+      "sha256": "TBD"
+    },
+    "brief": {
+      "source_id": "MAGIC_METRO_001_BRIEF",
+      "path": "sources/references/MAGIC_METRO_001_BRIEF_v001.docx",
+      "sha256": "818e8f19bebf1538987a1bcb7144357a0d7f7a14fd217b7d5d2a9ebc20b2583b"
+    }
+  },
+  "data": {
+    "calculator": "data/calculate.mjs",
+    "script": "SCRIPT.md",
+    "storyboard": "STORYBOARD.md",
+    "shots": "data/storyboard.json",
+    "direction": "TREATMENT.md",
+    "lookbook": "boards/lookbook-v001.png",
+    "lookbook_prompt": "provenance/lookbook-prompt.txt",
+    "lookbook_record": "provenance/lookbook.json",
+    "book": "boards/Magic-Metro-Storyboard.pdf"
+  },
+  "variants": [
+    {
+      "id": "main",
+      "label": "第九趟",
+      "generation_id": "MAGIC_METRO_001_V001_R001_001",
+      "description": "虚构乘客在地图上排满三十天，用第九趟离家铺垫，最后回到龙阳路。",
+      "known_issues": [
+        "站景为概念设计，站内换向、衔接和扣次未实测。",
+        "原文估计约两分钟，现预排四分钟，未录音或渲染。"
+      ],
+      "output": null,
+      "poster": null
+    }
+  ],
+  "rights": {
+    "status": "TBD"
+  },
+  "validation": {
+    "planning": {
+      "spoken_lines": 88,
+      "shots": 69,
+      "script_match": true,
+      "continuous_timeline_seconds": 240,
+      "pdf_pages": 15,
+      "pdf_visual_check": "15 pages",
+      "audio_sync": "TBD"
+    }
+  },
+  "title": "上海地铁，390 元能坐多远？",
+  "type": "animated-explainer",
+  "production_stage": "storyboard-draft",
+  "proposed_duration_seconds": 240,
+  "data_hashes": {
+    "calculator": "fe76aefdfdcdc517184348b45c21c2d845020854aa558f49c3127b839f53502b",
+    "script": "94a258a42f7b6f0753ebeb81c1f675e0493dbe3683a6670378503f573b014b09",
+    "storyboard": "725eae3df1692bdb037092c26328db2d27bb801186cb61245d19c923e96256b0",
+    "shots": "f27d36dbc3c31e986e8fbbd9a92f7d1f501e089389bcdd0f8c43b60b513349c1",
+    "direction": "431f2e56402278e036418925373c729d0b600eecf0115672d79d7132ff76e5ea",
+    "lookbook": "abc41c812f2491cfb8c4d3705c53435d24f85d8a7a95ee87cbc99299c9595a3c",
+    "lookbook_prompt": "3d8e2dc1e11966b3c133011c02a7cdf132fa750534fd2be5de4d351fe22798e8",
+    "lookbook_record": "7b1fd11530441f941f28caeb0b39f103de63ba6bf0b717b1ef1c67b6ee6fc156",
+    "book": "c298b9233edb19cd21ec99a95fdbb24bed1cf3bfe35eef45dd92e037d9461100"
+  },
+  "script": "SCRIPT.md",
+  "historical_provenance": null,
+  "storyboard": "STORYBOARD.md"
+}

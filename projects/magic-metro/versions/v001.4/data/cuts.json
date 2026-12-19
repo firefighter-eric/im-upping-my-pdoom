@@ -1,0 +1,416 @@
+[
+  {
+    "shot": 1,
+    "set": "original",
+    "start": 0,
+    "end": 80
+  },
+  {
+    "shot": 2,
+    "set": "original",
+    "start": 80,
+    "end": 120
+  },
+  {
+    "shot": 3,
+    "set": "original",
+    "start": 120,
+    "end": 170
+  },
+  {
+    "shot": 4,
+    "set": "original",
+    "start": 170,
+    "end": 220
+  },
+  {
+    "shot": 5,
+    "set": "original",
+    "start": 220,
+    "end": 270
+  },
+  {
+    "shot": 6,
+    "set": "paper_pass",
+    "start": 270,
+    "end": 351
+  },
+  {
+    "shot": 7,
+    "set": "paper_price",
+    "start": 351,
+    "end": 414
+  },
+  {
+    "shot": 8,
+    "set": "paper_compare",
+    "start": 414,
+    "end": 483
+  },
+  {
+    "shot": 9,
+    "set": "face_idea",
+    "start": 483,
+    "end": 528
+  },
+  {
+    "shot": 10,
+    "set": "paper_track",
+    "start": 528,
+    "end": 626
+  },
+  {
+    "shot": 11,
+    "set": "city_launch",
+    "start": 626,
+    "end": 699
+  },
+  {
+    "shot": 12,
+    "set": "city_ride",
+    "start": 699,
+    "end": 793
+  },
+  {
+    "shot": 13,
+    "set": "shoes",
+    "start": 793,
+    "end": 818
+  },
+  {
+    "shot": 14,
+    "set": "paper_reverse",
+    "start": 818,
+    "end": 881
+  },
+  {
+    "shot": 15,
+    "set": "paper_switch",
+    "start": 881,
+    "end": 938
+  },
+  {
+    "shot": 16,
+    "set": "paper_trips",
+    "start": 938,
+    "end": 1037
+  },
+  {
+    "shot": 17,
+    "set": "paper_measure",
+    "start": 1037,
+    "end": 1072
+  },
+  {
+    "shot": 18,
+    "set": "paper_price",
+    "start": 1072,
+    "end": 1101
+  },
+  {
+    "shot": 19,
+    "set": "desk_limit",
+    "start": 1101,
+    "end": 1237
+  },
+  {
+    "shot": 20,
+    "set": "desk_margin",
+    "start": 1237,
+    "end": 1332
+  },
+  {
+    "shot": 21,
+    "set": "desk_coins",
+    "start": 1332,
+    "end": 1503
+  },
+  {
+    "shot": 22,
+    "set": "face_time",
+    "start": 1503,
+    "end": 1595
+  },
+  {
+    "shot": 23,
+    "set": "face_before",
+    "start": 1595,
+    "end": 1658
+  },
+  {
+    "shot": 24,
+    "set": "face_after",
+    "start": 1658,
+    "end": 1729
+  },
+  {
+    "shot": 25,
+    "set": "desk_work",
+    "start": 1729,
+    "end": 1842
+  },
+  {
+    "shot": 26,
+    "set": "desk_timetable",
+    "start": 1842,
+    "end": 1928
+  },
+  {
+    "shot": 27,
+    "set": "shift",
+    "start": 1928,
+    "end": 1987
+  },
+  {
+    "shot": 28,
+    "set": "desk_rest",
+    "start": 1987,
+    "end": 2085
+  },
+  {
+    "shot": 29,
+    "set": "desk_pay",
+    "start": 2085,
+    "end": 2163
+  },
+  {
+    "shot": 30,
+    "set": "face_office",
+    "start": 2163,
+    "end": 2262
+  },
+  {
+    "shot": 31,
+    "set": "city_fly",
+    "start": 2262,
+    "end": 2361
+  },
+  {
+    "shot": 32,
+    "set": "desk_stacks",
+    "start": 2361,
+    "end": 2416
+  },
+  {
+    "shot": 33,
+    "set": "city_vista",
+    "start": 2416,
+    "end": 2512
+  },
+  {
+    "shot": 34,
+    "set": "desk_loop",
+    "start": 2512,
+    "end": 2630
+  },
+  {
+    "shot": 35,
+    "set": "desk_cost",
+    "start": 2630,
+    "end": 2741
+  },
+  {
+    "shot": 36,
+    "set": "city_teal",
+    "start": 2741,
+    "end": 2789
+  },
+  {
+    "shot": 37,
+    "set": "city_red",
+    "start": 2789,
+    "end": 2819
+  },
+  {
+    "shot": 38,
+    "set": "city_road",
+    "start": 2819,
+    "end": 2908
+  },
+  {
+    "shot": 39,
+    "set": "city_road",
+    "start": 2908,
+    "end": 2954
+  },
+  {
+    "shot": 40,
+    "set": "face_home",
+    "start": 2954,
+    "end": 3049
+  },
+  {
+    "shot": 41,
+    "set": "desk_phone",
+    "start": 3049,
+    "end": 3087
+  },
+  {
+    "shot": 42,
+    "set": "face_hello",
+    "start": 3087,
+    "end": 3117
+  },
+  {
+    "shot": 43,
+    "set": "face_yes",
+    "start": 3117,
+    "end": 3139
+  },
+  {
+    "shot": 44,
+    "set": "face_come",
+    "start": 3139,
+    "end": 3176
+  },
+  {
+    "shot": 45,
+    "set": "face_gone",
+    "start": 3176,
+    "end": 3202
+  },
+  {
+    "shot": 46,
+    "set": "face_where",
+    "start": 3202,
+    "end": 3239
+  },
+  {
+    "shot": 47,
+    "set": "face_egg",
+    "start": 3239,
+    "end": 3382
+  },
+  {
+    "shot": 48,
+    "set": "desk_nine",
+    "start": 3382,
+    "end": 3462
+  },
+  {
+    "shot": 49,
+    "set": "desk_math",
+    "start": 3462,
+    "end": 3587
+  },
+  {
+    "shot": 50,
+    "set": "paper_odd",
+    "start": 3587,
+    "end": 3679
+  },
+  {
+    "shot": 51,
+    "set": "paper_even",
+    "start": 3679,
+    "end": 3770
+  },
+  {
+    "shot": 52,
+    "set": "desk_beds",
+    "start": 3770,
+    "end": 3852
+  },
+  {
+    "shot": 53,
+    "set": "face_stay",
+    "start": 3852,
+    "end": 3908
+  },
+  {
+    "shot": 54,
+    "set": "desk_hotel",
+    "start": 3908,
+    "end": 3960
+  },
+  {
+    "shot": 55,
+    "set": "city_harbour",
+    "start": 3960,
+    "end": 4020
+  },
+  {
+    "shot": 56,
+    "set": "paper_last",
+    "start": 4020,
+    "end": 4055
+  },
+  {
+    "shot": 57,
+    "set": "city_festival",
+    "start": 4055,
+    "end": 4119
+  },
+  {
+    "shot": 58,
+    "set": "city_ledger",
+    "start": 4119,
+    "end": 4169
+  },
+  {
+    "shot": 59,
+    "set": "city_ledger",
+    "start": 4169,
+    "end": 4229
+  },
+  {
+    "shot": 60,
+    "set": "city_ledger",
+    "start": 4229,
+    "end": 4276
+  },
+  {
+    "shot": 61,
+    "set": "city_ledger",
+    "start": 4276,
+    "end": 4360
+  },
+  {
+    "shot": 62,
+    "set": "paper_rings",
+    "start": 4360,
+    "end": 4401
+  },
+  {
+    "shot": 63,
+    "set": "paper_zero",
+    "start": 4401,
+    "end": 4475
+  },
+  {
+    "shot": 64,
+    "set": "patch",
+    "start": 4475,
+    "end": 4514
+  },
+  {
+    "shot": 65,
+    "set": "reprise",
+    "start": 4514,
+    "end": 4594
+  },
+  {
+    "shot": 66,
+    "set": "city_harbour",
+    "start": 4594,
+    "end": 4625
+  },
+  {
+    "shot": 67,
+    "set": "arrival",
+    "start": 4625,
+    "end": 4668
+  },
+  {
+    "shot": 68,
+    "set": "arrival",
+    "start": 4668,
+    "end": 4716
+  },
+  {
+    "shot": 69,
+    "set": "black",
+    "start": 4716,
+    "end": 4800
+  }
+]

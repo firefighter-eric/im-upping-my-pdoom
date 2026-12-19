@@ -1,0 +1,10 @@
+{
+  "project_id": "MAGIC_METRO_001",
+  "version": "v001.4",
+  "variant": "film",
+  "id": "PLATES_d00e3a8d9fe646c7ab2db65a385ef51e",
+  "status": "failed",
+  "purpose": "preflight",
+  "error": "Missing runs directory before Blender invocation. No frames started.",
+  "timestamp": "2026-12-15T01:48:55.746107+00:00"
+}

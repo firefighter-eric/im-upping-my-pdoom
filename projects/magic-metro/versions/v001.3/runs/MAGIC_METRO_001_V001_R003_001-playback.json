@@ -1,0 +1,39 @@
+{
+  "project_id": "MAGIC_METRO_001",
+  "version": "v001.3",
+  "variant": "opening",
+  "generation_id": "MAGIC_METRO_001_V001_R003_001",
+  "output_sha256": "8b5ac0b08a66b572cd5b4865d25f03b08be29cb44bd799266337f2ad5e62a146",
+  "run_id": "RUN_89d3e324-c6b1-4cda-93dd-a04e9bb6a39b",
+  "checked_at": "2026-12-14T18:30:12.828Z",
+  "playback": {
+    "advanced": 0.857895417,
+    "after_seek": 7.471604804,
+    "end": 13.48514754,
+    "errors": 0,
+    "muted": true,
+    "seek": 6.65,
+    "start": 0.105195833,
+    "status": "passed",
+    "tool": "macOS AVFoundation AVPlayer"
+  },
+  "full_decode": "passed",
+  "frames_inspected_zero_based": [
+    9,
+    100,
+    126,
+    159,
+    191,
+    222,
+    279,
+    320,
+    344,
+    364,
+    379,
+    400
+  ],
+  "inspection": "MP4 抽帧检查了车尾过后天际线、纸张开合、手部、数字与字幕时机、图钉入盒和笑脸滑盖。字幕位置避开脚跟和目的地。",
+  "human_review": "pending",
+  "human_listening": "pending",
+  "scope": "第一章本地样片，场景与距离为创作示意。"
+}

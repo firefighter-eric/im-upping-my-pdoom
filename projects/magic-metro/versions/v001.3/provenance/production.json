@@ -1,0 +1,90 @@
+{
+  "project_id": "MAGIC_METRO_001",
+  "version": "v001.3",
+  "variant": "opening",
+  "generation_id": "MAGIC_METRO_001_V001_R003_001",
+  "recorded_at": "2026-12-14T18:28:34.873Z",
+  "rights": "TBD",
+  "artwork": {
+    "tool": "built-in imagegen",
+    "model_version": "TBD",
+    "seed": "TBD",
+    "prompt": "provenance/sky-prompt.txt",
+    "background": "assets/pudong.png",
+    "usage": "station background only, static",
+    "adjustments": "No motion generated from the matte"
+  },
+  "voice": {
+    "tool": "mlx-audio 0.6.10",
+    "model": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+    "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+    "weights_sha256": "b696f4bf45f54497b6de758981e76f1410bd68af05a657477dee466b0202df1a",
+    "speech_tokenizer_sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258",
+    "speaker": "Ryan",
+    "instructions_and_parameters": "production/voice.py",
+    "takes": [
+      {
+        "path": "audio/lines/line0.wav",
+        "seed": 48,
+        "sha256": "14bab92d9a7e7551f437a825342a03ff00d6178f4ecb0275edcb71a4fadce12e"
+      },
+      {
+        "path": "audio/lines/line1.wav",
+        "seed": 49,
+        "sha256": "46c0ba8f71560240ffb36caf4c67bf08859e7b5bbe5b989a42c2aaae29ed140b"
+      },
+      {
+        "path": "audio/lines/line2.wav",
+        "seed": 50,
+        "sha256": "2014098e76cc9698c0c8a823457540aa3d1306d9e1e6cd1eb396fb9f413362ac"
+      },
+      {
+        "path": "audio/lines/line3.wav",
+        "seed": 51,
+        "sha256": "559e84a3d06dd56f1e2a3d507ddfa334c09475fd45cc86b8f5d7377baad0266c"
+      },
+      {
+        "path": "audio/lines/line4.wav",
+        "seed": 52,
+        "sha256": "4886c57df679b9b214b6b75a0bab2a301e0e7bdc0f55b998ce48194b63195485"
+      }
+    ]
+  },
+  "tools": {
+    "python": "3.12.13",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "soundfile": "0.14.0",
+    "pillow": "12.3.0",
+    "ffmpeg": "8.1.2",
+    "node": "v25.8.2",
+    "blender": "5.2.1 LTS Cycles Metal"
+  },
+  "mix": {
+    "source": {
+      "source_id": "MAGIC_METRO_001_V001_R003_MIX",
+      "path": "sources/audio/MAGIC_METRO_001_V001_R003_MIX_v001.m4a",
+      "sha256": "2cff0c19cc59eb3123b95414eccbac02e3406f5c8b8c9092028c4aaf1578273a"
+    },
+    "script": "production/mix.py",
+    "seed": 286,
+    "pcm_sha256": "0e371515a6f044043ced57be5d97aa12a6ed90b44f90d36204237a468391b314",
+    "integrated_lufs": -14.5,
+    "true_peak_dbfs": -4.8,
+    "encode": "AAC stereo 48000 Hz 256 kb/s, movie_timescale 48000",
+    "notes": "Original synthetic score, train and paper foley. Full AAC packet stream retained."
+  },
+  "speech_check": {
+    "model": "mlx-community/whisper-large-v3-turbo",
+    "revision": "a4aaeec0636e6fef84abdcbe3544cb2bf7e9f6fb",
+    "language": "zh",
+    "source": "full mix",
+    "result": "在上海,花390块钱坐地铁,能坐多远?我拿地图算了一下,差不多16000公里。但你得先克服一个困难。你不能有想去的地方。",
+    "human_listen": "pending"
+  },
+  "departures": [
+    "场景为虚构的高架站，地图不按比例。",
+    "地图中的上行音阶配合立体数字。鸟鸣提前到列车驶离，末句前只留微弱的风声。",
+    "第四、第五镜连拍，图钉留在盒内，滑盖印笑脸。"
+  ]
+}
