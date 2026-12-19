@@ -1,0 +1,26 @@
+{
+  "78017bdab5e0d9a69d982400db141181": "加油加油加油加油",
+  "78017bdab5e0d9a69dc4900093211ea1": "加油加油加油加油加油加油加油",
+  "7": [
+    1,
+    2,
+    4,
+    7
+  ],
+  "701": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    701
+  ],
+  "tests": 65536,
+  "scope": "Teaching model only. zlib decompression plus finite checks, no Rattle run.",
+  "zlib": "1.2.12"
+}

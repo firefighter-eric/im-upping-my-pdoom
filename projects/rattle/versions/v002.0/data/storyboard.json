@@ -1,0 +1,474 @@
+{
+  "project_id": "RATTLE_001",
+  "version": "v002.0",
+  "scope": "sample",
+  "source": "RATTLE_001_MIX_V001",
+  "output": [
+    1280,
+    720,
+    30,
+    1650
+  ],
+  "analysis_to_audio_offset_seconds": 0,
+  "audio_to_video_offset_seconds": 0,
+  "tolerance_frames": 1,
+  "notes": "Visual target times relative to the 120 BPM score, not a measured forced alignment. Speech has priority over nearest beat.",
+  "cues": [
+    {
+      "id": 1,
+      "caption": "开发 Claude 的 Anthropic",
+      "scene": "Rattle 芯片",
+      "visible": [
+        0.12,
+        1.76
+      ],
+      "target": 0.89,
+      "beat": 1.0,
+      "offset_from_beat_ms": -110,
+      "action": [
+        0.66,
+        0.89,
+        1.08
+      ],
+      "method": "phonetic + score cue",
+      "frame": 27
+    },
+    {
+      "id": 2,
+      "caption": "刚开源了一门新编程语言，叫 Rattle",
+      "scene": "芯片展开",
+      "visible": [
+        1.76,
+        4.46
+      ],
+      "target": 3.65,
+      "beat": 3.5,
+      "offset_from_beat_ms": 150,
+      "action": [
+        3.42,
+        3.65,
+        3.84
+      ],
+      "method": "phonetic + score cue",
+      "frame": 110
+    },
+    {
+      "id": 3,
+      "caption": "它支持形式化验证",
+      "scene": "形式化大字",
+      "visible": [
+        4.46,
+        6.19
+      ],
+      "target": 5.13,
+      "beat": 5.0,
+      "offset_from_beat_ms": 130,
+      "action": [
+        4.9,
+        5.13,
+        5.32
+      ],
+      "method": "phonetic + score cue",
+      "frame": 154
+    },
+    {
+      "id": 4,
+      "caption": "也就是说，你可以用数学证明",
+      "scene": "证明线路",
+      "visible": [
+        6.19,
+        8.42
+      ],
+      "target": 7.46,
+      "beat": 7.5,
+      "offset_from_beat_ms": -40,
+      "action": [
+        7.23,
+        7.46,
+        7.65
+      ],
+      "method": "phonetic + score cue",
+      "frame": 224
+    },
+    {
+      "id": 5,
+      "caption": "检查程序有没有按要求做事",
+      "scene": "扫描通过",
+      "visible": [
+        8.42,
+        10.46
+      ],
+      "target": 8.98,
+      "beat": 9.0,
+      "offset_from_beat_ms": -20,
+      "action": [
+        8.75,
+        8.98,
+        9.17
+      ],
+      "method": "phonetic + score cue",
+      "frame": 269
+    },
+    {
+      "id": 6,
+      "caption": "那，跑起来有多快？",
+      "scene": "指针加速",
+      "visible": [
+        10.46,
+        13.2
+      ],
+      "target": 12.49,
+      "beat": 12.5,
+      "offset_from_beat_ms": -10,
+      "action": [
+        12.26,
+        12.49,
+        12.68
+      ],
+      "method": "phonetic + score cue",
+      "frame": 375
+    },
+    {
+      "id": 7,
+      "caption": "在官方一组整文件解压测试里",
+      "scene": "比较吞吐",
+      "visible": [
+        13.2,
+        15.54
+      ],
+      "target": 14.5,
+      "beat": 14.5,
+      "offset_from_beat_ms": 0,
+      "action": [
+        14.27,
+        14.5,
+        14.69
+      ],
+      "method": "phonetic + score cue",
+      "frame": 435
+    },
+    {
+      "id": 8,
+      "caption": "验证过的程序比对照组快了大约五成",
+      "scene": "比值落位",
+      "visible": [
+        15.54,
+        18.19
+      ],
+      "target": 16.55,
+      "beat": 16.5,
+      "offset_from_beat_ms": 50,
+      "action": [
+        16.32,
+        16.55,
+        16.74
+      ],
+      "method": "phonetic + score cue",
+      "frame": 496
+    },
+    {
+      "id": 9,
+      "caption": "不过，假如 AI 把你的程序改快了",
+      "scene": "曲线提速",
+      "visible": [
+        18.19,
+        20.69
+      ],
+      "target": 20.05,
+      "beat": 20.0,
+      "offset_from_beat_ms": 50,
+      "action": [
+        19.82,
+        20.05,
+        20.24
+      ],
+      "method": "phonetic + score cue",
+      "frame": 602
+    },
+    {
+      "id": 10,
+      "caption": "它是想到了更好的办法",
+      "scene": "算法",
+      "visible": [
+        20.69,
+        22.78
+      ],
+      "target": 21.49,
+      "beat": 21.5,
+      "offset_from_beat_ms": -10,
+      "action": [
+        21.26,
+        21.49,
+        21.68
+      ],
+      "method": "phonetic + score cue",
+      "frame": 645
+    },
+    {
+      "id": 11,
+      "caption": "还是偷偷少干了点活儿？",
+      "scene": "剪直路径",
+      "visible": [
+        22.78,
+        25.18
+      ],
+      "target": 23.65,
+      "beat": 23.5,
+      "offset_from_beat_ms": 150,
+      "action": [
+        23.42,
+        23.65,
+        23.84
+      ],
+      "method": "phonetic + score cue",
+      "frame": 710
+    },
+    {
+      "id": 12,
+      "caption": "比如，把 3、1、3、2 从小到大排好",
+      "scene": "投放数字",
+      "visible": [
+        25.18,
+        28.44
+      ],
+      "target": 26.7,
+      "beat": 26.5,
+      "offset_from_beat_ms": 200,
+      "action": [
+        26.47,
+        26.7,
+        26.89
+      ],
+      "method": "phonetic + score cue",
+      "frame": 801
+    },
+    {
+      "id": 13,
+      "caption": "现在你当检查员",
+      "scene": "检查眼",
+      "visible": [
+        28.44,
+        30.02
+      ],
+      "target": 29.14,
+      "beat": 29.0,
+      "offset_from_beat_ms": 140,
+      "action": [
+        28.91,
+        29.14,
+        29.33
+      ],
+      "method": "phonetic + score cue",
+      "frame": 874
+    },
+    {
+      "id": 14,
+      "caption": "只看一条，从左往右，数字不能变小",
+      "scene": "三次相邻交换",
+      "visible": [
+        30.02,
+        32.94
+      ],
+      "target": 31.43,
+      "beat": 31.5,
+      "offset_from_beat_ms": -70,
+      "action": [
+        31.2,
+        31.43,
+        31.62
+      ],
+      "method": "phonetic + score cue",
+      "frame": 943
+    },
+    {
+      "id": 15,
+      "caption": "1、2、3、3",
+      "scene": "数字依次扫描",
+      "visible": [
+        32.94,
+        36.01
+      ],
+      "target": 34.36,
+      "beat": 34.5,
+      "offset_from_beat_ms": -140,
+      "action": [
+        34.13,
+        34.36,
+        34.55
+      ],
+      "method": "phonetic + score cue",
+      "frame": 1031
+    },
+    {
+      "id": 16,
+      "caption": "通过",
+      "scene": "通过印章",
+      "visible": [
+        36.01,
+        36.7
+      ],
+      "target": 36.09,
+      "beat": 36.0,
+      "offset_from_beat_ms": 90,
+      "action": [
+        36.01,
+        36.09,
+        36.28
+      ],
+      "method": "phonetic + score cue",
+      "frame": 1083
+    },
+    {
+      "id": 17,
+      "caption": "擦掉一个 3 呢？",
+      "scene": "少一个 3",
+      "visible": [
+        36.7,
+        38.22
+      ],
+      "target": 37.55,
+      "beat": 37.5,
+      "offset_from_beat_ms": 50,
+      "action": [
+        37.32,
+        37.55,
+        37.74
+      ],
+      "method": "phonetic + score cue",
+      "frame": 1126
+    },
+    {
+      "id": 18,
+      "caption": "1、2、3",
+      "scene": "再次扫描",
+      "visible": [
+        38.22,
+        40.57
+      ],
+      "target": 39.1,
+      "beat": 39.0,
+      "offset_from_beat_ms": 100,
+      "action": [
+        38.87,
+        39.1,
+        39.29
+      ],
+      "method": "phonetic + score cue",
+      "frame": 1173
+    },
+    {
+      "id": 19,
+      "caption": "也通过",
+      "scene": "也通过",
+      "visible": [
+        40.57,
+        41.43
+      ],
+      "target": 40.66,
+      "beat": 40.5,
+      "offset_from_beat_ms": 160,
+      "action": [
+        40.57,
+        40.66,
+        40.85
+      ],
+      "method": "phonetic + score cue",
+      "frame": 1220
+    },
+    {
+      "id": 20,
+      "caption": "那我把它们全擦了呢？",
+      "scene": "全部移除",
+      "visible": [
+        41.43,
+        43.32
+      ],
+      "target": 42.62,
+      "beat": 42.5,
+      "offset_from_beat_ms": 120,
+      "action": [
+        42.39,
+        42.62,
+        42.81
+      ],
+      "method": "phonetic + score cue",
+      "frame": 1279
+    },
+    {
+      "id": 21,
+      "caption": "你还真找不到两个排反的数",
+      "scene": "空序列",
+      "visible": [
+        43.93,
+        46.15
+      ],
+      "target": 43.69,
+      "beat": 43.5,
+      "offset_from_beat_ms": 190,
+      "action": [
+        43.93,
+        43.69,
+        43.88
+      ],
+      "method": "phonetic + score cue",
+      "frame": 1311
+    },
+    {
+      "id": 22,
+      "caption": "所以，排序还有第二条要求",
+      "scene": "计数纸带",
+      "visible": [
+        46.15,
+        48.69
+      ],
+      "target": 47.58,
+      "beat": 47.5,
+      "offset_from_beat_ms": 80,
+      "action": [
+        47.35,
+        47.58,
+        47.77
+      ],
+      "method": "phonetic + score cue",
+      "frame": 1427
+    },
+    {
+      "id": 23,
+      "caption": "每个数原来有几个，排完还得有几个",
+      "scene": "匹配原数",
+      "visible": [
+        48.69,
+        51.69
+      ],
+      "target": 51,
+      "beat": 51.0,
+      "offset_from_beat_ms": 0,
+      "action": [
+        50.77,
+        51,
+        51.19
+      ],
+      "method": "phonetic + score cue",
+      "frame": 1530
+    },
+    {
+      "id": 24,
+      "caption": "现在，交白卷就过不了关了",
+      "scene": "空输出不合格",
+      "visible": [
+        51.69,
+        54.4
+      ],
+      "target": 52.65,
+      "beat": 52.5,
+      "offset_from_beat_ms": 150,
+      "action": [
+        52.42,
+        52.65,
+        52.84
+      ],
+      "method": "phonetic + score cue",
+      "frame": 1580
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "repo": "mlx-community/Qwen3-TTS-12Hz-1.7B-CustomVoice-8bit",
+  "revision": "41d3337e8b7f2843a75841595fc14e4b9a7a4b96",
+  "modelPathEnv": "RATTLE_TTS",
+  "speaker": "Serena",
+  "lines": [
+    {
+      "take": "RATTLE_001_TAKE_01_v001",
+      "seed": 7851,
+      "text": "开发 Claude 的 Anthropic，刚开源了一门新编程语言，叫 Rattle。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_02_v001",
+      "seed": 7851,
+      "text": "它支持形式化验证。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_03_v001",
+      "seed": 7851,
+      "text": "也就是说，你可以用数学证明，检查程序有没有按要求做事。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_04_v001",
+      "seed": 7851,
+      "text": "那，跑起来有多快？",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_05_v001",
+      "seed": 7851,
+      "text": "在官方一组整文件解压测试里，验证过的程序比对照组快了大约五成。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_06_v001",
+      "seed": 7851,
+      "text": "不过，假如 AI 把你的程序改快了，",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_07_v001",
+      "seed": 7851,
+      "text": "它是想到了更好的办法，还是，偷偷少干了点活儿？",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_08_v001",
+      "seed": 7851,
+      "text": "比如，把三、一、三、二，从小到大排好。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_09_v001",
+      "seed": 7851,
+      "text": "现在你当检查员。只看一条，从左往右，数字不能变小。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_10_v001",
+      "seed": 7851,
+      "text": "一、二、三、三。通过。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_11_v001",
+      "seed": 7851,
+      "text": "擦掉一个三呢？一、二、三，也通过。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_12_v001",
+      "seed": 7851,
+      "text": "那我把它们，全擦了呢？",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_13_v001",
+      "seed": 7851,
+      "text": "你还真找不到两个排反的数。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_14_v001",
+      "seed": 7851,
+      "text": "所以，排序还有第二条要求。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_15_v001",
+      "seed": 7851,
+      "text": "每个数原来有几个，排完还得有几个。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    },
+    {
+      "take": "RATTLE_001_TAKE_16_v001",
+      "seed": 7851,
+      "text": "现在，交白卷就过不了关了。",
+      "params": {
+        "language": "chinese",
+        "instruct": "语速稍快，平静自然地播报一条科技新闻，数字吐字清楚。",
+        "temperature": 0.55,
+        "top_p": 0.92,
+        "top_k": 40,
+        "max_tokens": 189,
+        "speaker": "Serena"
+      }
+    }
+  ],
+  "tempo": 1.2
+}
