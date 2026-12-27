@@ -1,0 +1,317 @@
+{
+  "version": "v001.9",
+  "created_at": "2026-12-27T07:43:53.469Z",
+  "camera_sha256": "3fe5dbb8283807a8762252ef7c37bbadbe236e4d4cb2b4b02f9db0844eda9890",
+  "packed_cues_sha256": "ea3df531e031f4454cfeed5d54cb7f487e8aab7ce2ced3c266ebb32858b57c67",
+  "geometry": "Original model meshes with local surface relief, separate trajectories for both pairs of arms, active vehicles only.",
+  "geometry_files": {
+    "ground": "aa851201b410f5d00347efba09b76a78b9fea4b06407d58aaa41b095836904b9",
+    "left": "5cbae9fd9f971a433c648b31237d365d219b0bb53b3d87e5101f4d9557e65f76",
+    "right": "b7e6e2e2c529ce8a25c6689981e479c647e45cb3d0f99f41ed82afad0b19a618",
+    "terrain": "ddf71c323df58e4dd6ecb80f745f055bc9fe005cac2371e70ae3c8f1796922fd",
+    "bank": "7a70fc270ecb02b17f283144fa9873748576abc66ed766b691fc57d0ca1d75c2",
+    "booster": "f867ffb9a3d840b56605770fd329b71e9579576ff6295c5d34150c6106bc72a4",
+    "ship": "da415946d04cf5135136396b9ebcf92a4e63ebdad866b4c22eb3576198b2c878",
+    "stack": "e33fc9243dfca2d6df0ac073ab3689d888fc80197dd9eb2ecac781d4a2748edf"
+  },
+  "camera": {
+    "samples": 24000,
+    "crossings": 0,
+    "method": "Triangle intersections on local-space chords joining the seven shutter samples and one inter-frame sample. Nearest distances are measured at the samples.",
+    "segments": [
+      {
+        "name": "approach",
+        "closest": {
+          "subject": "bank:0",
+          "t": 3.258333333,
+          "frame": 195.49999997999998,
+          "distance_m": 1.278850385
+        },
+        "crossings": 0
+      },
+      {
+        "name": "orbit-1",
+        "closest": {
+          "subject": "stack:41",
+          "t": 9.286333333,
+          "frame": 557.17999998,
+          "distance_m": 42.679776254
+        },
+        "crossings": 0
+      },
+      {
+        "name": "transfer-1",
+        "closest": {
+          "subject": "booster:42",
+          "t": 14.381333333,
+          "frame": 862.8799999800001,
+          "distance_m": 65.008121439
+        },
+        "crossings": 0
+      },
+      {
+        "name": "orbit-2",
+        "closest": {
+          "subject": "booster:42",
+          "t": 19.080333333,
+          "frame": 1144.81999998,
+          "distance_m": 22.958294292
+        },
+        "crossings": 0
+      },
+      {
+        "name": "transfer-2",
+        "closest": {
+          "subject": "ground:0",
+          "t": 24.431333333,
+          "frame": 1465.87999998,
+          "distance_m": 35.071768872
+        },
+        "crossings": 0
+      },
+      {
+        "name": "orbit-3",
+        "closest": {
+          "subject": "ship:44",
+          "t": 38.75,
+          "frame": 2325,
+          "distance_m": 18.878499966
+        },
+        "crossings": 0
+      },
+      {
+        "name": "exit",
+        "closest": {
+          "subject": "terrain:0",
+          "t": 49.991666667,
+          "frame": 2999.50000002,
+          "distance_m": 44.144584527
+        },
+        "crossings": 0
+      }
+    ]
+  },
+  "visibility": {
+    "method": "21 hull probes per frame, compare first opaque intersections. Excludes fog, transparency and gate bounds. A separate frustum test covers the closing view.",
+    "windows": [
+      {
+        "subject": "stack:41",
+        "start_s": 6,
+        "end_s": 12.5,
+        "frames": 391,
+        "center_occluded_frames": 0,
+        "solid_occlusion": []
+      },
+      {
+        "subject": "booster:42",
+        "start_s": 15.833333333333334,
+        "end_s": 22.333333333333332,
+        "frames": 391,
+        "center_occluded_frames": 0,
+        "solid_occlusion": [
+          {
+            "first": 1318,
+            "last": 1332,
+            "peak": 0.09523809523809523,
+            "peak_frame": 1330,
+            "objects": {
+              "right:2": 17
+            }
+          },
+          {
+            "first": 1334,
+            "last": 1340,
+            "peak": 0.14285714285714285,
+            "peak_frame": 1339,
+            "objects": {
+              "right:2": 13
+            }
+          }
+        ]
+      },
+      {
+        "subject": "ship:44",
+        "start_s": 35.5,
+        "end_s": 42,
+        "frames": 391,
+        "center_occluded_frames": 4,
+        "solid_occlusion": [
+          {
+            "first": 2481,
+            "last": 2486,
+            "peak": 0.15789473684210525,
+            "peak_frame": 2481,
+            "objects": {
+              "left:1": 14
+            }
+          },
+          {
+            "first": 2488,
+            "last": 2494,
+            "peak": 0.2631578947368421,
+            "peak_frame": 2490,
+            "objects": {
+              "left:1": 20
+            }
+          },
+          {
+            "first": 2496,
+            "last": 2516,
+            "peak": 0.21052631578947367,
+            "peak_frame": 2498,
+            "objects": {
+              "left:1": 42
+            }
+          },
+          {
+            "first": 2519,
+            "last": 2520,
+            "peak": 0.05263157894736842,
+            "peak_frame": 2519,
+            "objects": {
+              "left:1": 2
+            }
+          }
+        ]
+      },
+      {
+        "subject": "booster:42",
+        "start_s": 22.35,
+        "end_s": 28.48,
+        "frames": 368,
+        "center_occluded_frames": 73,
+        "solid_occlusion": [
+          {
+            "first": 1341,
+            "last": 1547,
+            "peak": 0.2857142857142857,
+            "peak_frame": 1358,
+            "objects": {
+              "right:2": 612
+            }
+          },
+          {
+            "first": 1549,
+            "last": 1708,
+            "peak": 0.42857142857142855,
+            "peak_frame": 1679,
+            "objects": {
+              "right:2": 808,
+              "ground:0": 57
+            }
+          }
+        ]
+      },
+      {
+        "subject": "ship:44",
+        "start_s": 42.016666666666666,
+        "end_s": 49.983333333333334,
+        "frames": 479,
+        "center_occluded_frames": 0,
+        "solid_occlusion": [
+          {
+            "first": 2521,
+            "last": 2532,
+            "peak": 0.10526315789473684,
+            "peak_frame": 2521,
+            "objects": {
+              "left:1": 20
+            }
+          },
+          {
+            "first": 2543,
+            "last": 2544,
+            "peak": 0.05263157894736842,
+            "peak_frame": 2543,
+            "objects": {
+              "left:1": 2
+            }
+          },
+          {
+            "first": 2546,
+            "last": 2619,
+            "peak": 0.15789473684210525,
+            "peak_frame": 2560,
+            "objects": {
+              "left:1": 106
+            }
+          },
+          {
+            "first": 2768,
+            "last": 2784,
+            "peak": 0.05263157894736842,
+            "peak_frame": 2768,
+            "objects": {
+              "right:1": 17
+            }
+          },
+          {
+            "first": 2791,
+            "last": 2797,
+            "peak": 0.05263157894736842,
+            "peak_frame": 2791,
+            "objects": {
+              "right:1": 7
+            }
+          },
+          {
+            "first": 2809,
+            "last": 2827,
+            "peak": 0.10526315789473684,
+            "peak_frame": 2814,
+            "objects": {
+              "right:1": 24
+            }
+          },
+          {
+            "first": 2842,
+            "last": 2999,
+            "peak": 0.10526315789473684,
+            "peak_frame": 2897,
+            "objects": {
+              "right:1": 261
+            }
+          }
+        ],
+        "full_view_from_47_75s": {
+          "frames": 135,
+          "min_clear_sightlines": 17,
+          "center_blocked_frames": 0
+        }
+      },
+      {
+        "subject": "booster:42",
+        "start_s": 47.75,
+        "end_s": 49.983333333333334,
+        "frames": 135,
+        "center_occluded_frames": 0,
+        "solid_occlusion": [
+          {
+            "first": 2865,
+            "last": 2999,
+            "peak": 0.047619047619047616,
+            "peak_frame": 2865,
+            "objects": {
+              "right:2": 135
+            }
+          }
+        ],
+        "full_view_from_47_75s": {
+          "frames": 135,
+          "min_clear_sightlines": 20,
+          "center_blocked_frames": 0
+        }
+      }
+    ]
+  },
+  "approach": {
+    "arm_vehicle_pairs": 3272,
+    "interior_edge_face_crossings": 0,
+    "margin_mm": 0.2,
+    "method": "Vertex and triangle BVHs over both closed arm meshes, each rigidly rotated around its own hinge for the final vertical descent. Interior edge crossings only, excluding tangencies, coplanar touch and hits within 0.2 mm of a triangle boundary. Contact footprints tested separately."
+  },
+  "run_id": "RUN_33f3ee2c-f13a-4ee0-87ec-c2ee97fa7749",
+  "generation_id": "STARSHIP_FPV_V001_R009_001",
+  "mesh_match_to_render": true,
+  "cue_match_to_render": true
+}

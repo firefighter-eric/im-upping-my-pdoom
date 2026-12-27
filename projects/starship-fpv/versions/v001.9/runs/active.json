@@ -1,0 +1,177 @@
+{
+  "version": "v001.9",
+  "reference": "v001.8",
+  "sha256": "ea3df531e031f4454cfeed5d54cb7f487e8aab7ce2ced3c266ebb32858b57c67",
+  "previous_sha256": "4f278b06a539dc53fca92f022057ca990c163fa454b6c2ee4bf29040c2385ee8",
+  "sample_count": 21000,
+  "independent_regeneration": true,
+  "unchanged_primary_pose_and_exhaust_samples": 12691,
+  "active_samples_by_id": {
+    "41": 5810,
+    "42": 6160,
+    "44": 9030
+  },
+  "same_full_opening_samples": 1264,
+  "identical_camera_samples": 12691,
+  "different_camera_samples": 6629,
+  "changed_camera_frame_bounds_in_common_duration": [
+    1812.82,
+    2759.18
+  ],
+  "extended_frames": 240,
+  "checked_separate_arm_motion": true,
+  "exactly_one_actor_after_fade_samples": 16429,
+  "exactly_one_actor_from_full_frame": 233,
+  "dual_catch_samples": 2940,
+  "parked_actor_restore_frame": 2580,
+  "trail_coverage_from_178_to_234": [
+    28,
+    28,
+    28,
+    28,
+    28,
+    28,
+    28,
+    28,
+    28,
+    27,
+    27,
+    27,
+    27,
+    26,
+    26,
+    25,
+    25,
+    24,
+    23,
+    23,
+    22,
+    21,
+    20,
+    19,
+    18,
+    17,
+    16,
+    15,
+    15,
+    13,
+    12,
+    12,
+    10,
+    9,
+    9,
+    8,
+    7,
+    6,
+    5,
+    5,
+    4,
+    3,
+    3,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "preflight": {
+    "wide_samples": 1264,
+    "wide_count": [
+      35,
+      37
+    ],
+    "fade_seconds": [
+      3,
+      3.88
+    ],
+    "single_actor_samples": 16429,
+    "actor_count_until_reveal": 1,
+    "active_samples": {
+      "41": 5810,
+      "42": 6160,
+      "44": 9030
+    },
+    "handoffs": [
+      {
+        "first_frame": 830,
+        "seconds": 13.825,
+        "exit": "left",
+        "enter": "right",
+        "subjects": [
+          {
+            "id": 41,
+            "min_hull_gap_m": 11.214093,
+            "min_plume_gap_m": 1.862177
+          },
+          {
+            "id": 42,
+            "min_hull_gap_m": 21.277995,
+            "min_plume_gap_m": 3.659805
+          }
+        ]
+      },
+      {
+        "first_frame": 1710,
+        "seconds": 28.491666666666667,
+        "exit": "bottom",
+        "enter": "top",
+        "subjects": [
+          {
+            "id": 42,
+            "min_hull_gap_m": 110.960414,
+            "min_plume_gap_m": 158.470057
+          },
+          {
+            "id": 44,
+            "min_hull_gap_m": 396.70404,
+            "min_plume_gap_m": 395.683309
+          }
+        ]
+      }
+    ],
+    "prior_catch_min_view_gap_m": 12.158598,
+    "two_actor_samples": 2940,
+    "restore_behind_frame": 2580,
+    "both_in_frame_from_s": 47.75,
+    "both_in_frame_samples": 942,
+    "gate_margin": 0.025807,
+    "final_gate_booster_t2_ship_t1": [
+      [
+        0.086313,
+        0.18605,
+        0.408345,
+        0.604022
+      ],
+      [
+        0.225006,
+        0.361992,
+        0.38377,
+        0.767761
+      ],
+      [
+        0.451974,
+        0.666276,
+        0.207475,
+        0.460644
+      ],
+      [
+        0.693881,
+        0.943049,
+        0.196587,
+        0.846326
+      ]
+    ],
+    "final_distance_xy_m": 530.212174,
+    "tower_separation_m": 374.724393
+  },
+  "check_time": "2026-12-27T07:43:51.685Z"
+}

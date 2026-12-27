@@ -1,0 +1,70 @@
+{
+  "cues.bin": {
+    "sha256": "ef36ece8338c258b51cf2af9248023cf822192092b1fd0fadadfbe34e542b47d",
+    "identical_to_v001_5": true
+  },
+  "volume.bin": {
+    "sha256": "f2bb8db9add021bf7447eab3ca96685141ee2da3bde157f92e9ab565dd8c3f75",
+    "identical_to_v001_5": true
+  },
+  "coast.rgba": {
+    "sha256": "8f8610f21842027d946ac8c4dffa0a83d6512a88493a9ce0bd908ad08734bcd2",
+    "identical_to_v001_5": true
+  },
+  "terrain.mesh": {
+    "sha256": "c8edd7e7820b95b07a4946648dee7ea250d37ed1be228ffdd0ed628fe961d305",
+    "identical_to_v001_5": true
+  },
+  "bank.mesh": {
+    "sha256": "7a70fc270ecb02b17f283144fa9873748576abc66ed766b691fc57d0ca1d75c2",
+    "identical_to_v001_5": true
+  },
+  "stack.mesh": {
+    "sha256": "5935174a83ad30c52f5417c777091e5565833275fc346804bd9059789ac6816a",
+    "identical_to_v001_5": true
+  },
+  "ship.mesh": {
+    "sha256": "947e89e9daf2471cdee4f0a746f5446235d7efe80ae8c8e8a2590a8aa02a69ea",
+    "identical_to_v001_5": true
+  },
+  "booster.mesh": {
+    "sha256": "ccd76d06d9378763073f7d4810df73dca6cb62582be3db412d6b8a12f1e73e36",
+    "identical_to_v001_5": true
+  },
+  "ground.mesh": {
+    "sha256": "d1ced09693ae538a57d8c1fa07e55b061f85b8787945b3104e0c9809732d1e57",
+    "identical_to_v001_5": true
+  },
+  "left.mesh": {
+    "sha256": "5cbae9fd9f971a433c648b31237d365d219b0bb53b3d87e5101f4d9557e65f76",
+    "identical_to_v001_5": true
+  },
+  "right.mesh": {
+    "sha256": "b7e6e2e2c529ce8a25c6689981e479c647e45cb3d0f99f41ed82afad0b19a618",
+    "identical_to_v001_5": true
+  },
+  "stack.surface": {
+    "sha256": "81b85524a5ee8059e92f429175014c62bc077605a0dfe57669672ea812f7deea",
+    "identical_to_v001_5": true
+  },
+  "ship.surface": {
+    "sha256": "060fe5610682f5c102b14c306a4c1d45993eb5b149f02fbc1a6df57cfb3a8b66",
+    "identical_to_v001_5": true
+  },
+  "booster.surface": {
+    "sha256": "4f904fd5b33b5404e54693742c60c29231c49c5d0dcb5050e2ae05254c6df4c3",
+    "identical_to_v001_5": true
+  },
+  "ground.surface": {
+    "sha256": "82c44dff898b73d3c476057177c73e116568e7d7ffa0566358b04727bf16fa0c",
+    "identical_to_v001_5": true
+  },
+  "left.surface": {
+    "sha256": "338c38ceb16782751ae8cac680eea617cc7e5b6813679f1072cc0ce04e9009f9",
+    "identical_to_v001_5": true
+  },
+  "right.surface": {
+    "sha256": "338c38ceb16782751ae8cac680eea617cc7e5b6813679f1072cc0ce04e9009f9",
+    "identical_to_v001_5": true
+  }
+}

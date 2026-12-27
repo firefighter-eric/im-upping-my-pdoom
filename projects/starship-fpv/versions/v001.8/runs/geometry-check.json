@@ -1,0 +1,127 @@
+{
+  "source": "v001.7",
+  "version": "v001.8",
+  "static_meshes": {
+    "terrain.mesh": {
+      "sha256": "c8edd7e7820b95b07a4946648dee7ea250d37ed1be228ffdd0ed628fe961d305",
+      "identical_to_v001_7": true
+    },
+    "ground.mesh": {
+      "sha256": "d1ced09693ae538a57d8c1fa07e55b061f85b8787945b3104e0c9809732d1e57",
+      "identical_to_v001_7": true
+    },
+    "bank.mesh": {
+      "sha256": "7a70fc270ecb02b17f283144fa9873748576abc66ed766b691fc57d0ca1d75c2",
+      "identical_to_v001_7": true
+    },
+    "left.mesh": {
+      "sha256": "5cbae9fd9f971a433c648b31237d365d219b0bb53b3d87e5101f4d9557e65f76",
+      "identical_to_v001_7": true
+    },
+    "right.mesh": {
+      "sha256": "b7e6e2e2c529ce8a25c6689981e479c647e45cb3d0f99f41ed82afad0b19a618",
+      "identical_to_v001_7": true
+    },
+    "ground.surface": {
+      "sha256": "82c44dff898b73d3c476057177c73e116568e7d7ffa0566358b04727bf16fa0c",
+      "identical_to_v001_7": true
+    },
+    "left.surface": {
+      "sha256": "338c38ceb16782751ae8cac680eea617cc7e5b6813679f1072cc0ce04e9009f9",
+      "identical_to_v001_7": true
+    },
+    "right.surface": {
+      "sha256": "338c38ceb16782751ae8cac680eea617cc7e5b6813679f1072cc0ce04e9009f9",
+      "identical_to_v001_7": true
+    },
+    "volume.bin": {
+      "sha256": "f2bb8db9add021bf7447eab3ca96685141ee2da3bde157f92e9ab565dd8c3f75",
+      "identical_to_v001_7": true
+    },
+    "coast.rgba": {
+      "sha256": "8f8610f21842027d946ac8c4dffa0a83d6512a88493a9ce0bd908ad08734bcd2",
+      "identical_to_v001_7": true
+    }
+  },
+  "vehicles": {
+    "booster": {
+      "original_vertices": 1586717,
+      "original_triangles": 1871276,
+      "bevelled_tiles": 0,
+      "shell_rings": 34,
+      "service_panels": 15,
+      "raceway_clamps": 15,
+      "added_vertices": 110835,
+      "added_triangles": 139004,
+      "original_topology_retained": true,
+      "base_changes_only_on_tiles": true,
+      "altered_tile_corners": 0,
+      "maximum_corner_offset_m": 0,
+      "minimum_new_normal_length": 0.9999999599540987,
+      "minimum_new_triangle_area_m2": 0,
+      "collapsed_clamp_cap_triangles": 1200,
+      "coincident_edge_triangles": 1200,
+      "minimum_positive_triangle_area_m2": 0.000004512503016801785,
+      "maximum_new_radius_m": 4.783554856043372,
+      "vertices": 1697552,
+      "triangles": 2010280,
+      "preflight_assembly_match": true,
+      "mesh_sha256": "ea2e95d09a54b0798653172e9bb90adc4c55eed780709688cafe22604f257418",
+      "finish_sha256": "60a1cf03004f9a6edd79b62a8629e103a63f93db33bf45e0dfacb26b8a698570"
+    },
+    "ship": {
+      "original_vertices": 825281,
+      "original_triangles": 864826,
+      "bevelled_tiles": 19195,
+      "shell_rings": 19,
+      "service_panels": 7,
+      "raceway_clamps": 30,
+      "added_vertices": 518501,
+      "added_triangles": 283048,
+      "original_topology_retained": true,
+      "base_changes_only_on_tiles": true,
+      "altered_tile_corners": 115170,
+      "maximum_corner_offset_m": 0.022519906278618662,
+      "minimum_new_normal_length": 0.9999999561842462,
+      "minimum_new_triangle_area_m2": 0,
+      "collapsed_clamp_cap_triangles": 2400,
+      "coincident_edge_triangles": 2400,
+      "minimum_positive_triangle_area_m2": 0.000004405573796112996,
+      "maximum_new_radius_m": 7.582369120502237,
+      "vertices": 1343782,
+      "triangles": 1147874,
+      "preflight_assembly_match": true,
+      "mesh_sha256": "1766c2aba706de6b6b0799865172f0de42a88fec3ea9016628de0d104b687602",
+      "finish_sha256": "8220f50f94167d932c0838d090d87e6aed1f1ad20337208822be8a762e85bbd2"
+    },
+    "stack": {
+      "original_vertices": 2455049,
+      "original_triangles": 2806758,
+      "bevelled_tiles": 19195,
+      "shell_rings": 53,
+      "service_panels": 22,
+      "raceway_clamps": 45,
+      "added_vertices": 629336,
+      "added_triangles": 422052,
+      "original_topology_retained": true,
+      "base_changes_only_on_tiles": true,
+      "altered_tile_corners": 115170,
+      "maximum_corner_offset_m": 0.022518036624439484,
+      "minimum_new_normal_length": 0.9999999534200253,
+      "minimum_new_triangle_area_m2": 0,
+      "collapsed_clamp_cap_triangles": 3600,
+      "coincident_edge_triangles": 3600,
+      "minimum_positive_triangle_area_m2": 0.000004370779804423638,
+      "maximum_new_radius_m": 8.136179442610983,
+      "vertices": 3084385,
+      "triangles": 3228810,
+      "preflight_assembly_match": true,
+      "mesh_sha256": "234a260efbdc9daf823ffa0f663690121dea6f4866d0641f65b1c4ecebbd8f6b",
+      "finish_sha256": "8a5d28d796be2100eb24606ee0588f3a98ab17eada126e4835aa0dc92666dc5d"
+    }
+  },
+  "metal_sha256": "b0501f1601b2261179bf511c346664027c2789ad265fae91cb1c689d26a35975",
+  "preflight_shader_match": true,
+  "note": "The 36 mm side tabs on each of the added clamps converge at the tip. Per clamp 80 zero-area triangles with coincident corners have no ray coverage. All other added faces have positive area.",
+  "checked_at": "2026-12-27T06:55:53.836Z"
+}

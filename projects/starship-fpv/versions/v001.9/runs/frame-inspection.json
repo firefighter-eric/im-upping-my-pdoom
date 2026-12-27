@@ -1,0 +1,107 @@
+{
+  "version": "v001.9",
+  "masters": [
+    {
+      "version": "v001.7",
+      "sha256": "e7696b55b08651141c55f2883f00a59851f38dbe1749d823a9a7cb162b06f732"
+    },
+    {
+      "version": "v001.9",
+      "sha256": "26fb712c4f7a7cf389235e317b8a1a06e52171eade4e236391a0e24ad0ff5078"
+    }
+  ],
+  "width": 472,
+  "height": 384,
+  "source_scale": 1,
+  "crops": [
+    {
+      "frame": 374,
+      "x": 124,
+      "y": 788,
+      "label": "exhaust"
+    },
+    {
+      "frame": 1145,
+      "x": 124,
+      "y": 382,
+      "label": "booster steel"
+    },
+    {
+      "frame": 2306,
+      "x": 124,
+      "y": 205,
+      "label": "heat shield"
+    }
+  ],
+  "flight_frames": [
+    80,
+    374,
+    555,
+    961,
+    1382,
+    1988,
+    2306,
+    2574,
+    2999
+  ],
+  "transfer_frames": [
+    744,
+    797,
+    815,
+    828,
+    850,
+    881,
+    1650,
+    1698,
+    1710,
+    1777,
+    1808,
+    1930
+  ],
+  "pullback_frames": [
+    2480,
+    2574,
+    2640,
+    2712,
+    2772,
+    2820,
+    2850,
+    2880,
+    2999
+  ],
+  "full_size_frames": [
+    2999,
+    2574,
+    1382
+  ],
+  "outputs": [
+    {
+      "path": "detail.png",
+      "sha256": "13c2bb06f5dd3adf54d132fcbf0d7cfcfd609a1016376894fbf7d674d7afbf48"
+    },
+    {
+      "path": "flight.png",
+      "sha256": "86f7f3b45adadf07084b87f17e6be3be6de1b16a3b8d960e18f1900d1851497d"
+    },
+    {
+      "path": "transfers.png",
+      "sha256": "2f72c236f704026a5fcdd5aba05511bef68599fa678aeafd06bc6c7c8b42e6d7"
+    },
+    {
+      "path": "pullback.png",
+      "sha256": "4b9083f5ca57dfac127ca326b6d615f33dfbaffbcb55e686d69d4f98cd01652a"
+    },
+    {
+      "path": "dual-catch.png",
+      "sha256": "c2d3b580e23a22f9c2f78d105e3d698fbe0553f09649a291f51411cb461f1378"
+    },
+    {
+      "path": "ship-catch.png",
+      "sha256": "99f9904e3aa3e7c1ddb13c07fa3a52399f314c095e88819efffe1088ef42896d"
+    },
+    {
+      "path": "booster-catch.png",
+      "sha256": "5dc170f8e8e249dae0600a949039c2bf8d7516a1a045a25830b49f602ac23bce"
+    }
+  ]
+}

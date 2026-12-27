@@ -1,0 +1,59 @@
+{
+  "sha256": "26fb712c4f7a7cf389235e317b8a1a06e52171eade4e236391a0e24ad0ff5078",
+  "matched_previous_mix": {
+    "start_s": 0,
+    "end_s": 43.5,
+    "correlation": 1,
+    "rms_dbfs": -13.200656351135427
+  },
+  "continued_music": {
+    "start_s": 45.1,
+    "end_s": 48.8,
+    "correlation": 0.9992445191043792,
+    "rms_dbfs": -12.320679600015813
+  },
+  "fade_100ms": [
+    {
+      "start_s": 48.8,
+      "end_s": 48.9,
+      "correlation": 0.8986981560072783,
+      "rms_dbfs": -21.813929324043233
+    },
+    {
+      "start_s": 49,
+      "end_s": 49.1,
+      "correlation": 0.851474801538213,
+      "rms_dbfs": -16.241270802052348
+    },
+    {
+      "start_s": 49.2,
+      "end_s": 49.300000000000004,
+      "correlation": 0.02839180953852431,
+      "rms_dbfs": -27.752156351652587
+    },
+    {
+      "start_s": 49.4,
+      "end_s": 49.5,
+      "correlation": 0.13976353706651792,
+      "rms_dbfs": -33.45572271827044
+    },
+    {
+      "start_s": 49.6,
+      "end_s": 49.7,
+      "correlation": 0.00387374593637858,
+      "rms_dbfs": -36.61872687859902
+    },
+    {
+      "start_s": 49.8,
+      "end_s": 49.9,
+      "correlation": -0.1192257286558281,
+      "rms_dbfs": -45.5450358130999
+    },
+    {
+      "start_s": 49.9,
+      "end_s": 50,
+      "correlation": -0.023236796271157246,
+      "rms_dbfs": -58.3018237010804
+    }
+  ]
+}

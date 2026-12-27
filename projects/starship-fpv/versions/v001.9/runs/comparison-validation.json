@@ -1,0 +1,175 @@
+{
+  "version": "v001.9",
+  "run_id": "RUN_33f3ee2c-f13a-4ee0-87ec-c2ee97fa7749",
+  "film": {
+    "role": "comparison",
+    "file": "starship-v001.7-vs-v001.9.mp4",
+    "sha256": "fc3df80ecd3a74cf6110beae681217e5fa1dd77daa1da0fca3903deae9e31217",
+    "size_bytes": 139545489,
+    "video": {
+      "codec": "h264",
+      "width": 1440,
+      "height": 1280,
+      "pixel_format": "yuv420p",
+      "frame_count": 3000,
+      "frame_rate": "60/1",
+      "time_base": "1/15360",
+      "duration_seconds": 50,
+      "regular_pts_from_zero": true,
+      "decoded_unique_frames": 3000,
+      "duplicates": 0,
+      "decoded_frame_hashes_sha256": "5ca2a389593fd8d3eccb38327090d49806dddd4d6393a3550c62834d17563189",
+      "subtitle_streams": 0
+    },
+    "audio": {
+      "codec": "aac",
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 50,
+      "identical_aac_packets_to_clip": true,
+      "packet_hash": "SHA256=dbf15a4e3668933e215768a913fb79f8e5c8bd26b7f3e4bcd9f66f10bebee8f5"
+    },
+    "full_decode": "passed"
+  },
+  "sides": {
+    "sample_format": "yuv420p",
+    "comparison_resolution": [
+      144,
+      256
+    ],
+    "filter": "area",
+    "side_width": 720,
+    "left": {
+      "reference": "v001.7",
+      "frames": 3000,
+      "luma_psnr_db": 55.35619009,
+      "worst_luma_psnr_db": 52.60525944,
+      "worst_frame": 1513,
+      "chroma_psnr_db": 57.84941573,
+      "opposite_reference_luma_psnr_db": 19.57848853,
+      "prior_frame_luma_psnr_db": 32.18324957,
+      "next_frame_luma_psnr_db": 32.18203854,
+      "neighbour_matched_better_frames": []
+    },
+    "right": {
+      "reference": "v001.9",
+      "frames": 3000,
+      "luma_psnr_db": 54.87663556,
+      "worst_luma_psnr_db": 52.63307557,
+      "worst_frame": 2940,
+      "chroma_psnr_db": 57.47280263,
+      "opposite_reference_luma_psnr_db": 19.57592959,
+      "prior_frame_luma_psnr_db": 32.07063823,
+      "next_frame_luma_psnr_db": 32.06967579,
+      "neighbour_matched_better_frames": []
+    },
+    "frame_checks": {
+      "left": {
+        "black_frames": 0,
+        "black_threshold_mean_luma_8bit": 22,
+        "lowest_mean_luma": 73.8995497,
+        "tested_moving_frames": 2760,
+        "identical_adjacent_luma": 0,
+        "min_adjacent_mae": 0
+      },
+      "right": {
+        "black_frames": 0,
+        "black_threshold_mean_luma_8bit": 22,
+        "lowest_mean_luma": 73.49669054,
+        "tested_moving_frames": 3000,
+        "identical_adjacent_luma": 0,
+        "min_adjacent_mae": 0.10313585
+      }
+    }
+  },
+  "exposure": {
+    "whole_frame_range_inclusive": [
+      1080,
+      1199
+    ],
+    "v001_7": {
+      "mean_luma_8bit": 123.74945588,
+      "max_adjacent_step": 0.7153049,
+      "largest_step_incoming_frame": 1163
+    },
+    "v001_9": {
+      "mean_luma_8bit": 128.87885697,
+      "max_adjacent_step": 0.83222114,
+      "largest_step_incoming_frame": 1192
+    }
+  },
+  "playback": {
+    "checkpoints": [
+      0.068804042,
+      1.010511,
+      3.0104435,
+      6.010628167,
+      9.26876925,
+      12.518765375,
+      14.185417833,
+      15.835958875,
+      19.097405042,
+      22.351990083,
+      23.039023375,
+      24.185315,
+      27.172334458,
+      28.922300708,
+      31.172317,
+      33.151947083,
+      34.172259,
+      35.505668292,
+      38.760306167,
+      42.013988042,
+      42.910334958,
+      44.013947208,
+      46.014047542,
+      47.513923167,
+      48.84724925,
+      49.972236958
+    ],
+    "date": "2026-12-27T08:33:49Z",
+    "duration": 50,
+    "engine": "macOS AVPlayer",
+    "errors": 0,
+    "muted": true,
+    "rate": 1,
+    "seeks": [
+      [
+        42.7,
+        42.7,
+        43.199923833
+      ],
+      [
+        9.25,
+        9.25,
+        9.731186875
+      ],
+      [
+        22.85,
+        22.85,
+        23.349676416
+      ],
+      [
+        28.9,
+        28.9,
+        29.399643583
+      ],
+      [
+        49.1,
+        49.1,
+        49.59965125
+      ],
+      [
+        33.8,
+        33.8,
+        34.299635958
+      ],
+      [
+        2,
+        2,
+        2.499614834
+      ]
+    ],
+    "status": "passed"
+  }
+}

@@ -1,0 +1,601 @@
+{
+  "project_id": "STARSHIP_FPV",
+  "version": "v001.11",
+  "variant": "preview",
+  "generation_id": "STARSHIP_FPV_V001_R011_001",
+  "run_id": "RUN_ce86edf7-638b-44bf-b988-39ce91373c9b",
+  "checked_at": "2026-12-27T14:45:11.409Z",
+  "agent_review_only": true,
+  "human_approval": "pending",
+  "master_sha256": "cb34e8a64f18f6dfb3c76f6a7ea4fba1d7cb5e84c842d1f72c4a4952e974a018",
+  "reviewed_sheets": [
+    "opening",
+    "ascent",
+    "bridge",
+    "second_climb",
+    "recovery",
+    "closing",
+    "sequence",
+    "keyframes",
+    "flame",
+    "arm",
+    "atlas",
+    "descent"
+  ],
+  "sheet_observations": 224,
+  "distinct_sheet_frames": 202,
+  "scope": "Agent review. Mac AVPlayer was muted for technical playback through the last frames and seek checks. Separate audio extracts were auditioned. Visual checks use contact sheets, selected adjacent frames and measurements on decoded frames, not a claim of unaided real-time screening by a person.",
+  "additional_frame_reviews": [
+    {
+      "frames": [
+        395,
+        401,
+        405,
+        409,
+        418
+      ],
+      "observation": "Sunlight catches the rising vehicle between layers of dust as the camera pushes in. The luma increase follows the emerging metal."
+    },
+    {
+      "frames": [
+        660
+      ],
+      "observation": "The dark bank rectangle previously projected just left of the exhaust is absent. Local sea tone is continuous."
+    },
+    {
+      "frames": [
+        964,
+        968,
+        973,
+        977,
+        983,
+        1006
+      ],
+      "observation": "Edge of the stack leaves the left side. The frame is empty at the transfer. Incoming booster engines cross the right edge."
+    },
+    {
+      "frames": [
+        1692,
+        1698,
+        1702,
+        1706,
+        1713
+      ],
+      "observation": "Fast parallax on the nearby tower truss accounts for high frame differences. The captured booster stays on its pins."
+    },
+    {
+      "frames": [
+        1919,
+        1925,
+        1931,
+        1932,
+        1933,
+        1940,
+        1945,
+        1949,
+        1951,
+        1957
+      ],
+      "observation": "The cloud bank and coastline remain legible as the camera climbs away from the pad. Ship acquisition remains off screen."
+    },
+    {
+      "frames": [
+        2468,
+        2486,
+        2487,
+        2488,
+        2489,
+        2490,
+        2494,
+        2545
+      ],
+      "observation": "The black shield and the metallic flank remain legible through the previous whiteout. Haze is concentrated behind the ship. Sun rim and steam remain visible."
+    },
+    {
+      "ranges_inclusive": [
+        [
+          2697,
+          2704
+        ],
+        [
+          2705,
+          2712
+        ],
+        [
+          2737,
+          2742
+        ]
+      ],
+      "observation": "A grazing highlight shifts across the steel at 45 s. The primary silhouette is continuous there. The foreground arm briefly intersects the line of sight to the center at frames 2738 through 2741."
+    },
+    {
+      "frames": [
+        3305,
+        3380,
+        3415,
+        3429,
+        3430,
+        3431,
+        3450,
+        3473
+      ],
+      "observation": "Both towers and captured vehicles fit in the shot through the final beat. The camera comes to rest while the dust continues to move."
+    }
+  ],
+  "audio_extracts": [
+    {
+      "file": "preview",
+      "seconds": [
+        0,
+        8.3
+      ],
+      "observation": "Rocket rumble alone, followed by the first music attack at five seconds."
+    },
+    {
+      "file": "ship-descent",
+      "seconds": [
+        0,
+        11.5
+      ],
+      "observation": "The stereo AAC excerpt starts in the middle of the musical phrase as expected. No audible interruption near the turn or capture."
+    },
+    {
+      "file": "preview",
+      "seconds": [
+        47.2,
+        57.9
+      ],
+      "observation": "The last sung phrase resolves into the accent and decays to a quiet tail."
+    }
+  ],
+  "limitations": "720 by 1280 preview. Procedural media, not a CFD simulation. Fast genuine parallax, reflections, rolling mist, and short partial occlusion by the catch arms are retained. Excerpt packet-copy and equal-seek PCM match. Continuous-from-zero and direct-seek PCM are not sample-identical.",
+  "technical_qa": "passed",
+  "approval": "pending",
+  "tools": {
+    "node": "v25.8.2",
+    "clang": "Apple clang version 21.0.0 (clang-2100.5.3.3)",
+    "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 8.1.2 Copyright (c) 2007-2026 the FFmpeg developers",
+    "swift": "Apple Swift version 6.4.4 (swiftlang-6.4.4.3.6 clang-2100.5.3.3)"
+  },
+  "parent": {
+    "version": "v001.10",
+    "sha256": "08918bd9e839cadb92465dbc90492901188bb542f61250704ea081b877b5423a",
+    "run_id": "RUN_1f6f0306-1e77-4cb6-8065-8559987e0002"
+  },
+  "closeup_comparison": {
+    "path": "outputs/starship-v001.11-descent-half-speed.mp4",
+    "sha256": "3e408cdc6cd153b01b2987ae47b8a3c856c74106fac4247a41b283eab0736b47",
+    "size_bytes": 53927875
+  },
+  "same_frame_before_after": {
+    "path": "outputs/before-after-f2488.png",
+    "sha256": "3873e2cbc7d27bc87fc4717e2ca64058c9171a496648cad0064016cab365ec5c",
+    "size_bytes": 1127309
+  },
+  "excerpt_player": {
+    "initial": "The first test timed out at 18.754 s. Targets at frames 644 and 1145 were 8.35 seconds apart, longer than the 8 s test timeout.",
+    "correction": "Keep every target and the same timeout; add observations at 850 and 1014. Same original excerpt bytes.",
+    "targets": [
+      44,
+      134,
+      208,
+      280,
+      316,
+      328,
+      372,
+      429,
+      578,
+      644,
+      850,
+      1014,
+      1145,
+      1270,
+      1312
+    ],
+    "original_sha256": "e6d5e3965c35af04b10ecd0570828b3b742a97724758e2b639684fc1db9eb7bd",
+    "used_sha256": "a3883b2569fc0b43b69ebcd4d8a92b954b3e1d70583e0f141bfc5f128bcd992e"
+  },
+  "bank_before_after": {
+    "path": "outputs/ascent-before-after.png",
+    "sha256": "3f7d1dc1cf2f5512f9595931639ab6bcc0e32e76e9a0506f2de5cb1f6204f5cd",
+    "size_bytes": 394974
+  },
+  "stills": {
+    "atlas": {
+      "frames": [
+        0,
+        60,
+        120,
+        180,
+        240,
+        300,
+        360,
+        420,
+        480,
+        540,
+        600,
+        660,
+        720,
+        780,
+        840,
+        900,
+        960,
+        1020,
+        1080,
+        1140,
+        1200,
+        1260,
+        1320,
+        1380,
+        1440,
+        1500,
+        1560,
+        1620,
+        1680,
+        1740,
+        1800,
+        1860,
+        1920,
+        1980,
+        2040,
+        2100,
+        2160,
+        2220,
+        2280,
+        2340,
+        2400,
+        2460,
+        2520,
+        2580,
+        2640,
+        2700,
+        2760,
+        2820,
+        2880,
+        2940,
+        3000,
+        3060,
+        3120,
+        3180,
+        3240,
+        3300,
+        3360,
+        3420,
+        3430,
+        3473
+      ],
+      "columns": 10,
+      "tile_size": [
+        126,
+        224
+      ],
+      "sha256": "a104413adff010759851a1e70300fe08941fd2c9e0f60eeb97c7433dcf7e58a7"
+    },
+    "opening": {
+      "frames": [
+        0,
+        90,
+        210,
+        299,
+        300,
+        306,
+        319,
+        328,
+        339,
+        348,
+        358,
+        372,
+        396,
+        432,
+        474
+      ],
+      "columns": 5,
+      "tile_size": [
+        180,
+        320
+      ],
+      "sha256": "3f63af9bd29a594abf7070258f5e772d5d3080ae6c061e9a979128408777aaea"
+    },
+    "ascent": {
+      "frames": [
+        450,
+        508,
+        571,
+        612,
+        660,
+        681,
+        708,
+        739,
+        767,
+        807,
+        832,
+        862
+      ],
+      "columns": 4,
+      "tile_size": [
+        324,
+        576
+      ],
+      "sha256": "9e0345c13a82422cd22c24c8dda5ecb9059ae8850380abd94db5d9cb02e24c2d"
+    },
+    "bridge": {
+      "frames": [
+        940,
+        950,
+        960,
+        967,
+        974,
+        980,
+        982,
+        983,
+        984,
+        985,
+        986,
+        987,
+        990,
+        995,
+        1002,
+        1012,
+        1022,
+        1032,
+        1042,
+        1060
+      ],
+      "columns": 5,
+      "tile_size": [
+        180,
+        320
+      ],
+      "sha256": "0849492b5af09c365695ad8e0e3b16888bf7ae70fab01c7d3ae5950c84b04b17"
+    },
+    "second_climb": {
+      "frames": [
+        1552,
+        1610,
+        1730,
+        1800,
+        1850,
+        1898,
+        1910,
+        1925,
+        1931,
+        1932,
+        1933,
+        1939,
+        1950,
+        1965,
+        1980,
+        2030,
+        2100,
+        2200,
+        2280,
+        2350
+      ],
+      "columns": 5,
+      "tile_size": [
+        180,
+        320
+      ],
+      "sha256": "18195071ac97c26c4c3fd1eef81ad3eb12c6470c5af337b822df8e331350c732"
+    },
+    "recovery": {
+      "frames": [
+        1430,
+        1488,
+        1510,
+        1534,
+        1543,
+        1551,
+        1552,
+        1553,
+        1559,
+        1599,
+        2670,
+        2712,
+        2739,
+        2750,
+        2777,
+        2797,
+        2803,
+        2804,
+        2805,
+        2820
+      ],
+      "columns": 5,
+      "tile_size": [
+        252,
+        448
+      ],
+      "sha256": "ef3c5023e5ce70676f5f6d14bc125edd16e0748f06e953f5d17a49de266f628d"
+    },
+    "closing": {
+      "frames": [
+        2804,
+        2810,
+        2844,
+        2900,
+        2960,
+        3030,
+        3090,
+        3150,
+        3220,
+        3270,
+        3295,
+        3305,
+        3335,
+        3380,
+        3415,
+        3429,
+        3430,
+        3431,
+        3450,
+        3473
+      ],
+      "columns": 5,
+      "tile_size": [
+        234,
+        416
+      ],
+      "sha256": "da13ace18f38f5a931ed75e381b3f517902ff6cfd1413ae17aead59c747479c7"
+    },
+    "sequence": {
+      "frames": [
+        100,
+        445,
+        612,
+        708,
+        1123,
+        1314,
+        1532,
+        1830,
+        2100,
+        2307,
+        2517,
+        2668,
+        2770,
+        2847,
+        3170,
+        3430
+      ],
+      "columns": 4,
+      "tile_size": [
+        288,
+        512
+      ],
+      "sha256": "400d328b35e0a4a17a3d2e6ba488b200fc3cde74b874529afffe5c76401f4634"
+    },
+    "keyframes": {
+      "frames": [
+        708,
+        1535,
+        3430
+      ],
+      "columns": 3,
+      "tile_size": [
+        432,
+        768
+      ],
+      "sha256": "1d439e16e5eb01ca91f59aafe2a888d9c34b523b9374e76dbd57e0c3393b1a6d"
+    },
+    "descent": {
+      "frames": [
+        2274,
+        2294,
+        2303,
+        2400,
+        2463,
+        2472,
+        2479,
+        2484,
+        2486,
+        2487,
+        2488,
+        2489,
+        2491,
+        2495,
+        2501,
+        2512,
+        2543,
+        2545,
+        2549,
+        2555
+      ],
+      "columns": 4,
+      "tile_size": [
+        270,
+        480
+      ],
+      "sha256": "e1953aa4fb40048b21d32519a2a2a004f051e16883d22f3ec8cf5e100e92d38f"
+    },
+    "arm": {
+      "frames": [
+        2722,
+        2729,
+        2735,
+        2737,
+        2738,
+        2739,
+        2740,
+        2741,
+        2742,
+        2746,
+        2750,
+        2756
+      ],
+      "columns": 4,
+      "tile_size": [
+        225,
+        400
+      ],
+      "sha256": "50e1e08d1653e3dbbe2eca8c35fa98f50a65383afe491374f6ba340ca4706aac"
+    },
+    "flame": {
+      "frames": [
+        497,
+        672,
+        733,
+        1116,
+        1495,
+        2774
+      ],
+      "columns": 3,
+      "tile_size": [
+        360,
+        640
+      ],
+      "sha256": "92a4f6630d095292e43348bae45503c6a21487663f24c20e3fb9ee49874c9be0"
+    }
+  },
+  "derivatives": [
+    {
+      "path": "outputs/starship-v001.11-ship-descent.mp4",
+      "sha256": "ab3880d3a03fae6968e06536033f7bd2750cf8301d6dd643aca9642410c62949",
+      "size_bytes": 37052857
+    },
+    {
+      "path": "outputs/starship-v001.10-vs-v001.11.mp4",
+      "sha256": "ba238ea8c0a74595b96bf61cc374702a4b2a92a67e71a43f261162d26e9e9fc7",
+      "size_bytes": 186005631
+    }
+  ],
+  "reports": {
+    "runs/active.json": "471ddb2a5eeaf71d083b48e4b79b60c38f8b4f4e7f32c242f332b43b5546216a",
+    "runs/contact-check.json": "72dd7e80e3a32247fa95e1aa31208663f743d08a69714cec8292d55c4f5693e7",
+    "runs/geometry-check.json": "501070215da0715883fa5ed9a6d4f879715a94a09bacf6c085fa9d07fd3f4b66",
+    "runs/motion-check.json": "768839edd0e26dd1aba5f67c920874f94804b7da276df148a0beb0c47aca636a",
+    "runs/upstream-assets.json": "a706aca952b61aa39f4da56fb88a6d00277c25b466fbb138af47d15671d37770",
+    "runs/sound-sync.json": "d316bae85a97d361dc9e943bf9e2a131c90ed8b65984360fc84aff98b27f57db",
+    "runs/preview-validation.json": "9b3f0d6df9699ef65bf438abb8066a34c52a9091ecbcbf2d80795f88a844f240",
+    "runs/ending-validation.json": "44d1613a0ac3e89229b188160faf98ac472c17369be39288e0547c9bbbeb16ff",
+    "runs/ending-pcm.json": "b09ce791f559addf61d651d50e2234ac5336f9ae24a50a92e0ce38c239bcf464",
+    "runs/comparison-validation.json": "545e2502fedb72b2f15f95cf3e701dc92e13525fd346c57786530eba2f402082",
+    "runs/ascent-exposure.json": "b97faa9e7b7f0b7132d5a9c6056712717490e52075e623ba98924f8ccc213028",
+    "runs/continuity-check.json": "aab6f1d3b3ed8753d45e87d1d131fd3d47d52f4069c938ed001bea51dda8a66a",
+    "runs/temporal-comparison.json": "355109a079bb53c6ee5de68068c1ad34213be76f3d4488e787e12ee9e9d0489a",
+    "runs/detail-inspection.json": "90deca30dcfb4e6ac014289a5453c4bcc75aa7ad9f4b2d669f63ff12b226477d",
+    "runs/hull-registration.json": "53e5c97ecbd5b81cad2f2b88752b39d3abe7ec5a018e812bb0a22c5db90d8a51"
+  },
+  "local_analysis_hashes": {
+    "active.mjs": "1aca975caf6489a186751fb98446a76d25e963a7c1c394adff0d674fffc637a7",
+    "delivery.sh": "334773e9a66f04513707dbd156c49dc7876c37c8845bbfe6749d1e515ad4855c",
+    "sound-check.mjs": "8496c2ba0a161c1006478b441715cf7d5ac62f7a53bd1b7cd9380f5863853eb7",
+    "measure.mjs": "af5a2448fda439a583faa1f1c7e5871fe313096a81d706ebd2f53e0923370224",
+    "ending-check.mjs": "0a763b5ccfbd621338b7a7595307a083a01a4b066dbccbedfa1d355b844d515b",
+    "ending-pcm.mjs": "8e71244301f648700dc6331bc12b6ffa41ab93d3b04ed54ab316cee9656f92de",
+    "comparison-check.mjs": "0377378455965b3314ab2a22a23877aafddab8109a0680f126288859c097600c",
+    "exposure-check.mjs": "4623933399c7e6369603a0e364c7120463c8cc851e012824a3644ab6b2f6c022",
+    "upstream-assets.mjs": "03533e525b50725fd7891c3900096d5e90950cc5c5c3128e04566ec7b9b936d5",
+    "motion-report.mjs": "b3c6086829ef040041d6e4255b6c407aff5c6c85c2ebd3450d344432f803364d",
+    "geometry11.mjs": "3a787e74f3eb2fabe1be186c4f312c2744d8153234f747a39f77ea5cac58095b",
+    "layers.py": "d7aeff83f98136f92f10c6d1e9c8b98089520fdfcd7d1669e91cc8a080af7c43",
+    "photometry.py": "4d91f5bf81370f6eeadc100588b1ff92223fdefdf484cdc226c1518a05fa2038",
+    "isolate.mjs": "57afa7b9f90d3491418e24cca2c9c4a9cbcce47158d618ec578abfa4dceac882",
+    "temporal.py": "4d43144ffec8b37a5a88381eab757afd3d8bb252b6bfb53f6f9b8711aae18c0c",
+    "edgecheck.py": "593a9b66949bb1ac68f5406b385ecbc2acf163b0c82b22333d8048db01f2907a",
+    "detail-inspection.mjs": "e97f931e5d4a94936d09efe622ff3bda4a774f240e2c5eca77bf6e03ebfce3fe",
+    "detail-header.swift": "a7b202c68a43413c71a052603f39037ec6b379f48c14490c6e046e48612f3554",
+    "detail-player.swift": "d3a584340aa62e00966c16212b9f96d19c532dc442f4df8341074b6d0bf31f1e",
+    "bind-evidence.mjs": "b9664eb31d62e09e500cf7de0bc4ea620261823898cc95bfad1a559cade338d6"
+  }
+}

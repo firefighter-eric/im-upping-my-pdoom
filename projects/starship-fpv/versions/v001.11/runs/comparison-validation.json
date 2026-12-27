@@ -1,0 +1,134 @@
+{
+  "version": "v001.11",
+  "run_id": "RUN_ce86edf7-638b-44bf-b988-39ce91373c9b",
+  "file": {
+    "path": "outputs/starship-v001.10-vs-v001.11.mp4",
+    "sha256": "ba238ea8c0a74595b96bf61cc374702a4b2a92a67e71a43f261162d26e9e9fc7",
+    "size_bytes": 186005631
+  },
+  "created_at": "2026-12-27T14:41:22.864Z",
+  "specs": {
+    "duration_s": 57.9,
+    "width": 1440,
+    "height": 1376,
+    "fps": "60/1",
+    "count": 3474
+  },
+  "unchanged_audio_packet_hash": "SHA256=8c69d32a5f174fb9cd982fcb37565ae814fddd2afcca94cb76ff13147098813e",
+  "full_decode": "passed",
+  "matching_frame_indices": true,
+  "note": "Compare native picture areas below the 96 px title bar. The left and right images share exactly the same frame index throughout.",
+  "left": {
+    "samples": "all",
+    "references": "same index",
+    "checked_frames": 3474,
+    "mean_ssim": 0.9921933313183638,
+    "minimum_ssim": 0.983761,
+    "minimum_at": 1617
+  },
+  "right": {
+    "samples": "all",
+    "references": "same index",
+    "checked_frames": 3474,
+    "mean_ssim": 0.9925444893494513,
+    "minimum_ssim": 0.982642,
+    "minimum_at": 1619
+  },
+  "playback": {
+    "checkpoints": [
+      0.0656585,
+      1.002096166,
+      3.002206416,
+      5.002148166,
+      5.002155083,
+      5.982281916,
+      8.252174166,
+      11.002145166,
+      11.918818,
+      15.085399791,
+      16.418736333,
+      18.58535675,
+      21.91867625,
+      25.171088916,
+      25.881206791,
+      27.339540541,
+      30.006194333,
+      32.2144945,
+      35.006160333,
+      37.506190291,
+      38.235297458,
+      39.339442375,
+      41.276977166,
+      41.464494333,
+      42.422810666,
+      42.589486458,
+      45.839477041,
+      46.735301291,
+      48.672757916,
+      52.006115458,
+      55.08947525,
+      56.672805291,
+      57.17277175,
+      57.881125791
+    ],
+    "date": "2026-12-27T14:41:17Z",
+    "duration": 57.9,
+    "engine": "macOS AVPlayer",
+    "errors": 0,
+    "muted": true,
+    "rate": 1,
+    "seeks": [
+      [
+        41.32,
+        41.32,
+        41.819562958
+      ],
+      [
+        42.51,
+        42.51,
+        43.009650041
+      ],
+      [
+        46.72,
+        46.72,
+        47.219706917
+      ],
+      [
+        11.02,
+        11.02,
+        11.519739333
+      ],
+      [
+        25.8,
+        25.8,
+        26.299639333
+      ],
+      [
+        32.19,
+        32.19,
+        32.68969125
+      ],
+      [
+        57.05,
+        57.05,
+        57.549774292
+      ],
+      [
+        4.92,
+        4.92,
+        5.419715333
+      ],
+      [
+        55,
+        55,
+        55.499756834
+      ],
+      [
+        2,
+        2,
+        2.4997345
+      ]
+    ],
+    "status": "passed"
+  }
+}

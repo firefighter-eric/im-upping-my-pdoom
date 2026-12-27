@@ -1,0 +1,59 @@
+{
+  "scope": "Identical packed vertex data, indices, material classes and cues used by the v001.5 and v001.6 renderers. The same full-resolution stack replaces the distant LOD in the path tracer. The indirect term uses per-hit ray directions and replaces the moving probe and baked occlusion.",
+  "source_interval_s": [
+    18,
+    20
+  ],
+  "total_vertices": 19326377,
+  "total_triangles": 18896142,
+  "device": "Apple M5 Pro",
+  "geometries": {
+    "ground": {
+      "vertices": 2135398,
+      "triangles": 1691668,
+      "packed_mesh_sha256": "d1ced09693ae538a57d8c1fa07e55b061f85b8787945b3104e0c9809732d1e57",
+      "finish_sha256": "82c44dff898b73d3c476057177c73e116568e7d7ffa0566358b04727bf16fa0c"
+    },
+    "left": {
+      "vertices": 201040,
+      "triangles": 237396,
+      "packed_mesh_sha256": "5cbae9fd9f971a433c648b31237d365d219b0bb53b3d87e5101f4d9557e65f76",
+      "finish_sha256": "338c38ceb16782751ae8cac680eea617cc7e5b6813679f1072cc0ce04e9009f9"
+    },
+    "right": {
+      "vertices": 201040,
+      "triangles": 237396,
+      "packed_mesh_sha256": "b7e6e2e2c529ce8a25c6689981e479c647e45cb3d0f99f41ed82afad0b19a618",
+      "finish_sha256": "338c38ceb16782751ae8cac680eea617cc7e5b6813679f1072cc0ce04e9009f9"
+    },
+    "terrain": {
+      "vertices": 10757585,
+      "triangles": 10051962,
+      "packed_mesh_sha256": "c8edd7e7820b95b07a4946648dee7ea250d37ed1be228ffdd0ed628fe961d305",
+      "finish_sha256": null
+    },
+    "bank": {
+      "vertices": 1989548,
+      "triangles": 1999686,
+      "packed_mesh_sha256": "7a70fc270ecb02b17f283144fa9873748576abc66ed766b691fc57d0ca1d75c2",
+      "finish_sha256": null
+    },
+    "stack": {
+      "vertices": 2455049,
+      "triangles": 2806758,
+      "packed_mesh_sha256": "5935174a83ad30c52f5417c777091e5565833275fc346804bd9059789ac6816a",
+      "finish_sha256": "81b85524a5ee8059e92f429175014c62bc077605a0dfe57669672ea812f7deea"
+    },
+    "booster": {
+      "vertices": 1586717,
+      "triangles": 1871276,
+      "packed_mesh_sha256": "ccd76d06d9378763073f7d4810df73dca6cb62582be3db412d6b8a12f1e73e36",
+      "finish_sha256": "4f904fd5b33b5404e54693742c60c29231c49c5d0dcb5050e2ae05254c6df4c3"
+    }
+  },
+  "world_cues_sha256": "ef36ece8338c258b51cf2af9248023cf822192092b1fd0fadadfbe34e542b47d",
+  "same_lens": true,
+  "same_coast": true,
+  "same_smoke_inputs": true,
+  "compiled_shader_source_sha256": "2414b72b4102977dc2d44fca3c9ab14df52ab1e05ce5d1b1abc1b3b4a18d8c13"
+}

@@ -1,0 +1,362 @@
+{
+  "project_id": "STARSHIP_FPV",
+  "version": "v001.10",
+  "run_id": "RUN_1f6f0306-1e77-4cb6-8065-8559987e0002",
+  "generation_id": "STARSHIP_FPV_V001_R010_001",
+  "checked_at": "2026-12-27T11:03:10.022Z",
+  "method": "During the 360 degree ascent orbit of each native film, project B23 nozzle plane centre, a second point 7 m downstream and one 30 m up the shell. For the latter two, sample decoded YCbCr within a 3 m image-space radius computed at the depth of that point, only if completely in frame. Summary statistics give each frame the same weight. The common views map by nearest inherited trajectory frame. Nominal BT.709 video white is Y=235. Blue bin Cb>=135 and Cb>Cr. Red bin Cr>=135 and Cr>=Cb. Projection is a framing test. Pixel statistics include any intervening haze or occlusion. They do not measure radiance or physical accuracy.",
+  "previous": {
+    "version": "v001.9",
+    "sha256": "26fb712c4f7a7cf389235e317b8a1a06e52171eade4e236391a0e24ad0ff5078",
+    "gate": {
+      "first_frame": 360,
+      "last_frame": 750,
+      "total": 391,
+      "base_center_in_frame": 297,
+      "jet_center_in_frame": 278,
+      "full_jet_probe_in_frame": 271,
+      "full_hull_probe_in_frame": 391,
+      "base_vertical_fraction_range": [
+        0.72494,
+        1.22875
+      ]
+    },
+    "jet": {
+      "count": 271,
+      "mean_y": 178.60012,
+      "mean_y90_minus_y10": 80.43173,
+      "mean_at_or_above_235": 0,
+      "mean_blue_chroma": 0.28316,
+      "mean_red_chroma": 0.05156
+    },
+    "hull": {
+      "count": 391,
+      "mean_y": 138.98084,
+      "mean_y90_minus_y10": 44.46803,
+      "mean_at_or_above_235": 0,
+      "mean_blue_chroma": 0.4813,
+      "mean_red_chroma": 0
+    }
+  },
+  "current": {
+    "version": "v001.10",
+    "sha256": "08918bd9e839cadb92465dbc90492901188bb542f61250704ea081b877b5423a",
+    "gate": {
+      "first_frame": 494,
+      "last_frame": 904,
+      "total": 411,
+      "base_center_in_frame": 411,
+      "jet_center_in_frame": 411,
+      "full_jet_probe_in_frame": 411,
+      "full_hull_probe_in_frame": 411,
+      "base_vertical_fraction_range": [
+        0.72494,
+        0.84804
+      ]
+    },
+    "jet": {
+      "count": 411,
+      "mean_y": 184.32819,
+      "mean_y90_minus_y10": 49.50608,
+      "mean_at_or_above_235": 0,
+      "mean_blue_chroma": 0.77752,
+      "mean_red_chroma": 0.10546
+    },
+    "hull": {
+      "count": 411,
+      "mean_y": 122.26035,
+      "mean_y90_minus_y10": 26.12165,
+      "mean_at_or_above_235": 0,
+      "mean_blue_chroma": 0.44713,
+      "mean_red_chroma": 0.00163
+    }
+  },
+  "paired_views": {
+    "jet": {
+      "previous": {
+        "count": 284,
+        "mean_y": 179.25853,
+        "mean_y90_minus_y10": 79.32746,
+        "mean_at_or_above_235": 0,
+        "mean_blue_chroma": 0.27893,
+        "mean_red_chroma": 0.05245
+      },
+      "current": {
+        "count": 284,
+        "mean_y": 180.20584,
+        "mean_y90_minus_y10": 52.15141,
+        "mean_at_or_above_235": 0,
+        "mean_blue_chroma": 0.77922,
+        "mean_red_chroma": 0.06583
+      }
+    },
+    "hull": {
+      "previous": {
+        "count": 411,
+        "mean_y": 138.74908,
+        "mean_y90_minus_y10": 44.31873,
+        "mean_at_or_above_235": 0,
+        "mean_blue_chroma": 0.48379,
+        "mean_red_chroma": 0
+      },
+      "current": {
+        "count": 411,
+        "mean_y": 122.26035,
+        "mean_y90_minus_y10": 26.12165,
+        "mean_at_or_above_235": 0,
+        "mean_blue_chroma": 0.44713,
+        "mean_red_chroma": 0.00163
+      }
+    }
+  },
+  "samples": [
+    {
+      "frame": 494,
+      "jet": {
+        "n": 1430,
+        "mean_y": 200.58811,
+        "y90_minus_y10": 9,
+        "at_or_above_235": 0,
+        "blue_chroma": 0.91119,
+        "red_chroma": 0.08881
+      },
+      "hull": {
+        "n": 1151,
+        "mean_y": 115.38749,
+        "y90_minus_y10": 24,
+        "at_or_above_235": 0,
+        "blue_chroma": 0.79322,
+        "red_chroma": 0
+      }
+    },
+    {
+      "frame": 508,
+      "jet": {
+        "n": 1434,
+        "mean_y": 197.84449,
+        "y90_minus_y10": 11,
+        "at_or_above_235": 0,
+        "blue_chroma": 0.96165,
+        "red_chroma": 0.03835
+      },
+      "hull": {
+        "n": 1154,
+        "mean_y": 115.39341,
+        "y90_minus_y10": 22,
+        "at_or_above_235": 0,
+        "blue_chroma": 0.85875,
+        "red_chroma": 0
+      }
+    },
+    {
+      "frame": 571,
+      "jet": {
+        "n": 1593,
+        "mean_y": 200.19523,
+        "y90_minus_y10": 10,
+        "at_or_above_235": 0,
+        "blue_chroma": 0.90019,
+        "red_chroma": 0.09981
+      },
+      "hull": {
+        "n": 1324,
+        "mean_y": 117.84894,
+        "y90_minus_y10": 14,
+        "at_or_above_235": 0,
+        "blue_chroma": 0.67221,
+        "red_chroma": 0
+      }
+    },
+    {
+      "frame": 612,
+      "jet": {
+        "n": 2266,
+        "mean_y": 205.61386,
+        "y90_minus_y10": 9,
+        "at_or_above_235": 0,
+        "blue_chroma": 0.9263,
+        "red_chroma": 0.03266
+      },
+      "hull": {
+        "n": 1902,
+        "mean_y": 120.99895,
+        "y90_minus_y10": 25,
+        "at_or_above_235": 0,
+        "blue_chroma": 0.83438,
+        "red_chroma": 0
+      }
+    },
+    {
+      "frame": 660,
+      "jet": {
+        "n": 4491,
+        "mean_y": 199.89913,
+        "y90_minus_y10": 13,
+        "at_or_above_235": 0,
+        "blue_chroma": 0.90024,
+        "red_chroma": 0.09976
+      },
+      "hull": {
+        "n": 3887,
+        "mean_y": 114.53126,
+        "y90_minus_y10": 12,
+        "at_or_above_235": 0,
+        "blue_chroma": 1,
+        "red_chroma": 0
+      }
+    },
+    {
+      "frame": 681,
+      "jet": {
+        "n": 5733,
+        "mean_y": 200.56236,
+        "y90_minus_y10": 12,
+        "at_or_above_235": 0,
+        "blue_chroma": 0.82749,
+        "red_chroma": 0.17234
+      },
+      "hull": {
+        "n": 5249,
+        "mean_y": 112.72452,
+        "y90_minus_y10": 26,
+        "at_or_above_235": 0,
+        "blue_chroma": 0.97485,
+        "red_chroma": 0
+      }
+    },
+    {
+      "frame": 708,
+      "jet": {
+        "n": 5606,
+        "mean_y": 198.06136,
+        "y90_minus_y10": 17,
+        "at_or_above_235": 0,
+        "blue_chroma": 0.70514,
+        "red_chroma": 0.29272
+      },
+      "hull": {
+        "n": 5763,
+        "mean_y": 125.08138,
+        "y90_minus_y10": 55,
+        "at_or_above_235": 0,
+        "blue_chroma": 0.46139,
+        "red_chroma": 0
+      }
+    },
+    {
+      "frame": 739,
+      "jet": {
+        "n": 3296,
+        "mean_y": 190.58252,
+        "y90_minus_y10": 90,
+        "at_or_above_235": 0,
+        "blue_chroma": 0.55825,
+        "red_chroma": 0.38865
+      },
+      "hull": {
+        "n": 3774,
+        "mean_y": 132.81744,
+        "y90_minus_y10": 31,
+        "at_or_above_235": 0,
+        "blue_chroma": 0.06836,
+        "red_chroma": 0.01378
+      }
+    },
+    {
+      "frame": 767,
+      "jet": {
+        "n": 1830,
+        "mean_y": 177.27978,
+        "y90_minus_y10": 107,
+        "at_or_above_235": 0,
+        "blue_chroma": 0.67268,
+        "red_chroma": 0.20109
+      },
+      "hull": {
+        "n": 2162,
+        "mean_y": 135.27798,
+        "y90_minus_y10": 38,
+        "at_or_above_235": 0,
+        "blue_chroma": 0,
+        "red_chroma": 0.0185
+      }
+    },
+    {
+      "frame": 807,
+      "jet": {
+        "n": 1010,
+        "mean_y": 173.0099,
+        "y90_minus_y10": 71,
+        "at_or_above_235": 0,
+        "blue_chroma": 0.75842,
+        "red_chroma": 0.00693
+      },
+      "hull": {
+        "n": 1189,
+        "mean_y": 140.67704,
+        "y90_minus_y10": 30,
+        "at_or_above_235": 0,
+        "blue_chroma": 0,
+        "red_chroma": 0
+      }
+    },
+    {
+      "frame": 832,
+      "jet": {
+        "n": 823,
+        "mean_y": 157.06926,
+        "y90_minus_y10": 94,
+        "at_or_above_235": 0,
+        "blue_chroma": 0.63913,
+        "red_chroma": 0
+      },
+      "hull": {
+        "n": 971,
+        "mean_y": 131.16272,
+        "y90_minus_y10": 25,
+        "at_or_above_235": 0,
+        "blue_chroma": 0,
+        "red_chroma": 0
+      }
+    },
+    {
+      "frame": 862,
+      "jet": {
+        "n": 726,
+        "mean_y": 147.14876,
+        "y90_minus_y10": 102,
+        "at_or_above_235": 0,
+        "blue_chroma": 0.6157,
+        "red_chroma": 0.05372
+      },
+      "hull": {
+        "n": 864,
+        "mean_y": 126.06944,
+        "y90_minus_y10": 29,
+        "at_or_above_235": 0,
+        "blue_chroma": 0,
+        "red_chroma": 0
+      }
+    },
+    {
+      "frame": 904,
+      "jet": {
+        "n": 676,
+        "mean_y": 133.23964,
+        "y90_minus_y10": 124,
+        "at_or_above_235": 0,
+        "blue_chroma": 0.71746,
+        "red_chroma": 0.01627
+      },
+      "hull": {
+        "n": 820,
+        "mean_y": 120.68049,
+        "y90_minus_y10": 25,
+        "at_or_above_235": 0,
+        "blue_chroma": 0,
+        "red_chroma": 0
+      }
+    }
+  ],
+  "verification_sha256": "33e1dbc4e3b55ea0bc73aff0295283ea400a50f4fc178ac5e4dcbf9d32e480f8"
+}

@@ -1,0 +1,31 @@
+{
+  "checked_at": "2026-12-27T07:44:38.988Z",
+  "snapshot": "f26a3e342978874d161a81518c2f31781faa483d97e2acb44190af8f49ee31cd",
+  "matched": [
+    "src/animation/flight16/common.glsl",
+    "src/animation/flight16/material.glsl",
+    "src/animation/flight16/exhaust.glsl",
+    "src/animation/flight16/air.glsl",
+    "public/models/super-heavy-b23.glb",
+    "public/models/starship-s43.glb",
+    "public/models/starbase-tower-2.glb",
+    "public/models/starbase-ship-qd.glb",
+    "public/models/starbase-chopsticks.glb",
+    "public/models/starbase-viewpoint.glb",
+    "src/animation/flight16/motion.ts",
+    "src/animation/flight16/sound.ts",
+    "src/animation/flight16/tracks.json",
+    "scripts/flight16/geometry.mjs",
+    "scripts/flight16/timing.mjs",
+    "scripts/flight16/plumes.mjs",
+    "scripts/flight16/foreground.py",
+    "scripts/flight16/render.mm",
+    "scripts/flight16/film.metal",
+    "scripts/flight16/lod.mjs",
+    "scripts/flight16/atmosphere.mjs",
+    "scripts/flight16/render.mjs",
+    "output/videos/flight16-double-catch.mp4"
+  ],
+  "unavailable": [],
+  "changed": []
+}

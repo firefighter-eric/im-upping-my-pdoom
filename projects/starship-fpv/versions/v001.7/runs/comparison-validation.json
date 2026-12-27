@@ -1,0 +1,165 @@
+{
+  "version": "v001.7",
+  "run_id": "RUN_bb8bae5c-52e1-45c7-82e8-742aae7f72a0",
+  "film": {
+    "role": "comparison",
+    "file": "starship-v001.5-vs-v001.7.mp4",
+    "sha256": "04755b27de31dc8bbd53ddf9bf14706c85092e13ebce5a9e90380b5f658032dd",
+    "size_bytes": 81866794,
+    "video": {
+      "codec": "h264",
+      "width": 1440,
+      "height": 1280,
+      "pixel_format": "yuv420p",
+      "frame_count": 2760,
+      "frame_rate": "60/1",
+      "time_base": "1/15360",
+      "duration_seconds": 46,
+      "regular_pts_from_zero": true,
+      "decoded_unique_frames": 2760,
+      "duplicates": 0,
+      "decoded_frame_hashes_sha256": "52136d2ab97c097a0d8292337fc094e81ced63413a5339bb9e32dc9965c1e0f9",
+      "subtitle_streams": 0
+    },
+    "audio": {
+      "codec": "aac",
+      "sample_rate": 48000,
+      "channels": 2,
+      "duration_seconds": 46,
+      "identical_aac_packets_to_clip": true,
+      "packet_hash": "SHA256=53c1decbe4488502cea56ed2e517d41354ddd664ced23825ba2ffb98bb75d0e9"
+    },
+    "full_decode": "passed"
+  },
+  "sides": {
+    "sample_format": "yuv420p",
+    "comparison_resolution": [
+      144,
+      256
+    ],
+    "filter": "area",
+    "side_width": 720,
+    "left": {
+      "reference": "v001.5",
+      "frames": 2760,
+      "luma_psnr_db": 54.30712829,
+      "worst_luma_psnr_db": 51.59705562,
+      "worst_frame": 1515,
+      "chroma_psnr_db": 56.49330991,
+      "opposite_reference_luma_psnr_db": 31.51656423,
+      "prior_frame_luma_psnr_db": 32.03218969,
+      "next_frame_luma_psnr_db": 32.03016294,
+      "neighbour_matched_better_frames": []
+    },
+    "right": {
+      "reference": "v001.7",
+      "frames": 2760,
+      "luma_psnr_db": 54.28038499,
+      "worst_luma_psnr_db": 51.69980186,
+      "worst_frame": 1506,
+      "chroma_psnr_db": 56.910902,
+      "opposite_reference_luma_psnr_db": 31.54943013,
+      "prior_frame_luma_psnr_db": 31.82180229,
+      "next_frame_luma_psnr_db": 31.82046808,
+      "neighbour_matched_better_frames": []
+    },
+    "frame_checks": {
+      "left": {
+        "black_frames": 0,
+        "black_threshold_mean_luma_8bit": 22,
+        "lowest_mean_luma": 73.88924154,
+        "identical_adjacent_luma": 0,
+        "min_adjacent_mae": 0.09597439
+      },
+      "right": {
+        "black_frames": 0,
+        "black_threshold_mean_luma_8bit": 22,
+        "lowest_mean_luma": 73.9144694,
+        "identical_adjacent_luma": 0,
+        "min_adjacent_mae": 0.12871636
+      }
+    }
+  },
+  "exposure": {
+    "whole_frame_range_inclusive": [
+      1080,
+      1199
+    ],
+    "v001_5": {
+      "mean_luma_8bit": 129.7505093,
+      "max_adjacent_step": 0.72992622,
+      "largest_step_incoming_frame": 1163
+    },
+    "v001_7": {
+      "mean_luma_8bit": 123.74945588,
+      "max_adjacent_step": 0.7153049,
+      "largest_step_incoming_frame": 1163
+    }
+  },
+  "playback": {
+    "checkpoints": [
+      0.069013333,
+      1.011180417,
+      3.014995958,
+      6.0027865,
+      9.2611015,
+      12.519381958,
+      14.173026292,
+      15.839709625,
+      19.089687083,
+      22.339727292,
+      23.048007583,
+      24.177183667,
+      27.181333458,
+      28.935981375,
+      31.185471542,
+      33.144274583,
+      34.185937208,
+      35.519270292,
+      38.76928575,
+      42.019280167,
+      42.914586833,
+      44.019243,
+      45.975278208
+    ],
+    "date": "2026-12-26T17:16:30Z",
+    "duration": 46,
+    "engine": "macOS AVPlayer",
+    "errors": 0,
+    "muted": true,
+    "rate": 1,
+    "seeks": [
+      [
+        42.7,
+        42.7,
+        43.199667209
+      ],
+      [
+        9.25,
+        9.25,
+        9.738793292
+      ],
+      [
+        22.85,
+        22.85,
+        23.347512792
+      ],
+      [
+        28.9,
+        28.9,
+        29.396564708
+      ],
+      [
+        33.8,
+        33.8,
+        34.294530417
+      ],
+      [
+        2,
+        2,
+        2.483888792
+      ]
+    ],
+    "status": "passed"
+  }
+}

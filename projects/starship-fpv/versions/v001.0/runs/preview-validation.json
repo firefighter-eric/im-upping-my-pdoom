@@ -1,0 +1,112 @@
+{
+  "project_id": "STARSHIP_FPV",
+  "version": "v001.0",
+  "run_id": "RUN_e4988275-a1bb-49be-8289-af15a30f620a",
+  "generation_id": "STARSHIP_FPV_V001_R000_001",
+  "variant": "preview",
+  "sha256": "4d3078635d9021d04764bf288c58385ea90f9aaf62b17740ae5143a5116f3f07",
+  "hardware": "Apple M5 Pro",
+  "playback": {
+    "checkpoints": [
+      0.06237225,
+      1.001498875,
+      3.16812375,
+      3.313969208,
+      6.418167708,
+      9.605565292,
+      12.772284792
+    ],
+    "date": "2026-12-26T14:17:25Z",
+    "duration": 12.8,
+    "engine": "macOS AVPlayer",
+    "errors": 0,
+    "muted": true,
+    "rate": 1,
+    "seeks": [
+      [
+        8.5,
+        8.5,
+        8.999761083
+      ],
+      [
+        3,
+        3,
+        3.499744459
+      ],
+      [
+        11.9,
+        11.9,
+        12.399775917
+      ],
+      [
+        1.3,
+        1.3,
+        1.799938458
+      ]
+    ],
+    "status": "passed"
+  },
+  "camera": {
+    "source_sha256": "739f9c822f2cceebfc31d07d234c03404540bf956014d3927e9d655002f6f8c9",
+    "method": "Triangle BVH with the FPV camera treated as a point. Blender coordinates (metres). 16 substeps and 4 shutter samples per frame, 85 to 383 inclusive. Booster/arm intersection test from frame 235, also repeated with a 0.0001 m vertical separation from frame 85 to distinguish rail contact from interpenetration.",
+    "samples": 5980,
+    "nearest": [
+      {
+        "id": "B23",
+        "distance_m": 2.423247,
+        "frame": 183.5625
+      },
+      {
+        "id": "Fins",
+        "distance_m": 2.904177,
+        "frame": 171.75
+      },
+      {
+        "id": "left",
+        "distance_m": 4.841749,
+        "frame": 301.93
+      },
+      {
+        "id": "right",
+        "distance_m": 7.252638,
+        "frame": 311
+      },
+      {
+        "id": "ground",
+        "distance_m": 8.826666,
+        "frame": 312.6875
+      }
+    ],
+    "contacts": [
+      "left collisions 428 362.500..383.938",
+      "right collisions 428 362.500..383.938",
+      "ground collisions 0 -1.000..-1.000"
+    ],
+    "lift_test": [
+      "left collisions 0 -1.000..-1.000",
+      "right collisions 0 -1.000..-1.000",
+      "ground collisions 0 -1.000..-1.000"
+    ]
+  },
+  "delivery_stills": [
+    0,
+    80,
+    96,
+    105,
+    125,
+    155,
+    171,
+    190,
+    207,
+    224,
+    252,
+    269,
+    287,
+    303,
+    317,
+    325,
+    347,
+    383
+  ],
+  "human_review": "pending"
+}

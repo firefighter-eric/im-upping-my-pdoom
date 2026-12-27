@@ -1,0 +1,257 @@
+{
+  "id": "RUN_78ec8c97-739c-47a3-bf8b-9dcefc14362f",
+  "status": "completed",
+  "purpose": "full-render",
+  "started_at": "2026-12-26T15:49:53.908Z",
+  "project_id": "STARSHIP_FPV",
+  "version": "v001.5",
+  "variants": [
+    "preview"
+  ],
+  "generation_id": "STARSHIP_FPV_V001_R005_001",
+  "request": [
+    "从海岸多重曝光远景逐渐飞入，全程一镜到底，依次环绕上升组合体、一级和二级，每次完整绕行 360°。",
+    "火箭加速。每圈连续跟拍同一枚箭，靠近后拉远。沿中轴上升，跟一级回收至塔臂。无人机独自冲向高空找到二级，再跟着二级回塔。",
+    "增强近景真实感，保留模型，改善金属反射、焊缝、结霜、隔热瓦和塔臂的光影。",
+    "使用 BV1bdzEBNEQg 作为 BGM。前 3 秒正常显示，随后无人机运镜和 BGM 同步切入。"
+  ],
+  "settings": {
+    "width": 720,
+    "height": 1280,
+    "fps": 60,
+    "duration_seconds": 46,
+    "target_frames": 2760,
+    "shot_count": 1,
+    "camera": "continuous-3d",
+    "sampling": {
+      "scope": "all-frames",
+      "mode": "fixed",
+      "spacing": "uniform",
+      "samples": 7,
+      "msaa": 4,
+      "shutter_fraction": 0.42
+    },
+    "fixed_view_frames": [
+      0,
+      180
+    ],
+    "music_start_frame": 180,
+    "approach_frames": [
+      180,
+      360
+    ],
+    "surfaces": {
+      "visibility_rays": 48,
+      "probe_pixels": [
+        512,
+        256
+      ],
+      "tower_raytracing": true,
+      "sun_shadow_px": 4096
+    },
+    "orbits": [
+      {
+        "target": "ascent-1",
+        "frames": [
+          360,
+          750
+        ],
+        "degrees": 360
+      },
+      {
+        "target": "descending-booster",
+        "frames": [
+          950,
+          1340
+        ],
+        "degrees": 360
+      },
+      {
+        "target": "descending-ship",
+        "frames": [
+          2130,
+          2520
+        ],
+        "degrees": 360
+      }
+    ],
+    "catches": [
+      {
+        "target": "B23",
+        "frame": 1382
+      },
+      {
+        "target": "S43",
+        "frame": 2574
+      }
+    ],
+    "catch_rail_height_m": 126.5,
+    "solo_climb_and_intercept_frames": [
+      1450,
+      2130
+    ],
+    "exit_frames": [
+      2574,
+      2760
+    ]
+  },
+  "inputs": {
+    "models_starbase_chopsticks_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_CHOPSTICKS_GLB_V001",
+      "path": "sources/models/starbase-chopsticks.glb",
+      "sha256": "64c5f9c330a7870d1bd42f11ce9d68f679ca347abc51005b5291f740aaec7b98"
+    },
+    "models_starbase_coast_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_COAST_GLB_V001",
+      "path": "sources/models/starbase-coast.glb",
+      "sha256": "2c43390b37ef55ddd63f15cac04fe44c144513f1644f89a776a2ca1de18e2105"
+    },
+    "models_starbase_deluge_yard_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_DELUGE_YARD_GLB_V001",
+      "path": "sources/models/starbase-deluge-yard.glb",
+      "sha256": "7bf8d851d8f0ea3046bb3e0a6cc9c247a1a1542af81413240157a38bd4966b3e"
+    },
+    "models_starbase_mount_2_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_MOUNT_2_GLB_V001",
+      "path": "sources/models/starbase-mount-2.glb",
+      "sha256": "4e1a26e283e613ce7e7e2aaa675e215849fe336544e66f38fc7a149fdc3fd773"
+    },
+    "models_starbase_pad_1_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_PAD_1_GLB_V001",
+      "path": "sources/models/starbase-pad-1.glb",
+      "sha256": "3d86909142879c1003a9341cf48f08fa59c3fcb58698d5185f2925e805e6645d"
+    },
+    "models_starbase_pad_2_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_PAD_2_GLB_V001",
+      "path": "sources/models/starbase-pad-2.glb",
+      "sha256": "555f65303601257c19dd94fdbc36668de42f04822739cf0d320f7220665343c2"
+    },
+    "models_starbase_ship_qd_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_SHIP_QD_GLB_V001",
+      "path": "sources/models/starbase-ship-qd.glb",
+      "sha256": "9fe03ad7dc02720a8f496a465d7aa109bf805b57f2e0d7a43e2ba5930993b3cf"
+    },
+    "models_starbase_tank_farm_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_TANK_FARM_GLB_V001",
+      "path": "sources/models/starbase-tank-farm.glb",
+      "sha256": "2b302fd66c6bb72461921169c8683bc9cb27e0a1ff5b57e896a9fcc989651271"
+    },
+    "models_starbase_tower_2_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_TOWER_2_GLB_V001",
+      "path": "sources/models/starbase-tower-2.glb",
+      "sha256": "cefbd098908aad0dd21529d14a1263f8f8ab022a6186037cf1648794514bdb7b"
+    },
+    "models_starbase_trench_1_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_TRENCH_1_GLB_V001",
+      "path": "sources/models/starbase-trench-1.glb",
+      "sha256": "ec09fbcde5e1d04ee881f1f85667bab18b3ae0f6782cfb1a588d219795c70b49"
+    },
+    "models_super_heavy_b23_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_SUPER_HEAVY_B23_GLB_V001",
+      "path": "sources/models/super-heavy-b23.glb",
+      "sha256": "8def035c083fc83c9b432e91f432f60388a1f09fb3ac9487874eedf6a43d1766"
+    },
+    "provenance_3d_studio_json": {
+      "source_id": "STARSHIP_FPV_PROVENANCE_3D_STUDIO_JSON_V001",
+      "path": "sources/provenance/3d-studio.json",
+      "sha256": "f26a3e342978874d161a81518c2f31781faa483d97e2acb44190af8f49ee31cd"
+    },
+    "reference": {
+      "source_id": "STARSHIP_FPV_OPENING_V001",
+      "path": "sources/references/flight16-double-catch.mp4",
+      "sha256": "ab1bfcd06c8659a86965fdc9f5fd1cae9be7ca302e0136108c2cc058d3446112"
+    },
+    "engine": {
+      "source_id": "STARSHIP_FPV_AUDIO_V002",
+      "path": "sources/audio/inside.m4a",
+      "sha256": "01a7bebf1830caadc9fd1d6ee8e9c468544cd0b3b77d5b5a2123bf13ebc1d643"
+    },
+    "music": {
+      "source_id": "STARSHIP_FPV_MUSIC_V002",
+      "path": "sources/audio/BV1bdzEBNEQg-v001.m4a",
+      "sha256": "62b3090cc7fd497a973ff4b91f47aa52a8b0f25cdd463ddd79e53015d2a1aea6"
+    },
+    "models_starbase_viewpoint_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_VIEWPOINT_GLB_V001",
+      "path": "sources/models/starbase-viewpoint.glb",
+      "sha256": "ec6304f73fc8c1c01a67492285d356ca2bc5525487db88b6b45e977b976b79c2"
+    },
+    "models_starship_s43_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARSHIP_S43_GLB_V001",
+      "path": "sources/models/starship-s43.glb",
+      "sha256": "1ed8623a4724d417822fd7b41a0f0f11fb24a0f7d1c2ef99120c43b13d66911b"
+    },
+    "models_stack_bin": {
+      "source_id": "STARSHIP_FPV_MODELS_STACK_BIN_V001",
+      "path": "sources/models/stack.bin",
+      "sha256": "27ecce7219d7463ac2f1875415d3b8bda06c293a0eff78d4fb12ea1581a90c71"
+    },
+    "models_ship_bin": {
+      "source_id": "STARSHIP_FPV_MODELS_SHIP_BIN_V001",
+      "path": "sources/models/ship.bin",
+      "sha256": "af319074b9b02941b56aa62aa1966c3ad91590e9f863d7b8cb406adcbc8faada"
+    },
+    "models_booster_bin": {
+      "source_id": "STARSHIP_FPV_MODELS_BOOSTER_BIN_V001",
+      "path": "sources/models/booster.bin",
+      "sha256": "660f98aadf1239bf2ccf11a5b869208704481d0649ede9acc129de88ac80d836"
+    },
+    "route": {
+      "source_id": "STARSHIP_FPV_ROUTE_V001",
+      "path": "sources/references/fpv-route-v001.png",
+      "sha256": "91725170776c561c4d83b0f93a1854bed240150eaea6967953c64db1406b82ad"
+    },
+    "audio": {
+      "source_id": "STARSHIP_FPV_AUDIO_V005",
+      "path": "sources/audio/score-v003.m4a",
+      "sha256": "e1509bab79059d2e62e42146aa99b266620771e5e9b9ba904dcde6f281392da5"
+    }
+  },
+  "audio_sha256": "e1509bab79059d2e62e42146aa99b266620771e5e9b9ba904dcde6f281392da5",
+  "treatment_sha256": "4c2dac8e6d6a6da02240bf89aa0e7eab6ed6558d2753f4891444b9acfe71d718",
+  "renderer_sha256": "e962b8970b03641a2d04aab19b92477e4743189d492497207f7c9a9468d8b41a",
+  "renderer_files": {
+    "production/render.mjs": "e962b8970b03641a2d04aab19b92477e4743189d492497207f7c9a9468d8b41a"
+  },
+  "data_hashes": {
+    "production_camera_mjs": "3a740167cf8200fc8e271454b8c93e5ac12eb92c5c4f9386cb359893f8061ace",
+    "production_edition_mjs": "ff670cc5f795325898e0d4554d5ec4c0bb4367a249860361744607775a26bcd0",
+    "production_film_metal": "2f8700e89a3ea97a0fb15a3006b7ca9041aa71a81efc921657a0415329e91703",
+    "production_flight16_air_glsl": "751822330c8359a2f88a532227a2dc07c9abae435069af74c7b235225ea07483",
+    "production_flight16_common_glsl": "42c1b4fcbc4d8384dff76513bed4b495da1ec53b6df634980ffdb87873255933",
+    "production_flight16_exhaust_glsl": "464995f4b0ad54f02622077382e32580b02a5fe4d29cc36af920bf1759936109",
+    "production_flight16_flight16_layout_json": "152c030d3c12f779096e90f8a1d28828a5375f75e221dbe08edc6e491b1b1918",
+    "production_flight16_material_glsl": "9e5b2dc04a37b765666019d9e849f291fb2535b266713abcecc8eefc619dc41e",
+    "production_flight16_motion_ts": "02d66e0f556bbcb8b4274110b7c729f730c8ca3e72b398493c451f3a340d445d",
+    "production_flight16_tracks_json": "30918758e50c266229c53a4967fa1eae076488df2dcf5e0f079653be98a88bd3",
+    "production_geometry_mjs": "ae2771347ad687d4c9d799eaf6b4d05d708bc8aa88f4bda2383b6fd742262e34",
+    "production_occlusion_mm": "55c82774c9d58ad6a52f7f6c8e7f2a8523932dabc52aae6335ec1afdccd542a7",
+    "production_perspective_metal": "036e4accc48a850480e5eae4b2793ae38205e2202614b92b846bb4d5205faf02",
+    "production_playback_swift": "cb7c9af36acd91b1cb48cb7ccbe2afa99c22cb5fd784c2a6351a445481b66828",
+    "production_plumes_mjs": "4ba13c765c2bff731c7c1c493fdc314c6e80f3f644009e483b6b398679054ae5",
+    "production_render_mm": "6a904cf41cbf076616dd5d249a80b23bbd190cad6729b7f572b3e0b8b0ece1a9",
+    "production_route_check_mjs": "7134cc9794709aaa96f1d3a164f270ec55ce44081e5ff9b6e00822691a8f4011",
+    "production_score_mjs": "57880f92c63230622c0d8df6cce8ee52930e8bff8143aa7fe7432a4b571cedeb",
+    "production_tower_h": "d90ffa180954babceab72861d58e8dfc4f7641bfe37aefbce93114e9f0bb4b85",
+    "production_tower_metal": "0461b89cde668fd4a627b7d3258866906793e6a242c126781108ed3d6c3383ec"
+  },
+  "outputs": [
+    {
+      "variant": "preview",
+      "generation_id": "STARSHIP_FPV_V001_R005_001",
+      "path": "outputs/STARSHIP_FPV_V001_R005_001_preview_v001.5.mp4",
+      "sha256": "c56c587833ee95e330da53d29bcddbf1a738f16aba5998ef1487d656a6a5bdd7",
+      "size_bytes": 29100224,
+      "audio_packet_hash": "SHA256=c6f012a53eba65cc182ddbc1101996d62992247cb1035f80cf0eb1456c312b48",
+      "full_decode": "passed"
+    }
+  ],
+  "tools": {
+    "node": "v25.8.2",
+    "clang": "Apple clang version 21.0.0 (clang-2100.5.3.3)",
+    "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 8.1.2 Copyright (c) 2007-2026 the FFmpeg developers"
+  },
+  "preflight": "passed",
+  "ended_at": "2026-12-26T15:53:41.160Z"
+}

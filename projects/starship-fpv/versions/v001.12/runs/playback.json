@@ -1,0 +1,163 @@
+{
+  "version": "v001.12",
+  "project_id": "STARSHIP_FPV",
+  "generation_id": "STARSHIP_FPV_V001_R012_001",
+  "run_id": "RUN_232beda3-eb40-41c8-ba4d-746b572c4866",
+  "output": "outputs/STARSHIP_FPV_V001_R012_001_preview_v001.12.mp4",
+  "sha256": "802fe9ab9ee58cfc70e3d58a7e63efddd607d0f201916bdf493feaf4348b8f62",
+  "recorded_at": "2026-12-27T15:17:56.491Z",
+  "system_playback": {
+    "checkpoints": [
+      0.0585265,
+      1.016763042,
+      3.016800125,
+      4.995959083,
+      5.016712458,
+      5.97508025,
+      8.245965083,
+      11.01666925,
+      11.933357667,
+      15.079200042,
+      16.433357125,
+      18.600063792,
+      21.016780625,
+      22.266763875,
+      23.350070875,
+      25.183355125,
+      25.870858625,
+      26.683357333,
+      30.01664525,
+      32.204171792,
+      35.0166065,
+      37.516621833,
+      38.245807167,
+      39.349950583,
+      41.266688167,
+      41.454147792,
+      42.433350417,
+      42.766708333,
+      43.51673175,
+      45.850023042,
+      46.7458605,
+      47.683332708,
+      48.683345792,
+      52.016572708,
+      55.099979917,
+      56.683257792,
+      57.183268792,
+      57.879148125
+    ],
+    "date": "2026-12-27T15:17:33Z",
+    "duration": 57.9,
+    "engine": "macOS AVPlayer",
+    "errors": 0,
+    "muted": true,
+    "rate": 1,
+    "seeks": [
+      [
+        42.52,
+        42.52,
+        43.019600958
+      ],
+      [
+        21.99,
+        21.988333333333333,
+        22.488005291
+      ],
+      [
+        25.7,
+        25.7,
+        26.199864958
+      ],
+      [
+        46.56,
+        46.56,
+        47.059756375
+      ],
+      [
+        16.37,
+        16.37,
+        16.869747333
+      ],
+      [
+        39.05,
+        39.05,
+        39.549568167
+      ],
+      [
+        41.14,
+        41.14,
+        41.639759834
+      ],
+      [
+        32.19,
+        32.19,
+        32.689557666
+      ],
+      [
+        57.05,
+        57.05,
+        57.549821125
+      ],
+      [
+        4.92,
+        4.92,
+        5.4197735
+      ],
+      [
+        55,
+        55,
+        55.499801208
+      ],
+      [
+        2,
+        2,
+        2.499792833
+      ]
+    ],
+    "status": "passed"
+  },
+  "listening": {
+    "type": "Assistant audition of overlapping extracts decoded from the delivered MP4",
+    "coverage_s": [
+      0,
+      57.9
+    ],
+    "stereo_windows_s": [
+      [
+        20,
+        27.35
+      ],
+      [
+        37.8,
+        45.02
+      ],
+      [
+        44.75,
+        51.25
+      ]
+    ],
+    "small_speaker": "Mono band-limited simulation of selected audio during mix review. No hardware phone test.",
+    "human_review": "pending"
+  },
+  "payload_comparison": {
+    "parent_version": "v001.11",
+    "packets": 2716,
+    "all_packet_times_equal": true,
+    "changed_payload_count": 1717,
+    "first_changed_start_s": 15.552,
+    "last_changed_end_s": 57.6
+  },
+  "baseline_check": {
+    "method": "Re-encode parent mix recipe using FFmpeg AAC-LC 320k at 48 kHz with 48000 movie timescale",
+    "sha256": "72532136cac1c8a2ca43eb0805e6e710dee085a11fb16682151b98bc63d440fc",
+    "expected_parent_sha256": "72532136cac1c8a2ca43eb0805e6e710dee085a11fb16682151b98bc63d440fc"
+  },
+  "checks": [
+    "npm run check",
+    "npm test (19/19)",
+    "npm run verify",
+    "npm run verify:source",
+    "npm run verify:media -- --project starship-fpv --version v001.12"
+  ]
+}

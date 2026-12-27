@@ -1,0 +1,207 @@
+{
+  "project_id": "STARSHIP_FPV",
+  "version": "v001.2",
+  "run_id": "RUN_26f86119-c8b1-4593-a2a3-b6b8e78e4248",
+  "generation_id": "STARSHIP_FPV_V001_R002_001",
+  "variant": "preview",
+  "sha256": "02680fe69b9fbbebf91e801bda39ff42dd826b7fef86a33a4216309f5ca2433a",
+  "media": {
+    "path": "outputs/STARSHIP_FPV_V001_R002_001_preview_v001.2.mp4",
+    "size_bytes": 13971165,
+    "full_decode": "passed",
+    "video": {
+      "codec": "h264",
+      "width": 720,
+      "height": 1280,
+      "fps": "30/1",
+      "frames": 720,
+      "duration_seconds": 24
+    },
+    "audio": {
+      "codec": "aac",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "duration_seconds": 24,
+      "music": "八千里路明月照",
+      "music_source_id": "STARSHIP_FPV_MUSIC_V001",
+      "music_range_seconds": [
+        0,
+        24
+      ],
+      "mix_sha256": "62a6ad7bfb73904edbe327004192bbce09837b5c3f47100798892775b5c6760c",
+      "packet_hash": "SHA256=fedc398ea7828171936772d73c7548bea54d106787303993d5f3ac51c3fad4d8",
+      "integrated_lufs": -12.9,
+      "true_peak_dbtp": -3.4
+    }
+  },
+  "playback": {
+    "checkpoints": [
+      0.069442458,
+      1.005400292,
+      1.9661145,
+      2.132875542,
+      4.507784375,
+      7.007771458,
+      9.403625292,
+      11.007775458,
+      13.51195375,
+      15.203620625,
+      17.807746167,
+      20.203610125,
+      22.5160515,
+      23.974446917
+    ],
+    "date": "2026-12-26T14:42:04Z",
+    "duration": 24,
+    "engine": "macOS AVPlayer",
+    "errors": 0,
+    "muted": true,
+    "rate": 1,
+    "seeks": [
+      [
+        10.5,
+        10.5,
+        10.999675708
+      ],
+      [
+        1.8,
+        1.8,
+        2.299384375
+      ],
+      [
+        22.1,
+        22.1,
+        22.599782458
+      ],
+      [
+        6,
+        6,
+        6.499773833
+      ],
+      [
+        14.6,
+        14.6,
+        15.099610792
+      ]
+    ],
+    "status": "passed"
+  },
+  "camera": {
+    "source_sha256": "b3595189f71dd1e4b554da3d8fd457847318992cf1da915b7c5a0ff73355f155",
+    "method": "Point to full-mesh triangle distance in scene metres, with BVH acceleration. Each frame uses 13 actual shutter times plus the next half-frame. The bank is tested within 45 m on its local Y axis.",
+    "samples": 10080,
+    "nearest": [
+      {
+        "id": "bank",
+        "exposure": 0,
+        "distance_m": 0.6003,
+        "time_s": 1.93137,
+        "frame": 57.9412
+      },
+      {
+        "id": "stack",
+        "exposure": 6,
+        "distance_m": 11.8885,
+        "time_s": 7.95,
+        "frame": 238.5
+      },
+      {
+        "id": "ship",
+        "exposure": 6,
+        "distance_m": 9.5779,
+        "time_s": 14.09923,
+        "frame": 422.9769
+      },
+      {
+        "id": "booster",
+        "exposure": 3,
+        "distance_m": 13.8463,
+        "time_s": 20.29838,
+        "frame": 608.9515
+      },
+      {
+        "id": "ground",
+        "exposure": 0,
+        "distance_m": 228.3826,
+        "time_s": 4.96928,
+        "frame": 149.0785
+      },
+      {
+        "id": "left",
+        "exposure": 0,
+        "distance_m": 223.3765,
+        "time_s": 4.89608,
+        "frame": 146.8823
+      },
+      {
+        "id": "right",
+        "exposure": 0,
+        "distance_m": 229.5709,
+        "time_s": 4.91667,
+        "frame": 147.5
+      },
+      {
+        "id": "terrain",
+        "exposure": 0,
+        "distance_m": 3.5999,
+        "time_s": -0.00392,
+        "frame": -0.1177
+      }
+    ],
+    "timing": {
+      "frames_equal_to_v001_1_at_centre": 720,
+      "ordered_samples": 9360,
+      "shutter_fraction": [
+        0.059999999999999984,
+        0.255
+      ]
+    },
+    "route": {
+      "source_sha256": "91725170776c561c4d83b0f93a1854bed240150eaea6967953c64db1406b82ad",
+      "frames": 720,
+      "projected_frames": 673,
+      "ink_pixels": 16141,
+      "raw_annotation_resolution": [
+        514,
+        812
+      ],
+      "p95_distance_to_ink_px": 0.677121360371854,
+      "max_distance_to_ink_px": 4.615635171633789,
+      "within_brush_radius_4px": 671,
+      "max_adjacent_rotation_deg": 6.996297238705827,
+      "max_basis_determinant_error": 8.881784197001252e-16
+    }
+  },
+  "delivery_stills": {
+    "overview": 36,
+    "detail_frames": [
+      162,
+      383,
+      419,
+      422,
+      479,
+      590,
+      606,
+      719
+    ]
+  },
+  "black_or_frozen_intervals": 0,
+  "notes": [
+    "The separate contours seen at frame 422 in v001.1 have merged into continuous motion blur. Rapid angular motion remains intentional."
+  ],
+  "checks": {
+    "workspace": {
+      "check": "passed",
+      "tests_passed": 19,
+      "verify": "passed",
+      "versions": 61
+    },
+    "project": {
+      "verify_source": "passed"
+    },
+    "version": {
+      "verify_media": "passed"
+    }
+  },
+  "human_review": "pending"
+}

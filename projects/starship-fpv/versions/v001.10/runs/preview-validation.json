@@ -1,0 +1,1686 @@
+{
+  "project_id": "STARSHIP_FPV",
+  "version": "v001.10",
+  "variant": "preview",
+  "generation_id": "STARSHIP_FPV_V001_R010_001",
+  "run_id": "RUN_1f6f0306-1e77-4cb6-8065-8559987e0002",
+  "sha256": "08918bd9e839cadb92465dbc90492901188bb542f61250704ea081b877b5423a",
+  "renderer_sha256": "95480dc65efca9937a584e336acf01a1775c6c00edd595f62cfffb085ea1630b",
+  "decoded": {
+    "sha256": "08918bd9e839cadb92465dbc90492901188bb542f61250704ea081b877b5423a",
+    "count": 3474,
+    "fps": 60,
+    "all_frame_pts_regular": true,
+    "first_pts": 0,
+    "pts_step": 256,
+    "time_base": "1/15360",
+    "full_av_decode": "passed",
+    "audio_packet_hash": "SHA256=8c69d32a5f174fb9cd982fcb37565ae814fddd2afcca94cb76ff13147098813e",
+    "unique_full_resolution_frames": 3474,
+    "decoded_frame_hashes_sha256": "821ed10774b9e414399649da3be004cf3adebda2070c03ffc061f6d3320cf121",
+    "decoded_luma": {
+      "resolution": [
+        144,
+        256
+      ],
+      "mean_under_6": 0,
+      "lowest_mean": 64.83452690972223,
+      "adjacent_identical_pairs": 0,
+      "median_mae": 2.3887803819444446,
+      "p99_mae": 9.150037977430555,
+      "peak": {
+        "i": 2487,
+        "t": 41.45,
+        "mae": 11.858262803819445
+      },
+      "max_change": {
+        "i": 2488,
+        "change": 3.7484266493055554
+      }
+    }
+  },
+  "media": {
+    "path": "outputs/STARSHIP_FPV_V001_R010_001_preview_v001.10.mp4",
+    "size_bytes": 101908884,
+    "full_decode": "passed",
+    "video": {
+      "codec": "h264",
+      "width": 720,
+      "height": 1280,
+      "fps": "60/1",
+      "frames": 3474,
+      "duration_seconds": 57.9,
+      "pixel_format": "yuv420p"
+    },
+    "audio": {
+      "codec": "aac",
+      "profile": "LC",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "duration_seconds": 57.9,
+      "mix_source_id": "STARSHIP_FPV_AUDIO_V010",
+      "mix_sha256": "72532136cac1c8a2ca43eb0805e6e710dee085a11fb16682151b98bc63d440fc",
+      "packet_hash": "SHA256=8c69d32a5f174fb9cd982fcb37565ae814fddd2afcca94cb76ff13147098813e",
+      "identical_to_registered_mix": true,
+      "music_source_id": "STARSHIP_FPV_MUSIC_V002",
+      "music": "清明上河图 DJ 版 - 李玉刚、DJ细霖",
+      "origin": "https://www.bilibili.com/video/BV1bdzEBNEQg/",
+      "engine_source_id": "STARSHIP_FPV_OPENING_V001",
+      "mix_parameters": {
+        "music_range_seconds": [
+          5,
+          57.9
+        ],
+        "source_in_sample": 2190,
+        "onset_ramp_samples": 192,
+        "music_gain": 0.6,
+        "opening_gain": 0.74,
+        "opening_fade_s": [
+          4.77,
+          5.29
+        ],
+        "engine_gain": 0.036,
+        "highpass_hz": 26,
+        "under_music_lowpass_hz": 1250,
+        "under_music_eq": {
+          "hz": 120,
+          "q": 1.1,
+          "gain_db": -3.5
+        },
+        "engine_loop_seconds": 30,
+        "crossfade_seconds": 1.25,
+        "passes": [
+          {
+            "start": 5.13,
+            "peak": 8.12,
+            "end": 10.16,
+            "level": 0.149
+          },
+          {
+            "start": 10.16,
+            "peak": 11.88,
+            "end": 15.99,
+            "level": 0.157
+          },
+          {
+            "start": 18.3,
+            "peak": 21.28,
+            "end": 22.65,
+            "level": 0.12
+          },
+          {
+            "start": 22.79,
+            "peak": 25.22,
+            "end": 26.36,
+            "level": 0.166
+          },
+          {
+            "start": 36.38,
+            "peak": 39.92,
+            "end": 42.21,
+            "level": 0.102
+          },
+          {
+            "start": 42.75,
+            "peak": 46.02,
+            "end": 47.3,
+            "level": 0.15
+          }
+        ],
+        "bed_fade_s": [
+          46.69,
+          47.47
+        ],
+        "fade_out_seconds": 0.39,
+        "sample_rate": 48000,
+        "aac_kbps": 320,
+        "bpm": 115,
+        "events": [
+          {
+            "name": "departure",
+            "beats_after_entry": 0,
+            "time_s": 5,
+            "frame": 300,
+            "offset_ms": 0
+          },
+          {
+            "name": "booster",
+            "beats_after_entry": 40,
+            "time_s": 25.869565217391305,
+            "frame": 1552,
+            "offset_ms": -2.8985507246375164
+          },
+          {
+            "name": "ship",
+            "beats_after_entry": 80,
+            "time_s": 46.73913043478261,
+            "frame": 2804,
+            "offset_ms": -5.797101449275033
+          },
+          {
+            "name": "two_towers",
+            "beats_after_entry": 96,
+            "time_s": 55.08695652173913,
+            "frame": 3305,
+            "offset_ms": -3.6231884057968955
+          },
+          {
+            "name": "rest",
+            "beats_after_entry": 100,
+            "time_s": 57.17391304347826,
+            "frame": 3430,
+            "offset_ms": -7.246376811593791
+          }
+        ],
+        "release": "original phrase and decay"
+      },
+      "measured_on_source": {
+        "integrated_lufs": -13.6,
+        "true_peak_dbtp": -3.7
+      },
+      "decoded_alignment": {
+        "engine_window_s": [
+          0.1,
+          4.7
+        ],
+        "engine_reference_filter": "aresample=48000,highpass=f=26",
+        "engine_correlation": 0.9999922,
+        "music_window_s": [
+          5.31,
+          8.8
+        ],
+        "music_correlation": 0.9968246,
+        "music_source_in_sample": 2190
+      }
+    }
+  },
+  "camera": {
+    "source_sha256": "1ae12008c2cd8b0ee48ed7f948f88a6ec36ab6048aa03dfecdb422faf3edc80c",
+    "cues_sha256": "a61c9b4aa57184628a1ebf0b383e3ac899c7f8c7ce8412a687a4bcbe5e3c424d",
+    "reference_version": "v001.9",
+    "reference_run_id": "RUN_33f3ee2c-f13a-4ee0-87ec-c2ee97fa7749",
+    "reference_qa_sha256": "a531322c979744e5c73224038e5d1c97a31e7a351500a2cd1950d20e286ca5d7",
+    "dependencies": {
+      "production/flight16/tracks.json": "30918758e50c266229c53a4967fa1eae076488df2dcf5e0f079653be98a88bd3",
+      "production/flight16/motion.ts": "02d66e0f556bbcb8b4274110b7c729f730c8ca3e72b398493c451f3a340d445d",
+      "production/flight16/flight16-layout.json": "152c030d3c12f779096e90f8a1d28828a5375f75e221dbe08edc6e491b1b1918"
+    },
+    "route": {
+      "fps": 60,
+      "frames": 3474,
+      "events": [
+        {
+          "name": "departure",
+          "beats_after_entry": 0,
+          "time_s": 5,
+          "frame": 300,
+          "offset_ms": 0
+        },
+        {
+          "name": "booster",
+          "beats_after_entry": 40,
+          "time_s": 25.869565217391305,
+          "frame": 1552,
+          "offset_ms": -2.8985507246375164
+        },
+        {
+          "name": "ship",
+          "beats_after_entry": 80,
+          "time_s": 46.73913043478261,
+          "frame": 2804,
+          "offset_ms": -5.797101449275033
+        },
+        {
+          "name": "two_towers",
+          "beats_after_entry": 96,
+          "time_s": 55.08695652173913,
+          "frame": 3305,
+          "offset_ms": -3.6231884057968955
+        },
+        {
+          "name": "rest",
+          "beats_after_entry": 100,
+          "time_s": 57.17391304347826,
+          "frame": 3430,
+          "offset_ms": -7.246376811593791
+        }
+      ],
+      "opening": {
+        "takeoff_s": 5,
+        "locked_samples": 2104,
+        "bank_behind_camera_s": 5.597,
+        "peak_stack_center_step_normalized": 0.004786,
+        "orbit_entry_s": 8.233333333333333
+      },
+      "ascent_gate": {
+        "frames": 411,
+        "base_center_y": [
+          0.724945,
+          0.848038
+        ]
+      },
+      "turns": [
+        {
+          "frame": 1002,
+          "t": 16.7,
+          "z": 1107.667518
+        },
+        {
+          "frame": 1621,
+          "t": 27.016666666666666,
+          "z": 68.109305
+        },
+        {
+          "frame": 2219,
+          "t": 36.983333333333334,
+          "z": 1349.956112
+        }
+      ],
+      "dockings": [
+        {
+          "stage": "super-heavy-b23",
+          "tower": 2,
+          "frame": 1552,
+          "time_s": 25.866667,
+          "axis_xy_m": [
+            0,
+            0
+          ],
+          "base_z_m": 61.861,
+          "pin_z_m": 126.5,
+          "eye_z_m": 69.490949,
+          "rail_z_m": 126.5,
+          "closed": true,
+          "engine_off": true,
+          "held_frames_tested": 1922
+        },
+        {
+          "stage": "starship-s43",
+          "tower": 1,
+          "frame": 2804,
+          "time_s": 46.733333,
+          "axis_xy_m": [
+            374.51,
+            -12.674
+          ],
+          "base_z_m": 87.823,
+          "pin_z_m": 126.5,
+          "eye_z_m": 83.179437,
+          "rail_z_m": 126.5,
+          "closed": true,
+          "engine_off": true,
+          "held_frames_tested": 670
+        }
+      ],
+      "visibility": {
+        "wide_samples": 2104,
+        "wide_count": [
+          35,
+          37
+        ],
+        "fade_seconds": [
+          5,
+          5.961610971228811
+        ],
+        "single_actor_samples": 17164,
+        "actor_count_until_reveal": 1,
+        "active_samples": {
+          "41": 6895,
+          "42": 6629,
+          "44": 10794
+        },
+        "handoffs": [
+          {
+            "first_frame": 985,
+            "seconds": 16.408333333333335,
+            "exit": "left",
+            "enter": "right",
+            "subjects": [
+              {
+                "id": 41,
+                "min_hull_gap_m": 11.252674,
+                "min_plume_gap_m": 1.905149,
+                "min_mist_gap_m": 8.215848
+              },
+              {
+                "id": 42,
+                "min_hull_gap_m": 21.32977,
+                "min_plume_gap_m": 3.731149,
+                "min_mist_gap_m": 15.520759
+              }
+            ]
+          },
+          {
+            "first_frame": 1932,
+            "seconds": 32.19166666666667,
+            "exit": "bottom",
+            "enter": "top",
+            "subjects": [
+              {
+                "id": 42,
+                "min_hull_gap_m": 111.499515,
+                "min_plume_gap_m": 159.043161,
+                "min_mist_gap_m": 98.466417
+              },
+              {
+                "id": 44,
+                "min_hull_gap_m": 397.522432,
+                "min_plume_gap_m": 396.501066,
+                "min_mist_gap_m": 393.47809
+              }
+            ]
+          }
+        ],
+        "prior_catch_min_view_gap_m": 12.158598,
+        "two_actor_samples": 4648,
+        "restore_behind_frame": 2810,
+        "both_in_frame_from_s": 55.083333333333336,
+        "both_in_frame_samples": 1180,
+        "gate_margin": 0.025607,
+        "final_gate_booster_t2_ship_t1": [
+          [
+            0.086313,
+            0.18605,
+            0.408345,
+            0.604022
+          ],
+          [
+            0.225006,
+            0.361992,
+            0.38377,
+            0.767761
+          ],
+          [
+            0.451974,
+            0.666276,
+            0.207475,
+            0.460644
+          ],
+          [
+            0.693881,
+            0.943049,
+            0.196587,
+            0.846326
+          ]
+        ],
+        "final_distance_xy_m": 530.212222,
+        "tower_separation_m": 374.724393
+      },
+      "final_view": {
+        "close_axis": "starship-s43",
+        "offset_m": [
+          510,
+          -145,
+          42
+        ],
+        "vertical_half_angle_tangent": 0.212
+      },
+      "ordered_samples": 24318,
+      "peak_camera_step_deg": 1.10269,
+      "peak_step_change_deg": 0.010701,
+      "peak_bank_deg": 6.4,
+      "laps": [
+        {
+          "type": 1,
+          "id": 41,
+          "start": 8.233333333333333,
+          "end": 15.066666666666666,
+          "degrees": 360,
+          "reversals": 0,
+          "subject_center_in_frame": true,
+          "radius_m": [
+            49.295896,
+            114.448
+          ],
+          "camera_z_m": [
+            189.686734,
+            940.928962
+          ],
+          "target_z_m": [
+            247.532734,
+            889.302962
+          ]
+        },
+        {
+          "type": 3,
+          "id": 42,
+          "start": 18.583333333333332,
+          "end": 25.166666666666668,
+          "degrees": 360,
+          "reversals": 0,
+          "subject_center_in_frame": true,
+          "radius_m": [
+            27.474587,
+            82.422
+          ],
+          "camera_z_m": [
+            920.391962,
+            76.919
+          ],
+          "target_z_m": [
+            889.302962,
+            105.116
+          ]
+        },
+        {
+          "type": 2,
+          "id": 44,
+          "start": 39.333333333333336,
+          "end": 45.833333333333336,
+          "degrees": 360,
+          "reversals": 0,
+          "subject_center_in_frame": true,
+          "radius_m": [
+            23.445,
+            71.377
+          ],
+          "camera_z_m": [
+            984.661386,
+            106.6015
+          ],
+          "target_z_m": [
+            963.039886,
+            125.618
+          ]
+        }
+      ]
+    },
+    "same_windings_retimed_to_music": true,
+    "separate_towers": true,
+    "contacts": {
+      "spacing_m": 0.004,
+      "grid_xy": [
+        380,
+        360
+      ],
+      "abs_x_m": [
+        4.6,
+        6.119999999999999
+      ],
+      "y_m": [
+        -0.72,
+        0.72
+      ],
+      "z_limits_m": [
+        125,
+        128
+      ],
+      "mesh_sha256": {
+        "left": "5cbae9fd9f971a433c648b31237d365d219b0bb53b3d87e5101f4d9557e65f76",
+        "right": "b7e6e2e2c529ce8a25c6689981e479c647e45cb3d0f99f41ed82afad0b19a618",
+        "booster": "f867ffb9a3d840b56605770fd329b71e9579576ff6295c5d34150c6106bc72a4",
+        "ship": "da415946d04cf5135136396b9ebcf92a4e63ebdad866b4c22eb3576198b2c878"
+      },
+      "contacts": [
+        {
+          "stage": "booster",
+          "side": "left",
+          "minimum_gap_m": 0,
+          "overlap_samples": 74402,
+          "within_1mm": 5952,
+          "penetration_over_1mm": 0
+        },
+        {
+          "stage": "booster",
+          "side": "right",
+          "minimum_gap_m": 0,
+          "overlap_samples": 78363,
+          "within_1mm": 5952,
+          "penetration_over_1mm": 0
+        },
+        {
+          "stage": "ship",
+          "side": "left",
+          "minimum_gap_m": 0,
+          "overlap_samples": 62012,
+          "within_1mm": 23810,
+          "penetration_over_1mm": 0
+        },
+        {
+          "stage": "ship",
+          "side": "right",
+          "minimum_gap_m": 0,
+          "overlap_samples": 62012,
+          "within_1mm": 23810,
+          "penetration_over_1mm": 0
+        }
+      ]
+    },
+    "selected": {
+      "project_id": "STARSHIP_FPV",
+      "version": "v001.10",
+      "run_id": "RUN_1f6f0306-1e77-4cb6-8065-8559987e0002",
+      "generation_id": "STARSHIP_FPV_V001_R010_001",
+      "reference": "v001.9",
+      "sha256": "a61c9b4aa57184628a1ebf0b383e3ac899c7f8c7ce8412a687a4bcbe5e3c424d",
+      "sample_count": 24318,
+      "independent_regeneration": true,
+      "pose_and_exhaust_match_parent_at_retimed_phase": true,
+      "active_samples_by_id": {
+        "41": 6895,
+        "42": 6629,
+        "44": 10794
+      },
+      "locked_opening_samples": 2104,
+      "different_camera_samples": 6803,
+      "static_camera_tail_samples": 305,
+      "clock_strictly_increasing": true,
+      "independent_arms_checked": true,
+      "isolated_actor_samples": 17164,
+      "isolated_from_full_frame": 358,
+      "dual_catch_samples": 4648,
+      "parked_actor_restore_frame": 2810,
+      "coverage_out_of_28_rays_f298_to_360": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        27,
+        27,
+        27,
+        27,
+        26,
+        26,
+        25,
+        25,
+        24,
+        24,
+        23,
+        22,
+        22,
+        21,
+        20,
+        19,
+        18,
+        17,
+        17,
+        16,
+        15,
+        14,
+        13,
+        12,
+        11,
+        10,
+        9,
+        9,
+        8,
+        7,
+        6,
+        6,
+        5,
+        4,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "preflight": {
+        "wide_samples": 2104,
+        "wide_count": [
+          35,
+          37
+        ],
+        "fade_seconds": [
+          5,
+          5.961610971228811
+        ],
+        "single_actor_samples": 17164,
+        "actor_count_until_reveal": 1,
+        "active_samples": {
+          "41": 6895,
+          "42": 6629,
+          "44": 10794
+        },
+        "handoffs": [
+          {
+            "first_frame": 985,
+            "seconds": 16.408333333333335,
+            "exit": "left",
+            "enter": "right",
+            "subjects": [
+              {
+                "id": 41,
+                "min_hull_gap_m": 11.252674,
+                "min_plume_gap_m": 1.905149,
+                "min_mist_gap_m": 8.215848
+              },
+              {
+                "id": 42,
+                "min_hull_gap_m": 21.32977,
+                "min_plume_gap_m": 3.731149,
+                "min_mist_gap_m": 15.520759
+              }
+            ]
+          },
+          {
+            "first_frame": 1932,
+            "seconds": 32.19166666666667,
+            "exit": "bottom",
+            "enter": "top",
+            "subjects": [
+              {
+                "id": 42,
+                "min_hull_gap_m": 111.499515,
+                "min_plume_gap_m": 159.043161,
+                "min_mist_gap_m": 98.466417
+              },
+              {
+                "id": 44,
+                "min_hull_gap_m": 397.522432,
+                "min_plume_gap_m": 396.501066,
+                "min_mist_gap_m": 393.47809
+              }
+            ]
+          }
+        ],
+        "prior_catch_min_view_gap_m": 12.158598,
+        "two_actor_samples": 4648,
+        "restore_behind_frame": 2810,
+        "both_in_frame_from_s": 55.083333333333336,
+        "both_in_frame_samples": 1180,
+        "gate_margin": 0.025607,
+        "final_gate_booster_t2_ship_t1": [
+          [
+            0.086313,
+            0.18605,
+            0.408345,
+            0.604022
+          ],
+          [
+            0.225006,
+            0.361992,
+            0.38377,
+            0.767761
+          ],
+          [
+            0.451974,
+            0.666276,
+            0.207475,
+            0.460644
+          ],
+          [
+            0.693881,
+            0.943049,
+            0.196587,
+            0.846326
+          ]
+        ],
+        "final_distance_xy_m": 530.212222,
+        "tower_separation_m": 374.724393
+      },
+      "check_time": "2026-12-27T09:45:34.749Z"
+    },
+    "geometry": {
+      "version": "v001.10",
+      "run_id": "RUN_1f6f0306-1e77-4cb6-8065-8559987e0002",
+      "generation_id": "STARSHIP_FPV_V001_R010_001",
+      "created_at": "2026-12-27T09:44:51.389Z",
+      "source": "v001.9",
+      "static_meshes": {
+        "terrain.mesh": {
+          "sha256": "ddf71c323df58e4dd6ecb80f745f055bc9fe005cac2371e70ae3c8f1796922fd",
+          "identical_to_parent": true,
+          "preflight_assembly_match": true
+        },
+        "ground.mesh": {
+          "sha256": "aa851201b410f5d00347efba09b76a78b9fea4b06407d58aaa41b095836904b9",
+          "identical_to_parent": true,
+          "preflight_assembly_match": true
+        },
+        "bank.mesh": {
+          "sha256": "7a70fc270ecb02b17f283144fa9873748576abc66ed766b691fc57d0ca1d75c2",
+          "identical_to_parent": true,
+          "preflight_assembly_match": true
+        },
+        "left.mesh": {
+          "sha256": "5cbae9fd9f971a433c648b31237d365d219b0bb53b3d87e5101f4d9557e65f76",
+          "identical_to_parent": true,
+          "preflight_assembly_match": true
+        },
+        "right.mesh": {
+          "sha256": "b7e6e2e2c529ce8a25c6689981e479c647e45cb3d0f99f41ed82afad0b19a618",
+          "identical_to_parent": true,
+          "preflight_assembly_match": true
+        },
+        "ground.surface": {
+          "sha256": "a51ef67343c23739789e4dcebb84bd0e6532e8ed3d13d402cb40c09f984ea5b6",
+          "identical_to_parent": true,
+          "preflight_assembly_match": true
+        },
+        "left.surface": {
+          "sha256": "338c38ceb16782751ae8cac680eea617cc7e5b6813679f1072cc0ce04e9009f9",
+          "identical_to_parent": true,
+          "preflight_assembly_match": true
+        },
+        "right.surface": {
+          "sha256": "338c38ceb16782751ae8cac680eea617cc7e5b6813679f1072cc0ce04e9009f9",
+          "identical_to_parent": true,
+          "preflight_assembly_match": true
+        },
+        "volume.bin": {
+          "sha256": "f2bb8db9add021bf7447eab3ca96685141ee2da3bde157f92e9ab565dd8c3f75",
+          "identical_to_parent": true,
+          "preflight_assembly_match": true
+        },
+        "coast.rgba": {
+          "sha256": "8f8610f21842027d946ac8c4dffa0a83d6512a88493a9ce0bd908ad08734bcd2",
+          "identical_to_parent": true,
+          "preflight_assembly_match": true
+        }
+      },
+      "vehicles": {
+        "booster": {
+          "original_vertices": 1586717,
+          "original_triangles": 1871276,
+          "bevelled_tiles": 0,
+          "shell_rings": 34,
+          "service_panels": 15,
+          "raceway_clamps": 15,
+          "added_vertices": 110835,
+          "added_triangles": 139004,
+          "vertices": 1697552,
+          "triangles": 2010280,
+          "mesh_sha256": "f867ffb9a3d840b56605770fd329b71e9579576ff6295c5d34150c6106bc72a4",
+          "finish_sha256": "60a1cf03004f9a6edd79b62a8629e103a63f93db33bf45e0dfacb26b8a698570",
+          "identical_to_parent": true,
+          "preflight_assembly_match": true
+        },
+        "ship": {
+          "original_vertices": 825281,
+          "original_triangles": 864826,
+          "bevelled_tiles": 19195,
+          "shell_rings": 19,
+          "service_panels": 7,
+          "raceway_clamps": 30,
+          "added_vertices": 518501,
+          "added_triangles": 283048,
+          "vertices": 1343782,
+          "triangles": 1147874,
+          "mesh_sha256": "da415946d04cf5135136396b9ebcf92a4e63ebdad866b4c22eb3576198b2c878",
+          "finish_sha256": "8220f50f94167d932c0838d090d87e6aed1f1ad20337208822be8a762e85bbd2",
+          "identical_to_parent": true,
+          "preflight_assembly_match": true
+        },
+        "stack": {
+          "original_vertices": 2428553,
+          "original_triangles": 2761446,
+          "bevelled_tiles": 19195,
+          "shell_rings": 53,
+          "service_panels": 22,
+          "raceway_clamps": 45,
+          "added_vertices": 629336,
+          "added_triangles": 422052,
+          "vertices": 3057889,
+          "triangles": 3183498,
+          "mesh_sha256": "f25d0e5b56bf1206bdfca80012a67097aa674730cae8b75a679d03f95c5bc913",
+          "finish_sha256": "2595d8f73d16884318a737741240f12a66d8058ce23399fe8d17e830b1b77733",
+          "identical_to_parent": false,
+          "preflight_assembly_match": true
+        }
+      },
+      "shader_sha256": "2a0092e41ea0e59a9a1e98e209eafb085e3dd1c2b91ca1059f55121650b7de0a",
+      "stack_change": {
+        "group": "b23-ascent-frost",
+        "first_removed_vertex": 137888,
+        "omitted_vertices": 26496,
+        "omitted_triangles": 45312,
+        "only_family_3_removed": true,
+        "all_remaining_positions_normals_and_pbr_attributes_identical": true,
+        "unchanged_non_tile_families": true,
+        "unchanged_tile_corners": true,
+        "rebased_stack_tile_pigment_seeds": 18387,
+        "reason": "Per-tile finish seed depends on the first vertex index. The stack index shifts by the size of the removed shell. Standalone ship is unchanged.",
+        "all_other_triangle_indices_identical_after_remapping": true
+      },
+      "geometry_visibility": {
+        "method": "Matched v001.10 shutter-centre cameras and trajectories on both meshes. Closest triangle per pixel centre, two-sided, perspective-correct depth. Local z 4.4 to 68.4 m, hero only, before lens, lighting, vapour and procedural thin frost. These measure geometry visibility, not final frost coverage.",
+        "before": [
+          {
+            "frame": 509,
+            "total": 24669,
+            "ice_shell_px": 20780,
+            "steel_px": 2765,
+            "original_weld_heat_px": 169,
+            "raised_weld_px": 0,
+            "plates_clamps_px": 111,
+            "ice_shell_percent": 84.24,
+            "steel_percent": 11.21
+          },
+          {
+            "frame": 551,
+            "total": 26113,
+            "ice_shell_px": 22180,
+            "steel_px": 2785,
+            "original_weld_heat_px": 173,
+            "raised_weld_px": 0,
+            "plates_clamps_px": 88,
+            "ice_shell_percent": 84.94,
+            "steel_percent": 10.67
+          },
+          {
+            "frame": 620,
+            "total": 46887,
+            "ice_shell_px": 39926,
+            "steel_px": 5234,
+            "original_weld_heat_px": 361,
+            "raised_weld_px": 0,
+            "plates_clamps_px": 176,
+            "ice_shell_percent": 85.15,
+            "steel_percent": 11.16
+          },
+          {
+            "frame": 658,
+            "total": 87210,
+            "ice_shell_px": 66229,
+            "steel_px": 16988,
+            "original_weld_heat_px": 915,
+            "raised_weld_px": 0,
+            "plates_clamps_px": 425,
+            "ice_shell_percent": 75.94,
+            "steel_percent": 19.48
+          },
+          {
+            "frame": 698,
+            "total": 139718,
+            "ice_shell_px": 103681,
+            "steel_px": 27847,
+            "original_weld_heat_px": 1765,
+            "raised_weld_px": 0,
+            "plates_clamps_px": 798,
+            "ice_shell_percent": 74.21,
+            "steel_percent": 19.93
+          },
+          {
+            "frame": 708,
+            "total": 137063,
+            "ice_shell_px": 102951,
+            "steel_px": 26120,
+            "original_weld_heat_px": 1759,
+            "raised_weld_px": 0,
+            "plates_clamps_px": 788,
+            "ice_shell_percent": 75.11,
+            "steel_percent": 19.06
+          },
+          {
+            "frame": 739,
+            "total": 87869,
+            "ice_shell_px": 67886,
+            "steel_px": 15934,
+            "original_weld_heat_px": 1057,
+            "raised_weld_px": 0,
+            "plates_clamps_px": 511,
+            "ice_shell_percent": 77.26,
+            "steel_percent": 18.13
+          },
+          {
+            "frame": 767,
+            "total": 49236,
+            "ice_shell_px": 38924,
+            "steel_px": 8725,
+            "original_weld_heat_px": 536,
+            "raised_weld_px": 0,
+            "plates_clamps_px": 308,
+            "ice_shell_percent": 79.06,
+            "steel_percent": 17.72
+          },
+          {
+            "frame": 816,
+            "total": 22783,
+            "ice_shell_px": 19511,
+            "steel_px": 2373,
+            "original_weld_heat_px": 157,
+            "raised_weld_px": 0,
+            "plates_clamps_px": 150,
+            "ice_shell_percent": 85.64,
+            "steel_percent": 10.42
+          },
+          {
+            "frame": 852,
+            "total": 18073,
+            "ice_shell_px": 15567,
+            "steel_px": 1654,
+            "original_weld_heat_px": 85,
+            "raised_weld_px": 0,
+            "plates_clamps_px": 117,
+            "ice_shell_percent": 86.13,
+            "steel_percent": 9.15
+          }
+        ],
+        "after": [
+          {
+            "frame": 509,
+            "total": 24580,
+            "ice_shell_px": 892,
+            "steel_px": 21713,
+            "original_weld_heat_px": 311,
+            "raised_weld_px": 701,
+            "plates_clamps_px": 117,
+            "ice_shell_percent": 3.63,
+            "steel_percent": 88.34
+          },
+          {
+            "frame": 551,
+            "total": 25993,
+            "ice_shell_px": 950,
+            "steel_px": 22957,
+            "original_weld_heat_px": 312,
+            "raised_weld_px": 785,
+            "plates_clamps_px": 97,
+            "ice_shell_percent": 3.65,
+            "steel_percent": 88.32
+          },
+          {
+            "frame": 620,
+            "total": 46741,
+            "ice_shell_px": 1848,
+            "steel_px": 41485,
+            "original_weld_heat_px": 637,
+            "raised_weld_px": 1377,
+            "plates_clamps_px": 194,
+            "ice_shell_percent": 3.95,
+            "steel_percent": 88.76
+          },
+          {
+            "frame": 658,
+            "total": 86939,
+            "ice_shell_px": 2867,
+            "steel_px": 77208,
+            "original_weld_heat_px": 1373,
+            "raised_weld_px": 2358,
+            "plates_clamps_px": 455,
+            "ice_shell_percent": 3.3,
+            "steel_percent": 88.81
+          },
+          {
+            "frame": 698,
+            "total": 139227,
+            "ice_shell_px": 3693,
+            "steel_px": 122799,
+            "original_weld_heat_px": 2545,
+            "raised_weld_px": 3695,
+            "plates_clamps_px": 850,
+            "ice_shell_percent": 2.65,
+            "steel_percent": 88.2
+          },
+          {
+            "frame": 708,
+            "total": 136397,
+            "ice_shell_px": 3409,
+            "steel_px": 120459,
+            "original_weld_heat_px": 2568,
+            "raised_weld_px": 3653,
+            "plates_clamps_px": 846,
+            "ice_shell_percent": 2.5,
+            "steel_percent": 88.31
+          },
+          {
+            "frame": 739,
+            "total": 87444,
+            "ice_shell_px": 1917,
+            "steel_px": 78536,
+            "original_weld_heat_px": 1598,
+            "raised_weld_px": 2349,
+            "plates_clamps_px": 555,
+            "ice_shell_percent": 2.19,
+            "steel_percent": 89.81
+          },
+          {
+            "frame": 767,
+            "total": 49045,
+            "ice_shell_px": 1127,
+            "steel_px": 44712,
+            "original_weld_heat_px": 850,
+            "raised_weld_px": 1278,
+            "plates_clamps_px": 320,
+            "ice_shell_percent": 2.3,
+            "steel_percent": 91.17
+          },
+          {
+            "frame": 816,
+            "total": 22728,
+            "ice_shell_px": 566,
+            "steel_px": 20484,
+            "original_weld_heat_px": 300,
+            "raised_weld_px": 619,
+            "plates_clamps_px": 162,
+            "ice_shell_percent": 2.49,
+            "steel_percent": 90.13
+          },
+          {
+            "frame": 852,
+            "total": 18002,
+            "ice_shell_px": 466,
+            "steel_px": 16053,
+            "original_weld_heat_px": 202,
+            "raised_weld_px": 497,
+            "plates_clamps_px": 129,
+            "ice_shell_percent": 2.59,
+            "steel_percent": 89.17
+          }
+        ]
+      }
+    },
+    "matched_packed_cues": {
+      "byte_count": 79763040,
+      "floats_per_sample": 820,
+      "samples": 24318,
+      "frames": 3474,
+      "exact_byte_match_to_parent": false,
+      "independent_regeneration_match": true,
+      "centre_max_step_degrees": 1.1026909650607848,
+      "centre_max_step_change_degrees": 0.010700839595675471,
+      "active_image_pairs_during_static_opening": 299
+    }
+  },
+  "delivery_stills": {
+    "atlas": {
+      "frames": [
+        0,
+        60,
+        120,
+        180,
+        240,
+        300,
+        360,
+        420,
+        480,
+        540,
+        600,
+        660,
+        720,
+        780,
+        840,
+        900,
+        960,
+        1020,
+        1080,
+        1140,
+        1200,
+        1260,
+        1320,
+        1380,
+        1440,
+        1500,
+        1560,
+        1620,
+        1680,
+        1740,
+        1800,
+        1860,
+        1920,
+        1980,
+        2040,
+        2100,
+        2160,
+        2220,
+        2280,
+        2340,
+        2400,
+        2460,
+        2520,
+        2580,
+        2640,
+        2700,
+        2760,
+        2820,
+        2880,
+        2940,
+        3000,
+        3060,
+        3120,
+        3180,
+        3240,
+        3300,
+        3360,
+        3420,
+        3430,
+        3473
+      ],
+      "columns": 10,
+      "tile_size": [
+        126,
+        224
+      ],
+      "sha256": "d51326ca4c32a170a78363621a5814fe16c16f551fd3cdfa2fe5d1785686a20f"
+    },
+    "opening": {
+      "frames": [
+        0,
+        90,
+        210,
+        299,
+        300,
+        306,
+        319,
+        328,
+        339,
+        348,
+        358,
+        372,
+        396,
+        432,
+        474
+      ],
+      "columns": 5,
+      "tile_size": [
+        180,
+        320
+      ],
+      "sha256": "21e52fab7a4d46691c812f6dd82d39595c30042f0e12aa373be6eafe240c92bc"
+    },
+    "ascent": {
+      "frames": [
+        450,
+        508,
+        571,
+        612,
+        660,
+        681,
+        708,
+        739,
+        767,
+        807,
+        832,
+        862
+      ],
+      "columns": 4,
+      "tile_size": [
+        324,
+        576
+      ],
+      "sha256": "b26456fe7e600a1a45652f77c39ec12ca950b1bfdc0bea20e51838198c422ec1"
+    },
+    "bridge": {
+      "frames": [
+        940,
+        950,
+        960,
+        967,
+        974,
+        980,
+        982,
+        983,
+        984,
+        985,
+        986,
+        987,
+        990,
+        995,
+        1002,
+        1012,
+        1022,
+        1032,
+        1042,
+        1060
+      ],
+      "columns": 5,
+      "tile_size": [
+        180,
+        320
+      ],
+      "sha256": "0822d28fcab20d09cc4cae070b84988bfdecd694e91dfd848a280e0b29828e0f"
+    },
+    "second_climb": {
+      "frames": [
+        1552,
+        1610,
+        1730,
+        1800,
+        1850,
+        1898,
+        1910,
+        1925,
+        1931,
+        1932,
+        1933,
+        1939,
+        1950,
+        1965,
+        1980,
+        2030,
+        2100,
+        2200,
+        2280,
+        2350
+      ],
+      "columns": 5,
+      "tile_size": [
+        180,
+        320
+      ],
+      "sha256": "2da8a3199c35087a11d6cee6ac85f209a5cb28f82256ee86778b1393fcb9b585"
+    },
+    "recovery": {
+      "frames": [
+        1430,
+        1488,
+        1510,
+        1534,
+        1543,
+        1551,
+        1552,
+        1553,
+        1559,
+        1599,
+        2670,
+        2712,
+        2739,
+        2750,
+        2777,
+        2797,
+        2803,
+        2804,
+        2805,
+        2820
+      ],
+      "columns": 5,
+      "tile_size": [
+        252,
+        448
+      ],
+      "sha256": "d19aaa12f89b273a278f5d433d35ce995658fda2dbba1c47ef5a8eacedd4b5ca"
+    },
+    "closing": {
+      "frames": [
+        2804,
+        2810,
+        2844,
+        2900,
+        2960,
+        3030,
+        3090,
+        3150,
+        3220,
+        3270,
+        3295,
+        3305,
+        3335,
+        3380,
+        3415,
+        3429,
+        3430,
+        3431,
+        3450,
+        3473
+      ],
+      "columns": 5,
+      "tile_size": [
+        234,
+        416
+      ],
+      "sha256": "7660ec54000a86266f6ddf5929ff1a564b5baa371261a91e7a8e59a80e1070c0"
+    },
+    "sequence": {
+      "frames": [
+        100,
+        445,
+        612,
+        708,
+        1123,
+        1314,
+        1532,
+        1830,
+        2100,
+        2307,
+        2517,
+        2668,
+        2770,
+        2847,
+        3170,
+        3430
+      ],
+      "columns": 4,
+      "tile_size": [
+        288,
+        512
+      ],
+      "sha256": "738a85bc58b4607f904397a73f5919c26b531d6ad6eb4b19f31085b3ed337170"
+    },
+    "keyframes": {
+      "frames": [
+        708,
+        1535,
+        3430
+      ],
+      "columns": 3,
+      "tile_size": [
+        432,
+        768
+      ],
+      "sha256": "60748f9344525d4c59a803b789360305a2b8adbbcff58f1257a17b96d0955239"
+    },
+    "flame": {
+      "frames": [
+        497,
+        672,
+        733,
+        1116,
+        1495,
+        2774
+      ],
+      "columns": 3,
+      "tile_size": [
+        360,
+        640
+      ],
+      "sha256": "dc13f40dfc1f32f7e4712c3c05c800273498f85a455d484414977a8b3ea985ee"
+    }
+  },
+  "playback": {
+    "checkpoints": [
+      0.065564166,
+      1.003695625,
+      3.003716125,
+      5.003703291,
+      5.003711166,
+      5.98287675,
+      8.253658916,
+      11.003720333,
+      11.920395958,
+      15.0703485,
+      16.424505,
+      18.5987015,
+      21.911952375,
+      25.1672765,
+      25.874456125,
+      27.35359125,
+      30.020231416,
+      32.207712583,
+      35.003573208,
+      37.513225583,
+      39.351087291,
+      42.603476708,
+      45.853438166,
+      46.749333041,
+      48.686823083,
+      52.020248583,
+      55.103414208,
+      56.686808541,
+      57.186727125,
+      57.874193833
+    ],
+    "date": "2026-12-27T11:04:00Z",
+    "duration": 57.9,
+    "engine": "macOS AVPlayer",
+    "errors": 0,
+    "muted": true,
+    "rate": 1,
+    "seeks": [
+      [
+        46.72,
+        46.72,
+        47.219888834
+      ],
+      [
+        11.92,
+        11.92,
+        12.419885125
+      ],
+      [
+        25.8,
+        25.8,
+        26.29988825
+      ],
+      [
+        32.19,
+        32.19,
+        32.690014208
+      ],
+      [
+        57.05,
+        57.05,
+        57.550210083
+      ],
+      [
+        4.92,
+        4.92,
+        5.419773
+      ],
+      [
+        55,
+        55,
+        55.4998675
+      ],
+      [
+        2,
+        2,
+        2.499858209
+      ]
+    ],
+    "status": "passed",
+    "sha256": "08918bd9e839cadb92465dbc90492901188bb542f61250704ea081b877b5423a"
+  },
+  "sound_sync": {
+    "loudness": {
+      "integrated_lufs": -13.6,
+      "true_peak_dbtp": -3.7
+    },
+    "version": "v001.10",
+    "created_at": "2026-12-27T11:02:58.202Z",
+    "run_id": "RUN_1f6f0306-1e77-4cb6-8065-8559987e0002",
+    "generation_id": "STARSHIP_FPV_V001_R010_001",
+    "verified_movie": true,
+    "file_sha256": "08918bd9e839cadb92465dbc90492901188bb542f61250704ea081b877b5423a",
+    "audio_sha256": "72532136cac1c8a2ca43eb0805e6e710dee085a11fb16682151b98bc63d440fc",
+    "music_sha256": "62b3090cc7fd497a973ff4b91f47aa52a8b0f25cdd463ddd79e53015d2a1aea6",
+    "rumble_sha256": "ab1bfcd06c8659a86965fdc9f5fd1cae9be7ca302e0136108c2cc058d3446112",
+    "sample_rate": 48000,
+    "analyzed_mono_samples": 2779200,
+    "audio_stream": {
+      "duration": 57.9,
+      "packetHash": "SHA256=8c69d32a5f174fb9cd982fcb37565ae814fddd2afcca94cb76ff13147098813e"
+    },
+    "opening_rumble": {
+      "analyzed_s": [
+        0,
+        4.72
+      ],
+      "normalized_correlation": 0.999989,
+      "highpass_hz": 26
+    },
+    "onset_reference": {
+      "source_in_sample": 2190,
+      "delay_samples": 240000,
+      "bpm": 115,
+      "pre_music_cross_correlation": -0.012583
+    },
+    "method": "Normalized cross-correlation against the first 13.5 ms of the source attack above 3.1 kHz. Search +/-580 samples around each scheduled beat. The music windows use full-band correlation over 570 ms, +/-70 samples. Offsets measure timing relative to the selected recording.",
+    "attacks": [
+      {
+        "name": "departure",
+        "beats": 0,
+        "frame": 300,
+        "grid_s": 5,
+        "match_s": 5,
+        "reference_offset_samples": 0,
+        "correlation": 0.992571,
+        "picture_minus_audio_ms": 0
+      },
+      {
+        "name": "booster",
+        "beats": 40,
+        "frame": 1552,
+        "grid_s": 25.869565,
+        "match_s": 25.869563,
+        "reference_offset_samples": 0,
+        "correlation": 0.793797,
+        "picture_minus_audio_ms": -2.8958
+      },
+      {
+        "name": "ship",
+        "beats": 80,
+        "frame": 2804,
+        "grid_s": 46.73913,
+        "match_s": 46.739125,
+        "reference_offset_samples": 0,
+        "correlation": 0.79571,
+        "picture_minus_audio_ms": -5.7917
+      },
+      {
+        "name": "two_towers",
+        "beats": 96,
+        "frame": 3305,
+        "grid_s": 55.086957,
+        "match_s": 55.086958,
+        "reference_offset_samples": 0,
+        "correlation": 0.760933,
+        "picture_minus_audio_ms": -3.625
+      },
+      {
+        "name": "rest",
+        "beats": 100,
+        "frame": 3430,
+        "grid_s": 57.173913,
+        "match_s": 57.173938,
+        "reference_offset_samples": 1,
+        "correlation": 0.616934,
+        "picture_minus_audio_ms": -7.2708
+      }
+    ],
+    "windows": [
+      {
+        "start_s": 5,
+        "correlation": 0.992912,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 6.35,
+        "correlation": 0.994629,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 8.16,
+        "correlation": 0.995432,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 11.67,
+        "correlation": 0.991806,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 16.18,
+        "correlation": 0.996987,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 21.79,
+        "correlation": 0.992793,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 25.38,
+        "correlation": 0.995235,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 32.3,
+        "correlation": 0.999623,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 39.3,
+        "correlation": 0.996809,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 42.8,
+        "correlation": 0.999379,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 46.15,
+        "correlation": 0.993497,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 48.5,
+        "correlation": 0.999976,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 53.32,
+        "correlation": 0.999939,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 56.86,
+        "correlation": 0.999983,
+        "offset_samples": 0
+      }
+    ],
+    "post_capture_music_correlation": 0.999948,
+    "tail_100ms": [
+      {
+        "start_s": 57.1,
+        "dbfs": -8.688
+      },
+      {
+        "start_s": 57.2,
+        "dbfs": -5.725
+      },
+      {
+        "start_s": 57.3,
+        "dbfs": -6.149
+      },
+      {
+        "start_s": 57.4,
+        "dbfs": -13.105
+      },
+      {
+        "start_s": 57.5,
+        "dbfs": -30.759
+      },
+      {
+        "start_s": 57.6,
+        "dbfs": -35.087
+      },
+      {
+        "start_s": 57.7,
+        "dbfs": -41.732
+      },
+      {
+        "start_s": 57.8,
+        "dbfs": -56.545
+      }
+    ],
+    "tail_15ms_dbfs": -91.086
+  },
+  "checked_at": "2026-12-27T11:04:19.791Z",
+  "checks": {
+    "render_log": "matched",
+    "full_decode": "passed",
+    "media_specs": "passed",
+    "audio_packets_to_v001_10_mix": "identical",
+    "playback": "passed",
+    "motion_vs_v001_9": "same actor poses at retimed phases, revised ascent and closing camera",
+    "single_subject_until_pullback": "passed",
+    "dual_catch": "passed",
+    "cues_regeneration": "passed",
+    "decoded_duplicates": 0,
+    "black_frames": 0
+  },
+  "status": "passed",
+  "human_review": "pending"
+}

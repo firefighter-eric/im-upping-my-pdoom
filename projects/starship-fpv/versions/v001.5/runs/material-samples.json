@@ -1,0 +1,211 @@
+{
+  "device": "Apple M5 Pro",
+  "rays_per_hemisphere": 48,
+  "probe_px": [
+    512,
+    256
+  ],
+  "meshes": {
+    "booster": {
+      "vertices": 1586717,
+      "counts_by_finish": [
+        30384,
+        220029,
+        574796,
+        4992,
+        0,
+        0,
+        133940,
+        622576,
+        0,
+        0
+      ],
+      "ao_sha256": "80e1d525a705fcc6b36763311b1c7dd77f218c08f4b1239dacbefdb9ab27dc39",
+      "surface_sha256": "4f904fd5b33b5404e54693742c60c29231c49c5d0dcb5050e2ae05254c6df4c3",
+      "sample_matches_render": true
+    },
+    "stack": {
+      "vertices": 2455049,
+      "counts_by_finish": [
+        33304,
+        312097,
+        743936,
+        48043,
+        115170,
+        233133,
+        209032,
+        760334,
+        0,
+        0
+      ],
+      "ao_sha256": "bb65756a9513ec52d230cf1df4bc29b590828f8317a047f1dadae7f97358c869",
+      "surface_sha256": "81b85524a5ee8059e92f429175014c62bc077605a0dfe57669672ea812f7deea",
+      "sample_matches_render": true
+    },
+    "ship": {
+      "vertices": 825281,
+      "counts_by_finish": [
+        2920,
+        92068,
+        169140,
+        0,
+        115170,
+        233133,
+        75092,
+        137758,
+        0,
+        0
+      ],
+      "ao_sha256": "bd5d251fc4bf76eb00fedd1ee9ae7de421f539001bbd60a8674111e930ed0b1a",
+      "surface_sha256": "060fe5610682f5c102b14c306a4c1d45993eb5b149f02fbc1a6df57cfb3a8b66",
+      "sample_matches_render": true
+    },
+    "ground": {
+      "vertices": 2135398,
+      "counts_by_finish": [
+        48738,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1424664,
+        661996
+      ],
+      "ao_sha256": "bda99955eef2cc7621a83330e51e6c83dcb3e3f55a8ffa3175271690e952e5cc",
+      "surface_sha256": "82c44dff898b73d3c476057177c73e116568e7d7ffa0566358b04727bf16fa0c",
+      "sample_matches_render": true
+    },
+    "left": {
+      "vertices": 201040,
+      "counts_by_finish": [
+        5568,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        76056,
+        119416
+      ],
+      "ao_sha256": "e7698d997aaf6d611daf537911c07394894c8db71235e5f7d8020578cc54e2a2",
+      "surface_sha256": "338c38ceb16782751ae8cac680eea617cc7e5b6813679f1072cc0ce04e9009f9",
+      "sample_matches_render": true
+    },
+    "right": {
+      "vertices": 201040,
+      "counts_by_finish": [
+        5568,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        76056,
+        119416
+      ],
+      "ao_sha256": "ec7e63c2e38b218b6a0eb6e814c719c592a7cf19242b90e452b17962d0acfa00",
+      "surface_sha256": "338c38ceb16782751ae8cac680eea617cc7e5b6813679f1072cc0ce04e9009f9",
+      "sample_matches_render": true
+    }
+  },
+  "total": 7404525,
+  "approach": {
+    "camera_sha256": "3a740167cf8200fc8e271454b8c93e5ac12eb92c5c4f9386cb359893f8061ace",
+    "checked": {
+      "locked": 1264,
+      "approach": 1259,
+      "unchanged": 16797
+    },
+    "launch": [
+      {
+        "time_s": 2.99999,
+        "anchor_xy": [
+          0,
+          0
+        ],
+        "eye": [
+          -524.8472231924059,
+          -603.7676641782176,
+          1.42
+        ],
+        "delta_m": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "time_s": 3,
+        "anchor_xy": [
+          0,
+          0
+        ],
+        "eye": [
+          -524.8472231924059,
+          -603.7676641782176,
+          1.42
+        ],
+        "delta_m": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "time_s": 3.00001,
+        "anchor_xy": [
+          0,
+          0
+        ],
+        "eye": [
+          -524.8472231924056,
+          -603.7676641782174,
+          1.4200000000000883
+        ],
+        "delta_m": [
+          2.2737367544323206e-13,
+          2.2737367544323206e-13,
+          8.837375276016246e-14
+        ]
+      }
+    ],
+    "seams": [
+      {
+        "time_s": 3,
+        "speed_before_m_s": 0,
+        "speed_after_m_s": 0.0002686935685760712,
+        "yaw_rate_before_deg_s": 0,
+        "yaw_rate_after_deg_s": 0,
+        "tan_before_rate": 0,
+        "tan_after_rate": 4.0720427030294104e-8
+      },
+      {
+        "time_s": 6,
+        "speed_before_m_s": 86.24141925172732,
+        "speed_after_m_s": 86.24871847873382,
+        "yaw_rate_before_deg_s": 32.00340311209615,
+        "yaw_rate_after_deg_s": 32.00341793154493,
+        "tan_before_rate": 4.0720427030294104e-8,
+        "tan_after_rate": 0
+      }
+    ],
+    "approach_mesh_test": {
+      "samples": 2896,
+      "crossings": 0,
+      "nearest": {
+        "subject": "bank:0",
+        "t": 3.258333333,
+        "frame": 195.49999997999998,
+        "distance_m": 1.278850385
+      },
+      "central_occlusions": []
+    }
+  }
+}

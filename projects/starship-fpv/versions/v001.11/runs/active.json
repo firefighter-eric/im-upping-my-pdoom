@@ -1,0 +1,188 @@
+{
+  "project_id": "STARSHIP_FPV",
+  "version": "v001.11",
+  "run_id": "RUN_ce86edf7-638b-44bf-b988-39ce91373c9b",
+  "generation_id": "STARSHIP_FPV_V001_R011_001",
+  "reference": "v001.10",
+  "sha256": "3c889cdc15d75c3300fc62bd95db82a8e76b171039cd1340c801c8b0d2d84197",
+  "sample_count": 45162,
+  "independent_regeneration": true,
+  "pose_and_exhaust_match_parent_at_same_time": true,
+  "matching_packed_parent_centers": 3474,
+  "parent_sha256": "a61c9b4aa57184628a1ebf0b383e3ac899c7f8c7ce8412a687a4bcbe5e3c424d",
+  "matched_channels": "817 of 820 float values at each time, excluding new local displacement slots 800 through 802",
+  "active_samples_by_id": {
+    "41": 12805,
+    "42": 12311,
+    "44": 20046
+  },
+  "locked_opening_samples": 3907,
+  "different_camera_samples": 0,
+  "static_camera_tail_samples": 566,
+  "clock_strictly_increasing": true,
+  "independent_arms_checked": true,
+  "isolated_actor_samples": 31876,
+  "isolated_from_full_frame": 358,
+  "dual_catch_samples": 8632,
+  "parked_actor_restore_frame": 2810,
+  "coverage_out_of_52_rays_f298_to_360": [
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    52,
+    51,
+    51,
+    51,
+    51,
+    50,
+    49,
+    49,
+    48,
+    47,
+    46,
+    45,
+    44,
+    43,
+    41,
+    40,
+    39,
+    37,
+    36,
+    34,
+    32,
+    30,
+    29,
+    27,
+    26,
+    24,
+    23,
+    21,
+    19,
+    17,
+    16,
+    14,
+    13,
+    12,
+    10,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    2,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "preflight": {
+    "wide_samples": 3907,
+    "wide_count": [
+      35,
+      37
+    ],
+    "fade_seconds": [
+      5,
+      5.961610971228811
+    ],
+    "single_actor_samples": 31876,
+    "actor_count_until_reveal": 1,
+    "active_samples": {
+      "41": 12805,
+      "42": 12311,
+      "44": 20046
+    },
+    "handoffs": [
+      {
+        "first_frame": 985,
+        "seconds": 16.408333333333335,
+        "exit": "left",
+        "enter": "right",
+        "subjects": [
+          {
+            "id": 41,
+            "min_hull_gap_m": 11.183504,
+            "min_plume_gap_m": 1.828099,
+            "min_mist_gap_m": 8.143739
+          },
+          {
+            "id": 42,
+            "min_hull_gap_m": 21.237026,
+            "min_plume_gap_m": 3.603348,
+            "min_mist_gap_m": 15.429082
+          }
+        ]
+      },
+      {
+        "first_frame": 1932,
+        "seconds": 32.19166666666667,
+        "exit": "bottom",
+        "enter": "top",
+        "subjects": [
+          {
+            "id": 42,
+            "min_hull_gap_m": 111.137212,
+            "min_plume_gap_m": 158.658011,
+            "min_mist_gap_m": 98.108443
+          },
+          {
+            "id": 44,
+            "min_hull_gap_m": 396.972543,
+            "min_plume_gap_m": 395.951604,
+            "min_mist_gap_m": 392.92859
+          }
+        ]
+      }
+    ],
+    "prior_catch_min_view_gap_m": 12.108726,
+    "two_actor_samples": 8632,
+    "restore_behind_frame": 2810,
+    "both_in_frame_from_s": 55.083333333333336,
+    "both_in_frame_samples": 2191,
+    "gate_margin": 0.025607,
+    "final_gate_booster_t2_ship_t1": [
+      [
+        0.086313,
+        0.18605,
+        0.408345,
+        0.604022
+      ],
+      [
+        0.225006,
+        0.361992,
+        0.38377,
+        0.767761
+      ],
+      [
+        0.451974,
+        0.666276,
+        0.207475,
+        0.460644
+      ],
+      [
+        0.693881,
+        0.943049,
+        0.196587,
+        0.846326
+      ]
+    ],
+    "final_distance_xy_m": 530.212222,
+    "tower_separation_m": 374.724393
+  },
+  "check_time": "2026-12-27T11:59:08.759Z"
+}
