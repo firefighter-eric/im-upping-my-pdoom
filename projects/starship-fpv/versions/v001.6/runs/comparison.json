@@ -1,0 +1,60 @@
+{
+  "project_id": "STARSHIP_FPV",
+  "version": "v001.6",
+  "role": "side-by-side-review",
+  "time": "2026-12-26T16:07:09.415Z",
+  "run_id": "RUN_72200754-419e-4c56-a9eb-dc9997cd49c2",
+  "source_generation_id": "STARSHIP_FPV_V001_R006_001",
+  "frame_ranges_half_open": true,
+  "left": {
+    "version": "v001.5",
+    "sha256": "c56c587833ee95e330da53d29bcddbf1a738f16aba5998ef1487d656a6a5bdd7",
+    "frames": [
+      1080,
+      1200
+    ]
+  },
+  "right": {
+    "version": "v001.6",
+    "sha256": "35a36949d956e30b25d37820723533b3edff60bc1e42b44060aa1bfe3ffdd052",
+    "frames": [
+      0,
+      120
+    ]
+  },
+  "graph": "[0:v]trim=start_frame=1080:end_frame=1200,setpts=PTS-STARTPTS[left];[1:v]setpts=PTS-STARTPTS[right];[left][right]hstack=inputs=2:shortest=1[pair]",
+  "encoding": [
+    "-c:v",
+    "libx264",
+    "-crf",
+    "10",
+    "-preset",
+    "medium",
+    "-g",
+    "30",
+    "-pix_fmt",
+    "yuv420p",
+    "-colorspace",
+    "bt709",
+    "-color_primaries",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-c:a",
+    "copy",
+    "-movflags",
+    "+faststart"
+  ],
+  "duration_seconds": 2,
+  "width": 1440,
+  "height": 1280,
+  "fps": 60,
+  "frame_count": 120,
+  "full_decode": "passed",
+  "audio_packet_hash": "SHA256=7e2b22bd6e3e6d314d93455c105e745d5ebfb4260172ea2635563a91c8b1b128",
+  "output": {
+    "path": "outputs/18-20s-v001.5-vs-path-tracing.mp4",
+    "sha256": "ff2fe24b0ea4610d3e4f4049f936f8058dc9916655b1fb053a963d8cf7e36484",
+    "size_bytes": 7321096
+  }
+}

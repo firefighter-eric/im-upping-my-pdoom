@@ -1,0 +1,67 @@
+{
+  "version": "v001.10",
+  "run_id": "RUN_1f6f0306-1e77-4cb6-8065-8559987e0002",
+  "file": {
+    "path": "outputs/starship-v001.10-landing-and-cadence.mp4",
+    "sha256": "4ddf4475bd6faaeb8b08e153078d8362e5f565a1302dd2a27f2f26a2e70df6fa",
+    "size_bytes": 24223548
+  },
+  "playback": {
+    "checkpoints": [
+      0.067658083,
+      0.713432625,
+      1.734280708,
+      2.40097075,
+      3.942621333,
+      5.921740041,
+      8.150917333,
+      9.275900583,
+      10.088407041,
+      11.359238125,
+      12.171644041,
+      12.504972083,
+      12.8799705
+    ],
+    "date": "2026-12-27T11:04:34Z",
+    "duration": 12.9,
+    "engine": "macOS AVPlayer",
+    "errors": 0,
+    "muted": true,
+    "rate": 1,
+    "seeks": [
+      [
+        10.08,
+        10.08,
+        10.579901084
+      ],
+      [
+        1.72,
+        1.72,
+        2.219884083
+      ],
+      [
+        12.04,
+        12.038333333333334,
+        12.538245375
+      ],
+      [
+        0.25,
+        0.25,
+        0.749876333
+      ]
+    ],
+    "status": "passed"
+  },
+  "start_s": 45,
+  "decoded_frame_match_to_full_movie": 774,
+  "decoded_frame_sequence_sha256": "a8cca5caff3f94e94b96879386e7aee4c62cb04b24551a775408a401982543d4",
+  "decoded_audio": {
+    "samples_per_channel": 619200,
+    "channels": 2,
+    "pcm_bit_exact": false,
+    "max_error": 0.10770340263843536,
+    "rms_error": 0.0006194648953635753,
+    "difference_over_1e_5": 1551
+  },
+  "packets_verified": true
+}

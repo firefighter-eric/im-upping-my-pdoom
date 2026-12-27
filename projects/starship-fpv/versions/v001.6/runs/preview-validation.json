@@ -1,0 +1,281 @@
+{
+  "project_id": "STARSHIP_FPV",
+  "version": "v001.6",
+  "previous": {
+    "version": "v001.5",
+    "run_id": "RUN_78ec8c97-739c-47a3-bf8b-9dcefc14362f",
+    "generation_id": "STARSHIP_FPV_V001_R005_001",
+    "sha256": "c56c587833ee95e330da53d29bcddbf1a738f16aba5998ef1487d656a6a5bdd7"
+  },
+  "outputs": [
+    {
+      "role": "path-traced",
+      "file": "STARSHIP_FPV_V001_R006_001_preview_v001.6.mp4",
+      "sha256": "35a36949d956e30b25d37820723533b3edff60bc1e42b44060aa1bfe3ffdd052",
+      "size_bytes": 1946140,
+      "video": {
+        "codec": "h264",
+        "width": 720,
+        "height": 1280,
+        "pixel_format": "yuv420p",
+        "frame_count": 120,
+        "frame_rate": "60/1",
+        "time_base": "1/15360",
+        "duration_seconds": 2,
+        "regular_pts_from_zero": true,
+        "decoded_unique_frames": 120,
+        "duplicates": 0,
+        "decoded_frame_hashes_sha256": "28bef03b527c31a84dae67b2e4fb163a3f025fcfb9c3dd53f05141129591c60d",
+        "subtitle_streams": 0
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2,
+        "duration_seconds": 2,
+        "identical_aac_packets_to_clip": true,
+        "packet_hash": "SHA256=7e2b22bd6e3e6d314d93455c105e745d5ebfb4260172ea2635563a91c8b1b128"
+      },
+      "full_decode": "passed",
+      "run_id": "RUN_72200754-419e-4c56-a9eb-dc9997cd49c2",
+      "generation_id": "STARSHIP_FPV_V001_R006_001",
+      "variant": "preview",
+      "playback": {
+        "checkpoints": [
+          0.046988084,
+          0.254579375,
+          0.504805709,
+          1.009811334,
+          1.507486542,
+          1.800532584,
+          1.985033375
+        ],
+        "date": "2026-12-26T16:07:44Z",
+        "duration": 2,
+        "engine": "macOS AVPlayer",
+        "errors": 0,
+        "file": "STARSHIP_FPV_V001_R006_001_preview_v001.6.mp4",
+        "muted": true,
+        "rate": 1,
+        "seeks": [
+          [
+            0.4166666666666667,
+            0.4166666666666667,
+            0.677457709
+          ],
+          [
+            1.4166666666666667,
+            1.4166666666666667,
+            1.674845333
+          ],
+          [
+            0.8333333333333334,
+            0.8333333333333334,
+            1.092832042
+          ]
+        ],
+        "status": "passed"
+      }
+    },
+    {
+      "role": "comparison",
+      "file": "18-20s-v001.5-vs-path-tracing.mp4",
+      "sha256": "ff2fe24b0ea4610d3e4f4049f936f8058dc9916655b1fb053a963d8cf7e36484",
+      "size_bytes": 7321096,
+      "video": {
+        "codec": "h264",
+        "width": 1440,
+        "height": 1280,
+        "pixel_format": "yuv420p",
+        "frame_count": 120,
+        "frame_rate": "60/1",
+        "time_base": "1/15360",
+        "duration_seconds": 2,
+        "regular_pts_from_zero": true,
+        "decoded_unique_frames": 120,
+        "duplicates": 0,
+        "decoded_frame_hashes_sha256": "89282614589abb2ab37a774fcf8ff69e18f0f97d1d75e286408b2f0ffa290624",
+        "subtitle_streams": 0
+      },
+      "audio": {
+        "codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2,
+        "duration_seconds": 2,
+        "identical_aac_packets_to_clip": true,
+        "packet_hash": "SHA256=7e2b22bd6e3e6d314d93455c105e745d5ebfb4260172ea2635563a91c8b1b128"
+      },
+      "full_decode": "passed",
+      "run_id": null,
+      "generation_id": null,
+      "variant": null,
+      "playback": {
+        "checkpoints": [
+          0.042996,
+          0.260515958,
+          0.500131666,
+          1.005145,
+          1.500119333,
+          1.810712208,
+          1.9939895
+        ],
+        "date": "2026-12-26T16:07:47Z",
+        "duration": 2,
+        "engine": "macOS AVPlayer",
+        "errors": 0,
+        "file": "18-20s-v001.5-vs-path-tracing.mp4",
+        "muted": true,
+        "rate": 1,
+        "seeks": [
+          [
+            0.4166666666666667,
+            0.4166666666666667,
+            0.674581667
+          ],
+          [
+            1.4166666666666667,
+            1.4166666666666667,
+            1.676862875
+          ],
+          [
+            0.8333333333333334,
+            0.8333333333333334,
+            1.090827249
+          ]
+        ],
+        "status": "passed"
+      }
+    }
+  ],
+  "sides": {
+    "sample_format": "yuv420p",
+    "comparison_resolution": [
+      360,
+      640
+    ],
+    "filter": "area",
+    "side_width": 720,
+    "left": {
+      "reference": "v001.5 frames 1080–1199",
+      "frames": 120,
+      "luma_psnr_db": 52.01604419,
+      "worst_luma_psnr_db": 51.23773815,
+      "worst_frame": 19,
+      "chroma_psnr_db": 54.31095387,
+      "opposite_reference_luma_psnr_db": 27.23184845,
+      "prior_frame_luma_psnr_db": 29.60054418,
+      "next_frame_luma_psnr_db": 29.59783096,
+      "neighbour_matched_better_frames": []
+    },
+    "right": {
+      "reference": "PT frames 0–119",
+      "frames": 120,
+      "luma_psnr_db": 52.47588124,
+      "worst_luma_psnr_db": 50.95521092,
+      "worst_frame": 111,
+      "chroma_psnr_db": 55.24229569,
+      "opposite_reference_luma_psnr_db": 27.26001416,
+      "prior_frame_luma_psnr_db": 29.66268165,
+      "next_frame_luma_psnr_db": 29.66023535,
+      "neighbour_matched_better_frames": []
+    },
+    "frame_checks": {
+      "standalone": {
+        "black_frames": 0,
+        "black_threshold_mean_luma_8bit": 22,
+        "lowest_mean_luma": 112.25742622,
+        "identical_adjacent_luma": 0,
+        "min_adjacent_mae": 2.51328993
+      },
+      "left": {
+        "black_frames": 0,
+        "black_threshold_mean_luma_8bit": 22,
+        "lowest_mean_luma": 117.37957465,
+        "identical_adjacent_luma": 0,
+        "min_adjacent_mae": 2.76610677
+      },
+      "right": {
+        "black_frames": 0,
+        "black_threshold_mean_luma_8bit": 22,
+        "lowest_mean_luma": 112.27084635,
+        "identical_adjacent_luma": 0,
+        "min_adjacent_mae": 2.51285156
+      }
+    }
+  },
+  "audio": {
+    "source_id": "STARSHIP_FPV_AUDIO_V006",
+    "sha256": "dcfc260ed5be612e1ff0b2e65bbbaf821b1803372a1e2d4ebb982e34b055b221",
+    "aac_packet_hash": "SHA256=7e2b22bd6e3e6d314d93455c105e745d5ebfb4260172ea2635563a91c8b1b128",
+    "prior_source_samples_half_open": [
+      864000,
+      960000
+    ],
+    "correlation_to_previous": {
+      "standalone": {
+        "zero_lag": 0.99940864,
+        "minus_one_video_frame": -0.11545659,
+        "plus_one_video_frame": -0.11656126,
+        "samples_per_channel": 96000,
+        "edge_samples_omitted_per_channel": 1024
+      },
+      "comparison": {
+        "zero_lag": 0.99940864,
+        "minus_one_video_frame": -0.11545659,
+        "plus_one_video_frame": -0.11656126,
+        "samples_per_channel": 96000,
+        "edge_samples_omitted_per_channel": 1024
+      }
+    }
+  },
+  "cues": {
+    "time_range_seconds_half_open": [
+      18,
+      20
+    ],
+    "frames_inclusive": [
+      1080,
+      1199
+    ],
+    "samples_per_frame": 7,
+    "sample_count": 840,
+    "floats_per_sample": 820,
+    "previous_full_sha256": "ef36ece8338c258b51cf2af9248023cf822192092b1fd0fadadfbe34e542b47d",
+    "current_full_sha256": "ef36ece8338c258b51cf2af9248023cf822192092b1fd0fadadfbe34e542b47d",
+    "matched_slice_sha256": "c571826d8b96cc4adcb8f630a397e501cbdceb2b752040ca3cfa4c856f11a4de"
+  },
+  "stills": {
+    "atlas_frames": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110
+    ],
+    "comparison_frames": [
+      0,
+      30,
+      60,
+      90,
+      119
+    ],
+    "sha256": {
+      "atlas.png": "2d76ec2ec2e5c641286d29c2ddb98a44ecdd78ca1b1be549e36c1c2295080983",
+      "pair-0.png": "853cc8693973506e1e6b1fb7340cde0436cab4de8cb6a8bc77af5469f8e1b81e",
+      "pair-30.png": "6d38f52c948a247da20219fd99a1e0abcffdf7260ac3480e6e7cb5e75f2caabb",
+      "pair-60.png": "6f0abe22a91b8d7aaed94e84dd1ab9b468f62c0aeecf28521ff891e356a7b072",
+      "pair-90.png": "8f3cae169e9887dd1149f3f0bf2d841f925fb3c5e400163462c4a56d113273f9",
+      "pair-119.png": "eab748735ba5081249de5141fceae54b4955ad2baa29391bedc5b0fc8c8d4780"
+    }
+  },
+  "checked_at": "2026-12-26T16:07:47.997Z",
+  "human_review": "pending",
+  "status": "passed"
+}

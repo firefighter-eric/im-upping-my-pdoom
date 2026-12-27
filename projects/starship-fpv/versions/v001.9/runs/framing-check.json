@@ -1,0 +1,49 @@
+{
+  "project": "STARSHIP_FPV",
+  "version": "v001.9",
+  "variant": "preview",
+  "generation_id": "STARSHIP_FPV_V001_R009_001",
+  "run_id": "RUN_33f3ee2c-f13a-4ee0-87ec-c2ee97fa7749",
+  "created_at": "2026-12-27T08:33:37.720Z",
+  "output": "outputs/framing.png",
+  "sha256": "bf0343828d9f426cff9e96adddaa43cfef5c6e3643128f8c64bb7218bbd71ec4",
+  "source_sha256": "26fb712c4f7a7cf389235e317b8a1a06e52171eade4e236391a0e24ad0ff5078",
+  "source_frame_from_zero": 2999,
+  "filter": "[0:v]select='eq(n,2999)',setpts=PTS-STARTPTS,scale=684:1216:flags=lanczos:in_color_matrix=bt709,format=rgb24,setsar=1,split=2[l][r];[l]pad=696:1216:0:0:color=0x0B1622[a];[r]crop=384:1216:150:0[b];[a][b]hstack[s];[1:v]format=rgb24,setsar=1[h];[h][s]vstack=2:shortest=1[out]",
+  "header_sha256": "76c6bd306b344a3c8e569922c9d913499c671ea8b881efd33803e36d3b86a37f",
+  "script_sha256": "1c5acab7c1f1be8d7022a99e70413ce9097c4df65cca787a4e0b694f9d6801cc",
+  "left": {
+    "aspect": [
+      9,
+      16
+    ],
+    "size": [
+      684,
+      1216
+    ]
+  },
+  "right": {
+    "aspect": [
+      6,
+      19
+    ],
+    "size": [
+      384,
+      1216
+    ],
+    "centered": true,
+    "kept_horizontal_fraction": [
+      0.21929824561403508,
+      0.7807017543859649
+    ]
+  },
+  "percent_width_lost": 43.85964912280702,
+  "decoded_row_checks": 1216,
+  "identical_pixels_in_crop": true,
+  "last_shutter_booster_x_bounds": [
+    0.086313,
+    0.18605
+  ],
+  "booster_out_of_crop": true,
+  "note": "Same-height crop test only. No platform upload or assumptions on app player framing."
+}

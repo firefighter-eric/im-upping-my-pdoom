@@ -1,0 +1,48 @@
+{
+  "project_id": "STARSHIP_FPV",
+  "version": "v001.10",
+  "run_id": "RUN_1f6f0306-1e77-4cb6-8065-8559987e0002",
+  "source_generation_id": "STARSHIP_FPV_V001_R010_001",
+  "source_sha256": "08918bd9e839cadb92465dbc90492901188bb542f61250704ea081b877b5423a",
+  "role": "ending-review",
+  "created_at": "2026-12-27T11:03:04.776Z",
+  "source_range_seconds": [
+    45,
+    57.9
+  ],
+  "start_frame": 2700,
+  "duration_seconds": 12.9,
+  "frames": 774,
+  "packet_counts": {
+    "video": 774,
+    "audio_including_preroll": 608
+  },
+  "unchanged_video_and_audio_packets": true,
+  "relative_timestamps_checked": true,
+  "full_decode": "passed",
+  "video": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 720,
+    "height": 1280,
+    "avg_frame_rate": "60/1",
+    "start_time": "0.000000",
+    "duration": "12.900000",
+    "nb_read_frames": "774"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "avg_frame_rate": "0/0",
+    "start_time": "0.000000",
+    "duration": "12.900000",
+    "nb_read_frames": "606"
+  },
+  "output": {
+    "path": "outputs/starship-v001.10-landing-and-cadence.mp4",
+    "sha256": "4ddf4475bd6faaeb8b08e153078d8362e5f565a1302dd2a27f2f26a2e70df6fa",
+    "size_bytes": 24223548
+  }
+}

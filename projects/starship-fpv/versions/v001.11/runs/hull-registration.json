@@ -1,0 +1,437 @@
+{
+  "version": "v001.11",
+  "run_id": "RUN_ce86edf7-638b-44bf-b988-39ce91373c9b",
+  "generation_id": "STARSHIP_FPV_V001_R011_001",
+  "sha256": "cb34e8a64f18f6dfb3c76f6a7ea4fba1d7cb5e84c842d1f72c4a4952e974a018",
+  "prior_sha256": "08918bd9e839cadb92465dbc90492901188bb542f61250704ea081b877b5423a",
+  "project_id": "STARSHIP_FPV",
+  "checked_at": "2026-12-27T14:45:10.458191+00:00",
+  "dimensions": [
+    720,
+    1280
+  ],
+  "frames": 585,
+  "source_frame_interval_inclusive": [
+    2220,
+    2804
+  ],
+  "frame_rate": 60,
+  "tools_sha256": {
+    "edgecheck.py": "593a9b66949bb1ac68f5406b385ecbc2acf163b0c82b22333d8048db01f2907a",
+    "coverage.py": "fcf74485f10a3d893c301f6570754c174ba08daa6d0fc71a0a5958ef95835373",
+    "report-hull.py": "8937044f95998deb749fa1d729556208f1999c25a5364358fb34996c8068baa4",
+    "hull-pass.mjs": "b5ff9e450c3cd96e0b0c3d5747e60249a6a3d8f7cf4687246451a1caa42655e7",
+    "edges720.metal": "b12d48dad47ad3d062c8d2f275190bd4bde068b821b1a70630f2d0d3b9153019"
+  },
+  "cues_sha256": "3c889cdc15d75c3300fc62bd95db82a8e76b171039cd1340c801c8b0d2d84197",
+  "primary_pass_sha256": "a4c07ace1810e9f882e9971b28e5a6e2ece9809e5d172a76f95f8613d8a6249b",
+  "random_access_frame_equality": 74,
+  "reference_shader_sha256": "f63290099746f21e62c1ef98a847178f5eea463b826a67bd79c4454441843dff",
+  "method": "Replay the exact same subframe poses, primary rays, geometry and lens warp at the final native size. Record vehicle coverage of the first intersection. Colors, motion of the cloud and glints cannot influence the result. For both sides use 13 tangent predictions along a 4.5 m radius cylinder between 32% and 64% of the ship height. Integrate unambiguous mask transitions in a 9 px half-window. Subtract geometrical prediction and compare the residual to the average of its neighbors. Take the median across at least five matched heights per side, excluding obscured points. Figures describe the sampled sides only.",
+  "measurements": {
+    "all": {
+      "range": [
+        2221,
+        2803
+      ],
+      "reliable_side_triplets": 1100,
+      "median_px": 0.0055,
+      "p95_px": 0.0217,
+      "max_px": 0.2288,
+      "peak_at": 2555,
+      "above_one_px": 0
+    },
+    "flip": {
+      "range": [
+        2221,
+        2359
+      ],
+      "reliable_side_triplets": 278,
+      "median_px": 0.0052,
+      "p95_px": 0.023,
+      "max_px": 0.1834,
+      "peak_at": 2223,
+      "above_one_px": 0
+    },
+    "inbound": {
+      "range": [
+        2360,
+        2460
+      ],
+      "reliable_side_triplets": 202,
+      "median_px": 0.0058,
+      "p95_px": 0.0225,
+      "max_px": 0.0491,
+      "peak_at": 2454,
+      "above_one_px": 0
+    },
+    "cloud": {
+      "range": [
+        2461,
+        2510
+      ],
+      "reliable_side_triplets": 89,
+      "median_px": 0.006,
+      "p95_px": 0.0213,
+      "max_px": 0.1643,
+      "peak_at": 2495,
+      "above_one_px": 0
+    },
+    "backlit": {
+      "range": [
+        2511,
+        2640
+      ],
+      "reliable_side_triplets": 224,
+      "median_px": 0.006,
+      "p95_px": 0.0207,
+      "max_px": 0.2288,
+      "peak_at": 2555,
+      "above_one_px": 0
+    },
+    "leaving_closeup": {
+      "range": [
+        2641,
+        2700
+      ],
+      "reliable_side_triplets": 120,
+      "median_px": 0.0048,
+      "p95_px": 0.022,
+      "max_px": 0.0593,
+      "peak_at": 2683,
+      "above_one_px": 0
+    },
+    "catch": {
+      "range": [
+        2701,
+        2803
+      ],
+      "reliable_side_triplets": 187,
+      "median_px": 0.0049,
+      "p95_px": 0.0197,
+      "max_px": 0.0736,
+      "peak_at": 2742,
+      "above_one_px": 0
+    }
+  },
+  "native_luma": {
+    "method": "13 projected cylinder tangent locations per side from 32% to 64% of hull height, 4.5 m radius. Search local transverse gradient within 3.7 px of the model. Require contrast >23 and at least 5 points on each measured side across 3 adjacent frames. Displacement relative to predicted motion minus mean of its neighbors, reported in 720x1280 pixel units. Occlusion by tower or fins may change edge estimates. No valid edges is not zero motion.",
+    "before": {
+      "flip": {
+        "range": [
+          2220,
+          2359
+        ],
+        "median_matched_edges": 26.0,
+        "usable_triplet_sides": 259,
+        "frames_with_no_reliable_edges": 0,
+        "median_abs_px": 0.0312,
+        "p95_abs_px": 0.1112,
+        "peak_px": 0.4724,
+        "peak_at": 2270,
+        "above_one_px": 0
+      },
+      "inbound": {
+        "range": [
+          2360,
+          2460
+        ],
+        "median_matched_edges": 26.0,
+        "usable_triplet_sides": 190,
+        "frames_with_no_reliable_edges": 0,
+        "median_abs_px": 0.0294,
+        "p95_abs_px": 0.113,
+        "peak_px": 0.2949,
+        "peak_at": 2410,
+        "above_one_px": 0
+      },
+      "cloud": {
+        "range": [
+          2461,
+          2510
+        ],
+        "median_matched_edges": 15.0,
+        "usable_triplet_sides": 45,
+        "frames_with_no_reliable_edges": 2,
+        "median_abs_px": 0.0141,
+        "p95_abs_px": 0.0525,
+        "peak_px": 0.09,
+        "peak_at": 2490,
+        "above_one_px": 0
+      },
+      "backlit": {
+        "range": [
+          2511,
+          2640
+        ],
+        "median_matched_edges": 23.0,
+        "usable_triplet_sides": 233,
+        "frames_with_no_reliable_edges": 0,
+        "median_abs_px": 0.0253,
+        "p95_abs_px": 0.094,
+        "peak_px": 0.2159,
+        "peak_at": 2523,
+        "above_one_px": 0
+      },
+      "outbound": {
+        "range": [
+          2641,
+          2700
+        ],
+        "median_matched_edges": 26.0,
+        "usable_triplet_sides": 105,
+        "frames_with_no_reliable_edges": 0,
+        "median_abs_px": 0.0138,
+        "p95_abs_px": 0.047,
+        "peak_px": 0.0787,
+        "peak_at": 2653,
+        "above_one_px": 0
+      },
+      "tower": {
+        "range": [
+          2701,
+          2804
+        ],
+        "median_matched_edges": 20.0,
+        "usable_triplet_sides": 161,
+        "frames_with_no_reliable_edges": 0,
+        "median_abs_px": 0.0407,
+        "p95_abs_px": 0.3211,
+        "peak_px": 1.9522,
+        "peak_at": 2729,
+        "above_one_px": 2
+      },
+      "all": {
+        "range": [
+          2220,
+          2804
+        ],
+        "median_matched_edges": 25.0,
+        "usable_triplet_sides": 1011,
+        "frames_with_no_reliable_edges": 2,
+        "median_abs_px": 0.0255,
+        "p95_abs_px": 0.1341,
+        "peak_px": 1.9522,
+        "peak_at": 2729,
+        "above_one_px": 2
+      }
+    },
+    "after": {
+      "flip": {
+        "range": [
+          2220,
+          2359
+        ],
+        "median_matched_edges": 26.0,
+        "usable_triplet_sides": 264,
+        "frames_with_no_reliable_edges": 0,
+        "median_abs_px": 0.0141,
+        "p95_abs_px": 0.0474,
+        "peak_px": 0.1749,
+        "peak_at": 2251,
+        "above_one_px": 0
+      },
+      "inbound": {
+        "range": [
+          2360,
+          2460
+        ],
+        "median_matched_edges": 26.0,
+        "usable_triplet_sides": 188,
+        "frames_with_no_reliable_edges": 0,
+        "median_abs_px": 0.0135,
+        "p95_abs_px": 0.0511,
+        "peak_px": 0.0811,
+        "peak_at": 2401,
+        "above_one_px": 0
+      },
+      "cloud": {
+        "range": [
+          2461,
+          2510
+        ],
+        "median_matched_edges": 15.0,
+        "usable_triplet_sides": 53,
+        "frames_with_no_reliable_edges": 0,
+        "median_abs_px": 0.0113,
+        "p95_abs_px": 0.045,
+        "peak_px": 0.0857,
+        "peak_at": 2500,
+        "above_one_px": 0
+      },
+      "backlit": {
+        "range": [
+          2511,
+          2640
+        ],
+        "median_matched_edges": 23.0,
+        "usable_triplet_sides": 244,
+        "frames_with_no_reliable_edges": 0,
+        "median_abs_px": 0.0193,
+        "p95_abs_px": 0.0636,
+        "peak_px": 0.1584,
+        "peak_at": 2529,
+        "above_one_px": 0
+      },
+      "outbound": {
+        "range": [
+          2641,
+          2700
+        ],
+        "median_matched_edges": 26.0,
+        "usable_triplet_sides": 105,
+        "frames_with_no_reliable_edges": 0,
+        "median_abs_px": 0.0146,
+        "p95_abs_px": 0.0424,
+        "peak_px": 0.0831,
+        "peak_at": 2676,
+        "above_one_px": 0
+      },
+      "tower": {
+        "range": [
+          2701,
+          2804
+        ],
+        "median_matched_edges": 20.0,
+        "usable_triplet_sides": 168,
+        "frames_with_no_reliable_edges": 0,
+        "median_abs_px": 0.0368,
+        "p95_abs_px": 0.345,
+        "peak_px": 0.8411,
+        "peak_at": 2725,
+        "above_one_px": 0
+      },
+      "all": {
+        "range": [
+          2220,
+          2804
+        ],
+        "median_matched_edges": 26.0,
+        "usable_triplet_sides": 1038,
+        "frames_with_no_reliable_edges": 0,
+        "median_abs_px": 0.0165,
+        "p95_abs_px": 0.1006,
+        "peak_px": 1.1321,
+        "peak_at": 2700,
+        "above_one_px": 1
+      }
+    },
+    "input_sha256": {
+      "old": "60fe50937619300f7aecc98e658e1b30d064ca13967c5a33f28cdd2546b0897c",
+      "new": "368e318f8970ec48c17913a3ead6a51eca35cd4b6b64342ccc56377e3ebfa2f2"
+    }
+  },
+  "detailed_frames": {
+    "2487": {
+      "estimates": [
+        0.0024,
+        0.0054
+      ],
+      "supported_heights": [
+        12,
+        13
+      ]
+    },
+    "2488": {
+      "estimates": [
+        -0.0014,
+        -0.0053
+      ],
+      "supported_heights": [
+        12,
+        13
+      ]
+    },
+    "2544": {
+      "estimates": [
+        null,
+        -0.0041
+      ],
+      "supported_heights": [
+        1,
+        12
+      ]
+    },
+    "2545": {
+      "estimates": [
+        null,
+        0.0082
+      ],
+      "supported_heights": [
+        1,
+        13
+      ]
+    },
+    "2700": {
+      "estimates": [
+        0.0094,
+        0.0219
+      ],
+      "supported_heights": [
+        13,
+        13
+      ]
+    },
+    "2708": {
+      "estimates": [
+        -0.0022,
+        -0.0007
+      ],
+      "supported_heights": [
+        13,
+        13
+      ]
+    },
+    "2725": {
+      "estimates": [
+        0.0057,
+        -0.0149
+      ],
+      "supported_heights": [
+        12,
+        13
+      ]
+    },
+    "2728": {
+      "estimates": [
+        -0.0005,
+        0.011
+      ],
+      "supported_heights": [
+        9,
+        13
+      ]
+    },
+    "2738": {
+      "estimates": [
+        null,
+        0.0027
+      ],
+      "supported_heights": [
+        4,
+        13
+      ]
+    },
+    "2739": {
+      "estimates": [
+        null,
+        0.0017
+      ],
+      "supported_heights": [
+        3,
+        13
+      ]
+    },
+    "2741": {
+      "estimates": [
+        null,
+        0.0036
+      ],
+      "supported_heights": [
+        2,
+        13
+      ]
+    }
+  },
+  "note": "The brightness estimator registers the changing steel rim near frame 2700. Use primary hit coverage to distinguish an intensity transition from physical motion. A null estimate means there was insufficient unoccluded cylinder surface."
+}

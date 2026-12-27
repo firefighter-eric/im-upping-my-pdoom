@@ -1,0 +1,12 @@
+{
+  "file_sha256": "26fb712c4f7a7cf389235e317b8a1a06e52171eade4e236391a0e24ad0ff5078",
+  "input_sha256": "62b3090cc7fd497a973ff4b91f47aa52a8b0f25cdd463ddd79e53015d2a1aea6",
+  "filter": "mono 48kHz, 2kHz high-pass, normalized cross-correlation of initial 200ms, +/- 50ms search",
+  "music_source_sample": 2190,
+  "score_start_sample": 144000,
+  "score_start_seconds": 3,
+  "frame": 180,
+  "peak_correlation": 0.9629030809663239,
+  "decoded_offset_samples": 0,
+  "decoded_music_onset_seconds": 3
+}

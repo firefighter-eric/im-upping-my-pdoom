@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "project_id": "STARSHIP_FPV",
+  "title": "追焰 · 星舰第 16 飞",
+  "version": "v001.0",
+  "parent_version": null,
+  "created_at": "2026-12-26T14:13:45.289Z",
+  "status": "review",
+  "request": [
+    "复用《星舰双回收 · 第 16 飞》的模型、轨迹、烟雾、尾焰与渲染系统，保留原项目和原片。",
+    "先放一段渲染视频，再以穿越机视角飞入，制作惊险的试看片段。完整提示词与镜头设计见 TREATMENT.md。"
+  ],
+  "model": "3d-studio / starship-flight-16 GLB",
+  "method": "Metal + FFmpeg",
+  "renderer": {
+    "path": "production/render.mjs",
+    "source_directory": "production",
+    "entrypoint": "node",
+    "engine": "metal",
+    "sha256": "b9dff16946c3b5910dc89ec1386b1c3884af9f0516614e9c6a1fd5669ef34e4b",
+    "files": {
+      "production/render.mjs": "b9dff16946c3b5910dc89ec1386b1c3884af9f0516614e9c6a1fd5669ef34e4b"
+    }
+  },
+  "treatment_sha256": "f6aaac29253013368712dce8350380cae05e9c9cfaf1f5a0eeea36ffa8b7f012",
+  "settings": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30,
+    "duration_seconds": 12.8,
+    "target_frames": 384,
+    "opening_and_transition_frames": 96,
+    "fpv_frames": 288,
+    "sampling": {
+      "scope": "fpv",
+      "mode": "fixed",
+      "samples": 4,
+      "msaa": 4
+    }
+  },
+  "inputs": {
+    "audio": {
+      "source_id": "STARSHIP_FPV_AUDIO_V001",
+      "path": "sources/audio/chase.m4a",
+      "sha256": "5b2b3c242039c12865f28c3a30266dbbcb5bf5feca8cb2d0605d3eb783a4eb16"
+    },
+    "models_starbase_chopsticks_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_CHOPSTICKS_GLB_V001",
+      "path": "sources/models/starbase-chopsticks.glb",
+      "sha256": "64c5f9c330a7870d1bd42f11ce9d68f679ca347abc51005b5291f740aaec7b98"
+    },
+    "models_starbase_coast_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_COAST_GLB_V001",
+      "path": "sources/models/starbase-coast.glb",
+      "sha256": "2c43390b37ef55ddd63f15cac04fe44c144513f1644f89a776a2ca1de18e2105"
+    },
+    "models_starbase_deluge_yard_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_DELUGE_YARD_GLB_V001",
+      "path": "sources/models/starbase-deluge-yard.glb",
+      "sha256": "7bf8d851d8f0ea3046bb3e0a6cc9c247a1a1542af81413240157a38bd4966b3e"
+    },
+    "models_starbase_mount_2_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_MOUNT_2_GLB_V001",
+      "path": "sources/models/starbase-mount-2.glb",
+      "sha256": "4e1a26e283e613ce7e7e2aaa675e215849fe336544e66f38fc7a149fdc3fd773"
+    },
+    "models_starbase_pad_1_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_PAD_1_GLB_V001",
+      "path": "sources/models/starbase-pad-1.glb",
+      "sha256": "3d86909142879c1003a9341cf48f08fa59c3fcb58698d5185f2925e805e6645d"
+    },
+    "models_starbase_pad_2_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_PAD_2_GLB_V001",
+      "path": "sources/models/starbase-pad-2.glb",
+      "sha256": "555f65303601257c19dd94fdbc36668de42f04822739cf0d320f7220665343c2"
+    },
+    "models_starbase_ship_qd_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_SHIP_QD_GLB_V001",
+      "path": "sources/models/starbase-ship-qd.glb",
+      "sha256": "9fe03ad7dc02720a8f496a465d7aa109bf805b57f2e0d7a43e2ba5930993b3cf"
+    },
+    "models_starbase_tank_farm_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_TANK_FARM_GLB_V001",
+      "path": "sources/models/starbase-tank-farm.glb",
+      "sha256": "2b302fd66c6bb72461921169c8683bc9cb27e0a1ff5b57e896a9fcc989651271"
+    },
+    "models_starbase_tower_2_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_TOWER_2_GLB_V001",
+      "path": "sources/models/starbase-tower-2.glb",
+      "sha256": "cefbd098908aad0dd21529d14a1263f8f8ab022a6186037cf1648794514bdb7b"
+    },
+    "models_starbase_trench_1_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_TRENCH_1_GLB_V001",
+      "path": "sources/models/starbase-trench-1.glb",
+      "sha256": "ec09fbcde5e1d04ee881f1f85667bab18b3ae0f6782cfb1a588d219795c70b49"
+    },
+    "models_super_heavy_b23_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_SUPER_HEAVY_B23_GLB_V001",
+      "path": "sources/models/super-heavy-b23.glb",
+      "sha256": "8def035c083fc83c9b432e91f432f60388a1f09fb3ac9487874eedf6a43d1766"
+    },
+    "provenance_3d_studio_json": {
+      "source_id": "STARSHIP_FPV_PROVENANCE_3D_STUDIO_JSON_V001",
+      "path": "sources/provenance/3d-studio.json",
+      "sha256": "f26a3e342978874d161a81518c2f31781faa483d97e2acb44190af8f49ee31cd"
+    },
+    "opening": {
+      "source_id": "STARSHIP_FPV_OPENING_V001",
+      "path": "sources/references/flight16-double-catch.mp4",
+      "sha256": "ab1bfcd06c8659a86965fdc9f5fd1cae9be7ca302e0136108c2cc058d3446112"
+    }
+  },
+  "data": {
+    "production_camera_mjs": "production/camera.mjs",
+    "production_edition_mjs": "production/edition.mjs",
+    "production_film_metal": "production/film.metal",
+    "production_flight16_air_glsl": "production/flight16/air.glsl",
+    "production_flight16_common_glsl": "production/flight16/common.glsl",
+    "production_flight16_exhaust_glsl": "production/flight16/exhaust.glsl",
+    "production_flight16_flight16_layout_json": "production/flight16/flight16-layout.json",
+    "production_flight16_material_glsl": "production/flight16/material.glsl",
+    "production_flight16_motion_ts": "production/flight16/motion.ts",
+    "production_flight16_tracks_json": "production/flight16/tracks.json",
+    "production_geometry_mjs": "production/geometry.mjs",
+    "production_perspective_metal": "production/perspective.metal",
+    "production_playback_swift": "production/playback.swift",
+    "production_plumes_mjs": "production/plumes.mjs",
+    "production_render_mm": "production/render.mm"
+  },
+  "data_hashes": {
+    "production_camera_mjs": "739f9c822f2cceebfc31d07d234c03404540bf956014d3927e9d655002f6f8c9",
+    "production_edition_mjs": "61fdaba9b56156b3896af253a42c973c44c02d884612992bb8552433dc5ef361",
+    "production_film_metal": "7dd61035a566955f143db9630d15517d374a23027a9f6877b9fbe61ac638a32a",
+    "production_flight16_air_glsl": "751822330c8359a2f88a532227a2dc07c9abae435069af74c7b235225ea07483",
+    "production_flight16_common_glsl": "42c1b4fcbc4d8384dff76513bed4b495da1ec53b6df634980ffdb87873255933",
+    "production_flight16_exhaust_glsl": "464995f4b0ad54f02622077382e32580b02a5fe4d29cc36af920bf1759936109",
+    "production_flight16_flight16_layout_json": "152c030d3c12f779096e90f8a1d28828a5375f75e221dbe08edc6e491b1b1918",
+    "production_flight16_material_glsl": "9e5b2dc04a37b765666019d9e849f291fb2535b266713abcecc8eefc619dc41e",
+    "production_flight16_motion_ts": "02d66e0f556bbcb8b4274110b7c729f730c8ca3e72b398493c451f3a340d445d",
+    "production_flight16_tracks_json": "30918758e50c266229c53a4967fa1eae076488df2dcf5e0f079653be98a88bd3",
+    "production_geometry_mjs": "e47310bfb0a35b886050d20bd8a8b185f71b3e71b22d14783e9ef08a30aef0bd",
+    "production_perspective_metal": "0eeb292313f2d3ae4d2bfc20e9e3170d108211678b7dbbfbb793d7c1d93f0b0f",
+    "production_playback_swift": "ad78fef3ecc2c8158438a3bb39c6853de3687b678cf3de4852a774df86b97fa8",
+    "production_plumes_mjs": "f1fde85c69498ff5780a6b1622e94b183f5383382591fe9aa30421f1de2ab002",
+    "production_render_mm": "ad2669d4c532131b5514ddb97ffc8e44c025dcc6d018d9eb72bd2aebdaf5007c"
+  },
+  "rights": {
+    "status": "TBD"
+  },
+  "validation": {
+    "full_decode": "passed",
+    "source_audio_packets": "identical",
+    "registered_at": "2026-12-26T14:17:19.163Z",
+    "human_review": "pending"
+  },
+  "variants": [
+    {
+      "id": "preview",
+      "label": "穿越机竖屏预览",
+      "generation_id": "STARSHIP_FPV_V001_R000_001",
+      "description": "固定海岸镜头转入穿越机近飞",
+      "known_issues": [],
+      "output": {
+        "path": "outputs/STARSHIP_FPV_V001_R000_001_preview_v001.0.mp4",
+        "sha256": "4d3078635d9021d04764bf288c58385ea90f9aaf62b17740ae5143a5116f3f07",
+        "size_bytes": 10326374,
+        "duration_seconds": 12.8,
+        "codec": "h264",
+        "width": 720,
+        "height": 1280,
+        "frame_rate": "30/1",
+        "frame_count": 384,
+        "audio_packet_hash": "SHA256=55d3d6c0012922932fee58e92ef37aa861f50057aa31030a1cd8ec8f36f9fc2c",
+        "status": "review",
+        "run_id": "RUN_e4988275-a1bb-49be-8289-af15a30f620a"
+      }
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "project_id": "STARSHIP_FPV",
+  "title": "追焰 · 星舰第 16 飞",
+  "source_usage": {
+    "reference": "原片用于构图对照和提取 30 秒引擎声。整段影像由三维场景连续渲染，无原片拼接。",
+    "engine": "继承上版 46 秒混音，背景引擎声来自原片，保留历史摘录。",
+    "route": "前版手绘路线保留作方向参考，本版按三次环绕、一次单独拉升和两次塔上回收安排镜头。",
+    "music": "《八千里路明月照》前 46 秒配合原片引擎低频循环，保留上版四段低频渐强。"
+  },
+  "renderer": {
+    "path": "production/render.mjs",
+    "source_directory": "production",
+    "entrypoint": "node",
+    "engine": "metal",
+    "sha256": "b41a025ffa747dcf83eb276aa1948019fcbb2f6697ae93c7d9ee191e9238af12",
+    "files": {
+      "production/render.mjs": "b41a025ffa747dcf83eb276aa1948019fcbb2f6697ae93c7d9ee191e9238af12"
+    }
+  },
+  "settings": {
+    "width": 720,
+    "height": 1280,
+    "fps": 60,
+    "duration_seconds": 46,
+    "target_frames": 2760,
+    "shot_count": 1,
+    "camera": "continuous-3d",
+    "sampling": {
+      "scope": "all-frames",
+      "mode": "fixed",
+      "spacing": "uniform",
+      "samples": 7,
+      "msaa": 4,
+      "shutter_fraction": 0.42
+    },
+    "approach_frames": [
+      0,
+      360
+    ],
+    "orbits": [
+      {
+        "target": "ascent-1",
+        "frames": [
+          360,
+          750
+        ],
+        "degrees": 360
+      },
+      {
+        "target": "descending-booster",
+        "frames": [
+          950,
+          1340
+        ],
+        "degrees": 360
+      },
+      {
+        "target": "descending-ship",
+        "frames": [
+          2130,
+          2520
+        ],
+        "degrees": 360
+      }
+    ],
+    "catches": [
+      {
+        "target": "B23",
+        "frame": 1382
+      },
+      {
+        "target": "S43",
+        "frame": 2574
+      }
+    ],
+    "catch_rail_height_m": 126.5,
+    "solo_climb_and_intercept_frames": [
+      1450,
+      2130
+    ],
+    "exit_frames": [
+      2574,
+      2760
+    ]
+  },
+  "inputs": {
+    "models_starbase_chopsticks_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_CHOPSTICKS_GLB_V001",
+      "path": "sources/models/starbase-chopsticks.glb",
+      "sha256": "64c5f9c330a7870d1bd42f11ce9d68f679ca347abc51005b5291f740aaec7b98"
+    },
+    "models_starbase_coast_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_COAST_GLB_V001",
+      "path": "sources/models/starbase-coast.glb",
+      "sha256": "2c43390b37ef55ddd63f15cac04fe44c144513f1644f89a776a2ca1de18e2105"
+    },
+    "models_starbase_deluge_yard_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_DELUGE_YARD_GLB_V001",
+      "path": "sources/models/starbase-deluge-yard.glb",
+      "sha256": "7bf8d851d8f0ea3046bb3e0a6cc9c247a1a1542af81413240157a38bd4966b3e"
+    },
+    "models_starbase_mount_2_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_MOUNT_2_GLB_V001",
+      "path": "sources/models/starbase-mount-2.glb",
+      "sha256": "4e1a26e283e613ce7e7e2aaa675e215849fe336544e66f38fc7a149fdc3fd773"
+    },
+    "models_starbase_pad_1_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_PAD_1_GLB_V001",
+      "path": "sources/models/starbase-pad-1.glb",
+      "sha256": "3d86909142879c1003a9341cf48f08fa59c3fcb58698d5185f2925e805e6645d"
+    },
+    "models_starbase_pad_2_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_PAD_2_GLB_V001",
+      "path": "sources/models/starbase-pad-2.glb",
+      "sha256": "555f65303601257c19dd94fdbc36668de42f04822739cf0d320f7220665343c2"
+    },
+    "models_starbase_ship_qd_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_SHIP_QD_GLB_V001",
+      "path": "sources/models/starbase-ship-qd.glb",
+      "sha256": "9fe03ad7dc02720a8f496a465d7aa109bf805b57f2e0d7a43e2ba5930993b3cf"
+    },
+    "models_starbase_tank_farm_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_TANK_FARM_GLB_V001",
+      "path": "sources/models/starbase-tank-farm.glb",
+      "sha256": "2b302fd66c6bb72461921169c8683bc9cb27e0a1ff5b57e896a9fcc989651271"
+    },
+    "models_starbase_tower_2_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_TOWER_2_GLB_V001",
+      "path": "sources/models/starbase-tower-2.glb",
+      "sha256": "cefbd098908aad0dd21529d14a1263f8f8ab022a6186037cf1648794514bdb7b"
+    },
+    "models_starbase_trench_1_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_TRENCH_1_GLB_V001",
+      "path": "sources/models/starbase-trench-1.glb",
+      "sha256": "ec09fbcde5e1d04ee881f1f85667bab18b3ae0f6782cfb1a588d219795c70b49"
+    },
+    "models_super_heavy_b23_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_SUPER_HEAVY_B23_GLB_V001",
+      "path": "sources/models/super-heavy-b23.glb",
+      "sha256": "8def035c083fc83c9b432e91f432f60388a1f09fb3ac9487874eedf6a43d1766"
+    },
+    "provenance_3d_studio_json": {
+      "source_id": "STARSHIP_FPV_PROVENANCE_3D_STUDIO_JSON_V001",
+      "path": "sources/provenance/3d-studio.json",
+      "sha256": "f26a3e342978874d161a81518c2f31781faa483d97e2acb44190af8f49ee31cd"
+    },
+    "reference": {
+      "source_id": "STARSHIP_FPV_OPENING_V001",
+      "path": "sources/references/flight16-double-catch.mp4",
+      "sha256": "ab1bfcd06c8659a86965fdc9f5fd1cae9be7ca302e0136108c2cc058d3446112"
+    },
+    "engine": {
+      "source_id": "STARSHIP_FPV_AUDIO_V002",
+      "path": "sources/audio/inside.m4a",
+      "sha256": "01a7bebf1830caadc9fd1d6ee8e9c468544cd0b3b77d5b5a2123bf13ebc1d643"
+    },
+    "music": {
+      "source_id": "STARSHIP_FPV_MUSIC_V001",
+      "path": "sources/audio/BV1afxp6HE79-v001.m4a",
+      "sha256": "e84745465a72924ca600f39da1b1dee7adf1ad80e5ac5c88aca8604c4c877448"
+    },
+    "models_starbase_viewpoint_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_VIEWPOINT_GLB_V001",
+      "path": "sources/models/starbase-viewpoint.glb",
+      "sha256": "ec6304f73fc8c1c01a67492285d356ca2bc5525487db88b6b45e977b976b79c2"
+    },
+    "models_starship_s43_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARSHIP_S43_GLB_V001",
+      "path": "sources/models/starship-s43.glb",
+      "sha256": "1ed8623a4724d417822fd7b41a0f0f11fb24a0f7d1c2ef99120c43b13d66911b"
+    },
+    "models_stack_bin": {
+      "source_id": "STARSHIP_FPV_MODELS_STACK_BIN_V001",
+      "path": "sources/models/stack.bin",
+      "sha256": "27ecce7219d7463ac2f1875415d3b8bda06c293a0eff78d4fb12ea1581a90c71"
+    },
+    "models_ship_bin": {
+      "source_id": "STARSHIP_FPV_MODELS_SHIP_BIN_V001",
+      "path": "sources/models/ship.bin",
+      "sha256": "af319074b9b02941b56aa62aa1966c3ad91590e9f863d7b8cb406adcbc8faada"
+    },
+    "models_booster_bin": {
+      "source_id": "STARSHIP_FPV_MODELS_BOOSTER_BIN_V001",
+      "path": "sources/models/booster.bin",
+      "sha256": "660f98aadf1239bf2ccf11a5b869208704481d0649ede9acc129de88ac80d836"
+    },
+    "route": {
+      "source_id": "STARSHIP_FPV_ROUTE_V001",
+      "path": "sources/references/fpv-route-v001.png",
+      "sha256": "91725170776c561c4d83b0f93a1854bed240150eaea6967953c64db1406b82ad"
+    },
+    "audio": {
+      "source_id": "STARSHIP_FPV_AUDIO_V004",
+      "path": "sources/audio/score-v002.m4a",
+      "sha256": "ce7444295767ba17aa57ca6d71757f95c724b08203593deab831ddac4392bb7d"
+    }
+  },
+  "rights": {
+    "status": "TBD"
+  },
+  "data": {
+    "production_camera_mjs": "production/camera.mjs",
+    "production_edition_mjs": "production/edition.mjs",
+    "production_film_metal": "production/film.metal",
+    "production_flight16_air_glsl": "production/flight16/air.glsl",
+    "production_flight16_common_glsl": "production/flight16/common.glsl",
+    "production_flight16_exhaust_glsl": "production/flight16/exhaust.glsl",
+    "production_flight16_flight16_layout_json": "production/flight16/flight16-layout.json",
+    "production_flight16_material_glsl": "production/flight16/material.glsl",
+    "production_flight16_motion_ts": "production/flight16/motion.ts",
+    "production_flight16_tracks_json": "production/flight16/tracks.json",
+    "production_geometry_mjs": "production/geometry.mjs",
+    "production_perspective_metal": "production/perspective.metal",
+    "production_playback_swift": "production/playback.swift",
+    "production_plumes_mjs": "production/plumes.mjs",
+    "production_render_mm": "production/render.mm",
+    "production_route_check_mjs": "production/route-check.mjs",
+    "production_score_mjs": "production/score.mjs"
+  },
+  "data_hashes": {
+    "production_camera_mjs": "1e7f970cd057aeb747100f392b825dcab1731b7e308dd9d0b9867d4c796ed399",
+    "production_edition_mjs": "39fa29d5e4781a1f4eb08990489d62b7f96c5a35f11ccefaa54fc7d506e470da",
+    "production_film_metal": "b21c344510f9bd1b7db32819ca90e4dec38addad6d37c934460cfe149a8de99f",
+    "production_flight16_air_glsl": "751822330c8359a2f88a532227a2dc07c9abae435069af74c7b235225ea07483",
+    "production_flight16_common_glsl": "42c1b4fcbc4d8384dff76513bed4b495da1ec53b6df634980ffdb87873255933",
+    "production_flight16_exhaust_glsl": "464995f4b0ad54f02622077382e32580b02a5fe4d29cc36af920bf1759936109",
+    "production_flight16_flight16_layout_json": "152c030d3c12f779096e90f8a1d28828a5375f75e221dbe08edc6e491b1b1918",
+    "production_flight16_material_glsl": "9e5b2dc04a37b765666019d9e849f291fb2535b266713abcecc8eefc619dc41e",
+    "production_flight16_motion_ts": "02d66e0f556bbcb8b4274110b7c729f730c8ca3e72b398493c451f3a340d445d",
+    "production_flight16_tracks_json": "30918758e50c266229c53a4967fa1eae076488df2dcf5e0f079653be98a88bd3",
+    "production_geometry_mjs": "c0396ae197c015cff4d61c7dbfac1b1b132203d95df0b607f6e7bea84bb22252",
+    "production_perspective_metal": "07b3aed8cb8dd20af704a09223191c1f62348c905f44d7dbf5333b72140bb5e6",
+    "production_playback_swift": "cb7c9af36acd91b1cb48cb7ccbe2afa99c22cb5fd784c2a6351a445481b66828",
+    "production_plumes_mjs": "4ba13c765c2bff731c7c1c493fdc314c6e80f3f644009e483b6b398679054ae5",
+    "production_render_mm": "8de16f67f6ce5b969c795fff508056de3627948969100ad82805f65d90062245",
+    "production_route_check_mjs": "5ed3b91cdaf83d9829f025fa84e9767ac5f88bfed5aa326e72ceb90136610617",
+    "production_score_mjs": "1bfe132dfd0db85eb4e1f03142529f367e3f23459e67f07deba102bc394e578b"
+  },
+  "version": "v001.4",
+  "parent_version": "v001.3",
+  "status": "review",
+  "created_at": "2026-12-26T15:12:30.606Z",
+  "request": [
+    "从海岸多重曝光远景逐渐飞入，全程一镜到底，依次环绕上升组合体、一级和二级，每次完整绕行 360°。",
+    "火箭加速。每圈连续跟拍同一枚箭，靠近后拉远。沿中轴上升，跟一级回收至塔臂。无人机独自冲向高空找到二级，再跟着二级回塔。",
+    "沿用《八千里路明月照》配乐。详细运镜、采样与光影设计见 TREATMENT.md。"
+  ],
+  "model": "3d-studio / starship-flight-16 GLB + LOD",
+  "method": "Metal + FFmpeg",
+  "validation": {
+    "full_decode": "passed",
+    "source_audio_packets": "identical",
+    "registered_at": "2026-12-26T15:34:09.364Z",
+    "human_review": "pending"
+  },
+  "variants": [
+    {
+      "id": "preview",
+      "label": "穿越机竖屏预览",
+      "description": "随箭上升，一级回塔，无人机独自冲高找到二级，跟随二级回塔",
+      "generation_id": "STARSHIP_FPV_V001_R004_001",
+      "output": {
+        "path": "outputs/STARSHIP_FPV_V001_R004_001_preview_v001.4.mp4",
+        "sha256": "c610235f48a42882f319a214fe6265863b859b68e15a1f314ca3a874b907d4b5",
+        "size_bytes": 29559606,
+        "duration_seconds": 46,
+        "codec": "h264",
+        "width": 720,
+        "height": 1280,
+        "frame_rate": "60/1",
+        "frame_count": 2760,
+        "audio_packet_hash": "SHA256=232f130ecc0ce09e1823ef31a3e57b22befde8a63fcead13d78b7ea15220e47a",
+        "status": "review",
+        "run_id": "RUN_e3a07c15-4cca-4adc-8585-75e6668e56ba"
+      },
+      "poster": null,
+      "known_issues": []
+    }
+  ],
+  "treatment_sha256": "73e411a4043606f32ce4264d86acd3149aebbcce37c43bb81295ef2ca848c643"
+}

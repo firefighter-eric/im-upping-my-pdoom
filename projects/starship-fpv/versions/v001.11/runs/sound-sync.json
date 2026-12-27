@@ -1,0 +1,196 @@
+{
+  "loudness": {
+    "integrated_lufs": -13.6,
+    "true_peak_dbtp": -3.7
+  },
+  "version": "v001.11",
+  "created_at": "2026-12-27T14:38:44.503Z",
+  "run_id": "RUN_ce86edf7-638b-44bf-b988-39ce91373c9b",
+  "generation_id": "STARSHIP_FPV_V001_R011_001",
+  "verified_movie": true,
+  "file_sha256": "cb34e8a64f18f6dfb3c76f6a7ea4fba1d7cb5e84c842d1f72c4a4952e974a018",
+  "audio_sha256": "72532136cac1c8a2ca43eb0805e6e710dee085a11fb16682151b98bc63d440fc",
+  "music_sha256": "62b3090cc7fd497a973ff4b91f47aa52a8b0f25cdd463ddd79e53015d2a1aea6",
+  "rumble_sha256": "ab1bfcd06c8659a86965fdc9f5fd1cae9be7ca302e0136108c2cc058d3446112",
+  "sample_rate": 48000,
+  "analyzed_mono_samples": 2779200,
+  "audio_stream": {
+    "duration": 57.9,
+    "packetHash": "SHA256=8c69d32a5f174fb9cd982fcb37565ae814fddd2afcca94cb76ff13147098813e"
+  },
+  "opening_rumble": {
+    "analyzed_s": [
+      0,
+      4.72
+    ],
+    "normalized_correlation": 0.999989,
+    "highpass_hz": 26
+  },
+  "onset_reference": {
+    "source_in_sample": 2190,
+    "delay_samples": 240000,
+    "bpm": 115,
+    "pre_music_cross_correlation": -0.012583
+  },
+  "method": "Normalized cross-correlation against the first 13.5 ms of the source attack above 3.1 kHz. Search +/-580 samples around each scheduled beat. The music windows use full-band correlation over 570 ms, +/-70 samples. Offsets measure timing relative to the selected recording.",
+  "attacks": [
+    {
+      "name": "departure",
+      "beats": 0,
+      "frame": 300,
+      "grid_s": 5,
+      "match_s": 5,
+      "reference_offset_samples": 0,
+      "correlation": 0.992571,
+      "picture_minus_audio_ms": 0
+    },
+    {
+      "name": "booster",
+      "beats": 40,
+      "frame": 1552,
+      "grid_s": 25.869565,
+      "match_s": 25.869563,
+      "reference_offset_samples": 0,
+      "correlation": 0.793797,
+      "picture_minus_audio_ms": -2.8958
+    },
+    {
+      "name": "ship",
+      "beats": 80,
+      "frame": 2804,
+      "grid_s": 46.73913,
+      "match_s": 46.739125,
+      "reference_offset_samples": 0,
+      "correlation": 0.79571,
+      "picture_minus_audio_ms": -5.7917
+    },
+    {
+      "name": "two_towers",
+      "beats": 96,
+      "frame": 3305,
+      "grid_s": 55.086957,
+      "match_s": 55.086958,
+      "reference_offset_samples": 0,
+      "correlation": 0.760933,
+      "picture_minus_audio_ms": -3.625
+    },
+    {
+      "name": "rest",
+      "beats": 100,
+      "frame": 3430,
+      "grid_s": 57.173913,
+      "match_s": 57.173938,
+      "reference_offset_samples": 1,
+      "correlation": 0.616934,
+      "picture_minus_audio_ms": -7.2708
+    }
+  ],
+  "windows": [
+    {
+      "start_s": 5,
+      "correlation": 0.992912,
+      "offset_samples": 0
+    },
+    {
+      "start_s": 6.35,
+      "correlation": 0.994629,
+      "offset_samples": 0
+    },
+    {
+      "start_s": 8.16,
+      "correlation": 0.995432,
+      "offset_samples": 0
+    },
+    {
+      "start_s": 11.67,
+      "correlation": 0.991806,
+      "offset_samples": 0
+    },
+    {
+      "start_s": 16.18,
+      "correlation": 0.996987,
+      "offset_samples": 0
+    },
+    {
+      "start_s": 21.79,
+      "correlation": 0.992793,
+      "offset_samples": 0
+    },
+    {
+      "start_s": 25.38,
+      "correlation": 0.995235,
+      "offset_samples": 0
+    },
+    {
+      "start_s": 32.3,
+      "correlation": 0.999623,
+      "offset_samples": 0
+    },
+    {
+      "start_s": 39.3,
+      "correlation": 0.996809,
+      "offset_samples": 0
+    },
+    {
+      "start_s": 42.8,
+      "correlation": 0.999379,
+      "offset_samples": 0
+    },
+    {
+      "start_s": 46.15,
+      "correlation": 0.993497,
+      "offset_samples": 0
+    },
+    {
+      "start_s": 48.5,
+      "correlation": 0.999976,
+      "offset_samples": 0
+    },
+    {
+      "start_s": 53.32,
+      "correlation": 0.999939,
+      "offset_samples": 0
+    },
+    {
+      "start_s": 56.86,
+      "correlation": 0.999983,
+      "offset_samples": 0
+    }
+  ],
+  "post_capture_music_correlation": 0.999948,
+  "tail_100ms": [
+    {
+      "start_s": 57.1,
+      "dbfs": -8.688
+    },
+    {
+      "start_s": 57.2,
+      "dbfs": -5.725
+    },
+    {
+      "start_s": 57.3,
+      "dbfs": -6.149
+    },
+    {
+      "start_s": 57.4,
+      "dbfs": -13.105
+    },
+    {
+      "start_s": 57.5,
+      "dbfs": -30.759
+    },
+    {
+      "start_s": 57.6,
+      "dbfs": -35.087
+    },
+    {
+      "start_s": 57.7,
+      "dbfs": -41.732
+    },
+    {
+      "start_s": 57.8,
+      "dbfs": -56.545
+    }
+  ],
+  "tail_15ms_dbfs": -91.086
+}

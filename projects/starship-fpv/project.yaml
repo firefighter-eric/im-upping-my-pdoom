@@ -1,0 +1,950 @@
+schema_version: 1
+id: STARSHIP_FPV
+title: 追焰 · 星舰第 16 飞
+slug: starship-fpv
+created_at: 2026-12-26T14:13:45.289Z
+type: code-video
+origin:
+  project: 3d-studio
+  animation: starship-flight-16
+  commit: 1b3be9f419a97fc03154311269aeabdd98cfa5de
+rights:
+  status: TBD
+sources:
+  - id: STARSHIP_FPV_AUDIO_V001
+    version: v001
+    path: sources/audio/chase.m4a
+    rights:
+      status: TBD
+    sha256: 5b2b3c242039c12865f28c3a30266dbbcb5bf5feca8cb2d0605d3eb783a4eb16
+    size_bytes: 310524
+    type: source-audio
+    local_only: true
+    origin: sources/references/flight16-double-catch.mp4
+    format: AAC-LC 48 kHz stereo, 0–12.8 s
+    extraction:
+      - ffmpeg
+      - -nostdin
+      - -v
+      - error
+      - -n
+      - -i
+      - sources/references/flight16-double-catch.mp4
+      - -map
+      - 0:a:0
+      - -t
+      - "12.8"
+      - -c:a
+      - copy
+      - sources/audio/chase.m4a
+  - id: STARSHIP_FPV_MODELS_STARBASE_CHOPSTICKS_GLB_V001
+    version: v001
+    path: sources/models/starbase-chopsticks.glb
+    rights:
+      status: TBD
+    sha256: 64c5f9c330a7870d1bd42f11ce9d68f679ca347abc51005b5291f740aaec7b98
+    size_bytes: 4124992
+    type: model
+    local_only: true
+    format: GLB
+    origin: public/models/starbase-chopsticks.glb
+    original_film_hash_match: true
+  - id: STARSHIP_FPV_MODELS_STARBASE_COAST_GLB_V001
+    version: v001
+    path: sources/models/starbase-coast.glb
+    rights:
+      status: TBD
+    sha256: 2c43390b37ef55ddd63f15cac04fe44c144513f1644f89a776a2ca1de18e2105
+    size_bytes: 10337536
+    type: model
+    local_only: true
+    format: GLB
+    origin: public/models/starbase-coast.glb
+    original_film_hash_match: null
+  - id: STARSHIP_FPV_MODELS_STARBASE_DELUGE_YARD_GLB_V001
+    version: v001
+    path: sources/models/starbase-deluge-yard.glb
+    rights:
+      status: TBD
+    sha256: 7bf8d851d8f0ea3046bb3e0a6cc9c247a1a1542af81413240157a38bd4966b3e
+    size_bytes: 3958944
+    type: model
+    local_only: true
+    format: GLB
+    origin: public/models/starbase-deluge-yard.glb
+    original_film_hash_match: null
+  - id: STARSHIP_FPV_MODELS_STARBASE_MOUNT_2_GLB_V001
+    version: v001
+    path: sources/models/starbase-mount-2.glb
+    rights:
+      status: TBD
+    sha256: 4e1a26e283e613ce7e7e2aaa675e215849fe336544e66f38fc7a149fdc3fd773
+    size_bytes: 4381788
+    type: model
+    local_only: true
+    format: GLB
+    origin: public/models/starbase-mount-2.glb
+    original_film_hash_match: null
+  - id: STARSHIP_FPV_MODELS_STARBASE_PAD_1_GLB_V001
+    version: v001
+    path: sources/models/starbase-pad-1.glb
+    rights:
+      status: TBD
+    sha256: 3d86909142879c1003a9341cf48f08fa59c3fcb58698d5185f2925e805e6645d
+    size_bytes: 6396352
+    type: model
+    local_only: true
+    format: GLB
+    origin: public/models/starbase-pad-1.glb
+    original_film_hash_match: null
+  - id: STARSHIP_FPV_MODELS_STARBASE_PAD_2_GLB_V001
+    version: v001
+    path: sources/models/starbase-pad-2.glb
+    rights:
+      status: TBD
+    sha256: 555f65303601257c19dd94fdbc36668de42f04822739cf0d320f7220665343c2
+    size_bytes: 8792728
+    type: model
+    local_only: true
+    format: GLB
+    origin: public/models/starbase-pad-2.glb
+    original_film_hash_match: null
+  - id: STARSHIP_FPV_MODELS_STARBASE_SHIP_QD_GLB_V001
+    version: v001
+    path: sources/models/starbase-ship-qd.glb
+    rights:
+      status: TBD
+    sha256: 9fe03ad7dc02720a8f496a465d7aa109bf805b57f2e0d7a43e2ba5930993b3cf
+    size_bytes: 7133820
+    type: model
+    local_only: true
+    format: GLB
+    origin: public/models/starbase-ship-qd.glb
+    original_film_hash_match: true
+  - id: STARSHIP_FPV_MODELS_STARBASE_TANK_FARM_GLB_V001
+    version: v001
+    path: sources/models/starbase-tank-farm.glb
+    rights:
+      status: TBD
+    sha256: 2b302fd66c6bb72461921169c8683bc9cb27e0a1ff5b57e896a9fcc989651271
+    size_bytes: 4009940
+    type: model
+    local_only: true
+    format: GLB
+    origin: public/models/starbase-tank-farm.glb
+    original_film_hash_match: null
+  - id: STARSHIP_FPV_MODELS_STARBASE_TOWER_2_GLB_V001
+    version: v001
+    path: sources/models/starbase-tower-2.glb
+    rights:
+      status: TBD
+    sha256: cefbd098908aad0dd21529d14a1263f8f8ab022a6186037cf1648794514bdb7b
+    size_bytes: 5268184
+    type: model
+    local_only: true
+    format: GLB
+    origin: public/models/starbase-tower-2.glb
+    original_film_hash_match: true
+  - id: STARSHIP_FPV_MODELS_STARBASE_TRENCH_1_GLB_V001
+    version: v001
+    path: sources/models/starbase-trench-1.glb
+    rights:
+      status: TBD
+    sha256: ec09fbcde5e1d04ee881f1f85667bab18b3ae0f6782cfb1a588d219795c70b49
+    size_bytes: 5325328
+    type: model
+    local_only: true
+    format: GLB
+    origin: public/models/starbase-trench-1.glb
+    original_film_hash_match: null
+  - id: STARSHIP_FPV_MODELS_SUPER_HEAVY_B23_GLB_V001
+    version: v001
+    path: sources/models/super-heavy-b23.glb
+    rights:
+      status: TBD
+    sha256: 8def035c083fc83c9b432e91f432f60388a1f09fb3ac9487874eedf6a43d1766
+    size_bytes: 7830224
+    type: model
+    local_only: true
+    format: GLB
+    origin: public/models/super-heavy-b23.glb
+    original_film_hash_match: true
+  - id: STARSHIP_FPV_PROVENANCE_3D_STUDIO_JSON_V001
+    version: v001
+    path: sources/provenance/3d-studio.json
+    rights:
+      status: TBD
+    sha256: f26a3e342978874d161a81518c2f31781faa483d97e2acb44190af8f49ee31cd
+    size_bytes: 4510
+    type: provenance
+    format: JSON
+    origin: public/videos/flight16/manifest.json
+  - id: STARSHIP_FPV_OPENING_V001
+    version: v001
+    path: sources/references/flight16-double-catch.mp4
+    rights:
+      status: TBD
+    sha256: ab1bfcd06c8659a86965fdc9f5fd1cae9be7ca302e0136108c2cc058d3446112
+    size_bytes: 37536417
+    type: source-video
+    local_only: true
+    origin: output/videos/flight16-double-catch.mp4
+    format: H.264 1080×1920 30 fps 900 frames + AAC 48 kHz stereo
+  - id: STARSHIP_FPV_AUDIO_V002
+    version: v002
+    rights:
+      status: TBD
+    path: sources/audio/inside.m4a
+    sha256: 01a7bebf1830caadc9fd1d6ee8e9c468544cd0b3b77d5b5a2123bf13ebc1d643
+    size_bytes: 581525
+    type: source-audio
+    local_only: true
+    origin: sources/references/flight16-double-catch.mp4
+    format: AAC-LC 48 kHz stereo, 0–24 s
+    audio_packet_hash: SHA256=38c5fc84a852b679b8da1fb2583675785f5234d1e739040ce0bdfe3d2988476d
+    extraction:
+      - ffmpeg
+      - -nostdin
+      - -v
+      - error
+      - -n
+      - -i
+      - sources/references/flight16-double-catch.mp4
+      - -map
+      - 0:a:0
+      - -t
+      - "24"
+      - -c:a
+      - copy
+      - sources/audio/inside.m4a
+  - id: STARSHIP_FPV_MODELS_STARBASE_VIEWPOINT_GLB_V001
+    version: v001
+    rights:
+      status: TBD
+    type: model
+    local_only: true
+    path: sources/models/starbase-viewpoint.glb
+    sha256: ec6304f73fc8c1c01a67492285d356ca2bc5525487db88b6b45e977b976b79c2
+    size_bytes: 10980496
+    origin: public/models/starbase-viewpoint.glb
+    format: GLB 2.0
+    original_film_hash_match: true
+  - id: STARSHIP_FPV_MODELS_STARSHIP_S43_GLB_V001
+    version: v001
+    rights:
+      status: TBD
+    type: model
+    local_only: true
+    path: sources/models/starship-s43.glb
+    sha256: 1ed8623a4724d417822fd7b41a0f0f11fb24a0f7d1c2ef99120c43b13d66911b
+    size_bytes: 11890848
+    origin: public/models/starship-s43.glb
+    format: GLB 2.0
+    original_film_hash_match: true
+  - id: STARSHIP_FPV_MODELS_STACK_BIN_V001
+    version: v001
+    rights:
+      status: TBD
+    type: model
+    local_only: true
+    path: sources/models/stack.bin
+    sha256: 27ecce7219d7463ac2f1875415d3b8bda06c293a0eff78d4fb12ea1581a90c71
+    size_bytes: 192856
+    origin: public/videos/flight16/stack.bin
+    format: Flight 16 LOD, 32-byte vertices, uint16 indices
+    vertices: 3700
+    triangles: 12408
+    original_film_hash_match: true
+  - id: STARSHIP_FPV_MODELS_SHIP_BIN_V001
+    version: v001
+    rights:
+      status: TBD
+    type: model
+    local_only: true
+    path: sources/models/ship.bin
+    sha256: af319074b9b02941b56aa62aa1966c3ad91590e9f863d7b8cb406adcbc8faada
+    size_bytes: 87668
+    origin: public/videos/flight16/ship.bin
+    format: Flight 16 LOD, 32-byte vertices, uint16 indices
+    vertices: 1635
+    triangles: 5890
+    original_film_hash_match: true
+  - id: STARSHIP_FPV_MODELS_BOOSTER_BIN_V001
+    version: v001
+    rights:
+      status: TBD
+    type: model
+    local_only: true
+    path: sources/models/booster.bin
+    sha256: 660f98aadf1239bf2ccf11a5b869208704481d0649ede9acc129de88ac80d836
+    size_bytes: 154342
+    origin: public/videos/flight16/booster.bin
+    format: Flight 16 LOD, 32-byte vertices, uint16 indices
+    vertices: 3193
+    triangles: 8693
+    original_film_hash_match: true
+  - id: STARSHIP_FPV_ROUTE_V001
+    version: v001
+    rights:
+      status: TBD
+    path: sources/references/fpv-route-v001.png
+    sha256: 91725170776c561c4d83b0f93a1854bed240150eaea6967953c64db1406b82ad
+    size_bytes: 356988
+    type: reference-image
+    origin: user-provided
+    format: PNG
+    width: 514
+    height: 812
+  - id: STARSHIP_FPV_MUSIC_V001
+    version: v001
+    rights:
+      status: TBD
+    path: sources/audio/BV1afxp6HE79-v001.m4a
+    sha256: e84745465a72924ca600f39da1b1dee7adf1ad80e5ac5c88aca8604c4c877448
+    size_bytes: 4845845
+    type: source-audio
+    local_only: true
+    origin: https://www.bilibili.com/video/BV1afxp6HE79/
+    uploader: 皓晨音乐
+    title: 八千里路明月照
+    track_number: 1
+    format: AAC-LC 44.1 kHz stereo
+    duration_seconds: 173.151542
+    extraction:
+      tool: yt-dlp 2026.12.12
+      format_id: "30280"
+  - id: STARSHIP_FPV_AUDIO_V003
+    version: v003
+    rights:
+      status: TBD
+    path: sources/audio/score-v001.m4a
+    sha256: 62a6ad7bfb73904edbe327004192bbce09837b5c3f47100798892775b5c6760c
+    size_bytes: 781741
+    type: source-audio
+    local_only: true
+    origin: versions/v001.1/production/score.mjs
+    source_ids:
+      - STARSHIP_FPV_MUSIC_V001
+      - STARSHIP_FPV_AUDIO_V002
+    format: AAC-LC 48 kHz stereo
+    duration_seconds: 24
+    audio_packet_hash: SHA256=fedc398ea7828171936772d73c7548bea54d106787303993d5f3ac51c3fad4d8
+    tool: FFmpeg 8.1.2
+    parameters:
+      music_range_seconds:
+        - 0
+        - 24
+      music_gain: 0.58
+      engine_gain: 0.065
+      passes:
+        - start: 5.8
+          end: 10
+          peak_gain: 0.145
+        - start: 12
+          end: 16
+          peak_gain: 0.155
+        - start: 19
+          end: 21
+          peak_gain: 0.14
+      fade_out_seconds: 1
+      sample_rate: 48000
+      aac_kbps: 256
+    measured:
+      integrated_lufs: -12.9
+      true_peak_dbtp: -3.4
+  - id: STARSHIP_FPV_AUDIO_V004
+    version: v004
+    rights:
+      status: TBD
+    path: sources/audio/score-v002.m4a
+    sha256: ce7444295767ba17aa57ca6d71757f95c724b08203593deab831ddac4392bb7d
+    size_bytes: 1501794
+    type: source-audio
+    local_only: true
+    origin: versions/v001.3/production/score.mjs
+    source_ids:
+      - STARSHIP_FPV_MUSIC_V001
+      - STARSHIP_FPV_OPENING_V001
+    format: AAC-LC 48 kHz stereo
+    duration_seconds: 46
+    audio_packet_hash: SHA256=232f130ecc0ce09e1823ef31a3e57b22befde8a63fcead13d78b7ea15220e47a
+    tool: FFmpeg 8.1.2
+    parameters:
+      music_range_seconds:
+        - 0
+        - 46
+      music_gain: 0.58
+      engine_gain: 0.065
+      engine_loop_seconds: 30
+      crossfade_seconds: 1.25
+      crossfade_curve: qsin
+      engine_lowpass_hz: 420
+      passes:
+        - start: 6
+          end: 12.5
+          peak_gain: 0.145
+        - start: 15.83
+          end: 22.33
+          peak_gain: 0.155
+        - start: 25.67
+          end: 32.17
+          peak_gain: 0.145
+        - start: 35.5
+          end: 42
+          peak_gain: 0.15
+      fade_out_seconds: 1.3
+      sample_rate: 48000
+      aac_kbps: 256
+    measured:
+      integrated_lufs: -12.7
+      true_peak_dbtp: -3.4
+  - id: STARSHIP_FPV_MUSIC_V002
+    version: v002
+    rights:
+      status: TBD
+    path: sources/audio/BV1bdzEBNEQg-v001.m4a
+    sha256: 62b3090cc7fd497a973ff4b91f47aa52a8b0f25cdd463ddd79e53015d2a1aea6
+    size_bytes: 7423642
+    type: source-audio
+    local_only: true
+    origin: https://www.bilibili.com/video/BV1bdzEBNEQg/
+    uploader: 是要五分糖吗
+    title: 清明上河图 DJ 版 - 李玉刚、DJ细霖
+    track_number: 1
+    format: AAC-LC 48 kHz stereo
+    duration_seconds: 265.1265
+    extraction:
+      tool: yt-dlp 2026.12.12
+      format_id: "30280"
+  - id: STARSHIP_FPV_AUDIO_V005
+    version: v005
+    rights:
+      status: TBD
+    path: sources/audio/score-v003.m4a
+    sha256: e1509bab79059d2e62e42146aa99b266620771e5e9b9ba904dcde6f281392da5
+    size_bytes: 1506634
+    type: source-audio
+    local_only: true
+    origin: versions/v001.5/production/score.mjs
+    source_ids:
+      - STARSHIP_FPV_MUSIC_V002
+      - STARSHIP_FPV_OPENING_V001
+    format: AAC-LC 48 kHz stereo
+    duration_seconds: 46
+    audio_packet_hash: SHA256=c6f012a53eba65cc182ddbc1101996d62992247cb1035f80cf0eb1456c312b48
+    tool: FFmpeg 8.1.2
+    parameters:
+      music_range_seconds:
+        - 3
+        - 46
+      source_in_sample: 2190
+      onset_ramp_samples: 192
+      music_gain: 0.6
+      engine_gain: 0.07
+      opening_gain: 0.67
+      duck_seconds: 0.58
+      engine_loop_seconds: 30
+      crossfade_seconds: 1.25
+      crossfade_curve: qsin
+      engine_lowpass_hz: 560
+      passes:
+        - start: 6
+          end: 12.5
+          peak_gain: 0.145
+        - start: 15.83
+          end: 22.33
+          peak_gain: 0.155
+        - start: 25.67
+          end: 32.17
+          peak_gain: 0.087
+        - start: 35.5
+          end: 42
+          peak_gain: 0.15
+      fade_out_seconds: 1.3
+      sample_rate: 48000
+      aac_kbps: 256
+    measured:
+      integrated_lufs: -13.7
+      true_peak_dbtp: -3.7
+  - id: STARSHIP_FPV_AUDIO_V006
+    version: v006
+    rights:
+      status: TBD
+    path: sources/audio/score-v004.m4a
+    sha256: dcfc260ed5be612e1ff0b2e65bbbaf821b1803372a1e2d4ebb982e34b055b221
+    size_bytes: 82405
+    type: source-audio
+    local_only: true
+    origin: versions/v001.6/production/score.mjs
+    source_ids:
+      - STARSHIP_FPV_AUDIO_V005
+    format: AAC-LC 48 kHz stereo
+    duration_seconds: 2
+    audio_packet_hash: SHA256=7e2b22bd6e3e6d314d93455c105e745d5ebfb4260172ea2635563a91c8b1b128
+    tool: FFmpeg 8.1.2
+    parameters:
+      source_range_seconds:
+        - 18
+        - 20
+      music_range_seconds:
+        - 0
+        - 2
+      sample_rate: 48000
+      source_in_sample: 864000
+      source_out_sample_exclusive: 960000
+      playback_rate: 1
+      aac_kbps: 320
+    measured:
+      integrated_lufs: -15.8
+      true_peak_dbtp: -5.5
+      source_integrated_lufs: -15.8
+      source_true_peak_dbtp: -5.4
+      presentation_samples: 96000
+      offset_samples: 0
+      alignment:
+        channels: 2
+        window_starts_samples:
+          - 0
+          - 42000
+          - 84000
+        window_length_samples: 12000
+        search_radius_samples: 2048
+        min_correlation: 0.999268
+  - id: STARSHIP_FPV_AUDIO_V007
+    version: v007
+    rights:
+      status: TBD
+    path: sources/audio/score-v005.m4a
+    sha256: 7ffcef6db9b4c56c73c6c75755ce152a61f53be2990d4812f88ae78c965f85a1
+    size_bytes: 1847713
+    type: source-audio
+    local_only: true
+    origin: versions/v001.7/production/score.mjs
+    source_ids:
+      - STARSHIP_FPV_MUSIC_V002
+      - STARSHIP_FPV_OPENING_V001
+    format: AAC-LC 48 kHz stereo
+    duration_seconds: 46
+    audio_packet_hash: SHA256=53c1decbe4488502cea56ed2e517d41354ddd664ced23825ba2ffb98bb75d0e9
+    tool: FFmpeg 8.1.2
+    parameters:
+      music_range_seconds:
+        - 3
+        - 46
+      source_in_sample: 2190
+      onset_ramp_samples: 192
+      music_gain: 0.6
+      opening_gain: 0.74
+      opening_fade_s:
+        - 2.79
+        - 3.28
+      engine_gain: 0.043
+      highpass_hz: 26
+      under_music_lowpass_hz: 1250
+      under_music_eq:
+        hz: 120
+        q: 1.1
+        gain_db: -3.5
+      engine_loop_seconds: 30
+      crossfade_seconds: 1.25
+      passes:
+        - start: 3.15
+          peak: 5.94
+          end: 8.45
+          level: 0.142
+        - start: 8.6
+          peak: 10.42
+          end: 12.65
+          level: 0.1
+        - start: 15.66
+          peak: 18.08
+          end: 19.75
+          level: 0.119
+        - start: 19.82
+          peak: 22.43
+          end: 23.27
+          level: 0.159
+        - start: 32.75
+          peak: 35.97
+          end: 38.62
+          level: 0.116
+        - start: 39.32
+          peak: 42.31
+          end: 43.13
+          level: 0.158
+      bed_fade_s:
+        - 42.83
+        - 43.5
+      fade_out_seconds: 1.3
+      sample_rate: 48000
+      aac_kbps: 320
+    measured:
+      integrated_lufs: -13.7
+      true_peak_dbtp: -3.7
+  - id: STARSHIP_FPV_AUDIO_V008
+    version: v008
+    rights:
+      status: TBD
+    path: sources/audio/score-v006.m4a
+    sha256: 4e6fe1e58281800896b149ed63216fa00877a8b0a4a6daadbf18f059a158138c
+    size_bytes: 2012932
+    type: source-audio
+    local_only: true
+    origin: versions/v001.9/production/score.mjs
+    source_ids:
+      - STARSHIP_FPV_MUSIC_V002
+      - STARSHIP_FPV_OPENING_V001
+    format: AAC-LC 48 kHz stereo
+    duration_seconds: 50
+    audio_packet_hash: SHA256=5452984b50d637de32f5f91ac96d257ea9eec0d1567d75d83093c622ead0e7ae
+    tool: FFmpeg 8.1.2
+    parameters:
+      music_range_seconds:
+        - 3
+        - 50
+      source_in_sample: 2190
+      onset_ramp_samples: 192
+      music_gain: 0.6
+      opening_gain: 0.74
+      opening_fade_s:
+        - 2.79
+        - 3.28
+      engine_gain: 0.043
+      highpass_hz: 26
+      under_music_lowpass_hz: 1250
+      under_music_eq:
+        hz: 120
+        q: 1.1
+        gain_db: -3.5
+      engine_loop_seconds: 30
+      crossfade_seconds: 1.25
+      passes:
+        - start: 3.15
+          peak: 5.94
+          end: 8.45
+          level: 0.142
+        - start: 8.6
+          peak: 10.42
+          end: 12.65
+          level: 0.1
+        - start: 15.66
+          peak: 18.08
+          end: 19.75
+          level: 0.119
+        - start: 19.82
+          peak: 22.43
+          end: 23.27
+          level: 0.159
+        - start: 32.75
+          peak: 35.97
+          end: 38.62
+          level: 0.116
+        - start: 39.32
+          peak: 42.31
+          end: 43.13
+          level: 0.158
+      bed_fade_s:
+        - 42.83
+        - 43.5
+      fade_out_seconds: 1.18
+      sample_rate: 48000
+      aac_kbps: 320
+    measured:
+      integrated_lufs: -13.6
+      true_peak_dbtp: -3.7
+  - id: STARSHIP_FPV_AUDIO_V009
+    version: v009
+    rights:
+      status: TBD
+    path: sources/audio/score-v007.m4a
+    sha256: 3f1ceef67044067189915e94c5a788d4cdbfefaf3f34831a3e43587ff9f8270e
+    size_bytes: 2007191
+    type: source-audio
+    local_only: true
+    origin: versions/v001.9/production/soundtrack.mjs
+    source_ids:
+      - STARSHIP_FPV_MUSIC_V002
+      - STARSHIP_FPV_OPENING_V001
+    format: AAC-LC 48 kHz stereo
+    duration_seconds: 50
+    audio_packet_hash: SHA256=dbf15a4e3668933e215768a913fb79f8e5c8bd26b7f3e4bcd9f66f10bebee8f5
+    tool: FFmpeg 8.1.2 + Node.js v25.8.2
+    parameters:
+      music_range_seconds:
+        - 3
+        - 50
+      source_in_sample: 2190
+      onset_ramp_samples: 192
+      music_gain: 0.6
+      opening_gain: 0.74
+      opening_fade_s:
+        - 2.79
+        - 3.28
+      engine_gain: 0.043
+      highpass_hz: 26
+      under_music_lowpass_hz: 1250
+      under_music_eq:
+        hz: 120
+        q: 1.1
+        gain_db: -3.5
+      engine_loop_seconds: 30
+      crossfade_seconds: 1.25
+      passes:
+        - start: 3.15
+          peak: 5.94
+          end: 8.45
+          level: 0.142
+        - start: 8.6
+          peak: 10.42
+          end: 12.65
+          level: 0.1
+        - start: 15.66
+          peak: 18.08
+          end: 19.75
+          level: 0.119
+        - start: 19.82
+          peak: 22.43
+          end: 23.27
+          level: 0.159
+        - start: 32.75
+          peak: 35.97
+          end: 38.62
+          level: 0.116
+        - start: 39.32
+          peak: 42.31
+          end: 43.13
+          level: 0.158
+      bed_fade_s:
+        - 42.83
+        - 43.5
+      sample_rate: 48000
+      aac_kbps: 320
+      release:
+        send_from_s: 48.2
+        send_full_s: 48.8
+        dry_end_s: 49.14
+        dry_fade_s: 0.22
+        decay_seconds: 2.6
+        wet: 0.62
+        cutoff_hz: 5500
+        bass_rolloff_hz: 116
+        lines_samples:
+          - 1471
+          - 1613
+          - 1823
+          - 2029
+          - 2207
+          - 2459
+          - 2729
+          - 3041
+        end_fade_s: 0.23
+    measured:
+      integrated_lufs: -13.6
+      true_peak_dbtp: -3.7
+  - id: STARSHIP_FPV_AUDIO_V010
+    version: v010
+    rights:
+      status: TBD
+    path: sources/audio/score-v008.m4a
+    sha256: 72532136cac1c8a2ca43eb0805e6e710dee085a11fb16682151b98bc63d440fc
+    size_bytes: 2316109
+    type: source-audio
+    local_only: true
+    origin: versions/v001.10/production/soundtrack.mjs
+    source_ids:
+      - STARSHIP_FPV_MUSIC_V002
+      - STARSHIP_FPV_OPENING_V001
+    format: AAC-LC 48 kHz stereo
+    duration_seconds: 57.9
+    audio_packet_hash: SHA256=8c69d32a5f174fb9cd982fcb37565ae814fddd2afcca94cb76ff13147098813e
+    tool: FFmpeg 8.1.2 + Node.js v25.8.2
+    parameters:
+      music_range_seconds:
+        - 5
+        - 57.9
+      source_in_sample: 2190
+      onset_ramp_samples: 192
+      music_gain: 0.6
+      opening_gain: 0.74
+      opening_fade_s:
+        - 4.77
+        - 5.29
+      engine_gain: 0.036
+      highpass_hz: 26
+      under_music_lowpass_hz: 1250
+      under_music_eq:
+        hz: 120
+        q: 1.1
+        gain_db: -3.5
+      engine_loop_seconds: 30
+      crossfade_seconds: 1.25
+      passes:
+        - start: 5.13
+          peak: 8.12
+          end: 10.16
+          level: 0.149
+        - start: 10.16
+          peak: 11.88
+          end: 15.99
+          level: 0.157
+        - start: 18.3
+          peak: 21.28
+          end: 22.65
+          level: 0.12
+        - start: 22.79
+          peak: 25.22
+          end: 26.36
+          level: 0.166
+        - start: 36.38
+          peak: 39.92
+          end: 42.21
+          level: 0.102
+        - start: 42.75
+          peak: 46.02
+          end: 47.3
+          level: 0.15
+      bed_fade_s:
+        - 46.69
+        - 47.47
+      fade_out_seconds: 0.39
+      sample_rate: 48000
+      aac_kbps: 320
+      bpm: 115
+      events:
+        - name: departure
+          beats_after_entry: 0
+          time_s: 5
+          frame: 300
+          offset_ms: 0
+        - name: booster
+          beats_after_entry: 40
+          time_s: 25.869565217391305
+          frame: 1552
+          offset_ms: -2.8985507246375164
+        - name: ship
+          beats_after_entry: 80
+          time_s: 46.73913043478261
+          frame: 2804
+          offset_ms: -5.797101449275033
+        - name: two_towers
+          beats_after_entry: 96
+          time_s: 55.08695652173913
+          frame: 3305
+          offset_ms: -3.6231884057968955
+        - name: rest
+          beats_after_entry: 100
+          time_s: 57.17391304347826
+          frame: 3430
+          offset_ms: -7.246376811593791
+      release: original phrase and decay
+    measured:
+      integrated_lufs: -13.6
+      true_peak_dbtp: -3.7
+
+  - id: STARSHIP_FPV_AUDIO_V011
+    version: v011
+    rights:
+      status: TBD
+    path: sources/audio/score-v009.m4a
+    sha256: 39dfb1a492d896882110dd0126d7728b40b8feda836461b23a13f887efc1d32e
+    size_bytes: 2315772
+    type: source-audio
+    local_only: true
+    origin: versions/v001.12/production/spatial.mjs
+    source_ids:
+      - STARSHIP_FPV_MUSIC_V002
+      - STARSHIP_FPV_OPENING_V001
+    format: AAC-LC 48 kHz stereo
+    duration_seconds: 57.9
+    audio_packet_hash: SHA256=892ddb4d499b24fab366961732968689c64d321a93b3308df4c2e8540d890cc3
+    tools:
+      node: v25.8.2
+      ffmpeg: ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers
+      python: Python 3.12.13
+      numpy: 2.5.3
+      scipy: 1.18.1
+    parameters:
+      sample_rate: 48000
+      channels: 2
+      aac_kbps: 320
+      duration_seconds: 57.9
+      music_gain: 0.6
+      music_range_seconds:
+        - 5
+        - 57.9
+      source_in_sample: 2190
+      onset_ramp_samples: 192
+      music_rate: 1
+      fade_out_seconds: 0.39
+      bpm: 115
+      opening_gain: 0.74
+      opening_fade_s:
+        - 4.77
+        - 5.29
+      highpass_hz: 26
+      inherited_bed_until_s: 15.56
+      replace_by_s: 16.45
+      resume_original_s: 47.54
+      trajectories_hz: 60
+      channels_layout: stereo
+      music_ducking_db: 0
+      events:
+        - name: departure
+          beats_after_entry: 0
+          time_s: 5
+          frame: 300
+          offset_ms: 0
+        - name: booster
+          beats_after_entry: 40
+          time_s: 25.869565217391305
+          frame: 1552
+          offset_ms: -2.8985507246375164
+        - name: ship
+          beats_after_entry: 80
+          time_s: 46.73913043478261
+          frame: 2804
+          offset_ms: -5.797101449275033
+        - name: two_towers
+          beats_after_entry: 96
+          time_s: 55.08695652173913
+          frame: 3305
+          offset_ms: -3.6231884057968955
+        - name: rest
+          beats_after_entry: 100
+          time_s: 57.17391304347826
+          frame: 3430
+          offset_ms: -7.246376811593791
+      stages:
+        - name: booster
+          id: 42
+          start_s: 15.5
+          cutoff_frame: 1552
+          recording_in_s: 1.2
+          rate: 0.934
+          range_ref_m: 44
+          range_exponent: 1.12
+          near_dbfs: -26.7
+          high_shelf_db: 1.1
+        - name: ship
+          id: 44
+          start_s: 31.75
+          cutoff_frame: 2804
+          recording_in_s: 12.55
+          rate: 1.037
+          range_ref_m: 35
+          range_exponent: 1.025
+          near_dbfs: -24.4
+          high_shelf_db: 1.9
+      max_pitch_delta: 0.058
+      pan_limit: 0.56
+      itd_max_ms: 0.32
+      tail_s: 0.76
+      protection:
+        band_hz:
+          - 190
+          - 7400
+        margin_db: 6.5
+        smooth_s: 0.155
+    measured:
+      integrated_lufs: -13.5
+      true_peak_dbtp: -2.8

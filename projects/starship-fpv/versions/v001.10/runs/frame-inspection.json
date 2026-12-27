@@ -1,0 +1,435 @@
+{
+  "project_id": "STARSHIP_FPV",
+  "version": "v001.10",
+  "variant": "preview",
+  "generation_id": "STARSHIP_FPV_V001_R010_001",
+  "run_id": "RUN_1f6f0306-1e77-4cb6-8065-8559987e0002",
+  "checked_at": "2026-12-27T11:06:50.526Z",
+  "agent_review_only": true,
+  "human_approval": "pending",
+  "master_sha256": "08918bd9e839cadb92465dbc90492901188bb542f61250704ea081b877b5423a",
+  "reviewed_sheets": [
+    "atlas",
+    "opening",
+    "ascent",
+    "bridge",
+    "second_climb",
+    "recovery",
+    "closing",
+    "sequence",
+    "keyframes",
+    "flame"
+  ],
+  "review_method": "主片与两份审片文件按 1 倍速用 macOS AVPlayer 静音顺播并跳转。另用 FFmpeg 解码抽帧及声音片段，检查近景、交接、塔臂和收尾。观察限于所列片段，未代替观众审片。",
+  "primary_extra_frames": [
+    1703,
+    1705,
+    1706,
+    1707,
+    1710,
+    2483,
+    2485,
+    2486,
+    2487,
+    2488,
+    2490,
+    2737,
+    2738,
+    2739,
+    2741,
+    2742
+  ],
+  "end_excerpt_frames": [
+    0,
+    104,
+    605,
+    730,
+    773
+  ],
+  "comparison_frames": [
+    705,
+    1534,
+    3430
+  ],
+  "comparison_note": "对照中的左侧按新版动作取旧片最近帧，旧片结束后保持最后一帧。右侧是 v001.10 全片，声音也是新版。标题位于独立的 96 像素高条带。",
+  "listened_master_s": [
+    [
+      0,
+      8.8
+    ],
+    [
+      23.85,
+      27.99
+    ],
+    [
+      44.77,
+      48.87
+    ],
+    [
+      47.2,
+      57.9
+    ]
+  ],
+  "audition_format": "FFmpeg mono 24000 Hz for chat listening only. Packet and sample checks use the source and rendered audio at 48000 Hz.",
+  "observations": [
+    "固定远景中火箭、海岸尘雾仍在运动。第 5 秒鼓点进入后景深方向逐渐推进，其他轨迹逐渐消失。",
+    "上升近景可同时看清喷口和钢板。喷口附近偏蓝紫，向后并成粉橙色。薄雾从栅格翼向后掠过，焊缝、检修板和单侧高光仍可辨认。",
+    "组合体从左侧出画，一级尾焰由右侧入画。第二次交接先看见塔身和海岸逐渐下移，穿过浅云后由上方找到二级。",
+    "第 1706 帧前后塔架在画面右侧形成强视差。第 2487 帧前后薄云掠过前景，二级对比度短暂降低，轮廓连续。",
+    "第 2738 至 2741 帧捕获臂短暂掠过二级中段。关机后扬尘仍在运动，末景左侧是一级，右侧是二级。第 3430 帧后机位保持，地面薄雾还有细微运动。",
+    "开头发动机声单独保留五秒，第一拍和音乐进入后原声让位。两次回收处音乐连续，末尾听到最后一下鼓点和余响。"
+  ],
+  "limits": [
+    "气流和云雾为程序化体积、热折射与散射近似，未求解完整流体动力学。",
+    "片中一号塔使用上一版的独立捕获机构设定。",
+    "发射组合体去掉外冰壳后，部分隔热瓦的细微明暗随机种子随顶点编号改变。单独回收的二级网格及原始工程未变。",
+    "720×1280 竖屏审片。尚未生成 4K 母版。"
+  ],
+  "validation_note": "初次汇总把顺播检查点总数误列为 31。已核对 production/playback.swift 中的 29 个帧目标与 1 个启动检查点，逐个对照原始时间记录。未变更渲染参数、影片或原始播放器结果。",
+  "tools": {
+    "node": "v25.8.2",
+    "clang": "Apple clang version 21.0.0 (clang-2100.5.3.3)",
+    "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 8.1.2 Copyright (c) 2007-2026 the FFmpeg developers",
+    "swift": "Apple Swift version 6.4.4 (swiftlang-6.4.4.3.6 clang-2100.5.3.3)"
+  },
+  "parent": {
+    "version": "v001.9",
+    "sha256": "26fb712c4f7a7cf389235e317b8a1a06e52171eade4e236391a0e24ad0ff5078",
+    "run_id": "RUN_33f3ee2c-f13a-4ee0-87ec-c2ee97fa7749"
+  },
+  "stills": {
+    "atlas": {
+      "frames": [
+        0,
+        60,
+        120,
+        180,
+        240,
+        300,
+        360,
+        420,
+        480,
+        540,
+        600,
+        660,
+        720,
+        780,
+        840,
+        900,
+        960,
+        1020,
+        1080,
+        1140,
+        1200,
+        1260,
+        1320,
+        1380,
+        1440,
+        1500,
+        1560,
+        1620,
+        1680,
+        1740,
+        1800,
+        1860,
+        1920,
+        1980,
+        2040,
+        2100,
+        2160,
+        2220,
+        2280,
+        2340,
+        2400,
+        2460,
+        2520,
+        2580,
+        2640,
+        2700,
+        2760,
+        2820,
+        2880,
+        2940,
+        3000,
+        3060,
+        3120,
+        3180,
+        3240,
+        3300,
+        3360,
+        3420,
+        3430,
+        3473
+      ],
+      "columns": 10,
+      "tile_size": [
+        126,
+        224
+      ],
+      "sha256": "d51326ca4c32a170a78363621a5814fe16c16f551fd3cdfa2fe5d1785686a20f"
+    },
+    "opening": {
+      "frames": [
+        0,
+        90,
+        210,
+        299,
+        300,
+        306,
+        319,
+        328,
+        339,
+        348,
+        358,
+        372,
+        396,
+        432,
+        474
+      ],
+      "columns": 5,
+      "tile_size": [
+        180,
+        320
+      ],
+      "sha256": "21e52fab7a4d46691c812f6dd82d39595c30042f0e12aa373be6eafe240c92bc"
+    },
+    "ascent": {
+      "frames": [
+        450,
+        508,
+        571,
+        612,
+        660,
+        681,
+        708,
+        739,
+        767,
+        807,
+        832,
+        862
+      ],
+      "columns": 4,
+      "tile_size": [
+        324,
+        576
+      ],
+      "sha256": "b26456fe7e600a1a45652f77c39ec12ca950b1bfdc0bea20e51838198c422ec1"
+    },
+    "bridge": {
+      "frames": [
+        940,
+        950,
+        960,
+        967,
+        974,
+        980,
+        982,
+        983,
+        984,
+        985,
+        986,
+        987,
+        990,
+        995,
+        1002,
+        1012,
+        1022,
+        1032,
+        1042,
+        1060
+      ],
+      "columns": 5,
+      "tile_size": [
+        180,
+        320
+      ],
+      "sha256": "0822d28fcab20d09cc4cae070b84988bfdecd694e91dfd848a280e0b29828e0f"
+    },
+    "second_climb": {
+      "frames": [
+        1552,
+        1610,
+        1730,
+        1800,
+        1850,
+        1898,
+        1910,
+        1925,
+        1931,
+        1932,
+        1933,
+        1939,
+        1950,
+        1965,
+        1980,
+        2030,
+        2100,
+        2200,
+        2280,
+        2350
+      ],
+      "columns": 5,
+      "tile_size": [
+        180,
+        320
+      ],
+      "sha256": "2da8a3199c35087a11d6cee6ac85f209a5cb28f82256ee86778b1393fcb9b585"
+    },
+    "recovery": {
+      "frames": [
+        1430,
+        1488,
+        1510,
+        1534,
+        1543,
+        1551,
+        1552,
+        1553,
+        1559,
+        1599,
+        2670,
+        2712,
+        2739,
+        2750,
+        2777,
+        2797,
+        2803,
+        2804,
+        2805,
+        2820
+      ],
+      "columns": 5,
+      "tile_size": [
+        252,
+        448
+      ],
+      "sha256": "d19aaa12f89b273a278f5d433d35ce995658fda2dbba1c47ef5a8eacedd4b5ca"
+    },
+    "closing": {
+      "frames": [
+        2804,
+        2810,
+        2844,
+        2900,
+        2960,
+        3030,
+        3090,
+        3150,
+        3220,
+        3270,
+        3295,
+        3305,
+        3335,
+        3380,
+        3415,
+        3429,
+        3430,
+        3431,
+        3450,
+        3473
+      ],
+      "columns": 5,
+      "tile_size": [
+        234,
+        416
+      ],
+      "sha256": "7660ec54000a86266f6ddf5929ff1a564b5baa371261a91e7a8e59a80e1070c0"
+    },
+    "sequence": {
+      "frames": [
+        100,
+        445,
+        612,
+        708,
+        1123,
+        1314,
+        1532,
+        1830,
+        2100,
+        2307,
+        2517,
+        2668,
+        2770,
+        2847,
+        3170,
+        3430
+      ],
+      "columns": 4,
+      "tile_size": [
+        288,
+        512
+      ],
+      "sha256": "738a85bc58b4607f904397a73f5919c26b531d6ad6eb4b19f31085b3ed337170"
+    },
+    "keyframes": {
+      "frames": [
+        708,
+        1535,
+        3430
+      ],
+      "columns": 3,
+      "tile_size": [
+        432,
+        768
+      ],
+      "sha256": "60748f9344525d4c59a803b789360305a2b8adbbcff58f1257a17b96d0955239"
+    },
+    "flame": {
+      "frames": [
+        497,
+        672,
+        733,
+        1116,
+        1495,
+        2774
+      ],
+      "columns": 3,
+      "tile_size": [
+        360,
+        640
+      ],
+      "sha256": "dc13f40dfc1f32f7e4712c3c05c800273498f85a455d484414977a8b3ea985ee"
+    }
+  },
+  "derivatives": [
+    {
+      "path": "outputs/starship-v001.10-landing-and-cadence.mp4",
+      "sha256": "4ddf4475bd6faaeb8b08e153078d8362e5f565a1302dd2a27f2f26a2e70df6fa",
+      "size_bytes": 24223548
+    },
+    {
+      "path": "outputs/starship-v001.9-vs-v001.10.mp4",
+      "sha256": "026cf0365a216ada5e16a6b64fcb717d18042862e6cc3d6e634afee1c19bdc28",
+      "size_bytes": 200689376
+    }
+  ],
+  "reports": {
+    "runs/active.json": "14155609b90d78feb7e0aacbb12f967fddd66556b2c31e64a448ab2fd9e87088",
+    "runs/contact-check.json": "72dd7e80e3a32247fa95e1aa31208663f743d08a69714cec8292d55c4f5693e7",
+    "runs/geometry-check.json": "6a98b8f5a2a32a0357d32619d20b332254a8fa5987de3f5b91d934c8cf299c09",
+    "runs/motion-check.json": "beba1fb7b7d04d1825b88838cf11f04e2331f9e6b408f7bdf9a6f033c6917a43",
+    "runs/upstream-assets.json": "a532fdd3f989ce9e8abfff83b66b3ab64f8cdbda40b7e2c20652464d94fcf935",
+    "runs/sound-sync.json": "15cc42cc0525917d69320a429b087c0e0a5bf2b11cea1db4ffa94602e3b54305",
+    "runs/preview-validation.json": "59d74b92c8a01a8f8599c5f786e81dc91e8e09346704e97ff374b6bbd95cfac2",
+    "runs/ending-validation.json": "a8cbb6a8e4236c12d73dd26fd54e6d9cfaeb78b4f5fcf72975f4c5a71e4f0ec7",
+    "runs/ending-pcm.json": "08f2d7ca651ae7f260781d0b65876dcaea291042e33d3443636604d9e24a8c2d",
+    "runs/comparison-validation.json": "535f872f4e2f615639d9ecd0ecfb3809f7254d8b5a6f2c9974bc7bdcad0756ac",
+    "runs/ascent-exposure.json": "33404d4c4dfb5af2e22996133157e8a89abf4ce880d38ae15ac22bf757b24fdf",
+    "runs/continuity-check.json": "c2dca7cf5d89c503ff49dc93891a4ab972c8f124b2f20426c9e136059df71fbd"
+  },
+  "local_analysis_hashes": {
+    "active.mjs": "e8353c81e9dd06166441351ddea549cb8c357e02eacc35c681285bd1772fb86c",
+    "delivery.sh": "e1fe300dd58fcff5135452d68c88d3ddf7ebfc1287c1955a4f2b34f7f284f1f1",
+    "sound-check.mjs": "b94e86bb7611f8fc839acb4ced350b79bd1c6d19f24043368cda4d2b8349fb1e",
+    "measure.mjs": "9a656152da7b5ef88b72b4f48d06404ffa241761a8d0473ce8c5d0fe9b72f46f",
+    "ending-check.mjs": "e2085247b9f0ac01c8ad07b35c46f49cbec92136f98ac83c937198d56688f2ef",
+    "ending-pcm.mjs": "6aaf66673a3c740533762ae7a66abea663d3f196783027ee82f144df453a5cd7",
+    "comparison-check.mjs": "f1693725391dc3075e337d562ce68df026ec1e92c40224326e60937ba3ce73db",
+    "exposure-check.mjs": "33e1dbc4e3b55ea0bc73aff0295283ea400a50f4fc178ac5e4dcbf9d32e480f8",
+    "upstream-assets.mjs": "510aac0f859cd8ec2ad296b31a22b7ab44ae7e6048eff4db9e1d34f3a646f530",
+    "motion-report.mjs": "bffa169bd27929f4e4982a2bcff79e59d07ed3eb39e1febd189217e0fe965d59",
+    "materials-check.mjs": "57130ac781b6993b77aa5f63592e0a0596bf19200be3ed15b1464f120a50d1a6",
+    "bind-evidence.mjs": "705b0f2f62582f6c779ebeb05e4b5078e6f2b7c5a9057505129ce3352f682182"
+  }
+}

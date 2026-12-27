@@ -1,0 +1,75 @@
+{
+  "version": "v001.8",
+  "masters": [
+    {
+      "version": "v001.7",
+      "sha256": "e7696b55b08651141c55f2883f00a59851f38dbe1749d823a9a7cb162b06f732"
+    },
+    {
+      "version": "v001.8",
+      "sha256": "7f7d97aea9adc9d8db339180c614ecdf771b8d73db77bd82cfa6abcda5841b8f"
+    }
+  ],
+  "width": 440,
+  "height": 338,
+  "source_scale": 1,
+  "crops": [
+    {
+      "frame": 374,
+      "x": 140,
+      "y": 746,
+      "label": "exhaust"
+    },
+    {
+      "frame": 1162,
+      "x": 140,
+      "y": 428,
+      "label": "booster"
+    },
+    {
+      "frame": 2325,
+      "x": 140,
+      "y": 434,
+      "label": "thermal protection"
+    },
+    {
+      "frame": 2366,
+      "x": 140,
+      "y": 277,
+      "label": "ship"
+    }
+  ],
+  "flight_frames": [
+    0,
+    375,
+    752,
+    860,
+    1148,
+    1382,
+    2075,
+    2366,
+    2626
+  ],
+  "first_transfer_frames": [
+    744,
+    797,
+    815,
+    828,
+    850,
+    881
+  ],
+  "outputs": [
+    {
+      "path": "detail.png",
+      "sha256": "0014af4605ee8964a6e0b0749fa8cae130ad1915133556e38223524a6594757a"
+    },
+    {
+      "path": "flight.png",
+      "sha256": "355fdf137403b1478edab89fea8cf0048602d4488e2dc22f6281b7f77f202bdc"
+    },
+    {
+      "path": "isolation.png",
+      "sha256": "0ca1d4057abc26a3c10e96ce678b3b83dba1bfb1d2ca65c6e219c482cbfa4765"
+    }
+  ]
+}

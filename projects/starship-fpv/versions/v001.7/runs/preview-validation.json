@@ -1,0 +1,559 @@
+{
+  "project_id": "STARSHIP_FPV",
+  "version": "v001.7",
+  "variant": "preview",
+  "generation_id": "STARSHIP_FPV_V001_R007_001",
+  "run_id": "RUN_bb8bae5c-52e1-45c7-82e8-742aae7f72a0",
+  "sha256": "e7696b55b08651141c55f2883f00a59851f38dbe1749d823a9a7cb162b06f732",
+  "renderer_sha256": "699e313733c255bf9e86bef619f6dee8349e1b41753c6cc72feac4cdcea8d73d",
+  "decoded": {
+    "sha256": "e7696b55b08651141c55f2883f00a59851f38dbe1749d823a9a7cb162b06f732",
+    "count": 2760,
+    "fps": 60,
+    "all_frame_pts_regular": true,
+    "first_pts": 0,
+    "pts_step": 256,
+    "time_base": "1/15360",
+    "full_av_decode": "passed",
+    "audio_packet_hash": "SHA256=53c1decbe4488502cea56ed2e517d41354ddd664ced23825ba2ffb98bb75d0e9",
+    "unique_full_resolution_frames": 2760,
+    "decoded_frame_hashes_sha256": "29a7a0cd77f2bb39be8c2702e3771deae9eb3d3ae06e5da29578a1a43c46c337",
+    "decoded_luma": {
+      "resolution": [
+        144,
+        256
+      ],
+      "mean_under_6": 0,
+      "lowest_mean": 65.37798394097223,
+      "adjacent_identical_pairs": 0,
+      "median_mae": 2.8025444878472223,
+      "p99_mae": 9.092909071180555,
+      "peak": {
+        "i": 1706,
+        "t": 28.433333333333334,
+        "mae": 12.066596137152779
+      },
+      "max_change": {
+        "i": 1707,
+        "change": 6.102918836805556
+      }
+    }
+  },
+  "media": {
+    "path": "outputs/STARSHIP_FPV_V001_R007_001_preview_v001.7.mp4",
+    "size_bytes": 41002576,
+    "full_decode": "passed",
+    "video": {
+      "codec": "h264",
+      "width": 720,
+      "height": 1280,
+      "fps": "60/1",
+      "frames": 2760,
+      "duration_seconds": 46,
+      "pixel_format": "yuv420p"
+    },
+    "audio": {
+      "codec": "aac",
+      "profile": "LC",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "duration_seconds": 46,
+      "mix_source_id": "STARSHIP_FPV_AUDIO_V007",
+      "mix_sha256": "7ffcef6db9b4c56c73c6c75755ce152a61f53be2990d4812f88ae78c965f85a1",
+      "packet_hash": "SHA256=53c1decbe4488502cea56ed2e517d41354ddd664ced23825ba2ffb98bb75d0e9",
+      "identical_to_registered_mix": true,
+      "music_source_id": "STARSHIP_FPV_MUSIC_V002",
+      "music": "清明上河图 DJ 版 - 李玉刚、DJ细霖",
+      "origin": "https://www.bilibili.com/video/BV1bdzEBNEQg/",
+      "engine_source_id": "STARSHIP_FPV_OPENING_V001",
+      "mix_parameters": {
+        "music_range_seconds": [
+          3,
+          46
+        ],
+        "source_in_sample": 2190,
+        "onset_ramp_samples": 192,
+        "music_gain": 0.6,
+        "opening_gain": 0.74,
+        "opening_fade_s": [
+          2.79,
+          3.28
+        ],
+        "engine_gain": 0.043,
+        "highpass_hz": 26,
+        "under_music_lowpass_hz": 1250,
+        "under_music_eq": {
+          "hz": 120,
+          "q": 1.1,
+          "gain_db": -3.5
+        },
+        "engine_loop_seconds": 30,
+        "crossfade_seconds": 1.25,
+        "passes": [
+          {
+            "start": 3.15,
+            "peak": 5.94,
+            "end": 8.45,
+            "level": 0.142
+          },
+          {
+            "start": 8.6,
+            "peak": 10.42,
+            "end": 12.65,
+            "level": 0.1
+          },
+          {
+            "start": 15.66,
+            "peak": 18.08,
+            "end": 19.75,
+            "level": 0.119
+          },
+          {
+            "start": 19.82,
+            "peak": 22.43,
+            "end": 23.27,
+            "level": 0.159
+          },
+          {
+            "start": 32.75,
+            "peak": 35.97,
+            "end": 38.62,
+            "level": 0.116
+          },
+          {
+            "start": 39.32,
+            "peak": 42.31,
+            "end": 43.13,
+            "level": 0.158
+          }
+        ],
+        "bed_fade_s": [
+          42.83,
+          43.5
+        ],
+        "fade_out_seconds": 1.3,
+        "sample_rate": 48000,
+        "aac_kbps": 320
+      },
+      "measured_on_source": {
+        "integrated_lufs": -13.7,
+        "true_peak_dbtp": -3.7
+      },
+      "decoded_alignment": {
+        "engine_window_s": [
+          0.1,
+          2.5
+        ],
+        "engine_reference_filter": "aresample=48000,highpass=f=26",
+        "engine_correlation": 0.9999905,
+        "music_window_s": [
+          3.25,
+          8.5
+        ],
+        "music_correlation": 0.9976908,
+        "music_source_in_sample": 2190
+      }
+    }
+  },
+  "camera": {
+    "source_sha256": "3a740167cf8200fc8e271454b8c93e5ac12eb92c5c4f9386cb359893f8061ace",
+    "cues_sha256": "ef36ece8338c258b51cf2af9248023cf822192092b1fd0fadadfbe34e542b47d",
+    "reference_version": "v001.5",
+    "reference_run_id": "RUN_78ec8c97-739c-47a3-bf8b-9dcefc14362f",
+    "reference_qa_sha256": "b7031028ddbda845f022993afc90311d4c90ccfbf325a076ed8f9dc82b890934",
+    "dependencies": {
+      "production/camera.mjs": "3a740167cf8200fc8e271454b8c93e5ac12eb92c5c4f9386cb359893f8061ace",
+      "production/flight16/tracks.json": "30918758e50c266229c53a4967fa1eae076488df2dcf5e0f079653be98a88bd3",
+      "production/flight16/motion.ts": "02d66e0f556bbcb8b4274110b7c729f730c8ca3e72b398493c451f3a340d445d",
+      "production/flight16/flight16-layout.json": "152c030d3c12f779096e90f8a1d28828a5375f75e221dbe08edc6e491b1b1918"
+    },
+    "route": {
+      "fps": 60,
+      "frames": 2760,
+      "opening": {
+        "takeoff_s": 3,
+        "locked_samples": 1264,
+        "bank_behind_camera_s": 3.547,
+        "peak_stack_center_step_normalized": 0.005141,
+        "orbit_entry_s": 6
+      },
+      "turns": [
+        {
+          "frame": 846,
+          "t": 14.1,
+          "z": 1106.669003
+        },
+        {
+          "frame": 1450,
+          "t": 24.166666666666668,
+          "z": 68.109099
+        },
+        {
+          "frame": 1988,
+          "t": 33.13333333333333,
+          "z": 1349.958344
+        }
+      ],
+      "dockings": [
+        {
+          "stage": "super-heavy-b23",
+          "frame": 1382,
+          "time_s": 23.033333,
+          "base_z_m": 61.861,
+          "pin_z_m": 126.5,
+          "eye_z_m": 69.490949,
+          "rail_z_m": 126.5,
+          "closed": true,
+          "engine_off": true,
+          "held_frames_tested": 180
+        },
+        {
+          "stage": "starship-s43",
+          "frame": 2574,
+          "time_s": 42.9,
+          "base_z_m": 87.823,
+          "pin_z_m": 126.5,
+          "eye_z_m": 83.179437,
+          "rail_z_m": 126.5,
+          "closed": true,
+          "engine_off": true,
+          "held_frames_tested": 186
+        }
+      ],
+      "ordered_samples": 19320,
+      "peak_camera_step_deg": 1.10269,
+      "peak_step_change_deg": 0.010524,
+      "peak_bank_deg": 6.4,
+      "laps": [
+        {
+          "type": 1,
+          "id": 41,
+          "start": 6,
+          "end": 12.5,
+          "degrees": 360,
+          "reversals": 0,
+          "subject_center_in_frame": true,
+          "radius_m": [
+            47.272,
+            114.448
+          ],
+          "camera_z_m": [
+            189.686734,
+            940.928962
+          ],
+          "target_z_m": [
+            247.532734,
+            889.302962
+          ]
+        },
+        {
+          "type": 3,
+          "id": 42,
+          "start": 15.833333333333334,
+          "end": 22.333333333333332,
+          "degrees": 360,
+          "reversals": 0,
+          "subject_center_in_frame": true,
+          "radius_m": [
+            27.474,
+            82.422
+          ],
+          "camera_z_m": [
+            920.391962,
+            76.919
+          ],
+          "target_z_m": [
+            889.302962,
+            105.116
+          ]
+        },
+        {
+          "type": 2,
+          "id": 44,
+          "start": 35.5,
+          "end": 42,
+          "degrees": 360,
+          "reversals": 0,
+          "subject_center_in_frame": true,
+          "radius_m": [
+            23.445,
+            71.377
+          ],
+          "camera_z_m": [
+            984.661386,
+            106.6015
+          ],
+          "target_z_m": [
+            963.039886,
+            125.618
+          ]
+        }
+      ]
+    },
+    "identical_route_to_reference": true,
+    "matched_packed_cues": {
+      "byte_count": 63369600,
+      "floats_per_sample": 820,
+      "samples": 19320,
+      "frames": 2760,
+      "exact_byte_match": true,
+      "independent_regeneration_match": true,
+      "centre_max_step_degrees": 1.1026909650607848,
+      "centre_max_step_change_degrees": 0.010524808343933323,
+      "active_image_pairs_during_static_opening": 179
+    }
+  },
+  "delivery_stills": {
+    "atlas": {
+      "frames": [
+        0,
+        60,
+        120,
+        180,
+        240,
+        300,
+        360,
+        420,
+        480,
+        540,
+        600,
+        660,
+        720,
+        780,
+        840,
+        900,
+        960,
+        1020,
+        1080,
+        1140,
+        1200,
+        1260,
+        1320,
+        1380,
+        1440,
+        1500,
+        1560,
+        1620,
+        1680,
+        1740,
+        1800,
+        1860,
+        1920,
+        1980,
+        2040,
+        2100,
+        2160,
+        2220,
+        2280,
+        2340,
+        2400,
+        2460,
+        2520,
+        2580,
+        2640,
+        2700
+      ],
+      "columns": 8,
+      "tile_size": [
+        144,
+        256
+      ],
+      "sha256": "b1e084aa602ce5532d1e4ca80bc4731e19483e17b90add9af5db56c788d650e5"
+    },
+    "opening": {
+      "frames": [
+        0,
+        60,
+        120,
+        179,
+        180,
+        195,
+        210,
+        225,
+        240,
+        255,
+        270,
+        285,
+        300,
+        330,
+        359,
+        360
+      ],
+      "columns": 4,
+      "tile_size": [
+        252,
+        448
+      ],
+      "sha256": "cf12caf39a7ed4348228dd37285884a7836cf83d4fc537c4310057052684611f"
+    },
+    "detail": {
+      "frames": [
+        0,
+        360,
+        555,
+        850,
+        1145,
+        1382,
+        1450,
+        1600,
+        1730,
+        1870,
+        1988,
+        2050,
+        2325,
+        2520,
+        2574,
+        2759
+      ],
+      "columns": 4,
+      "tile_size": [
+        288,
+        512
+      ],
+      "sha256": "b8b98b3cf9110b6670b77ad4cd8c392602c548befea05b2f484fdc83a30101a9"
+    },
+    "catches": {
+      "frames": [
+        1340,
+        1352,
+        1370,
+        1380,
+        1381,
+        1382,
+        1385,
+        1400,
+        2520,
+        2540,
+        2560,
+        2572,
+        2573,
+        2574,
+        2577,
+        2600
+      ],
+      "columns": 4,
+      "tile_size": [
+        306,
+        544
+      ],
+      "sha256": "8471d833afa56fc1c5f4016458b42bc3419b3b5b362718debb3d35ab6729b235"
+    },
+    "contact": {
+      "frames": [
+        2507,
+        2508,
+        2509,
+        2510,
+        2511,
+        2512
+      ],
+      "columns": 3,
+      "tile_size": [
+        324,
+        576
+      ],
+      "sha256": "0447765f2cc9014bde7611d243fca3dd71abcc5efc911d13ce2d6815612532b1"
+    },
+    "cloud": {
+      "frames": [
+        1702,
+        1703,
+        1704,
+        1705,
+        1706,
+        1707,
+        1708,
+        1709,
+        1710
+      ],
+      "columns": 3,
+      "tile_size": [
+        216,
+        384
+      ],
+      "sha256": "c2c9d8ef4b01202fa38614c648f87d2b15bae735e4f1107c80f6b6ff4f9dd928"
+    }
+  },
+  "playback": {
+    "checkpoints": [
+      0.067708417,
+      1.018265583,
+      3.005311708,
+      6.001505917,
+      9.2509855,
+      12.521128625,
+      14.168118917,
+      15.834266167,
+      19.084243333,
+      22.33472175,
+      23.043099208,
+      24.16830725,
+      27.184061125,
+      28.921722542,
+      31.176398833,
+      33.142527875,
+      34.184210625,
+      35.518071583,
+      38.750867375,
+      42.009181375,
+      42.913340125,
+      44.017995792,
+      45.979977708
+    ],
+    "date": "2026-12-26T17:16:03Z",
+    "duration": 46,
+    "engine": "macOS AVPlayer",
+    "errors": 0,
+    "muted": true,
+    "rate": 1,
+    "seeks": [
+      [
+        42.7,
+        42.7,
+        43.199816583
+      ],
+      [
+        9.25,
+        9.25,
+        9.749677584
+      ],
+      [
+        22.85,
+        22.85,
+        23.349824459
+      ],
+      [
+        28.9,
+        28.9,
+        29.399656583
+      ],
+      [
+        33.8,
+        33.8,
+        34.299743667
+      ],
+      [
+        2,
+        2,
+        2.4999435
+      ]
+    ],
+    "status": "passed",
+    "sha256": "e7696b55b08651141c55f2883f00a59851f38dbe1749d823a9a7cb162b06f732"
+  },
+  "checked_at": "2026-12-26T17:16:03.611Z",
+  "checks": {
+    "render_log": "matched",
+    "full_decode": "passed",
+    "media_specs": "passed",
+    "audio_packets_to_new_mix": "identical",
+    "playback": "passed",
+    "camera_and_tracks_vs_v001_5": "identical",
+    "full_cues_vs_v001_5": "identical",
+    "cues_regeneration": "passed",
+    "decoded_duplicates": 0,
+    "black_frames": 0
+  },
+  "status": "passed",
+  "human_review": "pending"
+}

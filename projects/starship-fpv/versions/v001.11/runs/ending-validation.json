@@ -1,0 +1,93 @@
+{
+  "version": "v001.11",
+  "run_id": "RUN_ce86edf7-638b-44bf-b988-39ce91373c9b",
+  "file": {
+    "path": "outputs/starship-v001.11-ship-descent.mp4",
+    "sha256": "ab3880d3a03fae6968e06536033f7bd2750cf8301d6dd643aca9642410c62949",
+    "size_bytes": 37052857
+  },
+  "playback": {
+    "checkpoints": [
+      0.063462209,
+      0.75088625,
+      2.250886459,
+      3.480017542,
+      4.66760025,
+      5.271773625,
+      5.480042625,
+      6.209353875,
+      7.1675985,
+      9.64665075,
+      10.75081825,
+      14.16809825,
+      16.917449542,
+      19.084124959,
+      21.167478709,
+      21.876026875
+    ],
+    "date": "2026-12-27T14:40:11Z",
+    "duration": 21.9,
+    "engine": "macOS AVPlayer",
+    "errors": 0,
+    "muted": true,
+    "rate": 1,
+    "seeks": [
+      [
+        2.2,
+        2.2,
+        2.699285125
+      ],
+      [
+        5.28,
+        5.28,
+        5.780024333
+      ],
+      [
+        9.66,
+        9.66,
+        10.159319959
+      ],
+      [
+        20.92,
+        20.92,
+        21.420067667
+      ]
+    ],
+    "status": "passed"
+  },
+  "start_s": 36,
+  "probe": {
+    "initial": "The first test timed out at 18.754 s. Targets at frames 644 and 1145 were 8.35 seconds apart, longer than the 8 s test timeout.",
+    "correction": "Keep every target and the same timeout; add observations at 850 and 1014. Same original excerpt bytes.",
+    "targets": [
+      44,
+      134,
+      208,
+      280,
+      316,
+      328,
+      372,
+      429,
+      578,
+      644,
+      850,
+      1014,
+      1145,
+      1270,
+      1312
+    ],
+    "original_sha256": "e6d5e3965c35af04b10ecd0570828b3b742a97724758e2b639684fc1db9eb7bd",
+    "used_sha256": "a3883b2569fc0b43b69ebcd4d8a92b954b3e1d70583e0f141bfc5f128bcd992e"
+  },
+  "decoded_frame_match_to_full_movie": 1314,
+  "decoded_frame_sequence_sha256": "6fe64c21e71d67a7c67aaa423276d69d5210b34dcc4891219ac2e825944c5bb1",
+  "decoded_audio": {
+    "samples_per_channel": 1051200,
+    "channels": 2,
+    "pcm_bit_exact": false,
+    "max_error": 0.10270467400550842,
+    "rms_error": 0.0007948916083774901,
+    "difference_over_1e_5": 4638
+  },
+  "packets_verified": true
+}

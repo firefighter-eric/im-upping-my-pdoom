@@ -1,0 +1,59 @@
+{
+  "spacing_m": 0.004,
+  "grid_xy": [
+    380,
+    360
+  ],
+  "abs_x_m": [
+    4.6,
+    6.119999999999999
+  ],
+  "y_m": [
+    -0.72,
+    0.72
+  ],
+  "z_limits_m": [
+    125,
+    128
+  ],
+  "mesh_sha256": {
+    "left": "5cbae9fd9f971a433c648b31237d365d219b0bb53b3d87e5101f4d9557e65f76",
+    "right": "b7e6e2e2c529ce8a25c6689981e479c647e45cb3d0f99f41ed82afad0b19a618",
+    "booster": "f867ffb9a3d840b56605770fd329b71e9579576ff6295c5d34150c6106bc72a4",
+    "ship": "da415946d04cf5135136396b9ebcf92a4e63ebdad866b4c22eb3576198b2c878"
+  },
+  "contacts": [
+    {
+      "stage": "booster",
+      "side": "left",
+      "minimum_gap_m": 0,
+      "overlap_samples": 74402,
+      "within_1mm": 5952,
+      "penetration_over_1mm": 0
+    },
+    {
+      "stage": "booster",
+      "side": "right",
+      "minimum_gap_m": 0,
+      "overlap_samples": 78363,
+      "within_1mm": 5952,
+      "penetration_over_1mm": 0
+    },
+    {
+      "stage": "ship",
+      "side": "left",
+      "minimum_gap_m": 0,
+      "overlap_samples": 62012,
+      "within_1mm": 23810,
+      "penetration_over_1mm": 0
+    },
+    {
+      "stage": "ship",
+      "side": "right",
+      "minimum_gap_m": 0,
+      "overlap_samples": 62012,
+      "within_1mm": 23810,
+      "penetration_over_1mm": 0
+    }
+  ]
+}

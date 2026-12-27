@@ -1,0 +1,133 @@
+{
+  "source": "v001.7",
+  "version": "v001.9",
+  "static_meshes": {
+    "terrain.mesh": {
+      "sha256": "ddf71c323df58e4dd6ecb80f745f055bc9fe005cac2371e70ae3c8f1796922fd",
+      "identical_to_v001_7": false
+    },
+    "ground.mesh": {
+      "sha256": "aa851201b410f5d00347efba09b76a78b9fea4b06407d58aaa41b095836904b9",
+      "identical_to_v001_7": false
+    },
+    "bank.mesh": {
+      "sha256": "7a70fc270ecb02b17f283144fa9873748576abc66ed766b691fc57d0ca1d75c2",
+      "identical_to_v001_7": true
+    },
+    "left.mesh": {
+      "sha256": "5cbae9fd9f971a433c648b31237d365d219b0bb53b3d87e5101f4d9557e65f76",
+      "identical_to_v001_7": true
+    },
+    "right.mesh": {
+      "sha256": "b7e6e2e2c529ce8a25c6689981e479c647e45cb3d0f99f41ed82afad0b19a618",
+      "identical_to_v001_7": true
+    },
+    "ground.surface": {
+      "sha256": "a51ef67343c23739789e4dcebb84bd0e6532e8ed3d13d402cb40c09f984ea5b6",
+      "identical_to_v001_7": false
+    },
+    "left.surface": {
+      "sha256": "338c38ceb16782751ae8cac680eea617cc7e5b6813679f1072cc0ce04e9009f9",
+      "identical_to_v001_7": true
+    },
+    "right.surface": {
+      "sha256": "338c38ceb16782751ae8cac680eea617cc7e5b6813679f1072cc0ce04e9009f9",
+      "identical_to_v001_7": true
+    },
+    "volume.bin": {
+      "sha256": "f2bb8db9add021bf7447eab3ca96685141ee2da3bde157f92e9ab565dd8c3f75",
+      "identical_to_v001_7": true
+    },
+    "coast.rgba": {
+      "sha256": "8f8610f21842027d946ac8c4dffa0a83d6512a88493a9ce0bd908ad08734bcd2",
+      "identical_to_v001_7": true
+    }
+  },
+  "vehicles": {
+    "booster": {
+      "original_vertices": 1586717,
+      "original_triangles": 1871276,
+      "bevelled_tiles": 0,
+      "shell_rings": 34,
+      "service_panels": 15,
+      "raceway_clamps": 15,
+      "added_vertices": 110835,
+      "added_triangles": 139004,
+      "original_topology_retained": true,
+      "base_changes_only_on_tiles_and_saddle": true,
+      "reshaped_saddle_vertices": 0,
+      "saddle_relief_max_m": 0,
+      "altered_tile_corners": 0,
+      "maximum_corner_offset_m": 0,
+      "minimum_new_normal_length": 0.9999999599540987,
+      "minimum_new_triangle_area_m2": 0.00001216841539008948,
+      "collapsed_clamp_cap_triangles": 0,
+      "coincident_edge_triangles": 0,
+      "minimum_positive_triangle_area_m2": 0.00001216841539008948,
+      "maximum_new_radius_m": 4.783554856043372,
+      "vertices": 1697552,
+      "triangles": 2010280,
+      "preflight_assembly_match": true,
+      "mesh_sha256": "f867ffb9a3d840b56605770fd329b71e9579576ff6295c5d34150c6106bc72a4",
+      "finish_sha256": "60a1cf03004f9a6edd79b62a8629e103a63f93db33bf45e0dfacb26b8a698570"
+    },
+    "ship": {
+      "original_vertices": 825281,
+      "original_triangles": 864826,
+      "bevelled_tiles": 19195,
+      "shell_rings": 19,
+      "service_panels": 7,
+      "raceway_clamps": 30,
+      "added_vertices": 518501,
+      "added_triangles": 283048,
+      "original_topology_retained": true,
+      "base_changes_only_on_tiles_and_saddle": true,
+      "reshaped_saddle_vertices": 192,
+      "saddle_relief_max_m": 0.050457000732421875,
+      "altered_tile_corners": 115170,
+      "maximum_corner_offset_m": 0.022519906278618662,
+      "minimum_new_normal_length": 0.9999999561842462,
+      "minimum_new_triangle_area_m2": 0.0000121711932284116,
+      "collapsed_clamp_cap_triangles": 0,
+      "coincident_edge_triangles": 0,
+      "minimum_positive_triangle_area_m2": 0.0000121711932284116,
+      "maximum_new_radius_m": 7.582369120502237,
+      "vertices": 1343782,
+      "triangles": 1147874,
+      "preflight_assembly_match": true,
+      "mesh_sha256": "da415946d04cf5135136396b9ebcf92a4e63ebdad866b4c22eb3576198b2c878",
+      "finish_sha256": "8220f50f94167d932c0838d090d87e6aed1f1ad20337208822be8a762e85bbd2"
+    },
+    "stack": {
+      "original_vertices": 2455049,
+      "original_triangles": 2806758,
+      "bevelled_tiles": 19195,
+      "shell_rings": 53,
+      "service_panels": 22,
+      "raceway_clamps": 45,
+      "added_vertices": 629336,
+      "added_triangles": 422052,
+      "original_topology_retained": true,
+      "base_changes_only_on_tiles_and_saddle": true,
+      "reshaped_saddle_vertices": 192,
+      "saddle_relief_max_m": 0.0504608154296875,
+      "altered_tile_corners": 115170,
+      "maximum_corner_offset_m": 0.022518036624439484,
+      "minimum_new_normal_length": 0.9999999534200253,
+      "minimum_new_triangle_area_m2": 0.000012159520614840744,
+      "collapsed_clamp_cap_triangles": 0,
+      "coincident_edge_triangles": 0,
+      "minimum_positive_triangle_area_m2": 0.000012159520614840744,
+      "maximum_new_radius_m": 8.136179442610983,
+      "vertices": 3084385,
+      "triangles": 3228810,
+      "preflight_assembly_match": true,
+      "mesh_sha256": "e33fc9243dfca2d6df0ac073ab3689d888fc80197dd9eb2ecac781d4a2748edf",
+      "finish_sha256": "8a5d28d796be2100eb24606ee0588f3a98ab17eada126e4835aa0dc92666dc5d"
+    }
+  },
+  "metal_sha256": "29344fc076444a0902c7d839d11944ccac3087a7fc3efc7027a4b3938930cd84",
+  "preflight_shader_match": true,
+  "note": "Both ends of the narrowest clamp tabs retain a finite cap. The original meshes differ only at the beveled TPS and the ship pin bracket corners. Pad 1 is now included in ground with its working carriage and hoist.",
+  "checked_at": "2026-12-27T07:43:53.388Z"
+}

@@ -1,0 +1,267 @@
+{
+  "project_id": "STARSHIP_FPV",
+  "version": "v001.10",
+  "run_id": "RUN_1f6f0306-1e77-4cb6-8065-8559987e0002",
+  "checked_at": "2026-12-27T11:03:10.293Z",
+  "origin": {
+    "project": "3d-studio",
+    "animation": "starship-flight-16",
+    "commit": "1b3be9f419a97fc03154311269aeabdd98cfa5de"
+  },
+  "observed_upstream_head": "b721c49084c34da011061df5ffbbb56c9cda2b72",
+  "tracked_scope_status": "",
+  "checked": 25,
+  "rows": [
+    {
+      "id": "STARSHIP_FPV_MODELS_STARBASE_CHOPSTICKS_GLB_V001",
+      "original": "public/models/starbase-chopsticks.glb",
+      "local": "sources/models/starbase-chopsticks.glb",
+      "expected_local_sha256": "64c5f9c330a7870d1bd42f11ce9d68f679ca347abc51005b5291f740aaec7b98",
+      "live_sha256": "64c5f9c330a7870d1bd42f11ce9d68f679ca347abc51005b5291f740aaec7b98",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    },
+    {
+      "id": "STARSHIP_FPV_MODELS_STARBASE_COAST_GLB_V001",
+      "original": "public/models/starbase-coast.glb",
+      "local": "sources/models/starbase-coast.glb",
+      "expected_local_sha256": "2c43390b37ef55ddd63f15cac04fe44c144513f1644f89a776a2ca1de18e2105",
+      "live_sha256": "2c43390b37ef55ddd63f15cac04fe44c144513f1644f89a776a2ca1de18e2105",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    },
+    {
+      "id": "STARSHIP_FPV_MODELS_STARBASE_DELUGE_YARD_GLB_V001",
+      "original": "public/models/starbase-deluge-yard.glb",
+      "local": "sources/models/starbase-deluge-yard.glb",
+      "expected_local_sha256": "7bf8d851d8f0ea3046bb3e0a6cc9c247a1a1542af81413240157a38bd4966b3e",
+      "live_sha256": "7bf8d851d8f0ea3046bb3e0a6cc9c247a1a1542af81413240157a38bd4966b3e",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    },
+    {
+      "id": "STARSHIP_FPV_MODELS_STARBASE_MOUNT_2_GLB_V001",
+      "original": "public/models/starbase-mount-2.glb",
+      "local": "sources/models/starbase-mount-2.glb",
+      "expected_local_sha256": "4e1a26e283e613ce7e7e2aaa675e215849fe336544e66f38fc7a149fdc3fd773",
+      "live_sha256": "4e1a26e283e613ce7e7e2aaa675e215849fe336544e66f38fc7a149fdc3fd773",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    },
+    {
+      "id": "STARSHIP_FPV_MODELS_STARBASE_PAD_1_GLB_V001",
+      "original": "public/models/starbase-pad-1.glb",
+      "local": "sources/models/starbase-pad-1.glb",
+      "expected_local_sha256": "3d86909142879c1003a9341cf48f08fa59c3fcb58698d5185f2925e805e6645d",
+      "live_sha256": "3d86909142879c1003a9341cf48f08fa59c3fcb58698d5185f2925e805e6645d",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    },
+    {
+      "id": "STARSHIP_FPV_MODELS_STARBASE_PAD_2_GLB_V001",
+      "original": "public/models/starbase-pad-2.glb",
+      "local": "sources/models/starbase-pad-2.glb",
+      "expected_local_sha256": "555f65303601257c19dd94fdbc36668de42f04822739cf0d320f7220665343c2",
+      "live_sha256": "555f65303601257c19dd94fdbc36668de42f04822739cf0d320f7220665343c2",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    },
+    {
+      "id": "STARSHIP_FPV_MODELS_STARBASE_SHIP_QD_GLB_V001",
+      "original": "public/models/starbase-ship-qd.glb",
+      "local": "sources/models/starbase-ship-qd.glb",
+      "expected_local_sha256": "9fe03ad7dc02720a8f496a465d7aa109bf805b57f2e0d7a43e2ba5930993b3cf",
+      "live_sha256": "9fe03ad7dc02720a8f496a465d7aa109bf805b57f2e0d7a43e2ba5930993b3cf",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    },
+    {
+      "id": "STARSHIP_FPV_MODELS_STARBASE_TANK_FARM_GLB_V001",
+      "original": "public/models/starbase-tank-farm.glb",
+      "local": "sources/models/starbase-tank-farm.glb",
+      "expected_local_sha256": "2b302fd66c6bb72461921169c8683bc9cb27e0a1ff5b57e896a9fcc989651271",
+      "live_sha256": "2b302fd66c6bb72461921169c8683bc9cb27e0a1ff5b57e896a9fcc989651271",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    },
+    {
+      "id": "STARSHIP_FPV_MODELS_STARBASE_TOWER_2_GLB_V001",
+      "original": "public/models/starbase-tower-2.glb",
+      "local": "sources/models/starbase-tower-2.glb",
+      "expected_local_sha256": "cefbd098908aad0dd21529d14a1263f8f8ab022a6186037cf1648794514bdb7b",
+      "live_sha256": "cefbd098908aad0dd21529d14a1263f8f8ab022a6186037cf1648794514bdb7b",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    },
+    {
+      "id": "STARSHIP_FPV_MODELS_STARBASE_TRENCH_1_GLB_V001",
+      "original": "public/models/starbase-trench-1.glb",
+      "local": "sources/models/starbase-trench-1.glb",
+      "expected_local_sha256": "ec09fbcde5e1d04ee881f1f85667bab18b3ae0f6782cfb1a588d219795c70b49",
+      "live_sha256": "ec09fbcde5e1d04ee881f1f85667bab18b3ae0f6782cfb1a588d219795c70b49",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    },
+    {
+      "id": "STARSHIP_FPV_MODELS_SUPER_HEAVY_B23_GLB_V001",
+      "original": "public/models/super-heavy-b23.glb",
+      "local": "sources/models/super-heavy-b23.glb",
+      "expected_local_sha256": "8def035c083fc83c9b432e91f432f60388a1f09fb3ac9487874eedf6a43d1766",
+      "live_sha256": "8def035c083fc83c9b432e91f432f60388a1f09fb3ac9487874eedf6a43d1766",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    },
+    {
+      "id": "STARSHIP_FPV_PROVENANCE_3D_STUDIO_JSON_V001",
+      "original": "public/videos/flight16/manifest.json",
+      "local": "sources/provenance/3d-studio.json",
+      "expected_local_sha256": "f26a3e342978874d161a81518c2f31781faa483d97e2acb44190af8f49ee31cd",
+      "live_sha256": "f26a3e342978874d161a81518c2f31781faa483d97e2acb44190af8f49ee31cd",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    },
+    {
+      "id": "STARSHIP_FPV_OPENING_V001",
+      "original": "output/videos/flight16-double-catch.mp4",
+      "local": "sources/references/flight16-double-catch.mp4",
+      "expected_local_sha256": "ab1bfcd06c8659a86965fdc9f5fd1cae9be7ca302e0136108c2cc058d3446112",
+      "live_sha256": "ab1bfcd06c8659a86965fdc9f5fd1cae9be7ca302e0136108c2cc058d3446112",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    },
+    {
+      "id": "STARSHIP_FPV_MODELS_STARBASE_VIEWPOINT_GLB_V001",
+      "original": "public/models/starbase-viewpoint.glb",
+      "local": "sources/models/starbase-viewpoint.glb",
+      "expected_local_sha256": "ec6304f73fc8c1c01a67492285d356ca2bc5525487db88b6b45e977b976b79c2",
+      "live_sha256": "ec6304f73fc8c1c01a67492285d356ca2bc5525487db88b6b45e977b976b79c2",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    },
+    {
+      "id": "STARSHIP_FPV_MODELS_STARSHIP_S43_GLB_V001",
+      "original": "public/models/starship-s43.glb",
+      "local": "sources/models/starship-s43.glb",
+      "expected_local_sha256": "1ed8623a4724d417822fd7b41a0f0f11fb24a0f7d1c2ef99120c43b13d66911b",
+      "live_sha256": "1ed8623a4724d417822fd7b41a0f0f11fb24a0f7d1c2ef99120c43b13d66911b",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    },
+    {
+      "id": "STARSHIP_FPV_MODELS_STACK_BIN_V001",
+      "original": "public/videos/flight16/stack.bin",
+      "local": "sources/models/stack.bin",
+      "expected_local_sha256": "27ecce7219d7463ac2f1875415d3b8bda06c293a0eff78d4fb12ea1581a90c71",
+      "live_sha256": "27ecce7219d7463ac2f1875415d3b8bda06c293a0eff78d4fb12ea1581a90c71",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    },
+    {
+      "id": "STARSHIP_FPV_MODELS_SHIP_BIN_V001",
+      "original": "public/videos/flight16/ship.bin",
+      "local": "sources/models/ship.bin",
+      "expected_local_sha256": "af319074b9b02941b56aa62aa1966c3ad91590e9f863d7b8cb406adcbc8faada",
+      "live_sha256": "af319074b9b02941b56aa62aa1966c3ad91590e9f863d7b8cb406adcbc8faada",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    },
+    {
+      "id": "STARSHIP_FPV_MODELS_BOOSTER_BIN_V001",
+      "original": "public/videos/flight16/booster.bin",
+      "local": "sources/models/booster.bin",
+      "expected_local_sha256": "660f98aadf1239bf2ccf11a5b869208704481d0649ede9acc129de88ac80d836",
+      "live_sha256": "660f98aadf1239bf2ccf11a5b869208704481d0649ede9acc129de88ac80d836",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    },
+    {
+      "id": "production_flight16_air_glsl",
+      "original": "src/animation/flight16/air.glsl",
+      "local": "versions/v001.10/production/flight16/air.glsl",
+      "expected_local_sha256": "751822330c8359a2f88a532227a2dc07c9abae435069af74c7b235225ea07483",
+      "live_sha256": "751822330c8359a2f88a532227a2dc07c9abae435069af74c7b235225ea07483",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    },
+    {
+      "id": "production_flight16_common_glsl",
+      "original": "src/animation/flight16/common.glsl",
+      "local": "versions/v001.10/production/flight16/common.glsl",
+      "expected_local_sha256": "42c1b4fcbc4d8384dff76513bed4b495da1ec53b6df634980ffdb87873255933",
+      "live_sha256": "42c1b4fcbc4d8384dff76513bed4b495da1ec53b6df634980ffdb87873255933",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    },
+    {
+      "id": "production_flight16_exhaust_glsl",
+      "original": "src/animation/flight16/exhaust.glsl",
+      "local": "versions/v001.10/production/flight16/exhaust.glsl",
+      "expected_local_sha256": "464995f4b0ad54f02622077382e32580b02a5fe4d29cc36af920bf1759936109",
+      "live_sha256": "464995f4b0ad54f02622077382e32580b02a5fe4d29cc36af920bf1759936109",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    },
+    {
+      "id": "production_flight16_flight16_layout_json",
+      "original": "src/spacecraft/flight16-layout.json",
+      "local": "versions/v001.10/production/flight16/flight16-layout.json",
+      "expected_local_sha256": "152c030d3c12f779096e90f8a1d28828a5375f75e221dbe08edc6e491b1b1918",
+      "live_sha256": "152c030d3c12f779096e90f8a1d28828a5375f75e221dbe08edc6e491b1b1918",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    },
+    {
+      "id": "production_flight16_material_glsl",
+      "original": "src/animation/flight16/material.glsl",
+      "local": "versions/v001.10/production/flight16/material.glsl",
+      "expected_local_sha256": "9e5b2dc04a37b765666019d9e849f291fb2535b266713abcecc8eefc619dc41e",
+      "live_sha256": "9e5b2dc04a37b765666019d9e849f291fb2535b266713abcecc8eefc619dc41e",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    },
+    {
+      "id": "production_flight16_motion_ts",
+      "original": "src/animation/flight16/motion.ts",
+      "local": "versions/v001.10/production/flight16/motion.ts",
+      "expected_local_sha256": "02d66e0f556bbcb8b4274110b7c729f730c8ca3e72b398493c451f3a340d445d",
+      "live_sha256": "baab7fb6e200d3b47aa477d9dbd4a9bc38f69c4a68ae535c7528db6c44885766",
+      "local_copy_matches_record": true,
+      "byte_identical": false,
+      "adapted": true,
+      "adaptation": "Node JSON import attribute and export of the existing sample function only. All other bytes match."
+    },
+    {
+      "id": "production_flight16_tracks_json",
+      "original": "src/animation/flight16/tracks.json",
+      "local": "versions/v001.10/production/flight16/tracks.json",
+      "expected_local_sha256": "30918758e50c266229c53a4967fa1eae076488df2dcf5e0f079653be98a88bd3",
+      "live_sha256": "30918758e50c266229c53a4967fa1eae076488df2dcf5e0f079653be98a88bd3",
+      "local_copy_matches_record": true,
+      "byte_identical": true,
+      "adapted": false
+    }
+  ]
+}

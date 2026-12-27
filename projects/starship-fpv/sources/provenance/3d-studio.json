@@ -1,0 +1,86 @@
+{
+  "distribution": "local-only",
+  "file": "output/videos/flight16-double-catch.mp4",
+  "width": 1080,
+  "height": 1920,
+  "frames": 900,
+  "fps": 30,
+  "duration": 30,
+  "audio": {
+    "codec": "aac",
+    "rate": 48000,
+    "channels": 2,
+    "type": "synthesized"
+  },
+  "bytes": 37536417,
+  "sha256": "ab1bfcd06c8659a86965fdc9f5fd1cae9be7ca302e0136108c2cc058d3446112",
+  "placements": {
+    "starbase-tower-2": [
+      0,
+      34.5,
+      0
+    ],
+    "starbase-chopsticks": [
+      0,
+      12.05,
+      106.977
+    ],
+    "starbase-ship-qd": [
+      -5.356,
+      18.615,
+      80.146
+    ],
+    "super-heavy-b23": [
+      0,
+      0,
+      14.6
+    ],
+    "starship-s43": [
+      0,
+      0,
+      86.9
+    ]
+  },
+  "inputs": {
+    "src/animation/flight16/common.glsl": "42c1b4fcbc4d8384dff76513bed4b495da1ec53b6df634980ffdb87873255933",
+    "src/animation/flight16/material.glsl": "9e5b2dc04a37b765666019d9e849f291fb2535b266713abcecc8eefc619dc41e",
+    "src/animation/flight16/exhaust.glsl": "464995f4b0ad54f02622077382e32580b02a5fe4d29cc36af920bf1759936109",
+    "src/animation/flight16/air.glsl": "751822330c8359a2f88a532227a2dc07c9abae435069af74c7b235225ea07483",
+    "public/models/super-heavy-b23.glb": "8def035c083fc83c9b432e91f432f60388a1f09fb3ac9487874eedf6a43d1766",
+    "public/models/starship-s43.glb": "1ed8623a4724d417822fd7b41a0f0f11fb24a0f7d1c2ef99120c43b13d66911b",
+    "public/models/starbase-tower-2.glb": "cefbd098908aad0dd21529d14a1263f8f8ab022a6186037cf1648794514bdb7b",
+    "public/models/starbase-ship-qd.glb": "9fe03ad7dc02720a8f496a465d7aa109bf805b57f2e0d7a43e2ba5930993b3cf",
+    "public/models/starbase-chopsticks.glb": "64c5f9c330a7870d1bd42f11ce9d68f679ca347abc51005b5291f740aaec7b98",
+    "public/models/starbase-viewpoint.glb": "ec6304f73fc8c1c01a67492285d356ca2bc5525487db88b6b45e977b976b79c2",
+    "src/animation/flight16/motion.ts": "baab7fb6e200d3b47aa477d9dbd4a9bc38f69c4a68ae535c7528db6c44885766",
+    "src/animation/flight16/sound.ts": "79e259a8e3ca13a5eb930fe693406e972043bcd28b4a3c26175120638bd680b3",
+    "src/animation/flight16/tracks.json": "30918758e50c266229c53a4967fa1eae076488df2dcf5e0f079653be98a88bd3",
+    "scripts/flight16/geometry.mjs": "3f8dd85a9be5509cf0fe00fad52ad921c4e955ca56a78a0aab70c67a4e8d5145",
+    "scripts/flight16/timing.mjs": "cc04123f41e84ccadf629d455a887a134be4279444db994ea6e4575b4fc70d58",
+    "scripts/flight16/plumes.mjs": "f1fde85c69498ff5780a6b1622e94b183f5383382591fe9aa30421f1de2ab002",
+    "scripts/flight16/foreground.py": "129c45cec39870ed7702eaeb2067f870047c00409a870201ca96167dab684700",
+    "scripts/flight16/render.mm": "8467e11228365a20fc95f6dc78772acdf6a51be59a133a86450ddcdbc9faf6cf",
+    "scripts/flight16/film.metal": "5d0a9501f9e767776025c23ab208077666fddbffa1dd26463ea1b134b16e2b35",
+    "scripts/flight16/lod.mjs": "233880f2c8ed0032335707f7f0e0950a03bc9d50f9086b71ec18e11e9f2f24e8",
+    "scripts/flight16/atmosphere.mjs": "b9e09ec1c051e25588302281da5cc508298ecee1a1a8661c09921f35ed7d8c78",
+    "scripts/flight16/render.mjs": "3b71658367377e5f51433e8f997b17e7633cefdbbfa6611d3cb8b25f1d2dc405"
+  },
+  "assets": {
+    "cirrus.webp": "78e5139ed6e74b728f4f33ba4490eba0ffd177b3566dcbab54d926b6bdd4bde5",
+    "shore.webp": "0361da613a5d56169fcc9fc818ba0bc6f214dd334d81c5edf1da19dbf3ce031f",
+    "poster.webp": "e386e4fb555faccf4dcff128e54db6fa5f83811d80d407ffbee642af51835108",
+    "ground.bin": "79cd315b8f399aa09d315b2f0a606b2c3d080637cf6f38ff92e4ba7726f1c3d5",
+    "booster.bin": "660f98aadf1239bf2ccf11a5b869208704481d0649ede9acc129de88ac80d836",
+    "stack.bin": "27ecce7219d7463ac2f1875415d3b8bda06c293a0eff78d4fb12ea1581a90c71",
+    "ship.bin": "af319074b9b02941b56aa62aa1966c3ad91590e9f863d7b8cb406adcbc8faada",
+    "cloud-0.webp": "ad4813e5dc2c03b455b7df2b29eb1302113c06fbe3bfed97da0cd2c6d034e900",
+    "cloud-1.webp": "d20be46ab65a5ed640f218c3d5174a02ee3fab46096e25abf6e8c3a6dc70ede7",
+    "cloud-2.webp": "b97375839ebfcbfa5ee60f89cfa1181b28aecf5e290594755a047e630fa44f5f",
+    "cloud-3.webp": "8e76ecba010bd213733986c17733954209ac39360a82a0ee3a90b9c420ec5a65",
+    "cloud-4.webp": "3931bf06e536db537579e2e50fab69938e33e612827f58040b694a3238a1944d",
+    "cloud-5.webp": "594560f7db01d4caa51a74e46351afe3f5563c9d608699943f2a6f74f168a0c1",
+    "cloud-6.webp": "cf9f9259dd777bf6d7e58242f90e367356543320c1dd61bc0690f59374f0b74b",
+    "cloud-7.webp": "eaf9a86f4bdc028611b9ee5dd85bec47ba23df9e2e4aca8e5f58d0bce76d9d3c",
+    "cloud-8.webp": "a8b2e46423854ff001080d7890f4e15ac2be677d7124db1bc91ef1d74ed95d28"
+  }
+}

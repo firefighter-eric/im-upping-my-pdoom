@@ -1,0 +1,58 @@
+{
+  "source_sha256": "26fb712c4f7a7cf389235e317b8a1a06e52171eade4e236391a0e24ad0ff5078",
+  "excerpt_sha256": "0d116e1669cce8553a855f64598a4ebba6684bffb8d0cda00b76e259b07662e4",
+  "samplerate": 48000,
+  "source_offset_samples": 1920000,
+  "unit": "per-channel sample time, channel counts summed",
+  "windows": [
+    {
+      "start": 0,
+      "end": 2048,
+      "first": null,
+      "last": null,
+      "count": 0,
+      "above": 0,
+      "peak": 0,
+      "snr_db": null
+    },
+    {
+      "start": 2048,
+      "end": 48000,
+      "first": 3087,
+      "last": 39485,
+      "count": 9603,
+      "above": 1287,
+      "peak": 0.07396325469017029,
+      "snr_db": 42.743999876716785
+    },
+    {
+      "start": 48000,
+      "end": 480000,
+      "first": 54277,
+      "last": 410610,
+      "count": 55499,
+      "above": 2455,
+      "peak": 0.06704417802393436,
+      "snr_db": 50.12877403302099
+    },
+    {
+      "start": 0,
+      "end": 480000,
+      "first": 3087,
+      "last": 410610,
+      "count": 65102,
+      "above": 3742,
+      "peak": 0.07396325469017029,
+      "snr_db": 48.34665367507678
+    }
+  ],
+  "run_id": "RUN_33f3ee2c-f13a-4ee0-87ec-c2ee97fa7749",
+  "compared_at": "2026-12-27T08:33:40.945Z",
+  "version": "v001.9",
+  "windows_source": "Decode full movie starting at t=0, then compare PCM after 1,920,000 samples per channel with a fresh decode of the excerpt.",
+  "equal_start": {
+    "method": "Seek to 40 seconds before decoding the movie, decode the clip from start. Compare interleaved little-endian float32 PCM for 480,000 samples per channel.",
+    "all_samples_identical": true,
+    "sha256": "f8454b0aab867fc29014ac8c33b15f2aeffc19141266320fc6d28fd167260185"
+  }
+}

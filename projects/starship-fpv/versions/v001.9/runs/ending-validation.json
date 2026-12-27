@@ -1,0 +1,65 @@
+{
+  "version": "v001.9",
+  "run_id": "RUN_33f3ee2c-f13a-4ee0-87ec-c2ee97fa7749",
+  "file": {
+    "path": "outputs/starship-v001.9-dual-catch-10s.mp4",
+    "sha256": "0d116e1669cce8553a855f64598a4ebba6684bffb8d0cda00b76e259b07662e4",
+    "size_bytes": 20390082
+  },
+  "playback": {
+    "checkpoints": [
+      0.063071041,
+      1.021365041,
+      2.02134725,
+      2.916641166,
+      4.01443425,
+      5.021320041,
+      6.004643625,
+      7.012972791,
+      7.766732833,
+      9.016625833,
+      9.974929458
+    ],
+    "date": "2026-12-27T08:32:33Z",
+    "duration": 10,
+    "engine": "macOS AVPlayer",
+    "errors": 0,
+    "muted": true,
+    "rate": 1,
+    "seeks": [
+      [
+        7.65,
+        7.65,
+        8.149857042
+      ],
+      [
+        2.72,
+        2.72,
+        3.2198715
+      ],
+      [
+        9.05,
+        9.05,
+        9.549930708
+      ],
+      [
+        0.25,
+        0.25,
+        0.749880708
+      ]
+    ],
+    "status": "passed"
+  },
+  "start_s": 40,
+  "decoded_frame_match_to_full_movie": 600,
+  "decoded_frame_sequence_sha256": "96049b2ddf09a92f12d70184561a69d29e433b3d970cd6999793c7c80830b583",
+  "decoded_audio": {
+    "samples_per_channel": 480000,
+    "channels": 2,
+    "pcm_bit_exact": false,
+    "max_error": 0.07396325469017029,
+    "rms_error": 0.000881543752889291,
+    "difference_over_1e_5": 3742
+  },
+  "packets_verified": true
+}

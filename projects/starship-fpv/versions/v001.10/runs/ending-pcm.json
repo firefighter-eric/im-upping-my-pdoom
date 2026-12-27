@@ -1,0 +1,74 @@
+{
+  "project_id": "STARSHIP_FPV",
+  "version": "v001.10",
+  "run_id": "RUN_1f6f0306-1e77-4cb6-8065-8559987e0002",
+  "created_at": "2026-12-27T11:05:44.035Z",
+  "checked_by_sha256": "6aaf66673a3c740533762ae7a66abea663d3f196783027ee82f144df453a5cd7",
+  "source_sha256": "08918bd9e839cadb92465dbc90492901188bb542f61250704ea081b877b5423a",
+  "excerpt_sha256": "4ddf4475bd6faaeb8b08e153078d8362e5f565a1302dd2a27f2f26a2e70df6fa",
+  "start_sample_per_channel": 2160000,
+  "sample_rate_hz": 48000,
+  "samples_per_channel": 619200,
+  "channels": 2,
+  "pcm_unit": "f32le",
+  "copied_packets": true,
+  "same_seek": {
+    "parent_pcm_sha256": "0cd681075e094e8900b960ce8c71d9b1ee4e7e7a92ffdfc711d24a30592acd33",
+    "excerpt_pcm_sha256": "0cd681075e094e8900b960ce8c71d9b1ee4e7e7a92ffdfc711d24a30592acd33",
+    "equal": true
+  },
+  "compared_to_continuous_decode": [
+    {
+      "range_per_channel": [
+        0,
+        619200
+      ],
+      "sample_values": 1238400,
+      "exactly_equal": 1115764,
+      "delta_over_1e_5": 1551,
+      "rms_error": 0.0006194648953635753,
+      "peak_error": 0.10770340263843536,
+      "snr_db": 51.867574037361386,
+      "correlation": 0.9999967475351954
+    },
+    {
+      "range_per_channel": [
+        0,
+        48000
+      ],
+      "sample_values": 96000,
+      "exactly_equal": 83518,
+      "delta_over_1e_5": 1031,
+      "rms_error": 0.002188134656127879,
+      "peak_error": 0.10770340263843536,
+      "snr_db": 41.15010464937477,
+      "correlation": 0.9999616328500416
+    },
+    {
+      "range_per_channel": [
+        48000,
+        619200
+      ],
+      "sample_values": 1142400,
+      "exactly_equal": 1032246,
+      "delta_over_1e_5": 520,
+      "rms_error": 0.00011677417934174541,
+      "peak_error": 0.016110936179757118,
+      "snr_db": 66.33985785429437,
+      "correlation": 0.9999998838593279
+    },
+    {
+      "range_per_channel": [
+        571200,
+        619200
+      ],
+      "sample_values": 96000,
+      "exactly_equal": 87714,
+      "delta_over_1e_5": 0,
+      "rms_error": 2.3535105501806596e-7,
+      "peak_error": 0.000004291534423828125,
+      "snr_db": 120.1503080086274,
+      "correlation": 0.9999999999995111
+    }
+  ]
+}

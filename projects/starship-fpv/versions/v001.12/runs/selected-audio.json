@@ -1,0 +1,812 @@
+{
+  "status": "completed",
+  "created_at": "2026-12-27T15:10:56.195Z",
+  "audition": "vocal-room",
+  "version": "v001.12",
+  "tools": {
+    "node": "v25.8.2",
+    "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+    "python": "Python 3.12.13",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1"
+  },
+  "inputs": {
+    "reference": {
+      "source_id": "STARSHIP_FPV_OPENING_V001",
+      "path": "sources/references/flight16-double-catch.mp4",
+      "sha256": "ab1bfcd06c8659a86965fdc9f5fd1cae9be7ca302e0136108c2cc058d3446112"
+    },
+    "music": {
+      "source_id": "STARSHIP_FPV_MUSIC_V002",
+      "path": "sources/audio/BV1bdzEBNEQg-v001.m4a",
+      "sha256": "62b3090cc7fd497a973ff4b91f47aa52a8b0f25cdd463ddd79e53015d2a1aea6"
+    }
+  },
+  "parameters": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "aac_kbps": 320,
+    "duration_seconds": 57.9,
+    "music_gain": 0.6,
+    "music_range_seconds": [
+      5,
+      57.9
+    ],
+    "source_in_sample": 2190,
+    "onset_ramp_samples": 192,
+    "music_rate": 1,
+    "fade_out_seconds": 0.39,
+    "bpm": 115,
+    "opening_gain": 0.74,
+    "opening_fade_s": [
+      4.77,
+      5.29
+    ],
+    "highpass_hz": 26,
+    "inherited_bed_until_s": 15.56,
+    "replace_by_s": 16.45,
+    "resume_original_s": 47.54,
+    "trajectories_hz": 60,
+    "channels_layout": "stereo",
+    "music_ducking_db": 0,
+    "events": [
+      {
+        "name": "departure",
+        "beats_after_entry": 0,
+        "time_s": 5,
+        "frame": 300,
+        "offset_ms": 0
+      },
+      {
+        "name": "booster",
+        "beats_after_entry": 40,
+        "time_s": 25.869565217391305,
+        "frame": 1552,
+        "offset_ms": -2.8985507246375164
+      },
+      {
+        "name": "ship",
+        "beats_after_entry": 80,
+        "time_s": 46.73913043478261,
+        "frame": 2804,
+        "offset_ms": -5.797101449275033
+      },
+      {
+        "name": "two_towers",
+        "beats_after_entry": 96,
+        "time_s": 55.08695652173913,
+        "frame": 3305,
+        "offset_ms": -3.6231884057968955
+      },
+      {
+        "name": "rest",
+        "beats_after_entry": 100,
+        "time_s": 57.17391304347826,
+        "frame": 3430,
+        "offset_ms": -7.246376811593791
+      }
+    ],
+    "stages": [
+      {
+        "name": "booster",
+        "id": 42,
+        "start_s": 15.5,
+        "cutoff_frame": 1552,
+        "recording_in_s": 1.2,
+        "rate": 0.934,
+        "range_ref_m": 44,
+        "range_exponent": 1.12,
+        "near_dbfs": -26.7,
+        "high_shelf_db": 1.1
+      },
+      {
+        "name": "ship",
+        "id": 44,
+        "start_s": 31.75,
+        "cutoff_frame": 2804,
+        "recording_in_s": 12.55,
+        "rate": 1.037,
+        "range_ref_m": 35,
+        "range_exponent": 1.025,
+        "near_dbfs": -24.4,
+        "high_shelf_db": 1.9
+      }
+    ],
+    "max_pitch_delta": 0.058,
+    "pan_limit": 0.56,
+    "itd_max_ms": 0.32,
+    "tail_s": 0.76,
+    "protection": {
+      "band_hz": [
+        190,
+        7400
+      ],
+      "margin_db": 6.5,
+      "smooth_s": 0.155
+    }
+  },
+  "files": {
+    "motion.json": "11f048862c58e049889c40fe9dc7726e4037030aa0f5312838f5c7d036a0dc3f",
+    "old.raw": "13c3a9948c0acab143be56e60ae4ef77e068c44d3af8da6521d463b86535c5ab",
+    "song.raw": "6abc00cb64c6a245a473a8d033f70020f7425606fb1abbd016d419eb9be2116d",
+    "rocket.raw": "0841819a05a3c8778484dcef7d91539e6af35db0c76904a6ede2eb22d2078dc0",
+    "returns.raw": "2ff78fb5fc37afbbe522965f5e64989e7dd42034a62e629307b110a5a7a4403a",
+    "mix.raw": "72c66ccccc2b59ffdb6eeabe2c362bbeb25e99873b0e38a88ff2c538e5999609",
+    "audition.m4a": "39dfb1a492d896882110dd0126d7728b40b8feda836461b23a13f887efc1d32e",
+    "mix.json": "4e4986ddf03b04d30fbe2df3f9b0aa6125b08fe57f98e75201dbd36fea2cad4b"
+  },
+  "dependencies": {
+    "camera.mjs": "bc25dbbe35a380d5fa5f02979dbce77b6836cc101921621c21d3e0e3ca31b046",
+    "advection.mjs": "ecee75290eb1062c4da7204587f9fdd6c7e90fd72ee1202af486e8ede8491164",
+    "site.mjs": "35347ae9688e67719f8365e8ea52e5b16f41d9b483ef06214fe58974c2791bfb",
+    "trajectory.mjs": "fa46e6b03284c634e768b933114acab59cfb3b7a4150838aad817ac258a014a8",
+    "timeline.mjs": "cf6031039d54844698467e9d545c258b718c830a5470d375641c6426e7412cc1",
+    "flight16/tracks.json": "30918758e50c266229c53a4967fa1eae076488df2dcf5e0f079653be98a88bd3",
+    "flight16/flight16-layout.json": "152c030d3c12f779096e90f8a1d28828a5375f75e221dbe08edc6e491b1b1918",
+    "flight16/motion.ts": "02d66e0f556bbcb8b4274110b7c729f730c8ca3e72b398493c451f3a340d445d",
+    "score.mjs": "55261926099d6a4f5608fd0f0cf7acd445155cd3e5b44d566065732f3a0afe59",
+    "spatial.mjs": "8cd0884e5d1f3199d066e0bbf1cec76c5f66fcbb79fddd2b8d136d3bc3bd606b",
+    "mixer.py": "978473e880f836cb02e45df87a63302529a0e74d853c08dd31b295b15d9d6e36"
+  },
+  "meters": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "stages": [
+      {
+        "name": "booster",
+        "closest_frame": 1336,
+        "closest_s": 22.266666666666666,
+        "distance_m": 43.79894776535259,
+        "cut_s": 25.866666666666667,
+        "tail_end_s": 26.626666666666665,
+        "source_in_s": 1.2,
+        "source_out_s": 11.718094076412958,
+        "max_fx_trim_db": 0.021689204816142487,
+        "pan_min_max": [
+          -0.2852995530233694,
+          0.5499051055088103
+        ],
+        "pitch_factor": [
+          0.9428179716668347,
+          1.0579999985661837
+        ],
+        "near_dbfs": -26.71250641839165,
+        "near_song_dbfs": -16.957288880535675,
+        "after_cut_dbfs": -47.07069566926592,
+        "channel_correlation": 0.8776909109434193
+      },
+      {
+        "name": "ship",
+        "closest_frame": 2565,
+        "closest_s": 42.75,
+        "distance_m": 34.27585880279934,
+        "cut_s": 46.733333333333334,
+        "tail_end_s": 47.49333333333333,
+        "source_in_s": 12.55,
+        "source_out_s": 29.32690608906191,
+        "max_fx_trim_db": 1.640018410398235,
+        "pan_min_max": [
+          -0.2833196177851869,
+          0.5496034824051946
+        ],
+        "pitch_factor": [
+          0.9630235520148418,
+          1.0579989423855374
+        ],
+        "near_dbfs": -25.75727375029919,
+        "near_song_dbfs": -13.249315584578314,
+        "after_cut_dbfs": -46.928969979838996,
+        "channel_correlation": 0.888937507775843
+      }
+    ],
+    "pcm_peak_dbfs": -2.743162582644037,
+    "unchanged_pcm_s": [
+      [
+        0,
+        15.56
+      ],
+      [
+        47.54,
+        57.9
+      ]
+    ]
+  },
+  "audio": {
+    "duration": 57.9,
+    "packetHash": "SHA256=892ddb4d499b24fab366961732968689c64d321a93b3308df4c2e8540d890cc3"
+  },
+  "project_id": "STARSHIP_FPV",
+  "generation_id": "STARSHIP_FPV_V001_R012_001",
+  "audio_source": {
+    "id": "STARSHIP_FPV_AUDIO_V011",
+    "version": "v011",
+    "rights": {
+      "status": "TBD"
+    },
+    "path": "sources/audio/score-v009.m4a",
+    "sha256": "39dfb1a492d896882110dd0126d7728b40b8feda836461b23a13f887efc1d32e",
+    "size_bytes": 2315772,
+    "type": "source-audio",
+    "local_only": true,
+    "origin": "versions/v001.12/production/spatial.mjs",
+    "source_ids": [
+      "STARSHIP_FPV_MUSIC_V002",
+      "STARSHIP_FPV_OPENING_V001"
+    ],
+    "format": "AAC-LC 48 kHz stereo",
+    "duration_seconds": 57.9,
+    "audio_packet_hash": "SHA256=892ddb4d499b24fab366961732968689c64d321a93b3308df4c2e8540d890cc3",
+    "tools": {
+      "node": "v25.8.2",
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "python": "Python 3.12.13",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1"
+    },
+    "parameters": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "aac_kbps": 320,
+      "duration_seconds": 57.9,
+      "music_gain": 0.6,
+      "music_range_seconds": [
+        5,
+        57.9
+      ],
+      "source_in_sample": 2190,
+      "onset_ramp_samples": 192,
+      "music_rate": 1,
+      "fade_out_seconds": 0.39,
+      "bpm": 115,
+      "opening_gain": 0.74,
+      "opening_fade_s": [
+        4.77,
+        5.29
+      ],
+      "highpass_hz": 26,
+      "inherited_bed_until_s": 15.56,
+      "replace_by_s": 16.45,
+      "resume_original_s": 47.54,
+      "trajectories_hz": 60,
+      "channels_layout": "stereo",
+      "music_ducking_db": 0,
+      "events": [
+        {
+          "name": "departure",
+          "beats_after_entry": 0,
+          "time_s": 5,
+          "frame": 300,
+          "offset_ms": 0
+        },
+        {
+          "name": "booster",
+          "beats_after_entry": 40,
+          "time_s": 25.869565217391305,
+          "frame": 1552,
+          "offset_ms": -2.8985507246375164
+        },
+        {
+          "name": "ship",
+          "beats_after_entry": 80,
+          "time_s": 46.73913043478261,
+          "frame": 2804,
+          "offset_ms": -5.797101449275033
+        },
+        {
+          "name": "two_towers",
+          "beats_after_entry": 96,
+          "time_s": 55.08695652173913,
+          "frame": 3305,
+          "offset_ms": -3.6231884057968955
+        },
+        {
+          "name": "rest",
+          "beats_after_entry": 100,
+          "time_s": 57.17391304347826,
+          "frame": 3430,
+          "offset_ms": -7.246376811593791
+        }
+      ],
+      "stages": [
+        {
+          "name": "booster",
+          "id": 42,
+          "start_s": 15.5,
+          "cutoff_frame": 1552,
+          "recording_in_s": 1.2,
+          "rate": 0.934,
+          "range_ref_m": 44,
+          "range_exponent": 1.12,
+          "near_dbfs": -26.7,
+          "high_shelf_db": 1.1
+        },
+        {
+          "name": "ship",
+          "id": 44,
+          "start_s": 31.75,
+          "cutoff_frame": 2804,
+          "recording_in_s": 12.55,
+          "rate": 1.037,
+          "range_ref_m": 35,
+          "range_exponent": 1.025,
+          "near_dbfs": -24.4,
+          "high_shelf_db": 1.9
+        }
+      ],
+      "max_pitch_delta": 0.058,
+      "pan_limit": 0.56,
+      "itd_max_ms": 0.32,
+      "tail_s": 0.76,
+      "protection": {
+        "band_hz": [
+          190,
+          7400
+        ],
+        "margin_db": 6.5,
+        "smooth_s": 0.155
+      }
+    },
+    "measured": {
+      "integrated_lufs": -13.5,
+      "true_peak_dbtp": -2.8
+    }
+  },
+  "reference_mix": {
+    "source_id": "STARSHIP_FPV_AUDIO_V010",
+    "path": "sources/audio/score-v008.m4a",
+    "sha256": "72532136cac1c8a2ca43eb0805e6e710dee085a11fb16682151b98bc63d440fc"
+  },
+  "picture": {
+    "project_id": "STARSHIP_FPV",
+    "version": "v001.11",
+    "generation_id": "STARSHIP_FPV_V001_R011_001",
+    "run_id": "RUN_ce86edf7-638b-44bf-b988-39ce91373c9b",
+    "path": "versions/v001.11/outputs/STARSHIP_FPV_V001_R011_001_preview_v001.11.mp4",
+    "sha256": "cb34e8a64f18f6dfb3c76f6a7ea4fba1d7cb5e84c842d1f72c4a4952e974a018",
+    "size_bytes": 92573266,
+    "codec": "h264",
+    "frames": 3474,
+    "operation": "copy original H.264 packets and timestamps"
+  },
+  "levels": {
+    "meters": "Stereo RMS in 680 ms windows unless noted. Mono filters approximate small speakers and voice presence only.",
+    "mono_band_hz": [
+      190,
+      7400
+    ],
+    "voice_band_hz": [
+      1100,
+      4300
+    ],
+    "original_before_s": 15.56,
+    "original_after_s": 47.54,
+    "unaltered_song_peak_sample_error": 2.9802322387695312e-8,
+    "stages": [
+      {
+        "name": "booster",
+        "nearest_s": 22.266666666666666,
+        "nearest_distance_m": 43.79894776535259,
+        "maximum_400ms_s": 22.4,
+        "correlation_level_vs_negative_log_distance": 0.9835502225570951,
+        "segments": [
+          {
+            "center_s": 16.85,
+            "interval_s": 0.68,
+            "returns_dbfs": -34.816,
+            "music_dbfs": -19.769,
+            "fx_minus_music_db": -15.047,
+            "change_from_parent_db": 7.858,
+            "mobile_fx_minus_music_db": -16.446,
+            "vocal_band_fx_minus_music_db": -30.183,
+            "right_minus_left_mobile_db": 3.504,
+            "mono_change_db": -0.216
+          },
+          {
+            "center_s": 18.1,
+            "interval_s": 0.68,
+            "returns_dbfs": -39.128,
+            "music_dbfs": -20.764,
+            "fx_minus_music_db": -18.364,
+            "change_from_parent_db": 2.841,
+            "mobile_fx_minus_music_db": -20.731,
+            "vocal_band_fx_minus_music_db": -33.714,
+            "right_minus_left_mobile_db": 1.574,
+            "mono_change_db": -0.138
+          },
+          {
+            "center_s": 20.5,
+            "interval_s": 0.68,
+            "returns_dbfs": -34.488,
+            "music_dbfs": -18.791,
+            "fx_minus_music_db": -15.697,
+            "change_from_parent_db": -1.468,
+            "mobile_fx_minus_music_db": -17.984,
+            "vocal_band_fx_minus_music_db": -30.488,
+            "right_minus_left_mobile_db": 0.045,
+            "mono_change_db": -0.124
+          },
+          {
+            "center_s": 21.5,
+            "interval_s": 0.68,
+            "returns_dbfs": -29.798,
+            "music_dbfs": -20.639,
+            "fx_minus_music_db": -9.159,
+            "change_from_parent_db": 2.351,
+            "mobile_fx_minus_music_db": -12.543,
+            "vocal_band_fx_minus_music_db": -23.06,
+            "right_minus_left_mobile_db": 2.419,
+            "mono_change_db": -0.216
+          },
+          {
+            "center_s": 22.266666666666666,
+            "interval_s": 0.68,
+            "returns_dbfs": -26.712,
+            "music_dbfs": -16.957,
+            "fx_minus_music_db": -9.755,
+            "change_from_parent_db": 11.016,
+            "mobile_fx_minus_music_db": -10.145,
+            "vocal_band_fx_minus_music_db": -17.611,
+            "right_minus_left_mobile_db": 1.753,
+            "mono_change_db": -0.227
+          },
+          {
+            "center_s": 23.6,
+            "interval_s": 0.68,
+            "returns_dbfs": -31.985,
+            "music_dbfs": -13.347,
+            "fx_minus_music_db": -18.638,
+            "change_from_parent_db": 4.923,
+            "mobile_fx_minus_music_db": -14.546,
+            "vocal_band_fx_minus_music_db": -23.027,
+            "right_minus_left_mobile_db": 0.557,
+            "mono_change_db": -0.178
+          },
+          {
+            "center_s": 25.12,
+            "interval_s": 0.68,
+            "returns_dbfs": -32.066,
+            "music_dbfs": -12.115,
+            "fx_minus_music_db": -19.951,
+            "change_from_parent_db": -2.951,
+            "mobile_fx_minus_music_db": -13.669,
+            "vocal_band_fx_minus_music_db": -24.116,
+            "right_minus_left_mobile_db": -0.789,
+            "mono_change_db": -0.677
+          }
+        ],
+        "max_440ms_diff_db": {
+          "fx_minus_music_db": -7.177,
+          "mobile_fx_minus_music_db": -9.037,
+          "vocal_band_fx_minus_music_db": -16.728
+        },
+        "cut_s": 25.866666666666667,
+        "post_cut_220ms_dbfs": -47.071
+      },
+      {
+        "name": "ship",
+        "nearest_s": 42.75,
+        "nearest_distance_m": 34.27585880279934,
+        "maximum_400ms_s": 42.983333333333334,
+        "correlation_level_vs_negative_log_distance": 0.9979568070787843,
+        "segments": [
+          {
+            "center_s": 34.5,
+            "interval_s": 0.68,
+            "returns_dbfs": -50.968,
+            "music_dbfs": -12.115,
+            "fx_minus_music_db": -38.853,
+            "change_from_parent_db": -6.414,
+            "mobile_fx_minus_music_db": -32.853,
+            "vocal_band_fx_minus_music_db": -43.972,
+            "right_minus_left_mobile_db": 1.1,
+            "mono_change_db": -0.103
+          },
+          {
+            "center_s": 37.1,
+            "interval_s": 0.68,
+            "returns_dbfs": -41.246,
+            "music_dbfs": -12.308,
+            "fx_minus_music_db": -28.938,
+            "change_from_parent_db": 1.575,
+            "mobile_fx_minus_music_db": -23.443,
+            "vocal_band_fx_minus_music_db": -34.87,
+            "right_minus_left_mobile_db": 1.131,
+            "mono_change_db": -0.095
+          },
+          {
+            "center_s": 39,
+            "interval_s": 0.68,
+            "returns_dbfs": -34.326,
+            "music_dbfs": -13.027,
+            "fx_minus_music_db": -21.299,
+            "change_from_parent_db": 0.234,
+            "mobile_fx_minus_music_db": -16.689,
+            "vocal_band_fx_minus_music_db": -25.4,
+            "right_minus_left_mobile_db": -1.918,
+            "mono_change_db": -0.174
+          },
+          {
+            "center_s": 41,
+            "interval_s": 0.68,
+            "returns_dbfs": -31.356,
+            "music_dbfs": -12.378,
+            "fx_minus_music_db": -18.978,
+            "change_from_parent_db": 5.984,
+            "mobile_fx_minus_music_db": -13.451,
+            "vocal_band_fx_minus_music_db": -23.892,
+            "right_minus_left_mobile_db": 3.502,
+            "mono_change_db": -0.266
+          },
+          {
+            "center_s": 42.75,
+            "interval_s": 0.68,
+            "returns_dbfs": -25.757,
+            "music_dbfs": -13.249,
+            "fx_minus_music_db": -12.508,
+            "change_from_parent_db": 17.735,
+            "mobile_fx_minus_music_db": -6.37,
+            "vocal_band_fx_minus_music_db": -11.215,
+            "right_minus_left_mobile_db": 0.554,
+            "mono_change_db": -0.212
+          },
+          {
+            "center_s": 44.6,
+            "interval_s": 0.68,
+            "returns_dbfs": -32.12,
+            "music_dbfs": -11.889,
+            "fx_minus_music_db": -20.231,
+            "change_from_parent_db": 1.559,
+            "mobile_fx_minus_music_db": -12.533,
+            "vocal_band_fx_minus_music_db": -21.629,
+            "right_minus_left_mobile_db": 1.137,
+            "mono_change_db": -0.194
+          },
+          {
+            "center_s": 45.74,
+            "interval_s": 0.68,
+            "returns_dbfs": -30.894,
+            "music_dbfs": -12.869,
+            "fx_minus_music_db": -18.025,
+            "change_from_parent_db": -0.021,
+            "mobile_fx_minus_music_db": -12.901,
+            "vocal_band_fx_minus_music_db": -20.231,
+            "right_minus_left_mobile_db": 1.854,
+            "mono_change_db": -0.641
+          }
+        ],
+        "max_440ms_diff_db": {
+          "fx_minus_music_db": -12.236,
+          "mobile_fx_minus_music_db": -5.834,
+          "vocal_band_fx_minus_music_db": -9.915
+        },
+        "cut_s": 46.733333333333334,
+        "post_cut_220ms_dbfs": -46.929
+      }
+    ]
+  },
+  "encoded_checks": {
+    "loudness": {
+      "integrated_lufs": -13.5,
+      "true_peak_dbtp": -2.8
+    },
+    "version": "v001.12",
+    "created_at": "2026-12-27T15:14:19.119Z",
+    "generation_id": "STARSHIP_FPV_V001_R012_001",
+    "verified_movie": false,
+    "file_sha256": "39dfb1a492d896882110dd0126d7728b40b8feda836461b23a13f887efc1d32e",
+    "audio_sha256": "39dfb1a492d896882110dd0126d7728b40b8feda836461b23a13f887efc1d32e",
+    "music_sha256": "62b3090cc7fd497a973ff4b91f47aa52a8b0f25cdd463ddd79e53015d2a1aea6",
+    "rumble_sha256": "ab1bfcd06c8659a86965fdc9f5fd1cae9be7ca302e0136108c2cc058d3446112",
+    "sample_rate": 48000,
+    "analyzed_mono_samples": 2779200,
+    "audio_stream": {
+      "duration": 57.9,
+      "packetHash": "SHA256=892ddb4d499b24fab366961732968689c64d321a93b3308df4c2e8540d890cc3"
+    },
+    "opening_rumble": {
+      "analyzed_s": [
+        0,
+        4.72
+      ],
+      "normalized_correlation": 0.999989,
+      "highpass_hz": 26
+    },
+    "onset_reference": {
+      "source_in_sample": 2190,
+      "delay_samples": 240000,
+      "bpm": 115,
+      "pre_music_cross_correlation": -0.012583
+    },
+    "method": "Normalized cross-correlation against the first 13.5 ms of the source attack above 3.1 kHz. Search +/-580 samples around each scheduled beat. The music windows use full-band correlation over 570 ms, +/-70 samples. Offsets measure timing relative to the selected recording.",
+    "attacks": [
+      {
+        "name": "departure",
+        "beats": 0,
+        "frame": 300,
+        "grid_s": 5,
+        "match_s": 5,
+        "reference_offset_samples": 0,
+        "correlation": 0.992571,
+        "picture_minus_audio_ms": 0
+      },
+      {
+        "name": "booster",
+        "beats": 40,
+        "frame": 1552,
+        "grid_s": 25.869565,
+        "match_s": 25.869563,
+        "reference_offset_samples": 0,
+        "correlation": 0.794306,
+        "picture_minus_audio_ms": -2.8958
+      },
+      {
+        "name": "ship",
+        "beats": 80,
+        "frame": 2804,
+        "grid_s": 46.73913,
+        "match_s": 46.739125,
+        "reference_offset_samples": 0,
+        "correlation": 0.794908,
+        "picture_minus_audio_ms": -5.7917
+      },
+      {
+        "name": "two_towers",
+        "beats": 96,
+        "frame": 3305,
+        "grid_s": 55.086957,
+        "match_s": 55.086958,
+        "reference_offset_samples": 0,
+        "correlation": 0.760933,
+        "picture_minus_audio_ms": -3.625
+      },
+      {
+        "name": "rest",
+        "beats": 100,
+        "frame": 3430,
+        "grid_s": 57.173913,
+        "match_s": 57.173938,
+        "reference_offset_samples": 1,
+        "correlation": 0.616205,
+        "picture_minus_audio_ms": -7.2708
+      }
+    ],
+    "windows": [
+      {
+        "start_s": 5,
+        "correlation": 0.992912,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 6.35,
+        "correlation": 0.994629,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 8.16,
+        "correlation": 0.995432,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 11.67,
+        "correlation": 0.991806,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 16.18,
+        "correlation": 0.989965,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 18.6,
+        "correlation": 0.991701,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 21.79,
+        "correlation": 0.955108,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 22.03,
+        "correlation": 0.939699,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 23.88,
+        "correlation": 0.996696,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 25.38,
+        "correlation": 0.997121,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 32.3,
+        "correlation": 0.999951,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 39.3,
+        "correlation": 0.996735,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 40.98,
+        "correlation": 0.99192,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 42.45,
+        "correlation": 0.977351,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 42.8,
+        "correlation": 0.979656,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 44.4,
+        "correlation": 0.994817,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 46.15,
+        "correlation": 0.99399,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 48.5,
+        "correlation": 0.999976,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 53.32,
+        "correlation": 0.999938,
+        "offset_samples": 0
+      },
+      {
+        "start_s": 56.86,
+        "correlation": 0.999983,
+        "offset_samples": 0
+      }
+    ],
+    "post_capture_music_correlation": 0.999949,
+    "tail_100ms": [
+      {
+        "start_s": 57.1,
+        "dbfs": -8.688
+      },
+      {
+        "start_s": 57.2,
+        "dbfs": -5.725
+      },
+      {
+        "start_s": 57.3,
+        "dbfs": -6.152
+      },
+      {
+        "start_s": 57.4,
+        "dbfs": -13.101
+      },
+      {
+        "start_s": 57.5,
+        "dbfs": -30.766
+      },
+      {
+        "start_s": 57.6,
+        "dbfs": -35.087
+      },
+      {
+        "start_s": 57.7,
+        "dbfs": -41.732
+      },
+      {
+        "start_s": 57.8,
+        "dbfs": -56.545
+      }
+    ],
+    "tail_15ms_dbfs": -91.086
+  }
+}

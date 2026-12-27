@@ -1,0 +1,373 @@
+{
+  "version": "v001.10",
+  "created_at": "2026-12-27T09:46:25.181Z",
+  "camera_sha256": "1ae12008c2cd8b0ee48ed7f948f88a6ec36ab6048aa03dfecdb422faf3edc80c",
+  "packed_cues_sha256": "a61c9b4aa57184628a1ebf0b383e3ac899c7f8c7ce8412a687a4bcbe5e3c424d",
+  "geometry": "Original model meshes with local surface relief, separate trajectories for both pairs of arms, active vehicles only.",
+  "geometry_files": {
+    "ground": "aa851201b410f5d00347efba09b76a78b9fea4b06407d58aaa41b095836904b9",
+    "left": "5cbae9fd9f971a433c648b31237d365d219b0bb53b3d87e5101f4d9557e65f76",
+    "right": "b7e6e2e2c529ce8a25c6689981e479c647e45cb3d0f99f41ed82afad0b19a618",
+    "terrain": "ddf71c323df58e4dd6ecb80f745f055bc9fe005cac2371e70ae3c8f1796922fd",
+    "bank": "7a70fc270ecb02b17f283144fa9873748576abc66ed766b691fc57d0ca1d75c2",
+    "booster": "f867ffb9a3d840b56605770fd329b71e9579576ff6295c5d34150c6106bc72a4",
+    "ship": "da415946d04cf5135136396b9ebcf92a4e63ebdad866b4c22eb3576198b2c878",
+    "stack": "f25d0e5b56bf1206bdfca80012a67097aa674730cae8b75a679d03f95c5bc913"
+  },
+  "camera": {
+    "samples": 27792,
+    "crossings": 0,
+    "method": "Triangle intersections on local-space chords joining the seven shutter samples and one inter-frame sample. Nearest distances are measured at the samples.",
+    "segments": [
+      {
+        "name": "approach",
+        "closest": {
+          "subject": "bank:0",
+          "t": 5.284333333,
+          "frame": 317.05999998,
+          "distance_m": 1.276022677
+        },
+        "crossings": 0
+      },
+      {
+        "name": "orbit-1",
+        "closest": {
+          "subject": "stack:41",
+          "t": 11.668666667,
+          "frame": 700.12000002,
+          "distance_m": 43.488012082
+        },
+        "crossings": 0
+      },
+      {
+        "name": "transfer-1",
+        "closest": {
+          "subject": "booster:42",
+          "t": 16.998,
+          "frame": 1019.8800000000001,
+          "distance_m": 65.008148106
+        },
+        "crossings": 0
+      },
+      {
+        "name": "orbit-2",
+        "closest": {
+          "subject": "booster:42",
+          "t": 21.917666667,
+          "frame": 1315.06000002,
+          "distance_m": 22.958284105
+        },
+        "crossings": 0
+      },
+      {
+        "name": "transfer-2",
+        "closest": {
+          "subject": "ground:0",
+          "t": 27.316666667,
+          "frame": 1639.00000002,
+          "distance_m": 35.071766355
+        },
+        "crossings": 0
+      },
+      {
+        "name": "orbit-3",
+        "closest": {
+          "subject": "ship:44",
+          "t": 42.583333333,
+          "frame": 2554.9999999799998,
+          "distance_m": 18.878499966
+        },
+        "crossings": 0
+      },
+      {
+        "name": "exit",
+        "closest": {
+          "subject": "terrain:0",
+          "t": 57.166666667,
+          "frame": 3430.0000000200002,
+          "distance_m": 44.144583967
+        },
+        "crossings": 0
+      }
+    ]
+  },
+  "visibility": {
+    "method": "21 hull probes per frame, compare first opaque intersections. Excludes fog, transparency and gate bounds. A separate frustum test covers the closing view.",
+    "windows": [
+      {
+        "subject": "stack:41",
+        "start_s": 8.233333333333333,
+        "end_s": 15.066666666666666,
+        "frames": 411,
+        "center_occluded_frames": 0,
+        "center_blocked_ranges": null,
+        "solid_occlusion": []
+      },
+      {
+        "subject": "booster:42",
+        "start_s": 18.583333333333332,
+        "end_s": 25.166666666666668,
+        "frames": 396,
+        "center_occluded_frames": 0,
+        "center_blocked_ranges": null,
+        "solid_occlusion": [
+          {
+            "first": 1488,
+            "last": 1502,
+            "peak": 0.09523809523809523,
+            "peak_frame": 1500,
+            "objects": {
+              "right:2": 17
+            }
+          },
+          {
+            "first": 1504,
+            "last": 1510,
+            "peak": 0.14285714285714285,
+            "peak_frame": 1509,
+            "objects": {
+              "right:2": 13
+            }
+          }
+        ]
+      },
+      {
+        "subject": "ship:44",
+        "start_s": 39.333333333333336,
+        "end_s": 45.833333333333336,
+        "frames": 391,
+        "center_occluded_frames": 4,
+        "center_blocked_ranges": [
+          2738,
+          2741
+        ],
+        "solid_occlusion": [
+          {
+            "first": 2711,
+            "last": 2716,
+            "peak": 0.15789473684210525,
+            "peak_frame": 2711,
+            "objects": {
+              "left:1": 14
+            }
+          },
+          {
+            "first": 2718,
+            "last": 2724,
+            "peak": 0.2631578947368421,
+            "peak_frame": 2720,
+            "objects": {
+              "left:1": 20
+            }
+          },
+          {
+            "first": 2726,
+            "last": 2746,
+            "peak": 0.21052631578947367,
+            "peak_frame": 2728,
+            "objects": {
+              "left:1": 42
+            }
+          },
+          {
+            "first": 2749,
+            "last": 2750,
+            "peak": 0.05263157894736842,
+            "peak_frame": 2749,
+            "objects": {
+              "left:1": 2
+            }
+          }
+        ]
+      },
+      {
+        "subject": "booster:42",
+        "start_s": 25.183333333333334,
+        "end_s": 32.18333333333333,
+        "frames": 421,
+        "center_occluded_frames": 84,
+        "center_blocked_ranges": [
+          1847,
+          1930
+        ],
+        "solid_occlusion": [
+          {
+            "first": 1511,
+            "last": 1736,
+            "peak": 0.2857142857142857,
+            "peak_frame": 1528,
+            "objects": {
+              "right:2": 667
+            }
+          },
+          {
+            "first": 1738,
+            "last": 1931,
+            "peak": 0.42857142857142855,
+            "peak_frame": 1897,
+            "objects": {
+              "right:2": 966,
+              "ground:0": 66
+            }
+          }
+        ]
+      },
+      {
+        "subject": "ship:44",
+        "start_s": 45.85,
+        "end_s": 57.88333333333333,
+        "frames": 723,
+        "center_occluded_frames": 0,
+        "center_blocked_ranges": null,
+        "solid_occlusion": [
+          {
+            "first": 2751,
+            "last": 2762,
+            "peak": 0.10526315789473684,
+            "peak_frame": 2751,
+            "objects": {
+              "left:1": 20
+            }
+          },
+          {
+            "first": 2773,
+            "last": 2774,
+            "peak": 0.05263157894736842,
+            "peak_frame": 2773,
+            "objects": {
+              "left:1": 2
+            }
+          },
+          {
+            "first": 2776,
+            "last": 2855,
+            "peak": 0.15789473684210525,
+            "peak_frame": 2790,
+            "objects": {
+              "left:1": 112
+            }
+          },
+          {
+            "first": 3166,
+            "last": 3195,
+            "peak": 0.05263157894736842,
+            "peak_frame": 3166,
+            "objects": {
+              "right:1": 30
+            }
+          },
+          {
+            "first": 3207,
+            "last": 3217,
+            "peak": 0.05263157894736842,
+            "peak_frame": 3207,
+            "objects": {
+              "right:1": 11
+            }
+          },
+          {
+            "first": 3231,
+            "last": 3257,
+            "peak": 0.10526315789473684,
+            "peak_frame": 3240,
+            "objects": {
+              "right:1": 32
+            }
+          },
+          {
+            "first": 3289,
+            "last": 3473,
+            "peak": 0.10526315789473684,
+            "peak_frame": 3328,
+            "objects": {
+              "right:1": 331
+            }
+          }
+        ],
+        "full_view_from_55_083s": {
+          "frames": 169,
+          "min_clear_sightlines": 17,
+          "center_blocked_frames": 0
+        }
+      },
+      {
+        "subject": "booster:42",
+        "start_s": 55.083333333333336,
+        "end_s": 57.88333333333333,
+        "frames": 169,
+        "center_occluded_frames": 0,
+        "center_blocked_ranges": null,
+        "solid_occlusion": [
+          {
+            "first": 3305,
+            "last": 3473,
+            "peak": 0.047619047619047616,
+            "peak_frame": 3305,
+            "objects": {
+              "right:2": 169
+            }
+          }
+        ],
+        "full_view_from_55_083s": {
+          "frames": 169,
+          "min_clear_sightlines": 20,
+          "center_blocked_frames": 0
+        }
+      }
+    ]
+  },
+  "approach": {
+    "arm_vehicle_pairs": 3268,
+    "interior_edge_face_crossings": 0,
+    "margin_mm": 0.2,
+    "method": "Vertex and triangle BVHs over both closed arm meshes, each rigidly rotated around its own hinge for the final vertical descent. Interior edge crossings only, excluding tangencies, coplanar touch and hits within 0.2 mm of a triangle boundary. Contact footprints tested separately."
+  },
+  "run_id": "RUN_1f6f0306-1e77-4cb6-8065-8559987e0002",
+  "generation_id": "STARSHIP_FPV_V001_R010_001",
+  "track_and_clock": {
+    "trajectory_sha256": "fa46e6b03284c634e768b933114acab59cfb3b7a4150838aad817ac258a014a8",
+    "clock_sha256": "cf6031039d54844698467e9d545c258b718c830a5470d375641c6426e7412cc1"
+  },
+  "constituent_files": {
+    "clearance_cpp": "8c21d228171789ebdbef4bceb29ea08c5175810f143741a2cb5311b905f2d785",
+    "clearance_js": "8329ac5e4a916a93e43106c9ec77d489df0087a3d983157672879aefb3172bf4",
+    "sweep_cpp": "ad31efdcafb6808732c66b7eac1e430a5ec432124001a43006431879768083bb",
+    "sweep_js": "3b261ae331f08fbcc1a3b40908080cee8a84e20a10a9047cc409d6635936c074"
+  },
+  "contact_patches": [
+    {
+      "stage": "booster",
+      "side": "left",
+      "minimum_gap_m": 0,
+      "overlap_samples": 74402,
+      "within_1mm": 5952,
+      "penetration_over_1mm": 0
+    },
+    {
+      "stage": "booster",
+      "side": "right",
+      "minimum_gap_m": 0,
+      "overlap_samples": 78363,
+      "within_1mm": 5952,
+      "penetration_over_1mm": 0
+    },
+    {
+      "stage": "ship",
+      "side": "left",
+      "minimum_gap_m": 0,
+      "overlap_samples": 62012,
+      "within_1mm": 23810,
+      "penetration_over_1mm": 0
+    },
+    {
+      "stage": "ship",
+      "side": "right",
+      "minimum_gap_m": 0,
+      "overlap_samples": 62012,
+      "within_1mm": 23810,
+      "penetration_over_1mm": 0
+    }
+  ],
+  "mesh_match_to_render": true,
+  "cue_match_to_render": true
+}

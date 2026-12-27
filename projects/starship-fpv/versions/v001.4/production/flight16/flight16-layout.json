@@ -1,0 +1,31 @@
+{
+  "origin": "vehicle axis at ground level",
+  "basis": "Blender metres, +Z up, +Y toward Tower 2",
+  "placements": {
+    "starbase-build-site": [-2427.534, -1804.912, 0],
+    "starbase-coast": [-862.516, -716.985, -12],
+    "starship-pez-dispenser": [0, 0, 118.85],
+    "starlink-group-31-3": [0, 0, 120.71],
+    "starbase-trench-1": [352.149, 29.786, -4],
+    "starbase-crawler-crane": [365.33, -12.361, 0],
+    "starbase-pad-1": [374.51, 21.826, 0],
+    "starbase-deluge-yard": [53, 108, 0],
+    "starbase-tank-farm": [310, 131.6, 0],
+    "starbase-pad-2": [0, 0, -4],
+    "starbase-mount-2": [0, 0, 8.7],
+    "starbase-tower-2": [0, 34.5, 0],
+    "starbase-chopsticks": [0, 12.05, 106.977],
+    "starbase-ship-qd": [-5.356, 18.615, 80.146],
+    "super-heavy-b23": [0, 0, 14.6],
+    "starship-s43": [0, 0, 86.9]
+  },
+  "contacts": {
+    "super-heavy-b23": 64.639,
+    "starship-s43": 38.677
+  },
+  "railHeight": {
+    "stack": 125.577,
+    "booster": 126.5,
+    "ship": 131.2
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "project_id": "STARSHIP_FPV",
+  "version": "v001.9",
+  "run_id": "RUN_33f3ee2c-f13a-4ee0-87ec-c2ee97fa7749",
+  "role": "cadence-comparison-only",
+  "note": "QA excerpt derived solely from the registered v001.8 preview. The v001.9 camera path and timing in this interval are unchanged. This is not a new master or a separate 30 fps render.",
+  "first_camera_difference_frames": 1812.82,
+  "path": "outputs/starship-v001.8-30-vs-60.mp4",
+  "sha256": "0cc3e74ec9a5720757737683c8ff56b8d303b134bda12c74c9631296c272d518",
+  "first_pass_realtime_s": 7,
+  "half_speed_replay_s": 3,
+  "source_and_validation": {
+    "project": "STARSHIP_FPV",
+    "version": "v001.8",
+    "variant": "preview",
+    "generation_id": "STARSHIP_FPV_V001_R008_001",
+    "source_sha256": "7f7d97aea9adc9d8db339180c614ecdf771b8d73db77bd82cfa6abcda5841b8f",
+    "source_run_id": "RUN_da05619e-0bfb-4b34-83f1-5da822bade89",
+    "mode": "temporary visual QA, muted",
+    "date": "2026-12-27T08:11:00.949Z",
+    "fps": 60,
+    "frames": 600,
+    "seconds": 10,
+    "source_ranges_s": [
+      [
+        16,
+        23
+      ],
+      [
+        20.5,
+        22
+      ]
+    ],
+    "rate": [
+      1,
+      0.5
+    ],
+    "timing": "Exact 1/60 second steps checked. Both halves compared to expected source and adjacent samples at 144 by 256.",
+    "method": "30 fps panel holds every even source frame for two intervals, 60 fps panel preserves all native samples. Identical source shutter. No interpolated images.",
+    "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+    "script": "5ae7e37f34a74c5cc62e79961334b3e12e89e301ef47e526a24d43aa3d703f45",
+    "filter": "[0:v]trim=end_frame=420,setpts=PTS-STARTPTS,split=2[normal][repeat];[repeat]trim=start_frame=270:end_frame=360,settb=1/60,setpts=2*N,tpad=stop=2:stop_mode=clone,fps=fps=60:start_time=0:round=near,trim=end_frame=180,setpts=PTS-STARTPTS[slow];[normal]split=2[n30][n60];[slow]split=2[s30][s60];[n30]shuffleframes=mapping='0 0',pad=736:1280:0:0:color=0x0B1622[l1];[s30]shuffleframes=mapping='0 0 0 0',pad=736:1280:0:0:color=0x0B1622[l2];[l1][n60]hstack=2[sides1];[l2][s60]hstack=2[sides2];[1:v]scale=1456:112:out_color_matrix=bt709,format=yuv420p,setsar=1[hd1];[2:v]scale=1456:112:out_color_matrix=bt709,format=yuv420p,setsar=1[hd2];[hd1][sides1]vstack=2:shortest=1[part1];[hd2][sides2]vstack=2:shortest=1[part2];[part1][part2]concat=n=2:v=1:a=0,settb=1/60,setpts=N[out]",
+    "title_sha256": [
+      "7265716f88c77fca84fb8e7283ace93150734a131ffe7d664fa5d83861d92e34",
+      "cab194a8c030ee9b045b2d09b41bb2cdaabdc3a9a67ab42014509b739aef2ea3"
+    ],
+    "output": "starship-v001.8-30-vs-60.mp4",
+    "sha256": "0cc3e74ec9a5720757737683c8ff56b8d303b134bda12c74c9631296c272d518",
+    "size_bytes": 29392132,
+    "score": [
+      {
+        "side": "left",
+        "cadence": 30,
+        "real_time_unique_samples": 210,
+        "half_speed_unique_samples": 45,
+        "psnr_db": 54.842009705919104,
+        "adjacent_better_than_expected": 0
+      },
+      {
+        "side": "right",
+        "cadence": 60,
+        "real_time_unique_samples": 420,
+        "half_speed_unique_samples": 90,
+        "psnr_db": 53.925437307710396,
+        "adjacent_better_than_expected": 0
+      }
+    ],
+    "playback": {
+      "checkpoints": [
+        0.059447833,
+        1.019631833,
+        2.019620667,
+        2.915489167,
+        4.019595458,
+        5.0195445,
+        6.019576583,
+        7.0196055,
+        7.76959225,
+        9.01957625,
+        9.977898667
+      ],
+      "date": "2026-12-27T08:10:57Z",
+      "duration": 10,
+      "engine": "macOS AVPlayer",
+      "errors": 0,
+      "muted": true,
+      "rate": 1,
+      "seeks": [
+        [
+          7.65,
+          7.65,
+          8.14990625
+        ],
+        [
+          2.72,
+          2.72,
+          3.219956542
+        ],
+        [
+          9.05,
+          9.05,
+          9.54994875
+        ],
+        [
+          0.25,
+          0.25,
+          0.749938958
+        ]
+      ],
+      "status": "passed"
+    }
+  }
+}

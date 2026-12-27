@@ -1,0 +1,38 @@
+{
+  "version": "v001.11",
+  "project_id": "STARSHIP_FPV",
+  "run_id": "RUN_ce86edf7-638b-44bf-b988-39ce91373c9b",
+  "generation_id": "STARSHIP_FPV_V001_R011_001",
+  "checked_at": "2026-12-27T11:59:10.618Z",
+  "method": "Byte comparison of all 11 meshes and 6 surface tables with prior render and preflight, before visibility masks.",
+  "files": {
+    "bank.mesh": "7a70fc270ecb02b17f283144fa9873748576abc66ed766b691fc57d0ca1d75c2",
+    "booster.mesh": "f867ffb9a3d840b56605770fd329b71e9579576ff6295c5d34150c6106bc72a4",
+    "booster.surface": "60a1cf03004f9a6edd79b62a8629e103a63f93db33bf45e0dfacb26b8a698570",
+    "farB23.mesh": "f737d0dfd15eddb1eef7e72ce15ea4626feb98fc4df0f4f4fd196d2c92ff7cd0",
+    "farShip.mesh": "813bf2ad897a4f444ff243743c544c586a091315aab4d39f70edd40c3fd92786",
+    "farStack.mesh": "8b6ba1edd1a2cffc333299ce530ab03219ad125d3bb697b8cda9b49ce765c8f9",
+    "ground.mesh": "aa851201b410f5d00347efba09b76a78b9fea4b06407d58aaa41b095836904b9",
+    "ground.surface": "a51ef67343c23739789e4dcebb84bd0e6532e8ed3d13d402cb40c09f984ea5b6",
+    "left.mesh": "5cbae9fd9f971a433c648b31237d365d219b0bb53b3d87e5101f4d9557e65f76",
+    "left.surface": "338c38ceb16782751ae8cac680eea617cc7e5b6813679f1072cc0ce04e9009f9",
+    "right.mesh": "b7e6e2e2c529ce8a25c6689981e479c647e45cb3d0f99f41ed82afad0b19a618",
+    "right.surface": "338c38ceb16782751ae8cac680eea617cc7e5b6813679f1072cc0ce04e9009f9",
+    "ship.mesh": "da415946d04cf5135136396b9ebcf92a4e63ebdad866b4c22eb3576198b2c878",
+    "ship.surface": "8220f50f94167d932c0838d090d87e6aed1f1ad20337208822be8a762e85bbd2",
+    "stack.mesh": "f25d0e5b56bf1206bdfca80012a67097aa674730cae8b75a679d03f95c5bc913",
+    "stack.surface": "2595d8f73d16884318a737741240f12a66d8058ce23399fe8d17e830b1b77733",
+    "terrain.mesh": "ddf71c323df58e4dd6ecb80f745f055bc9fe005cac2371e70ae3c8f1796922fd"
+  },
+  "contacts_match": true,
+  "bank_only_masked_when_offscreen": {
+    "takeoff_s": 5,
+    "locked_samples": 3907,
+    "bank_behind_camera_s": 5.596154,
+    "bank_masked_s": 5.801923,
+    "peak_stack_center_step_normalized": 0.004786,
+    "orbit_entry_s": 8.233333333333333
+  },
+  "renders_share_layout_and_shading_inputs": true,
+  "source_version": "v001.10"
+}

@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "project_id": "STARSHIP_FPV",
+  "title": "追焰 · 星舰第 16 飞",
+  "source_usage": {
+    "picture": {
+      "project_id": "STARSHIP_FPV",
+      "version": "v001.11",
+      "generation_id": "STARSHIP_FPV_V001_R011_001",
+      "run_id": "RUN_ce86edf7-638b-44bf-b988-39ce91373c9b",
+      "path": "versions/v001.11/outputs/STARSHIP_FPV_V001_R011_001_preview_v001.11.mp4",
+      "sha256": "cb34e8a64f18f6dfb3c76f6a7ea4fba1d7cb5e84c842d1f72c4a4952e974a018",
+      "size_bytes": 92573266,
+      "codec": "h264",
+      "frames": 3474,
+      "operation": "copy original H.264 packets and timestamps"
+    },
+    "reference": "使用《星舰双回收 · 第 16 飞》的原始音轨提取发射和回收的发动机声。",
+    "music": "按父版本的入点、原速、增益和尾拍使用《清明上河图》DJ 版。保持原始立体声。",
+    "parent_mix": "用父版配方重建未压缩基准，旧音轨只用于核对，不叠加到新混音。",
+    "audio": "使用相机和两台飞行器的喷口间距、水平投影和尾焰状态控制两次回收的强度、声像和频谱。"
+  },
+  "renderer": {
+    "path": "production/mux.mjs",
+    "source_directory": "production",
+    "entrypoint": "node",
+    "engine": "ffmpeg-stream-copy",
+    "sha256": "aeed0d7ad5a3ba182c0fc499f65afb2747d3b403acd5d4d22ea799b8263bb49b",
+    "files": {
+      "production/mux.mjs": "aeed0d7ad5a3ba182c0fc499f65afb2747d3b403acd5d4d22ea799b8263bb49b"
+    }
+  },
+  "settings": {
+    "width": 720,
+    "height": 1280,
+    "fps": 60,
+    "duration_seconds": 57.9,
+    "target_frames": 3474,
+    "fixed_view_frames": [
+      0,
+      300
+    ],
+    "music_start_frame": 300,
+    "shot_count": 1,
+    "camera": "continuous-3d",
+    "music": {
+      "bpm": 115,
+      "events": [
+        {
+          "name": "departure",
+          "beats_after_entry": 0,
+          "time_s": 5,
+          "frame": 300,
+          "offset_ms": 0
+        },
+        {
+          "name": "booster",
+          "beats_after_entry": 40,
+          "time_s": 25.869565217391305,
+          "frame": 1552,
+          "offset_ms": -2.8985507246375164
+        },
+        {
+          "name": "ship",
+          "beats_after_entry": 80,
+          "time_s": 46.73913043478261,
+          "frame": 2804,
+          "offset_ms": -5.797101449275033
+        },
+        {
+          "name": "two_towers",
+          "beats_after_entry": 96,
+          "time_s": 55.08695652173913,
+          "frame": 3305,
+          "offset_ms": -3.6231884057968955
+        },
+        {
+          "name": "rest",
+          "beats_after_entry": 100,
+          "time_s": 57.17391304347826,
+          "frame": 3430,
+          "offset_ms": -7.246376811593791
+        }
+      ],
+      "source_rate": 1,
+      "fade_seconds": 0.39
+    },
+    "catches": [
+      {
+        "vehicle": "super-heavy-b23",
+        "tower": 2,
+        "frame": 1552
+      },
+      {
+        "vehicle": "starship-s43",
+        "tower": 1,
+        "frame": 2804
+      }
+    ],
+    "final_view": {
+      "close_axis": "starship-s43",
+      "offset_m": [
+        510,
+        -145,
+        42
+      ],
+      "vertical_half_angle_tangent": 0.212
+    },
+    "source_version": "v001.11",
+    "picture": {
+      "project_id": "STARSHIP_FPV",
+      "version": "v001.11",
+      "generation_id": "STARSHIP_FPV_V001_R011_001",
+      "run_id": "RUN_ce86edf7-638b-44bf-b988-39ce91373c9b",
+      "path": "versions/v001.11/outputs/STARSHIP_FPV_V001_R011_001_preview_v001.11.mp4",
+      "sha256": "cb34e8a64f18f6dfb3c76f6a7ea4fba1d7cb5e84c842d1f72c4a4952e974a018",
+      "size_bytes": 92573266,
+      "codec": "h264",
+      "frames": 3474,
+      "operation": "copy original H.264 packets and timestamps"
+    },
+    "encoding": {
+      "video": "copy",
+      "audio": "copy",
+      "video_render": false
+    },
+    "sound": {
+      "source": "STARSHIP_FPV_AUDIO_V011",
+      "profile": "AAC-LC stereo",
+      "sample_rate": 48000,
+      "channels": 2,
+      "aac_kbps": 320,
+      "duration_seconds": 57.9,
+      "music_gain": 0.6,
+      "music_range_seconds": [
+        5,
+        57.9
+      ],
+      "source_in_sample": 2190,
+      "onset_ramp_samples": 192,
+      "music_rate": 1,
+      "fade_out_seconds": 0.39,
+      "bpm": 115,
+      "opening_gain": 0.74,
+      "opening_fade_s": [
+        4.77,
+        5.29
+      ],
+      "highpass_hz": 26,
+      "inherited_bed_until_s": 15.56,
+      "replace_by_s": 16.45,
+      "resume_original_s": 47.54,
+      "trajectories_hz": 60,
+      "channels_layout": "stereo",
+      "music_ducking_db": 0,
+      "events": [
+        {
+          "name": "departure",
+          "beats_after_entry": 0,
+          "time_s": 5,
+          "frame": 300,
+          "offset_ms": 0
+        },
+        {
+          "name": "booster",
+          "beats_after_entry": 40,
+          "time_s": 25.869565217391305,
+          "frame": 1552,
+          "offset_ms": -2.8985507246375164
+        },
+        {
+          "name": "ship",
+          "beats_after_entry": 80,
+          "time_s": 46.73913043478261,
+          "frame": 2804,
+          "offset_ms": -5.797101449275033
+        },
+        {
+          "name": "two_towers",
+          "beats_after_entry": 96,
+          "time_s": 55.08695652173913,
+          "frame": 3305,
+          "offset_ms": -3.6231884057968955
+        },
+        {
+          "name": "rest",
+          "beats_after_entry": 100,
+          "time_s": 57.17391304347826,
+          "frame": 3430,
+          "offset_ms": -7.246376811593791
+        }
+      ],
+      "stages": [
+        {
+          "name": "booster",
+          "id": 42,
+          "start_s": 15.5,
+          "cutoff_frame": 1552,
+          "recording_in_s": 1.2,
+          "rate": 0.934,
+          "range_ref_m": 44,
+          "range_exponent": 1.12,
+          "near_dbfs": -26.7,
+          "high_shelf_db": 1.1
+        },
+        {
+          "name": "ship",
+          "id": 44,
+          "start_s": 31.75,
+          "cutoff_frame": 2804,
+          "recording_in_s": 12.55,
+          "rate": 1.037,
+          "range_ref_m": 35,
+          "range_exponent": 1.025,
+          "near_dbfs": -24.4,
+          "high_shelf_db": 1.9
+        }
+      ],
+      "max_pitch_delta": 0.058,
+      "pan_limit": 0.56,
+      "itd_max_ms": 0.32,
+      "tail_s": 0.76,
+      "protection": {
+        "band_hz": [
+          190,
+          7400
+        ],
+        "margin_db": 6.5,
+        "smooth_s": 0.155
+      }
+    }
+  },
+  "inputs": {
+    "reference": {
+      "source_id": "STARSHIP_FPV_OPENING_V001",
+      "path": "sources/references/flight16-double-catch.mp4",
+      "sha256": "ab1bfcd06c8659a86965fdc9f5fd1cae9be7ca302e0136108c2cc058d3446112"
+    },
+    "music": {
+      "source_id": "STARSHIP_FPV_MUSIC_V002",
+      "path": "sources/audio/BV1bdzEBNEQg-v001.m4a",
+      "sha256": "62b3090cc7fd497a973ff4b91f47aa52a8b0f25cdd463ddd79e53015d2a1aea6"
+    },
+    "parent_mix": {
+      "source_id": "STARSHIP_FPV_AUDIO_V010",
+      "path": "sources/audio/score-v008.m4a",
+      "sha256": "72532136cac1c8a2ca43eb0805e6e710dee085a11fb16682151b98bc63d440fc"
+    },
+    "audio": {
+      "source_id": "STARSHIP_FPV_AUDIO_V011",
+      "path": "sources/audio/score-v009.m4a",
+      "sha256": "39dfb1a492d896882110dd0126d7728b40b8feda836461b23a13f887efc1d32e"
+    }
+  },
+  "rights": {
+    "status": "TBD"
+  },
+  "data": {
+    "production_advection_mjs": "production/advection.mjs",
+    "production_camera_mjs": "production/camera.mjs",
+    "production_edition_mjs": "production/edition.mjs",
+    "production_flight16_flight16_layout_json": "production/flight16/flight16-layout.json",
+    "production_flight16_motion_ts": "production/flight16/motion.ts",
+    "production_flight16_tracks_json": "production/flight16/tracks.json",
+    "production_levels_py": "production/levels.py",
+    "production_meters_mjs": "production/meters.mjs",
+    "production_mixer_py": "production/mixer.py",
+    "production_playback_swift": "production/playback.swift",
+    "production_score_mjs": "production/score.mjs",
+    "production_site_mjs": "production/site.mjs",
+    "production_spatial_mjs": "production/spatial.mjs",
+    "production_timeline_mjs": "production/timeline.mjs",
+    "production_trajectory_mjs": "production/trajectory.mjs"
+  },
+  "data_hashes": {
+    "production_advection_mjs": "ecee75290eb1062c4da7204587f9fdd6c7e90fd72ee1202af486e8ede8491164",
+    "production_camera_mjs": "bc25dbbe35a380d5fa5f02979dbce77b6836cc101921621c21d3e0e3ca31b046",
+    "production_edition_mjs": "9cdc4963e6d5d09355670a8d09530c46a625cb9c9da99630be9a19563b84135a",
+    "production_flight16_flight16_layout_json": "152c030d3c12f779096e90f8a1d28828a5375f75e221dbe08edc6e491b1b1918",
+    "production_flight16_motion_ts": "02d66e0f556bbcb8b4274110b7c729f730c8ca3e72b398493c451f3a340d445d",
+    "production_flight16_tracks_json": "30918758e50c266229c53a4967fa1eae076488df2dcf5e0f079653be98a88bd3",
+    "production_levels_py": "9383d395e0ee818e7f5da972487a3c7c32dc62cd06ca506cf8389d462bf44d61",
+    "production_meters_mjs": "1b8272b197c03297ff61bbacb9dfb3524d0d3522531240990eff6b5eb14669c7",
+    "production_mixer_py": "978473e880f836cb02e45df87a63302529a0e74d853c08dd31b295b15d9d6e36",
+    "production_playback_swift": "03e0dae05acb1364951f5bf35e86882ce680001110aa53434cdacf9c3860f078",
+    "production_score_mjs": "55261926099d6a4f5608fd0f0cf7acd445155cd3e5b44d566065732f3a0afe59",
+    "production_site_mjs": "35347ae9688e67719f8365e8ea52e5b16f41d9b483ef06214fe58974c2791bfb",
+    "production_spatial_mjs": "8cd0884e5d1f3199d066e0bbf1cec76c5f66fcbb79fddd2b8d136d3bc3bd606b",
+    "production_timeline_mjs": "cf6031039d54844698467e9d545c258b718c830a5470d375641c6426e7412cc1",
+    "production_trajectory_mjs": "fa46e6b03284c634e768b933114acab59cfb3b7a4150838aad817ac258a014a8"
+  },
+  "version": "v001.12",
+  "parent_version": "v001.11",
+  "status": "review",
+  "created_at": "2026-12-27T15:04:54.668Z",
+  "request": [
+    "一级二级回来的时候，靠近火箭声音就大一点，远离就小一点，注意不要把歌盖住了。画面不用重新渲染，直接用现在这版。"
+  ],
+  "model": "No generative model used",
+  "method": "Stereo post-production from original sources, followed by FFmpeg stream copy",
+  "validation": {
+    "full_decode": "passed",
+    "source_audio_packets": "identical",
+    "registered_at": "2026-12-27T15:16:46.529Z",
+    "human_review": "pending"
+  },
+  "variants": [
+    {
+      "id": "preview",
+      "label": "穿云逐焰 · 空间音效版",
+      "description": "原画一镜到底。两次回收时，轰鸣和气流跟随喷口靠近、绕行、远离，在塔边渐息。保留五秒原声和完整的歌曲收尾。",
+      "generation_id": "STARSHIP_FPV_V001_R012_001",
+      "output": {
+        "path": "outputs/STARSHIP_FPV_V001_R012_001_preview_v001.12.mp4",
+        "sha256": "802fe9ab9ee58cfc70e3d58a7e63efddd607d0f201916bdf493feaf4348b8f62",
+        "size_bytes": 92572929,
+        "duration_seconds": 57.9,
+        "codec": "h264",
+        "width": 720,
+        "height": 1280,
+        "frame_rate": "60/1",
+        "frame_count": 3474,
+        "audio_packet_hash": "SHA256=892ddb4d499b24fab366961732968689c64d321a93b3308df4c2e8540d890cc3",
+        "status": "review",
+        "run_id": "RUN_232beda3-eb40-41c8-ba4d-746b572c4866"
+      },
+      "poster": null,
+      "known_issues": []
+    }
+  ],
+  "treatment_sha256": "ce73b81cbcbac363d9b3e5e9349b5c903a22cea016d828af212acf888a0c8442",
+  "sound_receipt": {
+    "path": "runs/selected-audio.json",
+    "sha256": "7a96dbd104a2f87ad47879209e14ac81e978c2dbc270a1ca5d3654b2a1acf692"
+  }
+}
