@@ -1,0 +1,319 @@
+{
+  "project_id": "STARSHIP_FPV",
+  "version": "v001.13",
+  "run": "RUN_b531d59d-66c5-43ce-b994-473d04f839f8",
+  "time": "2026-12-28T02:00:08.228637+00:00",
+  "checks": [
+    {
+      "path": "outputs/STARSHIP_FPV_V001_R013_001_preview_v001.13.mp4",
+      "size": [
+        720,
+        1280
+      ],
+      "frames": 360,
+      "fps": 60,
+      "uniform_pts": true,
+      "color": "BT.709 limited",
+      "audio": "AAC-LC stereo 48000 Hz",
+      "duration_seconds": 6.0
+    },
+    {
+      "path": "outputs/STARSHIP_FPV_V001_R013_002_speed_v001.13.mp4",
+      "size": [
+        720,
+        1280
+      ],
+      "frames": 360,
+      "fps": 60,
+      "uniform_pts": true,
+      "color": "BT.709 limited",
+      "audio": "AAC-LC stereo 48000 Hz",
+      "duration_seconds": 6.0
+    },
+    {
+      "path": "outputs/Chase-MetalFX-AB.mp4",
+      "size": [
+        1440,
+        1472
+      ],
+      "frames": 360,
+      "fps": 60,
+      "uniform_pts": true,
+      "color": "BT.709 limited",
+      "audio": "AAC-LC stereo 48000 Hz",
+      "duration_seconds": 6.0
+    }
+  ],
+  "groups": [
+    {
+      "first": 1260,
+      "last": 1379,
+      "min_ssim_frame": 1349,
+      "peak_temporal_residual_frame": 1271,
+      "excerpt_pcm_correlation_excluding_fades": 0.9992473245789526,
+      "measurements": {
+        "ssim_y": {
+          "mean": 0.96311835,
+          "minimum": 0.958264,
+          "p95": 0.966461,
+          "maximum": 0.967134
+        },
+        "ssim_speed_y": {
+          "mean": 0.9621925166666666,
+          "minimum": 0.95716,
+          "p95": 0.96561965,
+          "maximum": 0.966351
+        },
+        "mae_y": {
+          "mean": 3.3037034686053244,
+          "minimum": 2.9269108072916667,
+          "p95": 3.463240234375,
+          "maximum": 3.5033550347222224
+        },
+        "mean_delta_y": {
+          "mean": 0.8812890082465278,
+          "minimum": 0.43651692708333334,
+          "p95": 1.21056298828125,
+          "maximum": 1.2782866753472222
+        },
+        "psnr_y": {
+          "mean": 34.69215339024861,
+          "minimum": 33.935482025146484,
+          "p95": 35.42016944885254,
+          "maximum": 35.556453704833984
+        },
+        "left_vs_old_ssim_y": {
+          "mean": 0.9903343333333333,
+          "minimum": 0.985749,
+          "p95": 0.99173795,
+          "maximum": 0.994372
+        },
+        "right_vs_new_ssim_y": {
+          "mean": 0.9914193333333333,
+          "minimum": 0.989464,
+          "p95": 0.9926140499999999,
+          "maximum": 0.995101
+        },
+        "temporal_difference_old": {
+          "mean": 4.090474448894142,
+          "minimum": 3.282534722222222,
+          "p95": 4.864880859375,
+          "maximum": 4.968640407986111
+        },
+        "temporal_difference_new": {
+          "mean": 4.066455388144841,
+          "minimum": 3.195715060763889,
+          "p95": 4.934255750868055,
+          "maximum": 5.014076605902778
+        },
+        "temporal_difference_speed": {
+          "mean": 4.0508344548757,
+          "minimum": 3.184253472222222,
+          "p95": 4.907921875,
+          "maximum": 4.984830729166666
+        },
+        "temporal_residual_speed": {
+          "mean": 2.159870885854342,
+          "minimum": 1.9236002604166667,
+          "p95": 2.3788120659722223,
+          "maximum": 2.400959201388889
+        },
+        "temporal_residual": {
+          "mean": 2.132805223651961,
+          "minimum": 1.9204448784722221,
+          "p95": 2.3282684461805556,
+          "maximum": 2.3593467881944443
+        }
+      }
+    },
+    {
+      "first": 2430,
+      "last": 2549,
+      "min_ssim_frame": 2545,
+      "peak_temporal_residual_frame": 2544,
+      "excerpt_pcm_correlation_excluding_fades": 0.9998842671152087,
+      "measurements": {
+        "ssim_y": {
+          "mean": 0.9653673999999999,
+          "minimum": 0.942368,
+          "p95": 0.97538655,
+          "maximum": 0.976049
+        },
+        "ssim_speed_y": {
+          "mean": 0.9634495166666668,
+          "minimum": 0.938165,
+          "p95": 0.97496605,
+          "maximum": 0.97546
+        },
+        "mae_y": {
+          "mean": 3.0173544921875,
+          "minimum": 2.131310763888889,
+          "p95": 3.497833550347222,
+          "maximum": 3.5842610677083333
+        },
+        "mean_delta_y": {
+          "mean": 0.07992299623842594,
+          "minimum": -0.35188151041666665,
+          "p95": 0.5794851888020833,
+          "maximum": 0.6164442274305556
+        },
+        "psnr_y": {
+          "mean": 35.672982629140215,
+          "minimum": 34.1606330871582,
+          "p95": 37.85057964324951,
+          "maximum": 38.002655029296875
+        },
+        "left_vs_old_ssim_y": {
+          "mean": 0.99015175,
+          "minimum": 0.985472,
+          "p95": 0.9918786500000001,
+          "maximum": 0.994624
+        },
+        "right_vs_new_ssim_y": {
+          "mean": 0.9909896000000001,
+          "minimum": 0.988347,
+          "p95": 0.992667,
+          "maximum": 0.994424
+        },
+        "temporal_difference_old": {
+          "mean": 3.635674749066294,
+          "minimum": 1.5998253038194445,
+          "p95": 5.646337782118056,
+          "maximum": 5.716016710069445
+        },
+        "temporal_difference_new": {
+          "mean": 3.447672416622899,
+          "minimum": 1.5827419704861112,
+          "p95": 5.061646592881945,
+          "maximum": 5.186762152777778
+        },
+        "temporal_difference_speed": {
+          "mean": 3.430386667687908,
+          "minimum": 1.5811729600694444,
+          "p95": 5.016070746527778,
+          "maximum": 5.145552300347222
+        },
+        "temporal_residual_speed": {
+          "mean": 2.091553035276611,
+          "minimum": 1.3867751736111111,
+          "p95": 2.9284305555555554,
+          "maximum": 2.9678526475694444
+        },
+        "temporal_residual": {
+          "mean": 2.0444946585404997,
+          "minimum": 1.359758029513889,
+          "p95": 2.8474226345486113,
+          "maximum": 2.8962369791666664
+        }
+      }
+    },
+    {
+      "first": 2700,
+      "last": 2819,
+      "min_ssim_frame": 2790,
+      "peak_temporal_residual_frame": 2727,
+      "excerpt_pcm_correlation_excluding_fades": 0.999888836081544,
+      "measurements": {
+        "ssim_y": {
+          "mean": 0.9515682416666666,
+          "minimum": 0.946481,
+          "p95": 0.9570659499999999,
+          "maximum": 0.963009
+        },
+        "ssim_speed_y": {
+          "mean": 0.9470835583333334,
+          "minimum": 0.942055,
+          "p95": 0.9534821,
+          "maximum": 0.960025
+        },
+        "mae_y": {
+          "mean": 3.1566720829716437,
+          "minimum": 2.451799045138889,
+          "p95": 3.468782986111111,
+          "maximum": 3.540759548611111
+        },
+        "mean_delta_y": {
+          "mean": 0.10944651511863428,
+          "minimum": -0.5396104600694445,
+          "p95": 0.5081576605902778,
+          "maximum": 0.5296223958333334
+        },
+        "psnr_y": {
+          "mean": 33.18961709340413,
+          "minimum": 32.38300704956055,
+          "p95": 34.86588611602783,
+          "maximum": 36.133522033691406
+        },
+        "left_vs_old_ssim_y": {
+          "mean": 0.9905693999999999,
+          "minimum": 0.986637,
+          "p95": 0.99193435,
+          "maximum": 0.995319
+        },
+        "right_vs_new_ssim_y": {
+          "mean": 0.9909702833333334,
+          "minimum": 0.989583,
+          "p95": 0.99208305,
+          "maximum": 0.995544
+        },
+        "temporal_difference_old": {
+          "mean": 5.4745597262342445,
+          "minimum": 3.667189670138889,
+          "p95": 6.804228190104166,
+          "maximum": 6.979483506944445
+        },
+        "temporal_difference_new": {
+          "mean": 5.153973870798319,
+          "minimum": 3.523519965277778,
+          "p95": 6.5592609592013895,
+          "maximum": 6.6694542100694445
+        },
+        "temporal_difference_speed": {
+          "mean": 5.131434124431024,
+          "minimum": 3.496302083333333,
+          "p95": 6.516837456597222,
+          "maximum": 6.642892795138889
+        },
+        "temporal_residual_speed": {
+          "mean": 3.004617362570028,
+          "minimum": 2.588603515625,
+          "p95": 3.190374240451389,
+          "maximum": 3.2054155815972223
+        },
+        "temporal_residual": {
+          "mean": 2.8572790196807887,
+          "minimum": 2.4826171875,
+          "p95": 3.0289565972222223,
+          "maximum": 3.0804459635416666
+        }
+      }
+    }
+  ],
+  "ssim_y": {
+    "mean": 0.9600179972222224,
+    "minimum": 0.942368,
+    "p95": 0.9748292,
+    "maximum": 0.976049
+  },
+  "ssim_speed_y": {
+    "mean": 0.9575751972222223,
+    "minimum": 0.938165,
+    "p95": 0.9739692,
+    "maximum": 0.97546
+  },
+  "panel_left_ssim_y": {
+    "mean": 0.9903518277777777,
+    "minimum": 0.985472,
+    "p95": 0.9918862500000001,
+    "maximum": 0.995319
+  },
+  "panel_right_ssim_y": {
+    "mean": 0.9911264055555556,
+    "minimum": 0.988347,
+    "p95": 0.9925635,
+    "maximum": 0.995544
+  },
+  "assess_sha256": "0606f273708015a542edb9bbf4faf75312743ae9d163d54dd897acde9ea14fe4",
+  "rows_sha256": "5c6c7979a48d3b3a36673c8204391a197658985060391e684d4f4fdb93c3dd38",
+  "notes": "SSIM-Y compares encoded 8-bit luma against existing film. Temporal residual uses adjacent errors, excluding cuts. Neither is a human quality score."
+}

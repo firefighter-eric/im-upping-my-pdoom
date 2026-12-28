@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-28T02:04:33.663750+00:00",
+  "run_id": "RUN_b531d59d-66c5-43ce-b994-473d04f839f8",
+  "code": "bc54c262eb6e1cec5f67f307eceb6a3fc4f0c5ae699643f98b98156fb8e86636",
+  "python": "3.12.13",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "results": {
+    "reference": {
+      "sha256": "802fe9ab9ee58cfc70e3d58a7e63efddd607d0f201916bdf493feaf4348b8f62",
+      "cloud": {
+        "range_inclusive": [
+          2461,
+          2510
+        ],
+        "max_step": 3.691,
+        "max_at": 2481,
+        "valid_steps": 332,
+        "step_p95": 2.789,
+        "valid_triplet_sides": 50,
+        "p95_abs_px": 0.0636,
+        "peak_px": 0.189,
+        "above_one_px": 0
+      },
+      "backlight": {
+        "range_inclusive": [
+          2511,
+          2549
+        ],
+        "max_step": 3.3206,
+        "max_at": 2526,
+        "valid_steps": 190,
+        "step_p95": 2.0757,
+        "valid_triplet_sides": 51,
+        "p95_abs_px": 0.1617,
+        "peak_px": 0.2038,
+        "above_one_px": 0
+      },
+      "arms": {
+        "range_inclusive": [
+          2701,
+          2804
+        ],
+        "max_step": 7.56,
+        "max_at": 2728,
+        "valid_steps": 721,
+        "step_p95": 4.2992,
+        "valid_triplet_sides": 164,
+        "p95_abs_px": 0.6745,
+        "peak_px": 1.4634,
+        "above_one_px": 3
+      }
+    },
+    "native": {
+      "sha256": "f2c335699321a10a9583bcab6a5e712d87d513ddbd518a9d98ef89675032c67b",
+      "cloud": {
+        "range_inclusive": [
+          2461,
+          2510
+        ],
+        "max_step": 3.8963,
+        "max_at": 2478,
+        "valid_steps": 332,
+        "step_p95": 2.8175,
+        "valid_triplet_sides": 67,
+        "p95_abs_px": 0.1839,
+        "peak_px": 0.2069,
+        "above_one_px": 0
+      },
+      "backlight": {
+        "range_inclusive": [
+          2511,
+          2549
+        ],
+        "max_step": 2.6839,
+        "max_at": 2526,
+        "valid_steps": 190,
+        "step_p95": 1.7739,
+        "valid_triplet_sides": 68,
+        "p95_abs_px": 0.2777,
+        "peak_px": 0.3472,
+        "above_one_px": 0
+      },
+      "arms": {
+        "range_inclusive": [
+          2701,
+          2804
+        ],
+        "max_step": 6.752,
+        "max_at": 2728,
+        "valid_steps": 721,
+        "step_p95": 4.1888,
+        "valid_triplet_sides": 134,
+        "p95_abs_px": 0.5404,
+        "peak_px": 1.434,
+        "above_one_px": 1
+      }
+    },
+    "speed": {
+      "sha256": "31a4c535da882a6a6e918ee8204f4cdb6b30bab321de5bb0f2c3caa881523ce1",
+      "cloud": {
+        "range_inclusive": [
+          2461,
+          2510
+        ],
+        "max_step": 3.7143,
+        "max_at": 2478,
+        "valid_steps": 332,
+        "step_p95": 2.8385,
+        "valid_triplet_sides": 67,
+        "p95_abs_px": 0.1556,
+        "peak_px": 0.3021,
+        "above_one_px": 0
+      },
+      "backlight": {
+        "range_inclusive": [
+          2511,
+          2549
+        ],
+        "max_step": 2.6196,
+        "max_at": 2527,
+        "valid_steps": 190,
+        "step_p95": 1.6655,
+        "valid_triplet_sides": 68,
+        "p95_abs_px": 0.2689,
+        "peak_px": 0.3251,
+        "above_one_px": 0
+      },
+      "arms": {
+        "range_inclusive": [
+          2701,
+          2804
+        ],
+        "max_step": 6.4304,
+        "max_at": 2727,
+        "valid_steps": 721,
+        "step_p95": 4.088,
+        "valid_triplet_sides": 127,
+        "p95_abs_px": 0.5015,
+        "peak_px": 0.8583,
+        "above_one_px": 0
+      }
+    }
+  },
+  "cues": "3c889cdc15d75c3300fc62bd95db82a8e76b171039cd1340c801c8b0d2d84197",
+  "baseline_crosscheck": "passed",
+  "notes": "360x640 full-range area scaled luma. Max step of 7 tracked patch means. Edge displacement measured in 720x1280 pixels vs neighbors after camera and hull motion, 5 or more visible tangents per side. Occlusions can change the detected edge or reduce sample count."
+}
