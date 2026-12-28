@@ -1,0 +1,37 @@
+{
+  "hd_sha256": "0aaf96334c7d7b259e8d9144de4c5ec6ac4e048f9a63b87f263dc76d34e83c2d",
+  "uhd_sha256": "9ff4ae252685e9acfeb81baf51f47992333ed399557aeb724cb2e732c9f79dc0",
+  "filter": "scale=180:320:flags=area,format=yuv420p,signalstats",
+  "units": "8-bit luma code values",
+  "definition": "Absolute difference between the two same-index full-frame YAVG and YDIF scalars from FFmpeg signalstats. End frames exclusive.",
+  "all": {
+    "from": 1,
+    "until": 3474,
+    "avg_luma_difference": 0.05641148862654785,
+    "p95_luma_difference": 0.16599999999999682,
+    "mean_change_difference": 0.03160072340915639,
+    "p95_change_difference": 0.07455999999999996,
+    "max_change_difference": 0.29994999999999905,
+    "max_change_difference_at": 1705
+  },
+  "second_stage": {
+    "from": 1932,
+    "until": 2805,
+    "avg_luma_difference": 0.05255681557846532,
+    "p95_luma_difference": 0.16400000000000148,
+    "mean_change_difference": 0.032115277205040066,
+    "p95_change_difference": 0.0819100000000006,
+    "max_change_difference": 0.25351999999999997,
+    "max_change_difference_at": 1932
+  },
+  "catch": {
+    "from": 2700,
+    "until": 2820,
+    "avg_luma_difference": 0.12163333333333312,
+    "p95_luma_difference": 0.2469999999999999,
+    "mean_change_difference": 0.05383941666666667,
+    "p95_change_difference": 0.10713000000000061,
+    "max_change_difference": 0.11922999999999995,
+    "max_change_difference_at": 2739
+  }
+}
