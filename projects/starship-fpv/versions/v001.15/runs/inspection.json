@@ -1,0 +1,244 @@
+{
+  "project_id": "STARSHIP_FPV",
+  "version": "v001.15",
+  "run": "RUN_2f8c1b88-f899-45f1-91b1-661821752511",
+  "sha256": "9ff4ae252685e9acfeb81baf51f47992333ed399557aeb724cb2e732c9f79dc0",
+  "code_sha256": "66f0a5b002e95e309559c1641cc6dcf4ee54c03c54cbc71f7ed11f3950ab6f42",
+  "created_at": "2026-12-28T16:51:26.260Z",
+  "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+  "grid": {
+    "path": "outputs/sequence.png",
+    "sha256": "1959f952ce3b24ee709b21a26bf6db3eb591582a220f20c56329c582cd2f5ebb",
+    "frames": [
+      0,
+      299,
+      367,
+      485,
+      631,
+      803,
+      968,
+      1036,
+      1135,
+      1315,
+      1496,
+      1552,
+      1724,
+      1932,
+      2115,
+      2254,
+      2370,
+      2488,
+      2545,
+      2739,
+      2804,
+      3108,
+      3305,
+      3473
+    ],
+    "cell": [
+      234,
+      416
+    ],
+    "layout": [
+      6,
+      4
+    ]
+  },
+  "analysis": {
+    "filter": "scale=180:320:flags=area,format=yuv420p,signalstats",
+    "frames": 3474,
+    "adjacent_pairs": 3473,
+    "brightness": {
+      "min": 73.4114,
+      "median": 128.2515,
+      "max": 169.187
+    },
+    "motion": {
+      "min": 0.0926736,
+      "median": 1.8447,
+      "max": 8.9603
+    },
+    "black_peak_y_at_most_24": 0,
+    "identical_luma_pairs": 0,
+    "checkpoints": [
+      {
+        "frame": 300,
+        "dy": 0.162378
+      },
+      {
+        "frame": 358,
+        "dy": 0.963472
+      },
+      {
+        "frame": 985,
+        "dy": 1.44703
+      },
+      {
+        "frame": 1552,
+        "dy": 2.73134
+      },
+      {
+        "frame": 1932,
+        "dy": 4.92042
+      },
+      {
+        "frame": 2488,
+        "dy": 3.13457
+      },
+      {
+        "frame": 2739,
+        "dy": 4.92003
+      },
+      {
+        "frame": 2804,
+        "dy": 3.06514
+      },
+      {
+        "frame": 2810,
+        "dy": 2.94599
+      },
+      {
+        "frame": 3305,
+        "dy": 1.05021
+      },
+      {
+        "frame": 3430,
+        "dy": 0.169983
+      },
+      {
+        "frame": 3473,
+        "dy": 0.106059
+      }
+    ]
+  },
+  "crops": [
+    {
+      "project_id": "STARSHIP_FPV",
+      "version": "v001.14",
+      "run": "RUN_81dd8241-bb3e-4b96-b1f0-5a27207c8f47",
+      "sha256": "0aaf96334c7d7b259e8d9144de4c5ec6ac4e048f9a63b87f263dc76d34e83c2d",
+      "code_sha256": "66f0a5b002e95e309559c1641cc6dcf4ee54c03c54cbc71f7ed11f3950ab6f42",
+      "created_at": "2026-12-28T16:45:47.594Z",
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "time_base": "1/15360",
+      "cuts": [
+        {
+          "label": "一级钢板",
+          "frame": 1315,
+          "pts": 336640,
+          "box": [
+            368,
+            240,
+            296,
+            340
+          ],
+          "sha256": "8dc46df8ad1632e749bcff6576938b3f718a9d55040a0ef96ac5c13a73e86564",
+          "size": 77899
+        },
+        {
+          "label": "二级穿云",
+          "frame": 2488,
+          "pts": 636928,
+          "box": [
+            368,
+            240,
+            320,
+            480
+          ],
+          "sha256": "d47234dc65efddc22b7dbd1375390ddd19dffd03893aa47da989e4ba7ebc7ec3",
+          "size": 95315
+        },
+        {
+          "label": "隔热瓦",
+          "frame": 2545,
+          "pts": 651520,
+          "box": [
+            368,
+            240,
+            212,
+            920
+          ],
+          "sha256": "c8bb0e9ecbd0bcb1662a039d4fb6f240eed535ce089898116da6cb49a271eb9a",
+          "size": 88011
+        },
+        {
+          "label": "塔架夹臂",
+          "frame": 2740,
+          "pts": 701440,
+          "box": [
+            368,
+            240,
+            448,
+            872
+          ],
+          "sha256": "ced11745689949990b9b062572fb718744cbf7c1ce8ea73c96cdc013e62aaeb0",
+          "size": 117714
+        }
+      ]
+    },
+    {
+      "project_id": "STARSHIP_FPV",
+      "version": "v001.15",
+      "run": "RUN_2f8c1b88-f899-45f1-91b1-661821752511",
+      "sha256": "9ff4ae252685e9acfeb81baf51f47992333ed399557aeb724cb2e732c9f79dc0",
+      "code_sha256": "66f0a5b002e95e309559c1641cc6dcf4ee54c03c54cbc71f7ed11f3950ab6f42",
+      "created_at": "2026-12-28T16:51:12.992Z",
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+      "time_base": "1/15360",
+      "cuts": [
+        {
+          "label": "一级钢板",
+          "frame": 1315,
+          "pts": 336640,
+          "box": [
+            736,
+            480,
+            592,
+            680
+          ],
+          "sha256": "2c98d2ea5b33860eee2b21739b6928d06dbe8cf6880fb90256e3cf3f680be174",
+          "size": 245958
+        },
+        {
+          "label": "二级穿云",
+          "frame": 2488,
+          "pts": 636928,
+          "box": [
+            736,
+            480,
+            640,
+            960
+          ],
+          "sha256": "a447c9e86a772a8527d1591ce8b0e6a967dec0004854835b803389d6183f4fa0",
+          "size": 343766
+        },
+        {
+          "label": "隔热瓦",
+          "frame": 2545,
+          "pts": 651520,
+          "box": [
+            736,
+            480,
+            424,
+            1840
+          ],
+          "sha256": "613b370d82a886ca591bbe1bcb7d87b8f72fd64611fe068433636ddc1981f57a",
+          "size": 290382
+        },
+        {
+          "label": "塔架夹臂",
+          "frame": 2740,
+          "pts": 701440,
+          "box": [
+            736,
+            480,
+            896,
+            1744
+          ],
+          "sha256": "4f2d8891186f0a2f9a3c6e8452b8ef27225bdab111b6f27c269f49b7c5604030",
+          "size": 428048
+        }
+      ]
+    }
+  ]
+}
