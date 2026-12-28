@@ -948,3 +948,44 @@ sources:
     measured:
       integrated_lufs: -13.5
       true_peak_dbtp: -2.8
+
+  - id: STARSHIP_FPV_AUDIO_V012
+    version: v012
+    rights:
+      status: TBD
+    path: sources/audio/metal-ab-v001.m4a
+    sha256: c807cd00eaef74e7ab8112378a59b096eec1dcf0b95fddfea8fbdb7c7cf31de1
+    size_bytes: 244618
+    type: source-audio
+    local_only: true
+    origin: versions/v001.13/production/soundtrack.mjs
+    source_ids:
+      - STARSHIP_FPV_AUDIO_V011
+    format: AAC-LC 48 kHz stereo
+    duration_seconds: 6
+    audio_packet_hash: SHA256=64b0173a0023ecdbbe8a4596bffb2a891f8f1377313aee3f02b0a26a8327ba43
+    tools:
+      node: v25.8.2
+      ffmpeg: ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers
+    parameters:
+      sample_rate: 48000
+      channels: 2
+      aac_kbps: 320
+      duration_seconds: 6
+      samples_per_frame: 800
+      source_frames:
+        - - 1260
+          - 1380
+        - - 2430
+          - 2550
+        - - 2700
+          - 2820
+      edge_in_samples:
+        - 576
+        - 288
+        - 288
+      edge_out_samples:
+        - 288
+        - 288
+        - 4800
+      respeed: 1

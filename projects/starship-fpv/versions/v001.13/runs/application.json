@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-28T01:59:41.129Z",
+  "purpose": "local-native-comparison",
+  "app": "追焰-MetalFX.app",
+  "location": "output/qa/starship-fpv/v001.13",
+  "width": 720,
+  "scene": "../../../../.cache/starship-fpv/v001.11",
+  "engine_binary_before_local_signing": "a8f18fc3ccd49438f744beb3586739650bee5070aa0b836c08d97ded682abd1b",
+  "signed_executable": "04b21c92ba48a0202b155ccb7dbb6120a12f7ef60f2b62bfe07d9b6bc0e8a6e3",
+  "shader": "5194498ffe981a9ba5f47bcedc61eabf270478cfb01727bb33bf3363ff031bc9",
+  "reference_rgba": "77c6b6ee519e1d061736ed7e76c748d85627dad3159257fa54502fc1f4703eb9",
+  "requires_stored_reference": true,
+  "sound": false
+}

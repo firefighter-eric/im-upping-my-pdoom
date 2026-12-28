@@ -1,0 +1,28 @@
+{
+  "time": "2026-12-28T02:01:37.711Z",
+  "binary_sha256": "04b21c92ba48a0202b155ccb7dbb6120a12f7ef60f2b62bfe07d9b6bc0e8a6e3",
+  "shader_sha256": "5194498ffe981a9ba5f47bcedc61eabf270478cfb01727bb33bf3363ff031bc9",
+  "tests": [
+    {
+      "input_width": 720,
+      "submitted": 360,
+      "shown": 0,
+      "interval_s": null,
+      "presented_fps": null,
+      "mean_gpu_ms": 14.076338,
+      "last_source": 2819,
+      "wall_including_startup_and_quit_s": 7.644667834
+    },
+    {
+      "input_width": 540,
+      "submitted": 360,
+      "shown": 0,
+      "interval_s": null,
+      "presented_fps": null,
+      "mean_gpu_ms": 10.383704,
+      "last_source": 2819,
+      "wall_including_startup_and_quit_s": 7.5381912920000005
+    }
+  ],
+  "notes": "Submitted counts completed drawable renders. Only positive presentedTime callbacks count as shown. Null indicates unavailable screen timing."
+}

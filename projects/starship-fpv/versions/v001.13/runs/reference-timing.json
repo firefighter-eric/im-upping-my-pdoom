@@ -1,0 +1,38 @@
+{
+  "project_id": "STARSHIP_FPV",
+  "version": "v001.13",
+  "purpose": "non-deliverable-timing-only",
+  "reference": "v001.11",
+  "status": "completed",
+  "intervals": [
+    [
+      1260,
+      1380
+    ],
+    [
+      2430,
+      2550
+    ],
+    [
+      2700,
+      2820
+    ]
+  ],
+  "per_interval_warmup": 1,
+  "format": "720x1280, shutter 13, 4 rays each",
+  "outputs": "no video written",
+  "clock": "MTLCommandBuffer.GPUEndTime-GPUStartTime; wall includes readback, excludes video encode and IO",
+  "started_at": "2026-12-27T16:37:12.979Z",
+  "hashes": {
+    "probe": "e1d2eccb21907da28f8a5cd4eaef0d57c49e6348ad06fe80ec884d6238ef1c23",
+    "compiled_source": "12515b384ff20775e0a092e63977c426ec8c466cd18ad6a6067c0474ff395d9e",
+    "shader": "f63290099746f21e62c1ef98a847178f5eea463b826a67bd79c4454441843dff",
+    "cues": "3c889cdc15d75c3300fc62bd95db82a8e76b171039cd1340c801c8b0d2d84197",
+    "parent_manifest": "f64436bc2c9339f0575878f4e7b1dd2d05dc8b45cc2d8941de08c47211a4bc8e",
+    "executable": "4b247e81d21c952b95c187fe854851b2164b1908d2dc8976ebac1faa10ce7c4c",
+    "coast": "8f8610f21842027d946ac8c4dffa0a83d6512a88493a9ce0bd908ad08734bcd2",
+    "volume": "f2bb8db9add021bf7447eab3ca96685141ee2da3bde157f92e9ab565dd8c3f75"
+  },
+  "ended_at": "2026-12-27T16:59:11.294Z",
+  "sha256": "aac5924aa69cd60f4e3831a27e2284f64efd02525ca85bdd0004f8d4124a2244"
+}

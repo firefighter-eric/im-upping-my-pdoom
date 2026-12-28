@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-28T01:58:56.801Z",
+  "variant": "speed",
+  "intervals": [
+    [
+      1260,
+      1380
+    ],
+    [
+      2430,
+      2550
+    ],
+    [
+      2700,
+      2820
+    ]
+  ],
+  "frames": 360,
+  "device": "Apple M5 Pro",
+  "settings": {
+    "input_width": 540,
+    "input_height": 960,
+    "presets": {
+      "preview": [
+        720,
+        1280
+      ],
+      "speed": [
+        540,
+        960
+      ]
+    },
+    "site_shadow": "4 stratified disc rays on the low vehicle, composited outside the denoiser",
+    "detail": "per-material guide masks and depth-aware foreground shutter",
+    "sea_mist_steps": 16,
+    "slipstream_steps": 20,
+    "output_width": 720,
+    "output_height": 1280,
+    "device_api": "Metal + MTLFXTemporalDenoisedScaler",
+    "geometry": "indexed rasterization of the active vehicle, ray query for the site and parked vehicle",
+    "lighting": "traced solar and nozzle shadows, short-range occlusion, selective one-bounce reflections",
+    "atmosphere": "depth-clipped density integration, hot gas refraction, high cloud and coastal volumes",
+    "moving_probe": [
+      192,
+      96
+    ],
+    "cloud_grid": [
+      320,
+      384,
+      152
+    ],
+    "pad_grid": [
+      80,
+      96,
+      38
+    ],
+    "noise_seed": 4126737,
+    "native_motion": "previous material point minus current, pixels, including both arm pivots",
+    "temporal": "Halton(2,3), 32 phases, reversed depth, per-pixel masks, reset before each preroll",
+    "pre_roll_frames": 16,
+    "frame_generation": false,
+    "shutter": "centered velocity filter at 180 degrees",
+    "lens": "v001.11 HDR highlight pyramid, lens distortion, grain and shoulder"
+  },
+  "preroll_each": 16,
+  "wall_per_frame": "wait and RGBA readback, no output pipe",
+  "capture_including_startup_warmup_encoding_s": 5.299772333000001,
+  "shared_build_and_asset_verification_s": 1.513022291,
+  "encoder": [
+    "-vf",
+    "scale=in_range=full:out_range=limited:out_color_matrix=bt709,format=yuv420p,setparams=range=limited:color_primaries=bt709:color_trc=bt709:colorspace=bt709",
+    "-c:v",
+    "libx264",
+    "-crf",
+    "12",
+    "-preset",
+    "medium",
+    "-g",
+    "60",
+    "-force_key_frames",
+    "2,4",
+    "-colorspace",
+    "bt709",
+    "-color_primaries",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-movie_timescale",
+    "48000",
+    "-movflags",
+    "+faststart"
+  ],
+  "scene": ".cache/starship-fpv/v001.11",
+  "hashes": {
+    "timings": "80bf689b61d28b5c5cd98a03b62859eca291006abdfb04d0dda841be25389ee3",
+    "binary": "a8f18fc3ccd49438f744beb3586739650bee5070aa0b836c08d97ded682abd1b",
+    "shader": "5194498ffe981a9ba5f47bcedc61eabf270478cfb01727bb33bf3363ff031bc9",
+    "cues": "3c889cdc15d75c3300fc62bd95db82a8e76b171039cd1340c801c8b0d2d84197"
+  }
+}

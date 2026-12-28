@@ -1,0 +1,66 @@
+{
+  "time": "2026-12-27T16:46:47.418Z",
+  "project_id": "STARSHIP_FPV",
+  "version": "v001.13",
+  "purpose": "three-excerpt spatial mix",
+  "code_sha256": "0084e8fc7dff22803305c8555939f65cdbf690e00cd987e63ae36e4e0ddcdbda",
+  "configuration_sha256": "65bdbe0ac6ea0732bde9b73c306ebfae856c3c9dd8cce8090941ac4a5f9d17fd",
+  "source_sha256": "39dfb1a492d896882110dd0126d7728b40b8feda836461b23a13f887efc1d32e",
+  "filters": "[0:a]atrim=start_sample=1008000:end_sample=1104000,asetpts=PTS-STARTPTS,afade=t=in:ss=0:ns=576,afade=t=out:ss=95712:ns=288[a0];[0:a]atrim=start_sample=1944000:end_sample=2040000,asetpts=PTS-STARTPTS,afade=t=in:ss=0:ns=288,afade=t=out:ss=95712:ns=288[a1];[0:a]atrim=start_sample=2160000:end_sample=2256000,asetpts=PTS-STARTPTS,afade=t=in:ss=0:ns=288,afade=t=out:ss=91200:ns=4800[a2];[a0][a1][a2]concat=n=3:v=0:a=1[a]",
+  "full_decode": "passed",
+  "output": {
+    "id": "STARSHIP_FPV_AUDIO_V012",
+    "version": "v012",
+    "rights": {
+      "status": "TBD"
+    },
+    "path": "sources/audio/metal-ab-v001.m4a",
+    "sha256": "c807cd00eaef74e7ab8112378a59b096eec1dcf0b95fddfea8fbdb7c7cf31de1",
+    "size_bytes": 244618,
+    "type": "source-audio",
+    "local_only": true,
+    "origin": "versions/v001.13/production/soundtrack.mjs",
+    "source_ids": [
+      "STARSHIP_FPV_AUDIO_V011"
+    ],
+    "format": "AAC-LC 48 kHz stereo",
+    "duration_seconds": 6,
+    "audio_packet_hash": "SHA256=64b0173a0023ecdbbe8a4596bffb2a891f8f1377313aee3f02b0a26a8327ba43",
+    "tools": {
+      "node": "v25.8.2",
+      "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers"
+    },
+    "parameters": {
+      "sample_rate": 48000,
+      "channels": 2,
+      "aac_kbps": 320,
+      "duration_seconds": 6,
+      "samples_per_frame": 800,
+      "source_frames": [
+        [
+          1260,
+          1380
+        ],
+        [
+          2430,
+          2550
+        ],
+        [
+          2700,
+          2820
+        ]
+      ],
+      "edge_in_samples": [
+        576,
+        288,
+        288
+      ],
+      "edge_out_samples": [
+        288,
+        288,
+        4800
+      ],
+      "respeed": 1
+    }
+  }
+}
