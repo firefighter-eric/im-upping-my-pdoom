@@ -1,0 +1,492 @@
+{
+  "schema_version": 1,
+  "project_id": "STARSHIP_FPV",
+  "title": "追焰 · 星舰第 16 飞",
+  "source_usage": {
+    "reference": "用 v001.12 的完整音轨核对封装，画面全部由三维场景重新绘制。",
+    "route": "v001.11 的 3474 帧连续机位，前 5 秒为全景，保持两次回收和末尾双塔的时刻。",
+    "towers": "保留双塔创作设定和两组独立夹臂的原始动画。",
+    "music": "完整复制 v001.12 的立体声空间混音，保留全部音乐、发射轰鸣、远近变化和尾奏。"
+  },
+  "renderer": {
+    "path": "production/render.mjs",
+    "source_directory": "production",
+    "entrypoint": "node",
+    "engine": "metal",
+    "sha256": "e5780562a3d9a743ec3d095df8427a7b19a516140cbe78fc9221f00a2fc203bb",
+    "files": {
+      "production/render.mjs": "e5780562a3d9a743ec3d095df8427a7b19a516140cbe78fc9221f00a2fc203bb"
+    }
+  },
+  "settings": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 60,
+    "duration_seconds": 57.9,
+    "target_frames": 3474,
+    "source_version": "v001.11",
+    "reference_version": "v001.12",
+    "renderer_version": "v001.13",
+    "source_frames": [
+      [
+        0,
+        3474
+      ]
+    ],
+    "shot_count": 1,
+    "camera": "continuous-3d",
+    "fixed_view_frames": [
+      0,
+      300
+    ],
+    "music_start_frame": 300,
+    "music": {
+      "bpm": 115,
+      "events": [
+        {
+          "name": "departure",
+          "beats_after_entry": 0,
+          "time_s": 5,
+          "frame": 300,
+          "offset_ms": 0
+        },
+        {
+          "name": "booster",
+          "beats_after_entry": 40,
+          "time_s": 25.869565217391305,
+          "frame": 1552,
+          "offset_ms": -2.8985507246375164
+        },
+        {
+          "name": "ship",
+          "beats_after_entry": 80,
+          "time_s": 46.73913043478261,
+          "frame": 2804,
+          "offset_ms": -5.797101449275033
+        },
+        {
+          "name": "two_towers",
+          "beats_after_entry": 96,
+          "time_s": 55.08695652173913,
+          "frame": 3305,
+          "offset_ms": -3.6231884057968955
+        },
+        {
+          "name": "rest",
+          "beats_after_entry": 100,
+          "time_s": 57.17391304347826,
+          "frame": 3430,
+          "offset_ms": -7.246376811593791
+        }
+      ],
+      "source_rate": 1,
+      "fade_seconds": 0.39
+    },
+    "catches": [
+      {
+        "vehicle": "super-heavy-b23",
+        "tower": 2,
+        "frame": 1552
+      },
+      {
+        "vehicle": "starship-s43",
+        "tower": 1,
+        "frame": 2804
+      }
+    ],
+    "final_view": {
+      "close_axis": "starship-s43",
+      "offset_m": [
+        510,
+        -145,
+        42
+      ],
+      "vertical_half_angle_tangent": 0.212
+    },
+    "sound": {
+      "source": "STARSHIP_FPV_AUDIO_V011",
+      "profile": "AAC-LC stereo",
+      "sample_rate": 48000,
+      "channels": 2,
+      "aac_kbps": 320,
+      "duration_seconds": 57.9,
+      "music_gain": 0.6,
+      "music_range_seconds": [
+        5,
+        57.9
+      ],
+      "source_in_sample": 2190,
+      "onset_ramp_samples": 192,
+      "music_rate": 1,
+      "fade_out_seconds": 0.39,
+      "bpm": 115,
+      "opening_gain": 0.74,
+      "opening_fade_s": [
+        4.77,
+        5.29
+      ],
+      "highpass_hz": 26,
+      "inherited_bed_until_s": 15.56,
+      "replace_by_s": 16.45,
+      "resume_original_s": 47.54,
+      "trajectories_hz": 60,
+      "channels_layout": "stereo",
+      "music_ducking_db": 0,
+      "events": [
+        {
+          "name": "departure",
+          "beats_after_entry": 0,
+          "time_s": 5,
+          "frame": 300,
+          "offset_ms": 0
+        },
+        {
+          "name": "booster",
+          "beats_after_entry": 40,
+          "time_s": 25.869565217391305,
+          "frame": 1552,
+          "offset_ms": -2.8985507246375164
+        },
+        {
+          "name": "ship",
+          "beats_after_entry": 80,
+          "time_s": 46.73913043478261,
+          "frame": 2804,
+          "offset_ms": -5.797101449275033
+        },
+        {
+          "name": "two_towers",
+          "beats_after_entry": 96,
+          "time_s": 55.08695652173913,
+          "frame": 3305,
+          "offset_ms": -3.6231884057968955
+        },
+        {
+          "name": "rest",
+          "beats_after_entry": 100,
+          "time_s": 57.17391304347826,
+          "frame": 3430,
+          "offset_ms": -7.246376811593791
+        }
+      ],
+      "stages": [
+        {
+          "name": "booster",
+          "id": 42,
+          "start_s": 15.5,
+          "cutoff_frame": 1552,
+          "recording_in_s": 1.2,
+          "rate": 0.934,
+          "range_ref_m": 44,
+          "range_exponent": 1.12,
+          "near_dbfs": -26.7,
+          "high_shelf_db": 1.1
+        },
+        {
+          "name": "ship",
+          "id": 44,
+          "start_s": 31.75,
+          "cutoff_frame": 2804,
+          "recording_in_s": 12.55,
+          "rate": 1.037,
+          "range_ref_m": 35,
+          "range_exponent": 1.025,
+          "near_dbfs": -24.4,
+          "high_shelf_db": 1.9
+        }
+      ],
+      "max_pitch_delta": 0.058,
+      "pan_limit": 0.56,
+      "itd_max_ms": 0.32,
+      "tail_s": 0.76,
+      "protection": {
+        "band_hz": [
+          190,
+          7400
+        ],
+        "margin_db": 6.5,
+        "smooth_s": 0.155
+      }
+    },
+    "hybrid": {
+      "input_width": 1080,
+      "input_height": 1920,
+      "site_shadow": "4 stratified disc rays on the low vehicle, composited outside the denoiser",
+      "detail": "per-material guide masks and depth-aware foreground shutter",
+      "sea_mist_steps": 16,
+      "slipstream_steps": 20,
+      "output_width": 1080,
+      "output_height": 1920,
+      "device_api": "Metal + MTLFXTemporalDenoisedScaler",
+      "geometry": "indexed rasterization of the active vehicle, ray query for the site and parked vehicle",
+      "lighting": "traced solar and nozzle shadows, short-range occlusion, selective one-bounce reflections",
+      "atmosphere": "depth-clipped density integration, hot gas refraction, high cloud and coastal volumes",
+      "moving_probe": [
+        288,
+        144
+      ],
+      "cloud_grid": [
+        320,
+        384,
+        152
+      ],
+      "pad_grid": [
+        80,
+        96,
+        38
+      ],
+      "noise_seed": 4126737,
+      "native_motion": "previous material point minus current, pixels, including both arm pivots",
+      "temporal": "Halton(2,3), 32 phases, reversed depth, per-pixel masks, reset on initial frame and subject transitions",
+      "pre_roll_frames": 16,
+      "frame_generation": false,
+      "shutter": "centered velocity filter at 180 degrees",
+      "lens": "v001.11 HDR highlight pyramid, lens distortion, grain and shoulder"
+    },
+    "sampling": {
+      "samples": 1,
+      "mode": "center of the original 13-step shutter, jittered spatial sample"
+    },
+    "encoding": {
+      "codec": "libx264",
+      "crf": 12,
+      "preset": "medium",
+      "gop": 60,
+      "color": "limited BT.709",
+      "audio": "copy"
+    }
+  },
+  "inputs": {
+    "models_starbase_chopsticks_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_CHOPSTICKS_GLB_V001",
+      "path": "sources/models/starbase-chopsticks.glb",
+      "sha256": "64c5f9c330a7870d1bd42f11ce9d68f679ca347abc51005b5291f740aaec7b98"
+    },
+    "models_starbase_coast_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_COAST_GLB_V001",
+      "path": "sources/models/starbase-coast.glb",
+      "sha256": "2c43390b37ef55ddd63f15cac04fe44c144513f1644f89a776a2ca1de18e2105"
+    },
+    "models_starbase_deluge_yard_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_DELUGE_YARD_GLB_V001",
+      "path": "sources/models/starbase-deluge-yard.glb",
+      "sha256": "7bf8d851d8f0ea3046bb3e0a6cc9c247a1a1542af81413240157a38bd4966b3e"
+    },
+    "models_starbase_mount_2_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_MOUNT_2_GLB_V001",
+      "path": "sources/models/starbase-mount-2.glb",
+      "sha256": "4e1a26e283e613ce7e7e2aaa675e215849fe336544e66f38fc7a149fdc3fd773"
+    },
+    "models_starbase_pad_1_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_PAD_1_GLB_V001",
+      "path": "sources/models/starbase-pad-1.glb",
+      "sha256": "3d86909142879c1003a9341cf48f08fa59c3fcb58698d5185f2925e805e6645d"
+    },
+    "models_starbase_pad_2_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_PAD_2_GLB_V001",
+      "path": "sources/models/starbase-pad-2.glb",
+      "sha256": "555f65303601257c19dd94fdbc36668de42f04822739cf0d320f7220665343c2"
+    },
+    "models_starbase_ship_qd_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_SHIP_QD_GLB_V001",
+      "path": "sources/models/starbase-ship-qd.glb",
+      "sha256": "9fe03ad7dc02720a8f496a465d7aa109bf805b57f2e0d7a43e2ba5930993b3cf"
+    },
+    "models_starbase_tank_farm_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_TANK_FARM_GLB_V001",
+      "path": "sources/models/starbase-tank-farm.glb",
+      "sha256": "2b302fd66c6bb72461921169c8683bc9cb27e0a1ff5b57e896a9fcc989651271"
+    },
+    "models_starbase_tower_2_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_TOWER_2_GLB_V001",
+      "path": "sources/models/starbase-tower-2.glb",
+      "sha256": "cefbd098908aad0dd21529d14a1263f8f8ab022a6186037cf1648794514bdb7b"
+    },
+    "models_starbase_trench_1_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_TRENCH_1_GLB_V001",
+      "path": "sources/models/starbase-trench-1.glb",
+      "sha256": "ec09fbcde5e1d04ee881f1f85667bab18b3ae0f6782cfb1a588d219795c70b49"
+    },
+    "models_super_heavy_b23_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_SUPER_HEAVY_B23_GLB_V001",
+      "path": "sources/models/super-heavy-b23.glb",
+      "sha256": "8def035c083fc83c9b432e91f432f60388a1f09fb3ac9487874eedf6a43d1766"
+    },
+    "provenance_3d_studio_json": {
+      "source_id": "STARSHIP_FPV_PROVENANCE_3D_STUDIO_JSON_V001",
+      "path": "sources/provenance/3d-studio.json",
+      "sha256": "f26a3e342978874d161a81518c2f31781faa483d97e2acb44190af8f49ee31cd"
+    },
+    "reference": {
+      "source_id": "STARSHIP_FPV_OPENING_V001",
+      "path": "sources/references/flight16-double-catch.mp4",
+      "sha256": "ab1bfcd06c8659a86965fdc9f5fd1cae9be7ca302e0136108c2cc058d3446112"
+    },
+    "engine": {
+      "source_id": "STARSHIP_FPV_AUDIO_V002",
+      "path": "sources/audio/inside.m4a",
+      "sha256": "01a7bebf1830caadc9fd1d6ee8e9c468544cd0b3b77d5b5a2123bf13ebc1d643"
+    },
+    "music": {
+      "source_id": "STARSHIP_FPV_MUSIC_V002",
+      "path": "sources/audio/BV1bdzEBNEQg-v001.m4a",
+      "sha256": "62b3090cc7fd497a973ff4b91f47aa52a8b0f25cdd463ddd79e53015d2a1aea6"
+    },
+    "models_starbase_viewpoint_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARBASE_VIEWPOINT_GLB_V001",
+      "path": "sources/models/starbase-viewpoint.glb",
+      "sha256": "ec6304f73fc8c1c01a67492285d356ca2bc5525487db88b6b45e977b976b79c2"
+    },
+    "models_starship_s43_glb": {
+      "source_id": "STARSHIP_FPV_MODELS_STARSHIP_S43_GLB_V001",
+      "path": "sources/models/starship-s43.glb",
+      "sha256": "1ed8623a4724d417822fd7b41a0f0f11fb24a0f7d1c2ef99120c43b13d66911b"
+    },
+    "models_stack_bin": {
+      "source_id": "STARSHIP_FPV_MODELS_STACK_BIN_V001",
+      "path": "sources/models/stack.bin",
+      "sha256": "27ecce7219d7463ac2f1875415d3b8bda06c293a0eff78d4fb12ea1581a90c71"
+    },
+    "models_ship_bin": {
+      "source_id": "STARSHIP_FPV_MODELS_SHIP_BIN_V001",
+      "path": "sources/models/ship.bin",
+      "sha256": "af319074b9b02941b56aa62aa1966c3ad91590e9f863d7b8cb406adcbc8faada"
+    },
+    "models_booster_bin": {
+      "source_id": "STARSHIP_FPV_MODELS_BOOSTER_BIN_V001",
+      "path": "sources/models/booster.bin",
+      "sha256": "660f98aadf1239bf2ccf11a5b869208704481d0649ede9acc129de88ac80d836"
+    },
+    "route": {
+      "source_id": "STARSHIP_FPV_ROUTE_V001",
+      "path": "sources/references/fpv-route-v001.png",
+      "sha256": "91725170776c561c4d83b0f93a1854bed240150eaea6967953c64db1406b82ad"
+    },
+    "audio": {
+      "source_id": "STARSHIP_FPV_AUDIO_V011",
+      "path": "sources/audio/score-v009.m4a",
+      "sha256": "39dfb1a492d896882110dd0126d7728b40b8feda836461b23a13f887efc1d32e"
+    }
+  },
+  "rights": {
+    "status": "TBD"
+  },
+  "data": {
+    "production_advection_mjs": "production/advection.mjs",
+    "production_build_mjs": "production/build.mjs",
+    "production_camera_mjs": "production/camera.mjs",
+    "production_coastal_metal": "production/coastal.metal",
+    "production_contact_check_mjs": "production/contact-check.mjs",
+    "production_edition_mjs": "production/edition.mjs",
+    "production_film_metal": "production/film.metal",
+    "production_flight16_air_glsl": "production/flight16/air.glsl",
+    "production_flight16_common_glsl": "production/flight16/common.glsl",
+    "production_flight16_exhaust_glsl": "production/flight16/exhaust.glsl",
+    "production_flight16_flight16_layout_json": "production/flight16/flight16-layout.json",
+    "production_flight16_material_glsl": "production/flight16/material.glsl",
+    "production_flight16_motion_ts": "production/flight16/motion.ts",
+    "production_flight16_tracks_json": "production/flight16/tracks.json",
+    "production_flow_metal": "production/flow.metal",
+    "production_geometry_mjs": "production/geometry.mjs",
+    "production_hybrid_metal": "production/hybrid.metal",
+    "production_nozzles_metal": "production/nozzles.metal",
+    "production_occlusion_mm": "production/occlusion.mm",
+    "production_perspective_metal": "production/perspective.metal",
+    "production_playback_swift": "production/playback.swift",
+    "production_plumes_mjs": "production/plumes.mjs",
+    "production_proof_mjs": "production/proof.mjs",
+    "production_relief_mjs": "production/relief.mjs",
+    "production_render_mm": "production/render.mm",
+    "production_route_check_mjs": "production/route-check.mjs",
+    "production_scene_h": "production/scene.h",
+    "production_scene_metal": "production/scene.metal",
+    "production_score_mjs": "production/score.mjs",
+    "production_site_mjs": "production/site.mjs",
+    "production_timeline_mjs": "production/timeline.mjs",
+    "production_timing_mjs": "production/timing.mjs",
+    "production_tower_h": "production/tower.h",
+    "production_tower_metal": "production/tower.metal",
+    "production_trajectory_mjs": "production/trajectory.mjs",
+    "production_transport_metal": "production/transport.metal",
+    "data_gitkeep": "data/.gitkeep"
+  },
+  "data_hashes": {
+    "production_advection_mjs": "ecee75290eb1062c4da7204587f9fdd6c7e90fd72ee1202af486e8ede8491164",
+    "production_build_mjs": "7815120d7cb0eb0482c666f39f1e3b9141e8b576eb7e609773bd9af3fe73b4bd",
+    "production_camera_mjs": "bc25dbbe35a380d5fa5f02979dbce77b6836cc101921621c21d3e0e3ca31b046",
+    "production_coastal_metal": "c6c55b5ddd188d147d5b56454eaa96665462d87b8844fb9ec83dc858b4290026",
+    "production_contact_check_mjs": "543720928b119c59fffbe5b597c138d7409b60c3d861526c8248078041c31429",
+    "production_edition_mjs": "eaceb28725941d98e00463b80bd6e6be3babfac8ac2b9106b64e4f7314e3dcd3",
+    "production_film_metal": "71b33794def8fb45d7485a8491d3ab5acb42fa1bc42bf86e0e8e5abe24fcee47",
+    "production_flight16_air_glsl": "751822330c8359a2f88a532227a2dc07c9abae435069af74c7b235225ea07483",
+    "production_flight16_common_glsl": "42c1b4fcbc4d8384dff76513bed4b495da1ec53b6df634980ffdb87873255933",
+    "production_flight16_exhaust_glsl": "464995f4b0ad54f02622077382e32580b02a5fe4d29cc36af920bf1759936109",
+    "production_flight16_flight16_layout_json": "152c030d3c12f779096e90f8a1d28828a5375f75e221dbe08edc6e491b1b1918",
+    "production_flight16_material_glsl": "9e5b2dc04a37b765666019d9e849f291fb2535b266713abcecc8eefc619dc41e",
+    "production_flight16_motion_ts": "02d66e0f556bbcb8b4274110b7c729f730c8ca3e72b398493c451f3a340d445d",
+    "production_flight16_tracks_json": "30918758e50c266229c53a4967fa1eae076488df2dcf5e0f079653be98a88bd3",
+    "production_flow_metal": "afd3be3e223ba6877735d714c3af872fa097a12d9a95c98746ed0c104debbcfd",
+    "production_geometry_mjs": "84668d9c34ee7aec18208c3b5c537e97a74d9a76ee63555eef9e5c42c724749a",
+    "production_hybrid_metal": "2e48f88854be5d90245f962cc9f8185614f1df2a66588748aea77368afef7201",
+    "production_nozzles_metal": "fea7508d29ea7707797dbfc4cf62f47127b174fd25cebb522d2b7419c1367019",
+    "production_occlusion_mm": "55c82774c9d58ad6a52f7f6c8e7f2a8523932dabc52aae6335ec1afdccd542a7",
+    "production_perspective_metal": "18bf5274f65e1cd3d4396eb04ee1f3a31b12d3c78af344f76eb9062c11e35044",
+    "production_playback_swift": "60b6005bbf57a4df754e4801b72f8d250af4b18b1e4fcc5ee809b8ead55bbb6d",
+    "production_plumes_mjs": "4ba13c765c2bff731c7c1c493fdc314c6e80f3f644009e483b6b398679054ae5",
+    "production_proof_mjs": "a358fe9c172373ad1fa9744aa9d6a0348a7c33bdf2cdddc651218692beba5b2e",
+    "production_relief_mjs": "45ad1d07a96198ec45c12fd89209d6ebb10d5789811579f7b4bb70118c2b24e2",
+    "production_render_mm": "72ffcfa72cc5bc1c676af58c3ff2260bf67cb44fe7d5b6961454e66cc58d237e",
+    "production_route_check_mjs": "b5c29056c2432759399c58f5add94e686647e38ee75baa6968c007ac9fd7afe2",
+    "production_scene_h": "af823b0a36604c811cb339b775126eed4030a74d4ab2260a1d8dc68af78e2f87",
+    "production_scene_metal": "3f594d2e584ef4914340681c719b05ba776e153ab6773ae41b54df93bc4978b8",
+    "production_score_mjs": "3c2f99c36f0423a485d0c3352e8103c66f0a4ad2fceaf269c3b985719f9c8283",
+    "production_site_mjs": "35347ae9688e67719f8365e8ea52e5b16f41d9b483ef06214fe58974c2791bfb",
+    "production_timeline_mjs": "cf6031039d54844698467e9d545c258b718c830a5470d375641c6426e7412cc1",
+    "production_timing_mjs": "792931150415ebd69830f2bb7d7f2b5619e4f89d8ee95dfb195a19aea596c7d2",
+    "production_tower_h": "d90ffa180954babceab72861d58e8dfc4f7641bfe37aefbce93114e9f0bb4b85",
+    "production_tower_metal": "0461b89cde668fd4a627b7d3258866906793e6a242c126781108ed3d6c3383ec",
+    "production_trajectory_mjs": "fa46e6b03284c634e768b933114acab59cfb3b7a4150838aad817ac258a014a8",
+    "production_transport_metal": "cc0da4fdaba8c032e15137cb12dbb33a6746af3b37214247ed208b8c21954b0f",
+    "data_gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "version": "v001.14",
+  "parent_version": "v001.13",
+  "status": "review",
+  "created_at": "2026-12-28T16:17:24.359Z",
+  "request": [
+    "那就用 MetalFX 原生画质档，直接渲染一版 1080P 60帧的完整视频给我看看，音乐和空间音效还是用之前的。"
+  ],
+  "model": "3d-studio / starship-flight-16 GLB",
+  "method": "Native Metal rasterization, hardware ray tracing, MetalFX 1:1 temporal denoising and FFmpeg",
+  "validation": {
+    "full_decode": "passed",
+    "source_audio_packets": "identical",
+    "registered_at": "2026-12-28T16:30:04.747Z",
+    "human_review": "pending"
+  },
+  "variants": [
+    {
+      "id": "preview",
+      "label": "追焰 · MetalFX 原生 1080p60",
+      "description": "57.90 秒竖屏一镜到底。原生 1080 × 1920 混合光追与时序降噪，完整保留上版音乐和空间音效。",
+      "generation_id": "STARSHIP_FPV_V001_R014_001",
+      "output": {
+        "path": "outputs/STARSHIP_FPV_V001_R014_001_preview_v001.14.mp4",
+        "sha256": "0aaf96334c7d7b259e8d9144de4c5ec6ac4e048f9a63b87f263dc76d34e83c2d",
+        "size_bytes": 196709831,
+        "duration_seconds": 57.9,
+        "codec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "frame_rate": "60/1",
+        "frame_count": 3474,
+        "audio_packet_hash": "SHA256=892ddb4d499b24fab366961732968689c64d321a93b3308df4c2e8540d890cc3",
+        "status": "review",
+        "run_id": "RUN_81dd8241-bb3e-4b96-b1f0-5a27207c8f47"
+      },
+      "poster": null,
+      "known_issues": []
+    }
+  ],
+  "treatment_sha256": "4527992db6b16709768594262c72b646759e969a6e3cd405ccace1ec15726442"
+}

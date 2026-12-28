@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-28T16:27:38.195Z",
+  "variant": "preview",
+  "frames": 3474,
+  "device": "Apple M5 Pro",
+  "settings": {
+    "input_width": 1080,
+    "input_height": 1920,
+    "site_shadow": "4 stratified disc rays on the low vehicle, composited outside the denoiser",
+    "detail": "per-material guide masks and depth-aware foreground shutter",
+    "sea_mist_steps": 16,
+    "slipstream_steps": 20,
+    "output_width": 1080,
+    "output_height": 1920,
+    "device_api": "Metal + MTLFXTemporalDenoisedScaler",
+    "geometry": "indexed rasterization of the active vehicle, ray query for the site and parked vehicle",
+    "lighting": "traced solar and nozzle shadows, short-range occlusion, selective one-bounce reflections",
+    "atmosphere": "depth-clipped density integration, hot gas refraction, high cloud and coastal volumes",
+    "moving_probe": [
+      288,
+      144
+    ],
+    "cloud_grid": [
+      320,
+      384,
+      152
+    ],
+    "pad_grid": [
+      80,
+      96,
+      38
+    ],
+    "noise_seed": 4126737,
+    "native_motion": "previous material point minus current, pixels, including both arm pivots",
+    "temporal": "Halton(2,3), 32 phases, reversed depth, per-pixel masks, reset on initial frame and subject transitions",
+    "pre_roll_frames": 16,
+    "frame_generation": false,
+    "shutter": "centered velocity filter at 180 degrees",
+    "lens": "v001.11 HDR highlight pyramid, lens distortion, grain and shoulder"
+  },
+  "pre_roll_frames": 16,
+  "wall_per_frame": "render and RGBA readback excluding pipe",
+  "capture_including_startup_warmup_encoding_s": 106.554189916,
+  "build_and_asset_verification_s": 1.4550049589999998,
+  "encoder": [
+    "-vf",
+    "scale=iw:ih:in_range=full:out_range=limited:out_color_matrix=bt709,format=yuv420p,setparams=range=limited:color_primaries=bt709:color_trc=bt709:colorspace=bt709",
+    "-c:v",
+    "libx264",
+    "-crf",
+    "12",
+    "-preset",
+    "medium",
+    "-g",
+    "60",
+    "-force_key_frames",
+    "5.000000,25.866667,46.733333,55.083333,57.166667",
+    "-colorspace",
+    "bt709",
+    "-color_primaries",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-movie_timescale",
+    "48000",
+    "-movflags",
+    "+faststart"
+  ],
+  "scene": ".cache/starship-fpv/v001.11",
+  "summary": {
+    "frames": 3474,
+    "preroll": 16,
+    "transitions": [
+      [
+        0,
+        41,
+        37
+      ],
+      [
+        53,
+        41,
+        36
+      ],
+      [
+        288,
+        41,
+        35
+      ],
+      [
+        358,
+        41,
+        1
+      ],
+      [
+        985,
+        42,
+        1
+      ],
+      [
+        1932,
+        44,
+        1
+      ],
+      [
+        2810,
+        44,
+        2
+      ]
+    ],
+    "gpu": {
+      "mean_ms": 26.155603076568827,
+      "median_ms": 25.541292,
+      "p95_ms": 37.672625,
+      "max_ms": 46.248542,
+      "effective_fps": 38.23272577858614
+    },
+    "render_and_readback": {
+      "mean_ms": 27.095982296200372,
+      "median_ms": 26.484959,
+      "p95_ms": 38.579542,
+      "max_ms": 47.170542,
+      "effective_fps": 36.90584046994408
+    },
+    "phases": [
+      {
+        "from": 0,
+        "until": 300,
+        "gpu": {
+          "mean_ms": 22.063814876666658,
+          "median_ms": 21.893792,
+          "p95_ms": 24.46475,
+          "max_ms": 26.0305,
+          "effective_fps": 45.32307788067688
+        }
+      },
+      {
+        "from": 300,
+        "until": 985,
+        "gpu": {
+          "mean_ms": 25.824368360583954,
+          "median_ms": 26.047917,
+          "p95_ms": 30.59925,
+          "max_ms": 33.73325,
+          "effective_fps": 38.723115548735436
+        }
+      },
+      {
+        "from": 985,
+        "until": 1552,
+        "gpu": {
+          "mean_ms": 27.310521518518517,
+          "median_ms": 26.77125,
+          "p95_ms": 33.486875,
+          "max_ms": 34.975625,
+          "effective_fps": 36.615924720512105
+        }
+      },
+      {
+        "from": 1552,
+        "until": 1932,
+        "gpu": {
+          "mean_ms": 27.580425884210523,
+          "median_ms": 27.78025,
+          "p95_ms": 30.632875,
+          "max_ms": 34.300875,
+          "effective_fps": 36.2575982038221
+        }
+      },
+      {
+        "from": 1932,
+        "until": 2804,
+        "gpu": {
+          "mean_ms": 23.17345120986237,
+          "median_ms": 23.92675,
+          "p95_ms": 29.036,
+          "max_ms": 33.478,
+          "effective_fps": 43.152829975295646
+        }
+      },
+      {
+        "from": 2804,
+        "until": 3305,
+        "gpu": {
+          "mean_ms": 27.782739626746505,
+          "median_ms": 25.398708,
+          "p95_ms": 39.355542,
+          "max_ms": 43.546667,
+          "effective_fps": 35.993570592199546
+        }
+      },
+      {
+        "from": 3305,
+        "until": 3474,
+        "gpu": {
+          "mean_ms": 38.24673818343195,
+          "median_ms": 38.701125,
+          "p95_ms": 44.060542,
+          "max_ms": 46.248542,
+          "effective_fps": 26.146020484256315
+        }
+      }
+    ]
+  },
+  "hashes": {
+    "timings": "1f5bdeb3d0e2587761ccceea0903c011a9aa482350e4499bb4f4b6efb268337f",
+    "binary": "14f14982f689a0278574c7976019da19a94f89d14bc590e1830f07b73166b499",
+    "shader": "1ce17755ab4ac1d5cd73e46153cd3eb02141ecaf49824e39a5b0e576a5bea8f7",
+    "cues": "3c889cdc15d75c3300fc62bd95db82a8e76b171039cd1340c801c8b0d2d84197",
+    "coast": "8f8610f21842027d946ac8c4dffa0a83d6512a88493a9ce0bd908ad08734bcd2",
+    "volume": "f2bb8db9add021bf7447eab3ca96685141ee2da3bde157f92e9ab565dd8c3f75"
+  }
+}
