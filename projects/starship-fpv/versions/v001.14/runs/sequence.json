@@ -1,0 +1,114 @@
+{
+  "project_id": "STARSHIP_FPV",
+  "version": "v001.14",
+  "run_id": "RUN_81dd8241-bb3e-4b96-b1f0-5a27207c8f47",
+  "date": "2026-12-28T16:30:29.411Z",
+  "source_sha256": "0aaf96334c7d7b259e8d9144de4c5ec6ac4e048f9a63b87f263dc76d34e83c2d",
+  "grid": {
+    "path": "outputs/sequence.png",
+    "sha256": "7c57775bd51f9212777b21e1b6087f13382b99bd64168efc0ff54a7cd67a86aa",
+    "frames": [
+      0,
+      299,
+      367,
+      485,
+      631,
+      803,
+      968,
+      1036,
+      1135,
+      1315,
+      1496,
+      1552,
+      1724,
+      1932,
+      2115,
+      2254,
+      2370,
+      2488,
+      2545,
+      2739,
+      2804,
+      3108,
+      3305,
+      3473
+    ],
+    "cell": [
+      234,
+      416
+    ],
+    "layout": [
+      6,
+      4
+    ],
+    "scaler": "lanczos"
+  },
+  "analysis": {
+    "tool": "FFmpeg 8.1.2",
+    "filter": "scale=180:320:flags=area,format=yuv420p,signalstats",
+    "frame_count": 3474,
+    "frame_luma": {
+      "minimum": 73.4377,
+      "median": 128.232,
+      "maximum": 169.185
+    },
+    "dark_frames_peak_luma_at_most_24": 0,
+    "mean_absolute_luma_difference": {
+      "minimum": 0.157691,
+      "median": 1.84672,
+      "maximum": 8.67464
+    },
+    "adjacent_pairs": 3473,
+    "identical_adjacent_luma": 0,
+    "event_differences": [
+      {
+        "frame": 300,
+        "YDIF": 0.257639
+      },
+      {
+        "frame": 358,
+        "YDIF": 0.997066
+      },
+      {
+        "frame": 985,
+        "YDIF": 1.52927
+      },
+      {
+        "frame": 1552,
+        "YDIF": 2.71701
+      },
+      {
+        "frame": 1932,
+        "YDIF": 5.17394
+      },
+      {
+        "frame": 2488,
+        "YDIF": 3.08089
+      },
+      {
+        "frame": 2739,
+        "YDIF": 4.8008
+      },
+      {
+        "frame": 2804,
+        "YDIF": 3.05932
+      },
+      {
+        "frame": 2810,
+        "YDIF": 2.94031
+      },
+      {
+        "frame": 3305,
+        "YDIF": 1.1013
+      },
+      {
+        "frame": 3430,
+        "YDIF": 0.235486
+      },
+      {
+        "frame": 3473,
+        "YDIF": 0.157691
+      }
+    ]
+  }
+}
