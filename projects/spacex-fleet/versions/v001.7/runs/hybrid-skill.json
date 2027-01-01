@@ -1,0 +1,74 @@
+{
+  "skill": ".agents/skills/metal-hybrid-render",
+  "scope": "repository-local",
+  "project": "SPACEX_FLEET",
+  "generation_id": "SPACEX_FLEET_V001_R007_001",
+  "code_references_only": {
+    "projects/starship-fpv/versions/v001.13/production/render.mm": "7a7e9bc6eb2c1c573a16f15e4dec7ef15faf01f707c5b0c9775d255195850357",
+    "projects/starship-fpv/versions/v001.13/production/benchmark-reference.mjs": "e1d2eccb21907da28f8a5cd4eaef0d57c49e6348ad06fe80ec884d6238ef1c23",
+    "projects/starship-fpv/versions/v001.15/production/hybrid.metal": "237c8978eb20ed98e6af24b5d625740e622220cd01e0899bf7b7368497b97622",
+    "projects/starship-fpv/versions/v001.15/production/nozzles.metal": "fea7508d29ea7707797dbfc4cf62f47127b174fd25cebb522d2b7419c1367019"
+  },
+  "files": {
+    ".agents/skills/metal-hybrid-render/SKILL.md": "12a19dd65266c5c99873e8008983eceffd7ca7aa5c29fcf3901b2891cacad8e5",
+    ".agents/skills/metal-hybrid-render/agents/openai.yaml": "7bd35ca67d9c0ec9fc6dbc2be66c4d6a8a22effd21e628a23556bec824ccb137",
+    ".agents/skills/metal-hybrid-render/assets/MetalGuides.metal": "8afdd045d1abb51af222b862d1aa9a822b220318648e163b0abe6ef65df5d142",
+    ".agents/skills/metal-hybrid-render/assets/MetalHistory.h": "c6086a4f9244e74dc50635602b4477c260ab8cf2fd05b2334e9e4e0f12964aa1",
+    ".agents/skills/metal-hybrid-render/assets/MetalVisibility.metal": "2e597996919ec70f5000b2c2ab235c13b69b5bf20464be4a73ae97cb94e8d612",
+    ".agents/skills/metal-hybrid-render/references/pipeline.md": "aed5671a4580814c5ab2a000cfaafcedfed37390dad8a9b05766595481c9fd09",
+    ".agents/skills/metal-hybrid-render/references/plumes.md": "24bb88f2a3037aa8e22d18815cf2d3d9696c552a857921112086fd9067b46ae2",
+    ".agents/skills/metal-hybrid-render/scripts/check-rays.metal": "7895ddcb4f416585a52738127f3efab6d61642fd8b35a4c3c19e31a6a1693cbc",
+    ".agents/skills/metal-hybrid-render/scripts/probe.mm": "5c58b13c23a7314ced3acc5661a5f5bf5c81d8ce29bdf826dd3ceea0dc1513b6",
+    ".agents/skills/metal-hybrid-render/scripts/probe.sh": "cde3b8603d9c1a1cf4f2ef019ea8c71f04f6212937b9d14f1d72ac2042ea180f",
+    ".agents/skills/metal-hybrid-render/scripts/timings.py": "ed005b57463e2d2b25cda1c40e6ce172b269ec46e4b89d5e74aa4b65c24766b1"
+  },
+  "integrated_verbatim": {
+    "MetalHistory.h": "c6086a4f9244e74dc50635602b4477c260ab8cf2fd05b2334e9e4e0f12964aa1",
+    "MetalGuides.metal": "8afdd045d1abb51af222b862d1aa9a822b220318648e163b0abe6ef65df5d142"
+  },
+  "geometry": "Visibility template generalized from the studio renderer after sealing. Film-specific equivalents in optics.metal and combustion.metal.",
+  "skill_probe": "bf4a21ede2f90525045b3d4e5ed9864947cb33257a53599cff4a932c407ebc92",
+  "timing_rejection_checks": [
+    "first_needs_reset",
+    "empty",
+    "no_reset_at_cut",
+    "reset_after_seek",
+    "reset_after_duplicate",
+    "nonfinite_time",
+    "negative_time",
+    "bad_flag",
+    "negative_frame",
+    "count",
+    "skip"
+  ],
+  "positive_check": true,
+  "command": "node projects/spacex-fleet/versions/v001.7/production/preview.mjs --bench first ignition array ceramic hot clasp",
+  "preview": {
+    "mode": "native-720p-preview",
+    "frames": 499,
+    "scenes": [
+      "first",
+      "ignition",
+      "array",
+      "ceramic",
+      "hot",
+      "clasp"
+    ],
+    "seconds_including_startup": 6.545514000000001,
+    "measurements": "runs/preview-times.csv",
+    "sha256": "c4c2baca609c748b982f55d6c8183d27c0d65440aac1ceaa4dbe7c2af4efc242"
+  },
+  "meter": "Synchronous frame preparation through GPU completion, excluding the final write to stdout. Startup total is measured outside renderer, after build.",
+  "player_test": {
+    "frames": 113,
+    "shots": [
+      "first",
+      "ignition",
+      "hot"
+    ],
+    "player": "ffplay",
+    "audio": false,
+    "display": "SDL dummy",
+    "eof": true
+  }
+}

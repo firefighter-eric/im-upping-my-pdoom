@@ -1,0 +1,1299 @@
+{
+  "kind": "Preflight only. Consecutive 4K60 samples with the full production shutter, encoded and independently decoded in the cache.",
+  "first": 4085,
+  "last": 4156,
+  "native_10bit": {
+    "codec_tag_string": "hvc1",
+    "codec_name": "hevc",
+    "pix_fmt": "yuv420p10le",
+    "width": 3840,
+    "height": 2160,
+    "avg_frame_rate": "60/1",
+    "nb_frames": "72",
+    "color_space": "bt709",
+    "level": 183,
+    "profile": "Main 10"
+  },
+  "sha256": "1ba10035df56656fb658ecf47ce706bbe2d4756a09d3386c22d92e4d049868bd",
+  "all_frames_decoded": true,
+  "distinct_reduced_luma": true,
+  "boundary_mean_rgb_step": 2.35,
+  "neighbour_median_step_average": 2.3675,
+  "max_white_percent": 0.00125,
+  "min_mean_difference": 0.629,
+  "max_mean_difference": 18.5794,
+  "measurements": [
+    {
+      "frame": 4085,
+      "mean": 112.4699,
+      "stddev": 49.9245,
+      "delta": null,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          2.778,
+          2.938
+        ],
+        [
+          2.793,
+          2.767
+        ],
+        [
+          2.214,
+          1.964
+        ]
+      ]
+    },
+    {
+      "frame": 4086,
+      "mean": 115.1372,
+      "stddev": 50.8568,
+      "delta": 3.5763,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          3.083,
+          3.083
+        ],
+        [
+          2.674,
+          2.549
+        ],
+        [
+          2.332,
+          1.68
+        ]
+      ]
+    },
+    {
+      "frame": 4087,
+      "mean": 123.885,
+      "stddev": 53.874,
+      "delta": 10.2408,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          2.567,
+          2.832
+        ],
+        [
+          2.122,
+          2.099
+        ],
+        [
+          1.735,
+          1.458
+        ]
+      ]
+    },
+    {
+      "frame": 4088,
+      "mean": 133.6367,
+      "stddev": 57.3547,
+      "delta": 11.7937,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          2.437,
+          2.76
+        ],
+        [
+          1.808,
+          1.766
+        ],
+        [
+          1.59,
+          1.449
+        ]
+      ]
+    },
+    {
+      "frame": 4089,
+      "mean": 140.8521,
+      "stddev": 60.34,
+      "delta": 10.4251,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          1.905,
+          2.328
+        ],
+        [
+          1.479,
+          1.415
+        ],
+        [
+          1.402,
+          1.413
+        ]
+      ]
+    },
+    {
+      "frame": 4090,
+      "mean": 149.4693,
+      "stddev": 63.3313,
+      "delta": 11.4388,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          1.472,
+          1.887
+        ],
+        [
+          1.265,
+          1.028
+        ],
+        [
+          1.13,
+          0.998
+        ]
+      ]
+    },
+    {
+      "frame": 4091,
+      "mean": 148.8815,
+      "stddev": 65.0182,
+      "delta": 6.9995,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          1.912,
+          2.263
+        ],
+        [
+          1.345,
+          1.087
+        ],
+        [
+          1.303,
+          1.124
+        ]
+      ]
+    },
+    {
+      "frame": 4092,
+      "mean": 146.5179,
+      "stddev": 65.8911,
+      "delta": 6.3303,
+      "white_pct": 0.000208,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          2.534,
+          2.632
+        ],
+        [
+          1.302,
+          1.102
+        ],
+        [
+          1.416,
+          1.328
+        ]
+      ]
+    },
+    {
+      "frame": 4093,
+      "mean": 144.3042,
+      "stddev": 66.7579,
+      "delta": 5.4119,
+      "white_pct": 0.000625,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          2.744,
+          2.888
+        ],
+        [
+          1.429,
+          1.265
+        ],
+        [
+          1.651,
+          1.552
+        ]
+      ]
+    },
+    {
+      "frame": 4094,
+      "mean": 142.0005,
+      "stddev": 67.8647,
+      "delta": 5.3872,
+      "white_pct": 0.000625,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          3.375,
+          3.546
+        ],
+        [
+          1.472,
+          1.274
+        ],
+        [
+          2.005,
+          1.924
+        ]
+      ]
+    },
+    {
+      "frame": 4095,
+      "mean": 139.3407,
+      "stddev": 69.3042,
+      "delta": 6.6486,
+      "white_pct": 0.000833,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          3.8,
+          4.098
+        ],
+        [
+          1.438,
+          1.426
+        ],
+        [
+          1.73,
+          1.727
+        ]
+      ]
+    },
+    {
+      "frame": 4096,
+      "mean": 136.0315,
+      "stddev": 71.1264,
+      "delta": 8.0856,
+      "white_pct": 0.000208,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          3.468,
+          3.86
+        ],
+        [
+          1.452,
+          1.269
+        ],
+        [
+          1.709,
+          1.688
+        ]
+      ]
+    },
+    {
+      "frame": 4097,
+      "mean": 149.0271,
+      "stddev": 71.0306,
+      "delta": 18.5794,
+      "white_pct": 0.00125,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          2.388,
+          3.698
+        ],
+        [
+          0.984,
+          1.02
+        ],
+        [
+          1.381,
+          1.389
+        ]
+      ]
+    },
+    {
+      "frame": 4098,
+      "mean": 142.9259,
+      "stddev": 74.185,
+      "delta": 10.6127,
+      "white_pct": 0.000417,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          3.656,
+          4.236
+        ],
+        [
+          1.221,
+          1.029
+        ],
+        [
+          1.045,
+          1.006
+        ]
+      ]
+    },
+    {
+      "frame": 4099,
+      "mean": 136.1213,
+      "stddev": 77.0041,
+      "delta": 11.7713,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          3.693,
+          4.153
+        ],
+        [
+          1.291,
+          1.225
+        ],
+        [
+          1.347,
+          1.341
+        ]
+      ]
+    },
+    {
+      "frame": 4100,
+      "mean": 128.9461,
+      "stddev": 79.2229,
+      "delta": 12.6393,
+      "white_pct": 0.000625,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          4.465,
+          5.024
+        ],
+        [
+          1.433,
+          1.427
+        ],
+        [
+          2.289,
+          2.289
+        ]
+      ]
+    },
+    {
+      "frame": 4101,
+      "mean": 121.489,
+      "stddev": 80.6828,
+      "delta": 13.0369,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          5.291,
+          6.279
+        ],
+        [
+          1.664,
+          1.769
+        ],
+        [
+          2.743,
+          2.728
+        ]
+      ]
+    },
+    {
+      "frame": 4102,
+      "mean": 113.8316,
+      "stddev": 81.3342,
+      "delta": 13.2677,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          4.936,
+          6.123
+        ],
+        [
+          2.11,
+          1.973
+        ],
+        [
+          2.524,
+          2.714
+        ]
+      ]
+    },
+    {
+      "frame": 4103,
+      "mean": 106.922,
+      "stddev": 81.7313,
+      "delta": 12.9758,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          4.273,
+          5.032
+        ],
+        [
+          2.259,
+          1.99
+        ],
+        [
+          2.207,
+          1.885
+        ]
+      ]
+    },
+    {
+      "frame": 4104,
+      "mean": 99.3154,
+      "stddev": 80.9621,
+      "delta": 13.0081,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          4.637,
+          5.147
+        ],
+        [
+          2.138,
+          2.138
+        ],
+        [
+          1.74,
+          1.505
+        ]
+      ]
+    },
+    {
+      "frame": 4105,
+      "mean": 92.4398,
+      "stddev": 79.5631,
+      "delta": 12.441,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          4.43,
+          5.059
+        ],
+        [
+          2.379,
+          2.379
+        ],
+        [
+          1.286,
+          1.062
+        ]
+      ]
+    },
+    {
+      "frame": 4106,
+      "mean": 86.3628,
+      "stddev": 77.8316,
+      "delta": 11.79,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          4.719,
+          5.103
+        ],
+        [
+          2.773,
+          2.996
+        ],
+        [
+          0.918,
+          0.75
+        ]
+      ]
+    },
+    {
+      "frame": 4107,
+      "mean": 81.2883,
+      "stddev": 75.9173,
+      "delta": 11.132,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          4.594,
+          4.879
+        ],
+        [
+          4.244,
+          3.613
+        ],
+        [
+          1.023,
+          0.812
+        ]
+      ]
+    },
+    {
+      "frame": 4108,
+      "mean": 77.3751,
+      "stddev": 74.3132,
+      "delta": 10.5094,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          4.385,
+          4.534
+        ],
+        [
+          3.094,
+          3.094
+        ],
+        [
+          0.668,
+          0.521
+        ]
+      ]
+    },
+    {
+      "frame": 4109,
+      "mean": 77.332,
+      "stddev": 75.9608,
+      "delta": 9.2191,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          3.022,
+          3.166
+        ],
+        [
+          2.817,
+          2.989
+        ],
+        [
+          0.642,
+          0.544
+        ]
+      ]
+    },
+    {
+      "frame": 4110,
+      "mean": 73.574,
+      "stddev": 73.6324,
+      "delta": 8.9191,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          2.637,
+          2.654
+        ],
+        [
+          3.604,
+          3.577
+        ],
+        [
+          0.594,
+          0.441
+        ]
+      ]
+    },
+    {
+      "frame": 4111,
+      "mean": 70.7268,
+      "stddev": 71.7782,
+      "delta": 7.6633,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          2.244,
+          2.159
+        ],
+        [
+          3.819,
+          3.787
+        ],
+        [
+          0.561,
+          0.411
+        ]
+      ]
+    },
+    {
+      "frame": 4112,
+      "mean": 68.6221,
+      "stddev": 70.2947,
+      "delta": 6.4372,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          1.706,
+          1.666
+        ],
+        [
+          3.649,
+          3.38
+        ],
+        [
+          0.602,
+          0.439
+        ]
+      ]
+    },
+    {
+      "frame": 4113,
+      "mean": 66.954,
+      "stddev": 68.9337,
+      "delta": 5.5588,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          1.648,
+          1.592
+        ],
+        [
+          3.831,
+          3.86
+        ],
+        [
+          0.552,
+          0.46
+        ]
+      ]
+    },
+    {
+      "frame": 4114,
+      "mean": 65.5678,
+      "stddev": 67.647,
+      "delta": 5.0079,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          1.587,
+          1.523
+        ],
+        [
+          4.293,
+          4.293
+        ],
+        [
+          0.658,
+          0.561
+        ]
+      ]
+    },
+    {
+      "frame": 4115,
+      "mean": 65.3871,
+      "stddev": 67.4107,
+      "delta": 4.5927,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          1.956,
+          1.856
+        ],
+        [
+          4.245,
+          3.977
+        ],
+        [
+          0.867,
+          0.778
+        ]
+      ]
+    },
+    {
+      "frame": 4116,
+      "mean": 64.6288,
+      "stddev": 66.3864,
+      "delta": 4.4084,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          2.023,
+          1.982
+        ],
+        [
+          3.228,
+          3.223
+        ],
+        [
+          0.68,
+          0.525
+        ]
+      ]
+    },
+    {
+      "frame": 4117,
+      "mean": 64.1661,
+      "stddev": 65.5922,
+      "delta": 4.1345,
+      "white_pct": 0.0,
+      "regions": 4,
+      "boundary_gradients": [
+        [
+          1.905,
+          1.86
+        ],
+        [
+          3.041,
+          3.057
+        ],
+        [
+          0.745,
+          0.567
+        ]
+      ]
+    },
+    {
+      "frame": 4118,
+      "mean": 63.8996,
+      "stddev": 64.9944,
+      "delta": 3.7853,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          3.215,
+          3.215
+        ]
+      ]
+    },
+    {
+      "frame": 4119,
+      "mean": 63.8816,
+      "stddev": 64.5594,
+      "delta": 3.5705,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.748,
+          2.712
+        ]
+      ]
+    },
+    {
+      "frame": 4120,
+      "mean": 63.9303,
+      "stddev": 64.252,
+      "delta": 3.2159,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.628,
+          2.628
+        ]
+      ]
+    },
+    {
+      "frame": 4121,
+      "mean": 63.9779,
+      "stddev": 64.0554,
+      "delta": 2.7595,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.527,
+          2.709
+        ]
+      ]
+    },
+    {
+      "frame": 4122,
+      "mean": 65.2654,
+      "stddev": 65.0362,
+      "delta": 2.6661,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.838,
+          2.72
+        ]
+      ]
+    },
+    {
+      "frame": 4123,
+      "mean": 65.0877,
+      "stddev": 64.7419,
+      "delta": 1.2875,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.723,
+          2.694
+        ]
+      ]
+    },
+    {
+      "frame": 4124,
+      "mean": 64.8808,
+      "stddev": 64.488,
+      "delta": 0.8707,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.828,
+          2.713
+        ]
+      ]
+    },
+    {
+      "frame": 4125,
+      "mean": 64.7475,
+      "stddev": 64.2976,
+      "delta": 0.7411,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.854,
+          2.803
+        ]
+      ]
+    },
+    {
+      "frame": 4126,
+      "mean": 64.6496,
+      "stddev": 64.1573,
+      "delta": 0.7423,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.786,
+          2.776
+        ]
+      ]
+    },
+    {
+      "frame": 4127,
+      "mean": 64.5921,
+      "stddev": 64.0534,
+      "delta": 0.6496,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.799,
+          2.739
+        ]
+      ]
+    },
+    {
+      "frame": 4128,
+      "mean": 64.5153,
+      "stddev": 63.9302,
+      "delta": 0.7365,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.843,
+          2.814
+        ]
+      ]
+    },
+    {
+      "frame": 4129,
+      "mean": 64.4791,
+      "stddev": 63.8497,
+      "delta": 0.6374,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.857,
+          2.843
+        ]
+      ]
+    },
+    {
+      "frame": 4130,
+      "mean": 64.4457,
+      "stddev": 63.758,
+      "delta": 0.7245,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.793,
+          2.758
+        ]
+      ]
+    },
+    {
+      "frame": 4131,
+      "mean": 64.4432,
+      "stddev": 63.7144,
+      "delta": 0.629,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.684,
+          2.668
+        ]
+      ]
+    },
+    {
+      "frame": 4132,
+      "mean": 64.4258,
+      "stddev": 63.6518,
+      "delta": 0.7294,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.719,
+          2.69
+        ]
+      ]
+    },
+    {
+      "frame": 4133,
+      "mean": 66.9986,
+      "stddev": 65.8837,
+      "delta": 2.8285,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.178,
+          2.207
+        ]
+      ]
+    },
+    {
+      "frame": 4134,
+      "mean": 66.418,
+      "stddev": 65.3226,
+      "delta": 1.0568,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.296,
+          2.296
+        ]
+      ]
+    },
+    {
+      "frame": 4135,
+      "mean": 66.069,
+      "stddev": 64.9703,
+      "delta": 0.7619,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.491,
+          2.317
+        ]
+      ]
+    },
+    {
+      "frame": 4136,
+      "mean": 65.7577,
+      "stddev": 64.6547,
+      "delta": 0.8475,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.43,
+          2.316
+        ]
+      ]
+    },
+    {
+      "frame": 4137,
+      "mean": 65.5133,
+      "stddev": 64.4207,
+      "delta": 0.7241,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.483,
+          2.394
+        ]
+      ]
+    },
+    {
+      "frame": 4138,
+      "mean": 65.3083,
+      "stddev": 64.2093,
+      "delta": 0.7837,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.592,
+          2.48
+        ]
+      ]
+    },
+    {
+      "frame": 4139,
+      "mean": 65.1702,
+      "stddev": 64.0328,
+      "delta": 0.7398,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.528,
+          2.443
+        ]
+      ]
+    },
+    {
+      "frame": 4140,
+      "mean": 65.0416,
+      "stddev": 63.9035,
+      "delta": 0.7506,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.548,
+          2.534
+        ]
+      ]
+    },
+    {
+      "frame": 4141,
+      "mean": 64.9669,
+      "stddev": 63.8031,
+      "delta": 0.6583,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.649,
+          2.649
+        ]
+      ]
+    },
+    {
+      "frame": 4142,
+      "mean": 64.9086,
+      "stddev": 63.7046,
+      "delta": 0.7772,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.825,
+          2.769
+        ]
+      ]
+    },
+    {
+      "frame": 4143,
+      "mean": 64.9654,
+      "stddev": 63.7003,
+      "delta": 0.994,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.935,
+          2.85
+        ]
+      ]
+    },
+    {
+      "frame": 4144,
+      "mean": 65.1145,
+      "stddev": 63.734,
+      "delta": 1.6181,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          3.002,
+          2.869
+        ]
+      ]
+    },
+    {
+      "frame": 4145,
+      "mean": 66.3431,
+      "stddev": 64.6597,
+      "delta": 2.7256,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.914,
+          2.808
+        ]
+      ]
+    },
+    {
+      "frame": 4146,
+      "mean": 66.6981,
+      "stddev": 64.7457,
+      "delta": 2.8237,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.942,
+          2.747
+        ]
+      ]
+    },
+    {
+      "frame": 4147,
+      "mean": 67.3936,
+      "stddev": 64.9257,
+      "delta": 3.8663,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.647,
+          2.589
+        ]
+      ]
+    },
+    {
+      "frame": 4148,
+      "mean": 68.4666,
+      "stddev": 65.1589,
+      "delta": 5.0489,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.415,
+          2.415
+        ]
+      ]
+    },
+    {
+      "frame": 4149,
+      "mean": 69.986,
+      "stddev": 65.4702,
+      "delta": 6.2999,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.289,
+          2.327
+        ]
+      ]
+    },
+    {
+      "frame": 4150,
+      "mean": 71.9729,
+      "stddev": 65.8388,
+      "delta": 7.3403,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          2.459,
+          2.539
+        ]
+      ]
+    },
+    {
+      "frame": 4151,
+      "mean": 74.7776,
+      "stddev": 66.4202,
+      "delta": 8.4277,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          1.796,
+          1.917
+        ]
+      ]
+    },
+    {
+      "frame": 4152,
+      "mean": 77.1741,
+      "stddev": 66.4475,
+      "delta": 8.844,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          1.833,
+          1.978
+        ]
+      ]
+    },
+    {
+      "frame": 4153,
+      "mean": 79.3846,
+      "stddev": 66.538,
+      "delta": 8.8967,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          1.681,
+          1.751
+        ]
+      ]
+    },
+    {
+      "frame": 4154,
+      "mean": 81.4459,
+      "stddev": 66.8255,
+      "delta": 8.5575,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          1.492,
+          1.443
+        ]
+      ]
+    },
+    {
+      "frame": 4155,
+      "mean": 83.2781,
+      "stddev": 67.361,
+      "delta": 7.835,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          1.335,
+          1.393
+        ]
+      ]
+    },
+    {
+      "frame": 4156,
+      "mean": 84.7338,
+      "stddev": 67.9617,
+      "delta": 6.7846,
+      "white_pct": 0.0,
+      "regions": 2,
+      "boundary_gradients": [
+        [
+          1.441,
+          1.49
+        ]
+      ]
+    }
+  ]
+}

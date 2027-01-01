@@ -1,0 +1,105 @@
+{
+  "date": "2027-01-01T16:26:44.744005+00:00",
+  "version": "v001.10",
+  "project": "SPACEX_FLEET",
+  "mode": "fast",
+  "scope": "Source binding and preflight. Full-run measurements are in the native timing trace. Later reusable template corrections do not change the sealed film.",
+  "device": "Apple M5 Pro",
+  "probes": "skill-probe.json",
+  "files_at_validation": {
+    "SKILL.md": "5662417352c929391e529938a4beab5d14f236397987f9ea6f856c26aee9a98a",
+    "agents/openai.yaml": "edce0a2960c1afc387fd11761d8f1200fbb119ac4c11a23d2a95b395ab716898",
+    "assets/MetalExposure.h": "4cff0145319379a0e1d4d55b4d2defd1af04224bb9c439837de3b212879e3586",
+    "assets/MetalExposure.metal": "0f7f2adb85b2a8fe576eefe78e60bfe109c24002de1bc30fd62020d4f07e7f87",
+    "assets/MetalGuides.metal": "8afdd045d1abb51af222b862d1aa9a822b220318648e163b0abe6ef65df5d142",
+    "assets/MetalHistory.h": "c6086a4f9244e74dc50635602b4477c260ab8cf2fd05b2334e9e4e0f12964aa1",
+    "assets/MetalShutter.metal": "238e121f94fa28be0f9a40107518c2c46309b9a6a9f21396cf9464ad4c176069",
+    "assets/MetalVisibility.metal": "2e597996919ec70f5000b2c2ab235c13b69b5bf20464be4a73ae97cb94e8d612",
+    "references/modes.md": "1b0b5b682d1c05cda51aba29f92af7c1bd16ca9fda56395725f9bfaa3875e2c2",
+    "references/pipeline.md": "b8cc1ce511d2cfeaeb8566be73bebdd1e36348407e3f311155fda3cb7a051a5c",
+    "references/plumes.md": "4de100a99ce1927a51d563927d46973404e1088ca0ccb6c6e220ede5167773fc",
+    "scripts/check-exposures.h": "d3496c69cb8b7d3197d8d46ab57b9ba400ec37d2a650aa68fda40528c1822952",
+    "scripts/check-rays.metal": "7895ddcb4f416585a52738127f3efab6d61642fd8b35a4c3c19e31a6a1693cbc",
+    "scripts/compare.py": "c854ca9f18345a696a9f82e73c8a897004664e4a65ca1640c702583b77085400",
+    "scripts/probe.mm": "a6b883d6ca0a5f37ee244cb2cfd9e71c60626bc7e15ec64a347e5cb9ce1e4672",
+    "scripts/probe.sh": "cde3b8603d9c1a1cf4f2ef019ea8c71f04f6212937b9d14f1d72ac2042ea180f",
+    "scripts/timings.py": "943798062f20191c81a8537ed1f0310b249b0ab2bec726c9b1fca8e9ee029bb9"
+  },
+  "identical_shared_assets": [
+    "MetalGuides.metal",
+    "MetalHistory.h"
+  ],
+  "template_delta": {
+    "version": "05c398dcc57edc2e5a757a1a90933f948f5905a635c0d66c2d09b2bb3f9bbfae",
+    "shared": "238e121f94fa28be0f9a40107518c2c46309b9a6a9f21396cf9464ad4c176069",
+    "reason": "Shared template tests depth for each bilinear contributor at a silhouette. Film source retains the original point-depth rejection. See shutter-edges.json."
+  },
+  "inherited_unchanged": {
+    "input_count": 20,
+    "parent": "v001.9",
+    "files": {
+      "production/MetalGuides.metal": "8afdd045d1abb51af222b862d1aa9a822b220318648e163b0abe6ef65df5d142",
+      "production/MetalHistory.h": "c6086a4f9244e74dc50635602b4477c260ab8cf2fd05b2334e9e4e0f12964aa1",
+      "production/acceleration.h": "9407458de96ccd45dfb2e22edc188397c45f7fa9b896a82484fa686c37e13a70",
+      "production/audit.py": "55976548e88c9fe57cb3886fc4c712a1288c2b178892b2dc710cd396d6dc9d85",
+      "production/captions.h": "78fec3feb1c7e967c2edbc54d84a8392fd1db9055ee8a2e2dca20497ea10f2e8",
+      "production/chapters.h": "6297ebe8a3ea2dd400c062a2dd4436366dc65012aa5d6a794ba2502322eae807",
+      "production/chapters.swift": "eb9bd93370787f8829409e67cb1935b4f7550ef327075ba8cebd2dc03ab9dede",
+      "production/compare.py": "b4f21e4e48eebba4da44375531b80121e74086b112a089d7b79825ad571d1c3b",
+      "production/components.mjs": "1215f27a7322c4873089bf423e4e82ec602411eef8b85dfd5a98d5a0178eec15",
+      "production/cuts.txt": "7416ce8719417954869d54738a0005a641f61ac70c548ea4c7915bb0536bd89f",
+      "production/direction.h": "32f9be80143603975ac8b2758a2b5f985b8db534876033c9cf3c569ee33435ef",
+      "production/dragon-insets.h": "09a1d6af9a69832052338dfe858e28534b8b8995492acf2e8473a9b6f5f4583e",
+      "production/dragon.h": "532ba4044cc17b1e298ade14c99546c923f61557aa2552a94c3e0fc1a6b6ca96",
+      "production/falcon-insets.h": "6c251ba2b6fcf973ab6016ba64056433d22e8a83bbb586aead5cf81b31aa174f",
+      "production/falcon.h": "1dd41acfeb95195a12afa32ecc2806fa7d390a7d804e924582b2c6179b1cf253",
+      "production/fittings.mjs": "fff373a8cf173d6789964475970ee830580114323250c13d36bdfd61610d31fb",
+      "production/graphics.h": "b8d510fcc54545e7a180d136f3ba2d83633281d9de40c599362c4a2a971d380c",
+      "production/heavy-close.h": "73445c97e40129f7d9b46aa9d572f44b2af9b27538943b39ee36dd6d82c3e12a",
+      "production/legends.h": "11b92278f578f6286db94683046128cd984cdc784f07517db94d5c2db4ebd5ca",
+      "production/mission-insets.h": "b17aceffe0f9a152ced214a2023691fd56e9fef1be1e7f993882f36a72b87964",
+      "production/mission.h": "c417dc7351b9aaffc9d531ab4cd6016905ae434dd5863c8142002ba0a543d6ec",
+      "production/orbital-close.h": "f1b4a87257d725267c2a75e50ada8c4ff076fc3197b5835dc624c585e2c24774",
+      "production/plates.h": "f4bd9aa224f58f93e255c5e70501cf5196e7aa8f8575b99b64fba5c5f505d909",
+      "production/playback.swift": "67db4c5f443d8d32b6857dfd1a932be93f219ffd9881506b4516169f1f693606",
+      "production/plumes.h": "a443801b58031fa9de980883b811a91619dc2c99a2eb887dc739d054e48da317",
+      "production/score.py": "00a3c03812a219d591f389d49b9943e4c58c980afaaeb89a539330246aa14384",
+      "production/shots.h": "11c42ce1b4d7dd3cd35b5c6e540e3bfb2de14608bf3a47e7485badd616a3fca0",
+      "production/starship-close.h": "74ea4e9f8c249a9590060b5b9a202aa29722acd0a9f3b1df744a4165e9715cb1",
+      "production/steel-insets.h": "d3000c7a8a4d66837a9817a6cff6658e064a595b38c2d9d85d974e2ba8cf3057",
+      "production/steel.h": "17a6bc4bb3ee93771f659b8ff60f8145c2db000f9952b7e7f92685f00a452b70",
+      "production/timing.h": "f9c824fe2c56c79603f655672cb3d67061c0f3ddfddd3ba26d1b96d0d7e165e7",
+      "data/chapters.json": "18153a702bc5464ffd7ea603181cd9c4543be8bd8b3d1dea75c96fc1538be203",
+      "data/components.json": "d2a2a6f851cf852eb5384bbb456d681ce289e5b0d6091532d810820c8f9e897d",
+      "data/engine-layouts.json": "87eb066ef252eceb9a6f3fadeedae166a74382d3e90bb056a67d869c171a84f5",
+      "data/finish-classes.json": "ff1b23f438524e85079a7cdde85b1afbb2da523413042c28a9d27f03bf68cd0c",
+      "data/finishes.json": "e1d4143b218a17040e6ecd81fdd8de1687cbea89bfc8ef1c86773a526d95590d",
+      "data/fittings.json": "07aa4871328a9a822d7812e65c27c0bb2574f94d1b3852ccfa747dc238a78c5b",
+      "data/geometry.json": "64d56e1bab805e539e0bc98251ca211deecffda06e3c257d920a5f43e94203d4",
+      "data/inventory.json": "08b00837f3dcbb382b0891894e50a4e7ccb65ce78c1fdc0fa228163708d3bc65",
+      "data/score.json": "7d5d09e9ba04b881a52513465a93871e352ee67c5b7d9f5ff1d02dc0bd387d54",
+      "data/tempo.json": "1b3a0e148b50d91b5e913b1dcb836491206b84b3b2b012c8f9367987995d3e2b"
+    }
+  },
+  "native_camera_tests": [
+    "Camera/jet shutter samples: 5837",
+    "Frames: primary=5837, insert1=1129, insert2=532, background=913"
+  ],
+  "preflight": {
+    "stress": "stress-inspection.json",
+    "cadence": "72 frames at 60/1",
+    "keyframes": [
+      0,
+      36
+    ],
+    "chapters_synthetic": "All 11 chapter seeks align with random access frames.",
+    "guard_sample": "6 samples hvc1 Main 10 yuv420p10le bt709"
+  },
+  "pacing": {
+    "shots": 58,
+    "accents": 28,
+    "observation_windows": 9,
+    "min_hold_seconds": 2.3667,
+    "max_hold_seconds": 4.0667
+  }
+}

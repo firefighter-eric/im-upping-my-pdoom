@@ -1,0 +1,94 @@
+{
+  "groups" : [
+    {
+      "match" : true,
+      "seconds" : 16.483333333333334,
+      "start" : 0,
+      "titles" : [
+        "猎鹰一号"
+      ]
+    },
+    {
+      "match" : true,
+      "seconds" : 7.2000000000000002,
+      "start" : 16.483333333333334,
+      "titles" : [
+        "猎鹰九号"
+      ]
+    },
+    {
+      "match" : true,
+      "seconds" : 10.800000000000001,
+      "start" : 23.683333333333334,
+      "titles" : [
+        "重型猎鹰"
+      ]
+    },
+    {
+      "match" : true,
+      "seconds" : 6.4000000000000004,
+      "start" : 34.483333333333334,
+      "titles" : [
+        "龙飞船"
+      ]
+    },
+    {
+      "match" : true,
+      "seconds" : 5.5999999999999996,
+      "start" : 40.883333333333333,
+      "titles" : [
+        "星链"
+      ]
+    },
+    {
+      "match" : true,
+      "seconds" : 6.4000000000000004,
+      "start" : 46.483333333333334,
+      "titles" : [
+        "星舰原型"
+      ]
+    },
+    {
+      "match" : true,
+      "seconds" : 5.5999999999999996,
+      "start" : 52.883333333333333,
+      "titles" : [
+        "星舰"
+      ]
+    },
+    {
+      "match" : true,
+      "seconds" : 9.5999999999999996,
+      "start" : 58.483333333333334,
+      "titles" : [
+        "猛禽发动机"
+      ]
+    },
+    {
+      "match" : true,
+      "seconds" : 8.4000000000000004,
+      "start" : 68.083333333333329,
+      "titles" : [
+        "发射与分级"
+      ]
+    },
+    {
+      "match" : true,
+      "seconds" : 11.6,
+      "start" : 76.483333333333334,
+      "titles" : [
+        "两级回收"
+      ]
+    },
+    {
+      "match" : true,
+      "seconds" : 9.1999999999999993,
+      "start" : 88.083333333333329,
+      "titles" : [
+        "总览"
+      ]
+    }
+  ],
+  "method" : "AVURLAsset.loadChapterMetadataGroups",
+  "verified" : true
+}

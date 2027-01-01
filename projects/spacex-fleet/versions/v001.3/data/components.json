@@ -1,0 +1,622 @@
+{
+  "merlin": {
+    "from": "one",
+    "filter": "\\/merlin-1c\\/",
+    "primitives": 20,
+    "islands": 139,
+    "creases": 6148,
+    "triangles": 49100,
+    "origin": [
+      0,
+      1.2302500009536743,
+      0
+    ],
+    "size": [
+      1.564,
+      2.4605,
+      1.564
+    ],
+    "sha256": "f221b35ba4cd8c604421fef198e7716e5d36829e1be21393b5d818866b0dd192",
+    "layers_sha256": "156c306a85651ff37920fc2d41321cd70c18b3a9994912c5453450017ee4438c"
+  },
+  "pump": {
+    "from": "one",
+    "filter": "merlin-pump-and-exhaust",
+    "primitives": 9,
+    "islands": 88,
+    "creases": 2788,
+    "triangles": 28932,
+    "origin": [
+      0.000047713518142700195,
+      1.4199942648410797,
+      0.059341102838516235
+    ],
+    "size": [
+      1.2356,
+      1.734,
+      0.6247
+    ],
+    "sha256": "98419305b265110fcacea164b0a7b52aba8cc63602d07ec9c7bb7de763a8606e",
+    "layers_sha256": "8f6f4ba5ce018e843aef32da3d3a2c69dc17daba0bdc0ed6d511caf59d2756f4"
+  },
+  "kestrel": {
+    "from": "one",
+    "filter": "\\/kestrel\\/",
+    "primitives": 12,
+    "islands": 56,
+    "creases": 3480,
+    "triangles": 23928,
+    "origin": [
+      0,
+      14.649847030639648,
+      0
+    ],
+    "size": [
+      1.0398,
+      1.5677,
+      1.0398
+    ],
+    "sha256": "66372e4e378fe21b8cf2386d7f7fcf05e03028d1ee4388f8cbe4a984d8037529",
+    "layers_sha256": "f5393a073f0ea6b6f36008f87a2acf6786a90545ea7da8b13759fac321a9fab4"
+  },
+  "box": {
+    "from": "square",
+    "filter": "\\/merlin-1c\\/",
+    "primitives": 153,
+    "islands": 1026,
+    "creases": 46836,
+    "triangles": 407916,
+    "origin": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      3.1004,
+      2.287,
+      3.1676
+    ],
+    "sha256": "5461dbf99fd1f55e0fd9b741e7ae29c6b4198c0fc773682c8d9408a3959455b0",
+    "layers_sha256": "1d238d519a1518236345ac04b5d9acc43841246b1ceab5a59cd2f438b8af2e20"
+  },
+  "md": {
+    "from": "nine",
+    "filter": "\\/merlin-1d-01\\/",
+    "primitives": 15,
+    "islands": 54,
+    "creases": 3188,
+    "triangles": 24164,
+    "origin": [
+      0,
+      0.8750540614128113,
+      -0.015003487467765808
+    ],
+    "size": [
+      0.896,
+      1.7501,
+      0.926
+    ],
+    "sha256": "846d198c12a5c5a3d16cd2c45e88d6caa7ae93712e5b6c04d2c176eac8feada7",
+    "layers_sha256": "0a83a8fe3fc06dc3b63d9839a24791c47a79f0f0bb3df5d708b6bd09637b7911"
+  },
+  "octa": {
+    "from": "nine",
+    "filter": "\\/merlin-1d\\/|\\/octaweb",
+    "primitives": 141,
+    "islands": 755,
+    "creases": 36060,
+    "triangles": 235968,
+    "origin": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      3.7,
+      3.415,
+      3.7
+    ],
+    "sha256": "02600ddf000566fbfee956573aa4a9866a173b6bea6b435a8d46d3258e477422",
+    "layers_sha256": "da6fdcde53549bb3318b1e4b853aa2c8548b6b5280a6a04bee223e45349e808f"
+  },
+  "fin": {
+    "from": "nine",
+    "filter": "\\/grid-fin-1\\/",
+    "primitives": 4,
+    "islands": 49,
+    "creases": 972,
+    "triangles": 1260,
+    "origin": [
+      1.4085566997528076,
+      41.76400184631348,
+      1.40855672955513
+    ],
+    "size": [
+      1.0992,
+      2.018,
+      1.0992
+    ],
+    "sha256": "929e1c333c003725c33dce5c59394c978860b372ec9a8f8891a905109f42f567",
+    "layers_sha256": "788814d2becc8e375a3a5c682ffe11f64824ef815d75397a00fe34d38a2587c8"
+  },
+  "leg": {
+    "from": "nine",
+    "filter": "\\/landing-leg-1\\/|\\/leg-brace-1\\/",
+    "primitives": 10,
+    "islands": 36,
+    "creases": 1100,
+    "triangles": 4872,
+    "origin": [
+      1.3412930220365524,
+      7.041072726249695,
+      1.3412930965423584
+    ],
+    "size": [
+      1.7439,
+      8.1979,
+      1.7439
+    ],
+    "sha256": "28505dffa14b5d6bef92796ad52b03b5ddd673350148b5baa8417264ea8dca31",
+    "layers_sha256": "c90507a7a349bc2758969256e918e035592011a4ba7c54bb71b852136b480301"
+  },
+  "mvac": {
+    "from": "nine",
+    "filter": "\\/merlin-vacuum\\/",
+    "primitives": 11,
+    "islands": 74,
+    "creases": 3888,
+    "triangles": 26616,
+    "origin": [
+      0,
+      45.75583457946777,
+      0
+    ],
+    "size": [
+      2.893,
+      3.9517,
+      2.893
+    ],
+    "sha256": "88757aa0a111b9329c8ac28d60e766ac1934fcd2c1a1d7ee3fa3065bcf5340f1",
+    "layers_sha256": "b7767a4a569064123b5eaa36ec50de3e911fcc52b99924dc313487dfd1dd5468"
+  },
+  "twentyseven": {
+    "from": "heavy",
+    "filter": "\\/merlin-1d\\/|\\/octaweb",
+    "primitives": 423,
+    "islands": 2265,
+    "creases": 108180,
+    "triangles": 707904,
+    "origin": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      12.2,
+      3.415,
+      3.7
+    ],
+    "sha256": "b9486fef763410022c1ea5f4ee86614449fd9568a7d535ba4d11c972322ce87d",
+    "layers_sha256": "9b50c0a719ac4fc34f0305dceeb6d88158d4a543a8d04a8a8c926d46f94b3542"
+  },
+  "cbm": {
+    "from": "cargo",
+    "filter": "cbm-ring|berthing-hatch-foil|grapple-fixture",
+    "primitives": 25,
+    "islands": 671,
+    "creases": 20051,
+    "triangles": 79688,
+    "origin": [
+      0,
+      4.757500052452087,
+      0.4557133913040161
+    ],
+    "size": [
+      2.0391,
+      2.443,
+      2.9506
+    ],
+    "sha256": "c7a73d0af80d6a5d5c0f93ad305a2d77d73be0c6391bf913a625dfe6940f35c5",
+    "layers_sha256": "f9a73f6c4095dac2bf0e7d9bed1b2f6e4b0965151f6635c72917f84149899c53"
+  },
+  "dock": {
+    "from": "crew",
+    "filter": "\\/docking-system\\/",
+    "primitives": 27,
+    "islands": 279,
+    "creases": 12536,
+    "triangles": 53320,
+    "origin": [
+      0,
+      6.9024999141693115,
+      -0.03350001573562622
+    ],
+    "size": [
+      2.24,
+      0.759,
+      2.307
+    ],
+    "sha256": "57f199c64da34e21b382f2822a8e569c2b8ec08070d48a673497936579903498",
+    "layers_sha256": "1332eaeeddd996a5d2ac79cb11ce5721bbbaf3af4d59fc64941596d5f747b2e1"
+  },
+  "cap": {
+    "from": "crew",
+    "filter": "\\/dragon-capsule\\/",
+    "primitives": 80,
+    "islands": 1184,
+    "creases": 58134,
+    "triangles": 317335,
+    "origin": [
+      0,
+      5.8500001430511475,
+      0
+    ],
+    "size": [
+      3.8794,
+      4.5,
+      3.8794
+    ],
+    "sha256": "5d2a852e1a8ce2883c4160b98fa38aa0388a9136dbc7b58d6324352b8ff0dd53",
+    "layers_sha256": "5b509c6f5d3c1c812e55251a81388204dd3cf10015d6a0894fabacb4d7dfd460"
+  },
+  "panel": {
+    "from": "link",
+    "filter": "\\/solar-pair\\/",
+    "primitives": 470,
+    "islands": 43106,
+    "creases": 667984,
+    "triangles": 813816,
+    "origin": [
+      0,
+      2.5350006222724915,
+      -0.3041001781821251
+    ],
+    "size": [
+      31.992,
+      4.1,
+      0.3182
+    ],
+    "sha256": "acf986be183d5e935a3d53ac96247a70e7dc5bdbee45b7040d92c90dd9b8a542",
+    "layers_sha256": "af35b56f3ff9e04fcaabcb2694efd2394db74b45437ed2feeb7a8e56510f294d"
+  },
+  "bus": {
+    "from": "link",
+    "filter": "^(?!.*solar-pair)",
+    "primitives": 204,
+    "islands": 1512,
+    "creases": 55343,
+    "triangles": 255044,
+    "origin": [
+      -0.07486355304718018,
+      2.6220001303590834,
+      -0.07124989479780197
+    ],
+    "size": [
+      5.9263,
+      5.23,
+      0.5955
+    ],
+    "sha256": "8070560281f7b69b4f1730f74856d27df65b2c7837cc56bb495f507c7acbc7be",
+    "layers_sha256": "54820c549d5c9ca05f4616333bc8be56cc16d77ed3039c5e888fcd86bce41420"
+  },
+  "laser": {
+    "from": "link",
+    "filter": "forward-laser-1",
+    "primitives": 16,
+    "islands": 74,
+    "creases": 2834,
+    "triangles": 13916,
+    "origin": [
+      -0.9179999828338623,
+      4.6625001430511475,
+      0.018499694764614105
+    ],
+    "size": [
+      0.369,
+      0.298,
+      0.253
+    ],
+    "sha256": "011c65dd18d921e41e10b80adca1936747595763a8353a5001362e36ea618b22",
+    "layers_sha256": "132bcb2164bfb999875fd462eb920e53728551c67e2313493d32d6923bc7f9dc"
+  },
+  "ceramic": {
+    "from": "ship",
+    "filter": "s43-row-",
+    "primitives": 165,
+    "islands": 34514,
+    "creases": 310626,
+    "triangles": 276112,
+    "origin": [
+      0,
+      25.642000464722514,
+      1.0039262771606445
+    ],
+    "size": [
+      9.1179,
+      51.2375,
+      7.1101
+    ],
+    "sha256": "61e5de111442f4a61196e3e6bb8b4b39fcb17fa97f36125fa1277600a022bb89",
+    "layers_sha256": "31aa6a1b921fb139f32bf15bcb6358b30efc0fc702ac4a35462a0366932d5434"
+  },
+  "sbay": {
+    "from": "ship",
+    "filter": "raptor-ship|rvac-ship|s43-engine",
+    "primitives": 104,
+    "islands": 705,
+    "creases": 26740,
+    "triangles": 267400,
+    "origin": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      8.918,
+      3.5215,
+      8.918
+    ],
+    "sha256": "6e5c07602792491721f33b1179e7e126c99e2ae9c2a63e1d25e60d2752000522",
+    "layers_sha256": "a21c5ab51b6bca86714082eff1ef5ed84d62c194768fc359b20008c38fe79580"
+  },
+  "hatch": {
+    "from": "ship",
+    "filter": "s43-payload-port",
+    "primitives": 222,
+    "islands": 970,
+    "creases": 28276,
+    "triangles": 51632,
+    "origin": [
+      0,
+      34.86174964904785,
+      -0.032000064849853516
+    ],
+    "size": [
+      9.0035,
+      3.4115,
+      9.068
+    ],
+    "sha256": "bbb28a2d171c84d3a37e4d07fbe703ca07d17528f55e15dcbb4d78f03c857b7c",
+    "layers_sha256": "edf829b4565226173030ad35d3b2a3180a4125f46e06785d1590831d024d4d67"
+  },
+  "shoe": {
+    "from": "ship",
+    "filter": "s43-pin-starboard",
+    "primitives": 8,
+    "islands": 65,
+    "creases": 1755,
+    "triangles": 2484,
+    "origin": [
+      4.8975489139556885,
+      39.18550109863281,
+      -2.9802322387695312e-8
+    ],
+    "size": [
+      1.4684,
+      1.389,
+      1.352
+    ],
+    "sha256": "eacadd2dbb6ad4323eb231b08658670336f98997a501c7dce105078ced0352d9",
+    "layers_sha256": "c946dad65673ad5ddd02565ce8b3e492e7788713f22e953a2ad3f26942f9114b"
+  },
+  "rbank": {
+    "from": "boost",
+    "filter": "raptor-booster|block-three-engine-sockets|thrust-shield",
+    "primitives": 368,
+    "islands": 3280,
+    "creases": 125068,
+    "triangles": 1182800,
+    "origin": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      9.8184,
+      3.113,
+      9.8184
+    ],
+    "sha256": "ba565834e92ff632264878965b35d0f9a0c9cccd86b2a763c6bef986654441c2",
+    "layers_sha256": "5845c7fb3024819cad3f1d3805549dbfb3c5f3a401c05d04cc708f5e59450537"
+  },
+  "truss": {
+    "from": "boost",
+    "filter": "\\/integral-interstage\\/",
+    "primitives": 104,
+    "islands": 309,
+    "creases": 12852,
+    "triangles": 47092,
+    "origin": [
+      0,
+      70.36375045776367,
+      0
+    ],
+    "size": [
+      9.3156,
+      3.8725,
+      9.3156
+    ],
+    "sha256": "a58ec7544a912ba07a2d8f149602b1bbdee97355c6f9c5ce6f84a74af6c897b7",
+    "layers_sha256": "0d7cae8d39b1c9d8da90c1bfee103cdecff817b4ae8c2f6798baf31ccdd3c141"
+  },
+  "bfin": {
+    "from": "boost",
+    "filter": "grid-fin-hinge-1\\/",
+    "primitives": 11,
+    "islands": 67,
+    "creases": 3908,
+    "triangles": 7168,
+    "origin": [
+      6.566500663757324,
+      66.13774871826172,
+      -2.980232238769531e-7
+    ],
+    "size": [
+      4.421,
+      3.0115,
+      3.654
+    ],
+    "sha256": "b5ace06e0e80b686a21d704f7b4b3242f0a3d97ff8242b61100bda993db30685",
+    "layers_sha256": "124fc86919fdf2a9c6d98d804baa51537071848aac8a55f2ef1ec7940bc2f0ec"
+  },
+  "rail": {
+    "from": "arms",
+    "filter": "cs-starboard\\/.*cs-landing-rail",
+    "primitives": 125,
+    "islands": 1142,
+    "creases": 38764,
+    "triangles": 201744,
+    "origin": [
+      5.362765789031982,
+      17.920000076293945,
+      5
+    ],
+    "size": [
+      1.3815,
+      1.36,
+      20.475
+    ],
+    "sha256": "c1e1cb2bd023b6602486921c2b5d3cef88f3a8baec8c3fa24417e1b2f935e58e",
+    "layers_sha256": "f39f547f6b6c8fcdd65d3b077b798dd7749a333c17488a963c74e9e4c0c55f92"
+  },
+  "r1": {
+    "from": "gallery",
+    "filter": "eg-exhibit-1\\/",
+    "primitives": 35,
+    "islands": 770,
+    "creases": 20652,
+    "triangles": 97796,
+    "origin": [
+      -2.2831628918647766,
+      2.5192887783050537,
+      -4.818448543548584
+    ],
+    "size": [
+      1.1899,
+      2.9846,
+      1.1899
+    ],
+    "sha256": "3c80895029708866ac6d4d84e67780d5d0503f708dea3501d46f30082849abbb",
+    "layers_sha256": "2fc288abaffb766878c21e585b2f0bb289f2343186e8505e76f6def45872b40b"
+  },
+  "r2": {
+    "from": "gallery",
+    "filter": "eg-exhibit-2\\/",
+    "primitives": 50,
+    "islands": 524,
+    "creases": 13658,
+    "triangles": 74464,
+    "origin": [
+      -0.4041999951004982,
+      2.4299999475479126,
+      -3.0945000648498535
+    ],
+    "size": [
+      1.1899,
+      2.806,
+      1.1899
+    ],
+    "sha256": "ffa5281b4c22f8979e20d2f641ce788414acff1d525e9673edd6687f5a84a6d8",
+    "layers_sha256": "2c7baf24da7c81563f5b9def46ec3766dad06b9491727111feb52d7bc333f410"
+  },
+  "r3": {
+    "from": "gallery",
+    "filter": "eg-exhibit-3\\/",
+    "primitives": 19,
+    "islands": 194,
+    "creases": 6694,
+    "triangles": 43338,
+    "origin": [
+      1.4747627973556519,
+      2.353999972343445,
+      -1.370551347732544
+    ],
+    "size": [
+      1.1899,
+      2.654,
+      1.1899
+    ],
+    "sha256": "c4dbdcce9427cf7dc2ecf8227ccaa645559c4151ff8a50762e44adce33deea9e",
+    "layers_sha256": "044f5f33fa96f7b8cf0b6229c63afb364b62907711a3845591fcd11f2a4c3a6d"
+  },
+  "latch": {
+    "from": "mount",
+    "filter": "m2-station-01\\/",
+    "primitives": 17,
+    "islands": 146,
+    "creases": 4532,
+    "triangles": 7444,
+    "origin": [
+      0,
+      8.572911739349365,
+      5.520250082015991
+    ],
+    "size": [
+      2.1557,
+      0.6818,
+      2.8635
+    ],
+    "sha256": "1c01744ac6b64ea43b11af13b0e24368af783d971dc0a5937fb4ea127176e2ca",
+    "layers_sha256": "168290813ce1c2e8f4f1b23c37a18abfbde8c1a508edfd31efad72b70c16036b"
+  },
+  "plugs": {
+    "from": "qd",
+    "filter": "\\/sqd-disconnect\\/",
+    "primitives": 81,
+    "islands": 635,
+    "creases": 26876,
+    "triangles": 46708,
+    "origin": [
+      5.3559993505477905,
+      8.08774995803833,
+      12.704539775848389
+    ],
+    "size": [
+      3.756,
+      1.2725,
+      2.5971
+    ],
+    "sha256": "ecbc454a53508cad6c2109222a441ac26d6b7524ea8329fb0e50738255abf637",
+    "layers_sha256": "77a74034a18d9e25036e2ba807b55d44300afcee38bca989309f53709ef64129"
+  },
+  "drive": {
+    "from": "pez",
+    "filter": "\\/pez-drive-a\\/",
+    "primitives": 930,
+    "islands": 4213,
+    "creases": 137396,
+    "triangles": 220924,
+    "origin": [
+      3.0220000743865967,
+      1.4803177118301392,
+      0
+    ],
+    "size": [
+      0.606,
+      0.7336,
+      5.6143
+    ],
+    "sha256": "9c378cb2f3ccb1a7a0603e20da04c5b2d6ea691d03d5b0ab9e7cf91c6cd46cb4",
+    "layers_sha256": "76eb10d0dc8c7d55745f5bbd3c48abb1ba84ec793e92ee9faf5c918ac76a30f4"
+  },
+  "sat": {
+    "from": "mag",
+    "filter": "sl31-bus-01\\/",
+    "primitives": 65,
+    "islands": 2106,
+    "creases": 58560,
+    "triangles": 127880,
+    "origin": [
+      0,
+      0.21699999272823334,
+      -1.3860000967979431
+    ],
+    "size": [
+      6.322,
+      0.434,
+      2.724
+    ],
+    "sha256": "cd33db3db8daad3b7465ef4692632504f4b491df5843d3a01a1fdb06f0e883e4",
+    "layers_sha256": "8b5630eedd5598672501daf1c18c950759fc739472c19d56c1351bad81e79b8a"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "note": "Matching native 4K shutter studies using the previous and revised lighting implementations. No history from previous frames. SHA-256 fields cover original RGBA64 frame bytes. The illustration uses diagnostic 8-bit crops at 1:1.",
+  "before": {
+    "MetalGuides.metal": "8afdd045d1abb51af222b862d1aa9a822b220318648e163b0abe6ef65df5d142",
+    "MetalHistory.h": "c6086a4f9244e74dc50635602b4477c260ab8cf2fd05b2334e9e4e0f12964aa1",
+    "acceleration.h": "08c5279be0a2cd33c63fd7ca8eba6f0a308986c697377b0514526d952fb15fd4",
+    "captions.h": "78fec3feb1c7e967c2edbc54d84a8392fd1db9055ee8a2e2dca20497ea10f2e8",
+    "chapters.h": "6297ebe8a3ea2dd400c062a2dd4436366dc65012aa5d6a794ba2502322eae807",
+    "combustion.metal": "fbd382fb7266bad5a1e2fd327ffd29afbcdb5c439928db0ca8944059586cc1b5",
+    "direction.h": "32f9be80143603975ac8b2758a2b5f985b8db534876033c9cf3c569ee33435ef",
+    "dragon-insets.h": "09a1d6af9a69832052338dfe858e28534b8b8995492acf2e8473a9b6f5f4583e",
+    "dragon.h": "532ba4044cc17b1e298ade14c99546c923f61557aa2552a94c3e0fc1a6b6ca96",
+    "falcon-insets.h": "6c251ba2b6fcf973ab6016ba64056433d22e8a83bbb586aead5cf81b31aa174f",
+    "falcon.h": "1dd41acfeb95195a12afa32ecc2806fa7d390a7d804e924582b2c6179b1cf253",
+    "film.mm": "c7b4edc9c72fe74bc5a08ab082f6e40b9860bdcfeb75921b56c72e20b20d5a82",
+    "graphics.h": "b8d510fcc54545e7a180d136f3ba2d83633281d9de40c599362c4a2a971d380c",
+    "heavy-close.h": "73445c97e40129f7d9b46aa9d572f44b2af9b27538943b39ee36dd6d82c3e12a",
+    "legends.h": "11b92278f578f6286db94683046128cd984cdc784f07517db94d5c2db4ebd5ca",
+    "mission-insets.h": "b17aceffe0f9a152ced214a2023691fd56e9fef1be1e7f993882f36a72b87964",
+    "mission.h": "c417dc7351b9aaffc9d531ab4cd6016905ae434dd5863c8142002ba0a543d6ec",
+    "optics.metal": "49c5ff4910fc64eae0606db4660915993999c933e7ea872d3266cc3d02977175",
+    "orbital-close.h": "f1b4a87257d725267c2a75e50ada8c4ff076fc3197b5835dc624c585e2c24774",
+    "plates.h": "f4bd9aa224f58f93e255c5e70501cf5196e7aa8f8575b99b64fba5c5f505d909",
+    "plumes.h": "a443801b58031fa9de980883b811a91619dc2c99a2eb887dc739d054e48da317",
+    "shots.h": "11c42ce1b4d7dd3cd35b5c6e540e3bfb2de14608bf3a47e7485badd616a3fca0",
+    "starship-close.h": "74ea4e9f8c249a9590060b5b9a202aa29722acd0a9f3b1df744a4165e9715cb1",
+    "steel-insets.h": "d3000c7a8a4d66837a9817a6cff6658e064a595b38c2d9d85d974e2ba8cf3057",
+    "steel.h": "17a6bc4bb3ee93771f659b8ff60f8145c2db000f9952b7e7f92685f00a452b70",
+    "studio.metal": "c4a5457bee14c02b2d31a53188682e3036752a71e25789768eaeb3bb39687e78",
+    "surfaces.metal": "e54a5f9f9c4c65b71c5e4349451d829292990969498c88708bc9c6631cfb0e48",
+    "timing.h": "f9c824fe2c56c79603f655672cb3d67061c0f3ddfddd3ba26d1b96d0d7e165e7"
+  },
+  "after": {
+    "MetalGuides.metal": "8afdd045d1abb51af222b862d1aa9a822b220318648e163b0abe6ef65df5d142",
+    "MetalHistory.h": "c6086a4f9244e74dc50635602b4477c260ab8cf2fd05b2334e9e4e0f12964aa1",
+    "acceleration.h": "9407458de96ccd45dfb2e22edc188397c45f7fa9b896a82484fa686c37e13a70",
+    "captions.h": "78fec3feb1c7e967c2edbc54d84a8392fd1db9055ee8a2e2dca20497ea10f2e8",
+    "chapters.h": "6297ebe8a3ea2dd400c062a2dd4436366dc65012aa5d6a794ba2502322eae807",
+    "combustion.metal": "32a9e2dc5df38a261642be8ae8d8dd85c1828e7d141726f3644d877b53c09881",
+    "direction.h": "32f9be80143603975ac8b2758a2b5f985b8db534876033c9cf3c569ee33435ef",
+    "dragon-insets.h": "09a1d6af9a69832052338dfe858e28534b8b8995492acf2e8473a9b6f5f4583e",
+    "dragon.h": "532ba4044cc17b1e298ade14c99546c923f61557aa2552a94c3e0fc1a6b6ca96",
+    "falcon-insets.h": "6c251ba2b6fcf973ab6016ba64056433d22e8a83bbb586aead5cf81b31aa174f",
+    "falcon.h": "1dd41acfeb95195a12afa32ecc2806fa7d390a7d804e924582b2c6179b1cf253",
+    "film.mm": "de2cb231b52f44b737dc0dc0351869670e8132f50186cc4e47fd951cc04d56fe",
+    "graphics.h": "b8d510fcc54545e7a180d136f3ba2d83633281d9de40c599362c4a2a971d380c",
+    "heavy-close.h": "73445c97e40129f7d9b46aa9d572f44b2af9b27538943b39ee36dd6d82c3e12a",
+    "legends.h": "11b92278f578f6286db94683046128cd984cdc784f07517db94d5c2db4ebd5ca",
+    "mission-insets.h": "b17aceffe0f9a152ced214a2023691fd56e9fef1be1e7f993882f36a72b87964",
+    "mission.h": "c417dc7351b9aaffc9d531ab4cd6016905ae434dd5863c8142002ba0a543d6ec",
+    "optics.metal": "a756c189c9e2ebfff3a08bbb8d5156995ac499b41fa179f7ac44214dbc531f18",
+    "orbital-close.h": "f1b4a87257d725267c2a75e50ada8c4ff076fc3197b5835dc624c585e2c24774",
+    "plates.h": "f4bd9aa224f58f93e255c5e70501cf5196e7aa8f8575b99b64fba5c5f505d909",
+    "plumes.h": "a443801b58031fa9de980883b811a91619dc2c99a2eb887dc739d054e48da317",
+    "shots.h": "11c42ce1b4d7dd3cd35b5c6e540e3bfb2de14608bf3a47e7485badd616a3fca0",
+    "starship-close.h": "74ea4e9f8c249a9590060b5b9a202aa29722acd0a9f3b1df744a4165e9715cb1",
+    "steel-insets.h": "d3000c7a8a4d66837a9817a6cff6658e064a595b38c2d9d85d974e2ba8cf3057",
+    "steel.h": "17a6bc4bb3ee93771f659b8ff60f8145c2db000f9952b7e7f92685f00a452b70",
+    "studio.metal": "5772e68545a7e7646032553ab7eaa02cfcb5b4fca52de90c73111cb41d972995",
+    "surfaces.metal": "53fdba7a4ecb86276f6e00e95024292440c7d595e9873ce22d1ec3756d47d7b8",
+    "timing.h": "f9c824fe2c56c79603f655672cb3d67061c0f3ddfddd3ba26d1b96d0d7e165e7"
+  },
+  "rows": [
+    {
+      "subject": "猛禽 2",
+      "frame": 3630,
+      "seconds": 60.5,
+      "crop": [
+        1516,
+        1298,
+        816,
+        386
+      ],
+      "mean_absolute_difference": 8.7673,
+      "control_digest": "4b70dbfa678e11d0a42a601060e3ba054a07a2f157c90098d3f608bcb08fb55b",
+      "treatment_digest": "17ad566c8635d1daa689bf664684db5a220c2969f396afdecf9c7cfe5f0645c1"
+    },
+    {
+      "subject": "龙飞船",
+      "frame": 2094,
+      "seconds": 34.9,
+      "crop": [
+        1790,
+        505,
+        816,
+        386
+      ],
+      "mean_absolute_difference": 20.9681,
+      "control_digest": "aac698191ccf6dd69e9a888b268fe92f31471773aa6c0920f86e17a3948b4d00",
+      "treatment_digest": "b355362c237d661f67730089b8e352a80f733f1bf49cc24a394dcb72a3804768"
+    },
+    {
+      "subject": "星链",
+      "frame": 2663,
+      "seconds": 44.383333,
+      "crop": [
+        1070,
+        604,
+        816,
+        386
+      ],
+      "mean_absolute_difference": 8.6776,
+      "control_digest": "1f8459f676764a15638a51902135ba8fbf000b02bab8202b8ab58db680f7e5fb",
+      "treatment_digest": "26839f493c4658660e101b5da5a20314bba4b4c1a03617c1e32adaa108b40c38"
+    },
+    {
+      "subject": "星舰",
+      "frame": 3294,
+      "seconds": 54.9,
+      "crop": [
+        1724,
+        393,
+        816,
+        386
+      ],
+      "mean_absolute_difference": 11.2203,
+      "control_digest": "1b9ee9fed84834e335ec6b61a0056515bfee84ab39e1f342d006f046f52bf4a5",
+      "treatment_digest": "d8486dca0f6878ec53e6ad49e699370dc2f0df270fa2d6207361bb84ef8bcf2e"
+    },
+    {
+      "subject": "超级重型",
+      "frame": 4122,
+      "seconds": 68.7,
+      "crop": [
+        1758,
+        375,
+        816,
+        386
+      ],
+      "mean_absolute_difference": 6.983,
+      "control_digest": "7404821d6d5ba2d1d7f0aa415700d27ef4f908bddedbcaa84da1426954c4d378",
+      "treatment_digest": "a32d2ee25019955723fbb64fc879b7e5dfecd3bec5262c448d169430f2b8a14a"
+    }
+  ]
+}

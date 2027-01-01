@@ -1,0 +1,4 @@
+interface:
+  display_name: "Metal 混合光追 · 高速版与低速版"
+  short_description: "用实时光追与运动矢量快门高速出片，或用多次曝光制作低速高采样版"
+  default_prompt: "使用 $metal-hybrid-render 为当前作品选择高速版或低速版。按用户要求保留输出规格，核对材质、光锥、运动快门、时序和实测速度。"

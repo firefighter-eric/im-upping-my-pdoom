@@ -1,0 +1,61 @@
+{
+  "method": "Frames 4085-4156. FFmpeg area-filtered 960x540 luma with bottom 44 rows excluded to remove the progress rail. Each absolute or RMS statistic summarizes 72 per-frame means. Correlation compares 71 adjacent luma changes. Metrics do not assess aesthetics.",
+  "source_mp4s": [
+    "5c6bd667eaaa87b92a8152cbcec8aa9ab7c28c0244374c830ecb0a787720dcd2",
+    "1ba10035df56656fb658ecf47ce706bbe2d4756a09d3386c22d92e4d049868bd",
+    "96dbdb6087b38cc970f4f236bb079146e6104ea036cf1a1e5ed1d79cedfe137b"
+  ],
+  "slow_stress_vs_fast_master": {
+    "frame_mae": {
+      "mean": 0.96624,
+      "p95": 1.93164,
+      "max": 2.22955
+    },
+    "frame_rmse": {
+      "mean": 2.34224,
+      "p95": 3.86213,
+      "max": 4.1395
+    },
+    "adjacent_luma_change_correlation": 0.999614,
+    "peak_change_frames": [
+      4097,
+      4097
+    ],
+    "minimum_adjacent_change": 0.62433
+  },
+  "fast_stress_vs_fast_master": {
+    "frame_mae": {
+      "mean": 0.41632,
+      "p95": 0.93643,
+      "max": 1.10865
+    },
+    "frame_rmse": {
+      "mean": 0.75864,
+      "p95": 1.33259,
+      "max": 1.55253
+    },
+    "adjacent_luma_change_correlation": 0.999987,
+    "peak_change_frames": [
+      4097,
+      4097
+    ],
+    "minimum_adjacent_change": 0.62433
+  },
+  "timings": {
+    "slow_stress": {
+      "seconds": 695.3053,
+      "gpu_seconds": 692.9899,
+      "maximum_pass_ms": 428.0615
+    },
+    "fast_stress": {
+      "seconds": 23.2323,
+      "gpu_seconds": 22.4049,
+      "maximum_pass_ms": 278.5584
+    },
+    "master": {
+      "seconds": 25.2311,
+      "gpu_seconds": 24.4688,
+      "maximum_pass_ms": 271.3315
+    }
+  }
+}

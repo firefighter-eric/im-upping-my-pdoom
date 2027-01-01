@@ -1,0 +1,88 @@
+{
+  "video_sha256": "4f52ab7517162b27c4e0d75087326611f09948e9f688a8e37c334cfa851c939d",
+  "title": "SpaceX 飞行器图鉴",
+  "chapters": [
+    {
+      "title": "猎鹰一号",
+      "frame": 0,
+      "keyframe": true,
+      "container_start_s": 0.0,
+      "error_ms": 0.3333
+    },
+    {
+      "title": "猎鹰九号",
+      "frame": 485,
+      "keyframe": true,
+      "container_start_s": 16.167,
+      "error_ms": 0.3333
+    },
+    {
+      "title": "重型猎鹰",
+      "frame": 990,
+      "keyframe": true,
+      "container_start_s": 33.0,
+      "error_ms": 0.3333
+    },
+    {
+      "title": "龙飞船",
+      "frame": 1463,
+      "keyframe": true,
+      "container_start_s": 48.767,
+      "error_ms": 0.3333
+    },
+    {
+      "title": "星链",
+      "frame": 1763,
+      "keyframe": true,
+      "container_start_s": 58.767,
+      "error_ms": 0.3333
+    },
+    {
+      "title": "星舰原型",
+      "frame": 1969,
+      "keyframe": true,
+      "container_start_s": 65.633,
+      "error_ms": 0.3333
+    },
+    {
+      "title": "星舰",
+      "frame": 2253,
+      "keyframe": true,
+      "container_start_s": 75.1,
+      "error_ms": 0.0
+    },
+    {
+      "title": "猛禽发动机",
+      "frame": 2442,
+      "keyframe": true,
+      "container_start_s": 81.4,
+      "error_ms": 0.3333
+    },
+    {
+      "title": "发射与分级",
+      "frame": 2758,
+      "keyframe": true,
+      "container_start_s": 91.933,
+      "error_ms": 0.3333
+    },
+    {
+      "title": "两级回收",
+      "frame": 3074,
+      "keyframe": true,
+      "container_start_s": 102.467,
+      "error_ms": 0.3333
+    },
+    {
+      "title": "总览",
+      "frame": 3642,
+      "keyframe": true,
+      "container_start_s": 121.4,
+      "error_ms": 0.0
+    }
+  ],
+  "checked_highlight_frames": 3801,
+  "excluded": "Closing fade starting at 126.71 seconds.",
+  "wrong_highlight_frames": [],
+  "cursor_error_px_median": 0.761,
+  "cursor_error_px_max": 2.115
+}

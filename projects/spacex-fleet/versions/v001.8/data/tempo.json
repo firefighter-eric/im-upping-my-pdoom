@@ -1,0 +1,341 @@
+{
+  "source_sha256": "907c858fe988ef9ad33a4a0172f4db9d38fa2ecb138dbcf4f2ffd098373704c3",
+  "fps": 30,
+  "windows": [
+    {
+      "beat": -1,
+      "subject": "suspension",
+      "first_frame": 81,
+      "end_exclusive": 203,
+      "hold_frames": 122,
+      "hold_seconds": 4.0667,
+      "acceleration_frames": 10,
+      "closing_frame": 213,
+      "closing_cue_s": 7.0875,
+      "closing_beat": 7,
+      "closing_quarter": 2
+    },
+    {
+      "beat": 20,
+      "subject": "vacuum",
+      "first_frame": 323,
+      "end_exclusive": 399,
+      "hold_frames": 76,
+      "hold_seconds": 2.5333,
+      "acceleration_frames": 6,
+      "closing_frame": 405,
+      "closing_cue_s": 13.4925,
+      "closing_beat": 27,
+      "closing_quarter": 0
+    },
+    {
+      "beat": 65,
+      "subject": "forest",
+      "first_frame": 753,
+      "end_exclusive": 825,
+      "hold_frames": 72,
+      "hold_seconds": 2.4,
+      "acceleration_frames": 6,
+      "closing_frame": 831,
+      "closing_cue_s": 27.69,
+      "closing_beat": 72,
+      "closing_quarter": 2
+    },
+    {
+      "beat": 103,
+      "subject": "capture",
+      "first_frame": 1140,
+      "end_exclusive": 1213,
+      "hold_frames": 73,
+      "hold_seconds": 2.4333,
+      "acceleration_frames": 8,
+      "closing_frame": 1221,
+      "closing_cue_s": 40.69,
+      "closing_beat": 110,
+      "closing_quarter": 1
+    },
+    {
+      "beat": 114,
+      "subject": "array",
+      "first_frame": 1294,
+      "end_exclusive": 1365,
+      "hold_frames": 71,
+      "hold_seconds": 2.3667,
+      "acceleration_frames": 6,
+      "closing_frame": 1371,
+      "closing_cue_s": 45.685,
+      "closing_beat": 120,
+      "closing_quarter": 2
+    },
+    {
+      "beat": 142,
+      "subject": "ceramic",
+      "first_frame": 1595,
+      "end_exclusive": 1687,
+      "hold_frames": 92,
+      "hold_seconds": 3.0667,
+      "acceleration_frames": 8,
+      "closing_frame": 1695,
+      "closing_cue_s": 56.4875,
+      "closing_beat": 149,
+      "closing_quarter": 1
+    },
+    {
+      "beat": 154,
+      "subject": "gallery",
+      "first_frame": 1769,
+      "end_exclusive": 1855,
+      "hold_frames": 86,
+      "hold_seconds": 2.8667,
+      "acceleration_frames": 8,
+      "closing_frame": 1863,
+      "closing_cue_s": 62.085,
+      "closing_beat": 161,
+      "closing_quarter": 1
+    },
+    {
+      "beat": 166,
+      "subject": "constellation",
+      "first_frame": 1933,
+      "end_exclusive": 2012,
+      "hold_frames": 79,
+      "hold_seconds": 2.6333,
+      "acceleration_frames": 7,
+      "closing_frame": 2019,
+      "closing_cue_s": 67.3075,
+      "closing_beat": 173,
+      "closing_quarter": 0
+    },
+    {
+      "beat": 186,
+      "subject": "stage",
+      "first_frame": 2196,
+      "end_exclusive": 2280,
+      "hold_frames": 84,
+      "hold_seconds": 2.8,
+      "acceleration_frames": 9,
+      "closing_frame": 2289,
+      "closing_cue_s": 76.2875,
+      "closing_beat": 193,
+      "closing_quarter": 2
+    }
+  ],
+  "accent_marks": [
+    {
+      "name": "open",
+      "beat": 0,
+      "quarter": 0,
+      "frame": 75,
+      "seconds": 2.49,
+      "pulse": 0.0
+    },
+    {
+      "name": "merlin",
+      "beat": 28,
+      "quarter": 0,
+      "frame": 458,
+      "seconds": 15.2825,
+      "pulse": 32.0
+    },
+    {
+      "name": "port",
+      "beat": 74,
+      "quarter": 2,
+      "frame": 843,
+      "seconds": 28.0875,
+      "pulse": 64.0
+    },
+    {
+      "name": "core",
+      "beat": 75,
+      "quarter": 2,
+      "frame": 855,
+      "seconds": 28.4875,
+      "pulse": 65.0
+    },
+    {
+      "name": "starboard",
+      "beat": 76,
+      "quarter": 2,
+      "frame": 867,
+      "seconds": 28.8875,
+      "pulse": 66.0
+    },
+    {
+      "name": "tighten",
+      "beat": 77,
+      "quarter": 2,
+      "frame": 873,
+      "seconds": 29.09,
+      "pulse": 66.5
+    },
+    {
+      "name": "ignite",
+      "beat": 78,
+      "quarter": 0,
+      "frame": 879,
+      "seconds": 29.2875,
+      "pulse": 67.0
+    },
+    {
+      "name": "touchdown",
+      "beat": 89,
+      "quarter": 0,
+      "frame": 999,
+      "seconds": 33.2875,
+      "pulse": 77.0
+    },
+    {
+      "name": "flip",
+      "beat": 140,
+      "quarter": 2,
+      "frame": 1563,
+      "seconds": 52.085,
+      "pulse": 124.0
+    },
+    {
+      "name": "raptor1",
+      "beat": 155,
+      "quarter": 0,
+      "frame": 1766,
+      "seconds": 58.88,
+      "pulse": 141.0
+    },
+    {
+      "name": "raptor2",
+      "beat": 157,
+      "quarter": 0,
+      "frame": 1791,
+      "seconds": 59.69,
+      "pulse": 143.0
+    },
+    {
+      "name": "raptor3",
+      "beat": 159,
+      "quarter": 0,
+      "frame": 1827,
+      "seconds": 60.8875,
+      "pulse": 146.0
+    },
+    {
+      "name": "centre",
+      "beat": 167,
+      "quarter": 0,
+      "frame": 1935,
+      "seconds": 64.4875,
+      "pulse": 155.0
+    },
+    {
+      "name": "middle",
+      "beat": 169,
+      "quarter": 0,
+      "frame": 1959,
+      "seconds": 65.2875,
+      "pulse": 157.0
+    },
+    {
+      "name": "outer",
+      "beat": 171,
+      "quarter": 0,
+      "frame": 1983,
+      "seconds": 66.0875,
+      "pulse": 159.0
+    },
+    {
+      "name": "lock-centre",
+      "beat": 173,
+      "quarter": 0,
+      "frame": 2019,
+      "seconds": 67.3075,
+      "pulse": 162.0
+    },
+    {
+      "name": "lock-middle",
+      "beat": 173,
+      "quarter": 1,
+      "frame": 2025,
+      "seconds": 67.4875,
+      "pulse": 162.5
+    },
+    {
+      "name": "lock-outer",
+      "beat": 173,
+      "quarter": 2,
+      "frame": 2030,
+      "seconds": 67.6725,
+      "pulse": 163.0
+    },
+    {
+      "name": "lift",
+      "beat": 174,
+      "quarter": 0,
+      "frame": 2043,
+      "seconds": 68.0875,
+      "pulse": 164.0
+    },
+    {
+      "name": "launch",
+      "beat": 178,
+      "quarter": 0,
+      "frame": 2103,
+      "seconds": 70.09,
+      "pulse": 169.0
+    },
+    {
+      "name": "stage",
+      "beat": 186,
+      "quarter": 0,
+      "frame": 2187,
+      "seconds": 72.89,
+      "pulse": 176.0
+    },
+    {
+      "name": "booster-catch",
+      "beat": 202,
+      "quarter": 0,
+      "frame": 2379,
+      "seconds": 79.29,
+      "pulse": 192.0
+    },
+    {
+      "name": "pin",
+      "beat": 228,
+      "quarter": 0,
+      "frame": 2619,
+      "seconds": 87.29,
+      "pulse": 212.0
+    },
+    {
+      "name": "outro",
+      "beat": 238,
+      "quarter": 0,
+      "frame": 2811,
+      "seconds": 93.685,
+      "pulse": 228.0
+    },
+    {
+      "name": "lineup-1",
+      "pulse": 215,
+      "seconds": 88.4875,
+      "frame": 2655
+    },
+    {
+      "name": "lineup-2",
+      "pulse": 216,
+      "seconds": 88.89,
+      "frame": 2667
+    },
+    {
+      "name": "lineup-3",
+      "pulse": 217,
+      "seconds": 89.2875,
+      "frame": 2679
+    },
+    {
+      "name": "lineup-4",
+      "pulse": 218,
+      "seconds": 89.6875,
+      "frame": 2691
+    }
+  ]
+}

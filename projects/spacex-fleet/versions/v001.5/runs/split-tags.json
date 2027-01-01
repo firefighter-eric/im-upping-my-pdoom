@@ -1,0 +1,55 @@
+{
+  "sha256": "283ac1556ee6a762d1eb08e24c88a7673effbb485e52f4ba1aba42b2b261b201",
+  "verified": true,
+  "method": "Decoded both shots. Checked slide clearance on visible frames. Tested red edge, luma contrast and normalized correlation of the static text region during the full-opacity hold.",
+  "results": [
+    {
+      "shot": "双芯着陆",
+      "first_frame": 1400,
+      "exclusive_end_frame": 1463,
+      "decoded": 63,
+      "visible": [
+        1407,
+        1449
+      ],
+      "full_opacity": [
+        1409,
+        1447
+      ],
+      "min_correlation": 0.999617,
+      "inset_rect_xywh": [
+        28,
+        623,
+        182,
+        29
+      ],
+      "rail_top": 674,
+      "gap_px": 22,
+      "example_frame": 1419
+    },
+    {
+      "shot": "翻身点火",
+      "first_frame": 2174,
+      "exclusive_end_frame": 2253,
+      "decoded": 79,
+      "visible": [
+        2200,
+        2239
+      ],
+      "full_opacity": [
+        2202,
+        2237
+      ],
+      "min_correlation": 0.99811,
+      "inset_rect_xywh": [
+        1038,
+        623,
+        214,
+        29
+      ],
+      "rail_top": 674,
+      "gap_px": 22,
+      "example_frame": 2210
+    }
+  ]
+}

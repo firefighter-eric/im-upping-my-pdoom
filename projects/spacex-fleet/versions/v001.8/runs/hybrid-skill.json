@@ -1,0 +1,233 @@
+{
+  "skill": ".agents/skills/metal-hybrid-render",
+  "scope": "repository-local",
+  "project": "SPACEX_FLEET",
+  "generation_id": "SPACEX_FLEET_V001_R008_001",
+  "code_references_only": {
+    "projects/starship-fpv/versions/v001.13/production/render.mm": "7a7e9bc6eb2c1c573a16f15e4dec7ef15faf01f707c5b0c9775d255195850357",
+    "projects/starship-fpv/versions/v001.13/production/benchmark-reference.mjs": "e1d2eccb21907da28f8a5cd4eaef0d57c49e6348ad06fe80ec884d6238ef1c23",
+    "projects/starship-fpv/versions/v001.15/production/hybrid.metal": "237c8978eb20ed98e6af24b5d625740e622220cd01e0899bf7b7368497b97622",
+    "projects/starship-fpv/versions/v001.15/production/nozzles.metal": "fea7508d29ea7707797dbfc4cf62f47127b174fd25cebb522d2b7419c1367019"
+  },
+  "files": {
+    ".agents/skills/metal-hybrid-render/SKILL.md": "ab5ad9380f8302e4ed3a81d4dda4b3b906e3545c40b9c70b69f486fc09aafff8",
+    ".agents/skills/metal-hybrid-render/agents/openai.yaml": "7bd35ca67d9c0ec9fc6dbc2be66c4d6a8a22effd21e628a23556bec824ccb137",
+    ".agents/skills/metal-hybrid-render/assets/MetalGuides.metal": "8afdd045d1abb51af222b862d1aa9a822b220318648e163b0abe6ef65df5d142",
+    ".agents/skills/metal-hybrid-render/assets/MetalHistory.h": "c6086a4f9244e74dc50635602b4477c260ab8cf2fd05b2334e9e4e0f12964aa1",
+    ".agents/skills/metal-hybrid-render/assets/MetalVisibility.metal": "2e597996919ec70f5000b2c2ab235c13b69b5bf20464be4a73ae97cb94e8d612",
+    ".agents/skills/metal-hybrid-render/references/pipeline.md": "7bfdf1ffe4812ba64438c1865d85a41c7e621dde3ec5d92ca84cf6498b271fee",
+    ".agents/skills/metal-hybrid-render/references/plumes.md": "4de100a99ce1927a51d563927d46973404e1088ca0ccb6c6e220ede5167773fc",
+    ".agents/skills/metal-hybrid-render/scripts/check-rays.metal": "7895ddcb4f416585a52738127f3efab6d61642fd8b35a4c3c19e31a6a1693cbc",
+    ".agents/skills/metal-hybrid-render/scripts/probe.mm": "5c58b13c23a7314ced3acc5661a5f5bf5c81d8ce29bdf826dd3ceea0dc1513b6",
+    ".agents/skills/metal-hybrid-render/scripts/probe.sh": "cde3b8603d9c1a1cf4f2ef019ea8c71f04f6212937b9d14f1d72ac2042ea180f",
+    ".agents/skills/metal-hybrid-render/scripts/timings.py": "943798062f20191c81a8537ed1f0310b249b0ab2bec726c9b1fca8e9ee029bb9"
+  },
+  "integrated_verbatim": {
+    "MetalHistory.h": "c6086a4f9244e74dc50635602b4477c260ab8cf2fd05b2334e9e4e0f12964aa1",
+    "MetalGuides.metal": "8afdd045d1abb51af222b862d1aa9a822b220318648e163b0abe6ef65df5d142"
+  },
+  "geometry": "MetalVisibility is the project template. The film uses specialized routines in optics.metal and combustion.metal.",
+  "probe": {
+    "path": "../../v001.7/runs/skill-probe.json",
+    "sha256": "bf4a21ede2f90525045b3d4e5ed9864947cb33257a53599cff4a932c407ebc92",
+    "same_device_and_probe_files": true,
+    "results": {
+      "barycentrics": true,
+      "clipped_cones": true,
+      "device": "Apple M5 Pro",
+      "native_720p_and_reset_checks": true,
+      "ray_tracing": true,
+      "ray_tracing_from_render": true,
+      "temporal_denoiser": true,
+      "tier2": true,
+      "triangle_queries": true
+    }
+  },
+  "timing_rejection_checks": [
+    "first_needs_reset",
+    "empty",
+    "no_reset_at_cut",
+    "reset_after_seek",
+    "reset_after_duplicate",
+    "nonfinite_time",
+    "negative_time",
+    "bad_flag",
+    "negative_frame",
+    "count",
+    "skip",
+    "no_pass_count",
+    "no_pass_max",
+    "zero_pass_count",
+    "low_max",
+    "high_max",
+    "infinite_pass_time",
+    "nan_peak"
+  ],
+  "positive_check": true,
+  "command": "node projects/spacex-fleet/versions/v001.8/production/preview.mjs --bench all",
+  "preview": {
+    "mode": "native-720p-preview",
+    "frames": 2919,
+    "scenes": [
+      "all"
+    ],
+    "seconds_including_startup": 32.58055,
+    "measurements": "runs/interactive-times.csv",
+    "sha256": "069dd49abffeb5f7065af9b1f4daa41869ce49b4e11a73a8b11a897197d882ac"
+  },
+  "meter": "Per-frame wall time from view preparation through GPU queue completion, excluding output. Throughput is not player display fps. Startup total is measured outside renderer, after build.",
+  "experiments": {
+    "changed_geometry": "Refit only versus refit with occasional rebuild after large deformations. Same timeline and presentation size.",
+    "measurements": [
+      {
+        "test": "complex",
+        "sha256": "c6c4986dbf870577ea9cda2b1762910f15d6bbafddce1f098d77c529d7606904",
+        "scenes": [
+          "suspension",
+          "forest",
+          "gallery",
+          "constellation",
+          "stage",
+          "end"
+        ],
+        "all_shots": {
+          "frames": 765,
+          "gpu": {
+            "mean_ms": 16.35,
+            "p95_ms": 73.276,
+            "max_ms": 88.611,
+            "over_budget": 97
+          },
+          "wall": {
+            "mean_ms": 18.606,
+            "p95_ms": 77.219,
+            "max_ms": 95.682,
+            "over_budget": 100
+          },
+          "measured_fps": 53.75,
+          "submissions": 765,
+          "longest_pass_ms": 88.611
+        },
+        "end": {
+          "frames": 108,
+          "gpu": {
+            "mean_ms": 62.943,
+            "p95_ms": 80.549,
+            "max_ms": 88.611,
+            "over_budget": 96
+          },
+          "wall": {
+            "mean_ms": 66.59,
+            "p95_ms": 84.353,
+            "max_ms": 92.3,
+            "over_budget": 96
+          },
+          "measured_fps": 15.02,
+          "submissions": 108,
+          "longest_pass_ms": 88.611
+        }
+      },
+      {
+        "test": "flex",
+        "sha256": "d5baf9341df80999a44588220d66fd74eb57875dbf844023d9abac1deda6a06a",
+        "scenes": [
+          "suspension",
+          "forest",
+          "gallery",
+          "constellation",
+          "stage",
+          "end"
+        ],
+        "all_shots": {
+          "frames": 765,
+          "gpu": {
+            "mean_ms": 8.225,
+            "p95_ms": 12.623,
+            "max_ms": 54.365,
+            "over_budget": 1
+          },
+          "wall": {
+            "mean_ms": 10.462,
+            "p95_ms": 15.932,
+            "max_ms": 96.684,
+            "over_budget": 4
+          },
+          "measured_fps": 95.58,
+          "submissions": 765,
+          "longest_pass_ms": 54.365
+        },
+        "end": {
+          "frames": 108,
+          "gpu": {
+            "mean_ms": 10.276,
+            "p95_ms": 19.182,
+            "max_ms": 27.864,
+            "over_budget": 0
+          },
+          "wall": {
+            "mean_ms": 13.986,
+            "p95_ms": 22.991,
+            "max_ms": 31.623,
+            "over_budget": 0
+          },
+          "measured_fps": 71.5,
+          "submissions": 108,
+          "longest_pass_ms": 27.864
+        }
+      }
+    ]
+  },
+  "player_test": {
+    "frames": 223,
+    "pcm_stereo_pairs": 326406,
+    "shots": [
+      "ready",
+      "ignition",
+      "first",
+      "end"
+    ],
+    "player": "ffplay",
+    "audio": true,
+    "display": "SDL dummy",
+    "audio_backend": "SDL dummy",
+    "eof": true
+  },
+  "prior_to_flex_optimization": {
+    "six_shots": {
+      "frames": 379,
+      "gpu": {
+        "mean_ms": 10.068,
+        "p95_ms": 18.473,
+        "max_ms": 55.463,
+        "over_budget": 3
+      },
+      "wall": {
+        "mean_ms": 11.958,
+        "p95_ms": 19.811,
+        "max_ms": 95.823,
+        "over_budget": 4
+      },
+      "measured_fps": 83.63,
+      "submissions": 379,
+      "longest_pass_ms": 55.463
+    },
+    "single_shot": {
+      "frames": 36,
+      "gpu": {
+        "mean_ms": 2001.193,
+        "p95_ms": 4080.88,
+        "max_ms": 4109.571,
+        "over_budget": 36
+      },
+      "wall": {
+        "mean_ms": 2008.736,
+        "p95_ms": 4088.853,
+        "max_ms": 4156.626,
+        "over_budget": 36
+      },
+      "measured_fps": 0.5,
+      "submissions": 576,
+      "longest_pass_ms": 301.257
+    }
+  }
+}

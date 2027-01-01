@@ -1,0 +1,1835 @@
+{
+  "video_sha256": "673d583ef8bd135a6b8109a2bafcac2a561b297be5c319212fe6893f6a54ea05",
+  "generation_id": "SPACEX_FLEET_V001_R006_001",
+  "frames": 4319,
+  "resolution": "1280x720",
+  "frame_rate": 30,
+  "monotonic_cfr": true,
+  "first_pts": 0.0,
+  "last_pts": 143.933333,
+  "aac_payload_and_timestamps_identical": 6199,
+  "audio_samples_per_channel": 6347766,
+  "frames_low_mean_and_contrast": [
+    4298,
+    4299,
+    4300,
+    4301,
+    4302,
+    4303,
+    4304,
+    4305,
+    4306,
+    4307,
+    4308,
+    4309,
+    4310,
+    4311,
+    4312,
+    4313,
+    4314,
+    4315,
+    4316,
+    4317,
+    4318
+  ],
+  "identical_adjacent_reduced_frames": [
+    4312,
+    4313,
+    4314,
+    4315,
+    4316,
+    4317,
+    4318
+  ],
+  "other_cues": [
+    {
+      "name": "open",
+      "beat": 0,
+      "quarter": 0,
+      "frame": 52,
+      "seconds": 1.7175,
+      "pulse": 1.5,
+      "error_ms": 15.833,
+      "decoded_onset": {
+        "offset_to_marker_ms": 2.993,
+        "local_ratio": 7.588
+      }
+    },
+    {
+      "name": "port",
+      "beat": 74,
+      "quarter": 2,
+      "frame": 1201,
+      "seconds": 40.0375,
+      "pulse": 77.5,
+      "error_ms": -4.167,
+      "decoded_onset": {
+        "offset_to_marker_ms": 2.993,
+        "local_ratio": 10.644
+      }
+    },
+    {
+      "name": "core",
+      "beat": 75,
+      "quarter": 2,
+      "frame": 1209,
+      "seconds": 40.29,
+      "pulse": 78.0,
+      "error_ms": 10.0,
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 10.363
+      }
+    },
+    {
+      "name": "starboard",
+      "beat": 76,
+      "quarter": 2,
+      "frame": 1216,
+      "seconds": 40.54,
+      "pulse": 78.5,
+      "error_ms": -6.667,
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 9.242
+      }
+    },
+    {
+      "name": "tighten",
+      "beat": 77,
+      "quarter": 2,
+      "frame": 1224,
+      "seconds": 40.8,
+      "pulse": 79.0,
+      "error_ms": 0.0,
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.0,
+        "local_ratio": 4.328
+      }
+    },
+    {
+      "name": "ignite",
+      "beat": 78,
+      "quarter": 0,
+      "frame": 1239,
+      "seconds": 41.3,
+      "pulse": 80.0,
+      "error_ms": 0.0,
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 6.818
+      }
+    },
+    {
+      "name": "touchdown",
+      "beat": 89,
+      "quarter": 0,
+      "frame": 1421,
+      "seconds": 47.35,
+      "pulse": 92.0,
+      "error_ms": 16.667,
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 7.803
+      }
+    },
+    {
+      "name": "flip",
+      "beat": 140,
+      "quarter": 2,
+      "frame": 2252,
+      "seconds": 75.0825,
+      "pulse": 147.0,
+      "error_ms": -15.833,
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 4.735
+      }
+    },
+    {
+      "name": "raptor1",
+      "beat": 155,
+      "quarter": 0,
+      "frame": 2464,
+      "seconds": 82.14,
+      "pulse": 161.0,
+      "error_ms": -6.667,
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 18.75
+      }
+    },
+    {
+      "name": "raptor2",
+      "beat": 157,
+      "quarter": 0,
+      "frame": 2495,
+      "seconds": 83.1525,
+      "pulse": 163.0,
+      "error_ms": 14.167,
+      "decoded_onset": {
+        "offset_to_marker_ms": -0.998,
+        "local_ratio": 8.48
+      }
+    },
+    {
+      "name": "raptor3",
+      "beat": 159,
+      "quarter": 0,
+      "frame": 2525,
+      "seconds": 84.16,
+      "pulse": 165.0,
+      "error_ms": 6.667,
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 3.043
+      }
+    },
+    {
+      "name": "centre",
+      "beat": 167,
+      "quarter": 0,
+      "frame": 2631,
+      "seconds": 87.6875,
+      "pulse": 172.0,
+      "error_ms": 12.5,
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 6.716
+      }
+    },
+    {
+      "name": "middle",
+      "beat": 169,
+      "quarter": 0,
+      "frame": 2676,
+      "seconds": 89.2025,
+      "pulse": 175.0,
+      "error_ms": -2.5,
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.0,
+        "local_ratio": 2.668
+      }
+    },
+    {
+      "name": "outer",
+      "beat": 171,
+      "quarter": 0,
+      "frame": 2699,
+      "seconds": 89.9575,
+      "pulse": 176.5,
+      "error_ms": 9.167,
+      "decoded_onset": {
+        "offset_to_marker_ms": -0.998,
+        "local_ratio": 7.793
+      }
+    },
+    {
+      "name": "lock-centre",
+      "beat": 173,
+      "quarter": 0,
+      "frame": 2729,
+      "seconds": 90.9625,
+      "pulse": 178.5,
+      "error_ms": 4.167,
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 5.933
+      }
+    },
+    {
+      "name": "lock-middle",
+      "beat": 173,
+      "quarter": 1,
+      "frame": 2736,
+      "seconds": 91.215,
+      "pulse": 179.0,
+      "error_ms": -15.0,
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 9.284
+      }
+    },
+    {
+      "name": "lock-outer",
+      "beat": 173,
+      "quarter": 2,
+      "frame": 2740,
+      "seconds": 91.3425,
+      "pulse": 179.25,
+      "error_ms": -9.167,
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.0,
+        "local_ratio": 8.1
+      }
+    },
+    {
+      "name": "lift",
+      "beat": 174,
+      "quarter": 0,
+      "frame": 2752,
+      "seconds": 91.7175,
+      "pulse": 180.0,
+      "error_ms": 15.833,
+      "decoded_onset": {
+        "offset_to_marker_ms": 2.993,
+        "local_ratio": 9.953
+      }
+    },
+    {
+      "name": "launch",
+      "beat": 178,
+      "quarter": 0,
+      "frame": 2812,
+      "seconds": 93.735,
+      "pulse": 184.0,
+      "error_ms": -1.667,
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 10.365
+      }
+    },
+    {
+      "name": "stage",
+      "beat": 186,
+      "quarter": 0,
+      "frame": 2994,
+      "seconds": 99.785,
+      "pulse": 196.0,
+      "error_ms": 15.0,
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 10.454
+      }
+    },
+    {
+      "name": "booster-catch",
+      "beat": 202,
+      "quarter": 0,
+      "frame": 3236,
+      "seconds": 107.8525,
+      "pulse": 212.0,
+      "error_ms": 14.167,
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 11.504
+      }
+    },
+    {
+      "name": "pin",
+      "beat": 228,
+      "quarter": 0,
+      "frame": 3659,
+      "seconds": 121.9725,
+      "pulse": 240.0,
+      "error_ms": -5.833,
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.0,
+        "local_ratio": 7.34
+      }
+    },
+    {
+      "name": "lineup-1",
+      "pulse": 245,
+      "seconds": 124.4925,
+      "frame": 3735,
+      "error_ms": 7.5,
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 9.935
+      }
+    },
+    {
+      "name": "lineup-2",
+      "pulse": 246,
+      "seconds": 124.9975,
+      "frame": 3750,
+      "error_ms": 2.5,
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 8.673
+      }
+    },
+    {
+      "name": "lineup-3",
+      "pulse": 247,
+      "seconds": 125.5075,
+      "frame": 3765,
+      "error_ms": -7.5,
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.0,
+        "local_ratio": 6.507
+      }
+    },
+    {
+      "name": "lineup-4",
+      "pulse": 248,
+      "seconds": 126.005,
+      "frame": 3780,
+      "error_ms": -5.0,
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 8.257
+      }
+    },
+    {
+      "frame": 157,
+      "seconds": 5.2475,
+      "name": "exit-suspension",
+      "beat": 7,
+      "quarter": 2,
+      "error_ms": -14.167,
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 39.781
+      }
+    },
+    {
+      "frame": 452,
+      "seconds": 15.08,
+      "name": "exit-vacuum",
+      "beat": 27,
+      "quarter": 0,
+      "error_ms": -13.333,
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 24.584
+      }
+    },
+    {
+      "frame": 1171,
+      "seconds": 39.03,
+      "name": "exit-forest",
+      "beat": 72,
+      "quarter": 2,
+      "error_ms": 3.333,
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 8.016
+      }
+    },
+    {
+      "frame": 1776,
+      "seconds": 59.2025,
+      "name": "exit-capture",
+      "beat": 110,
+      "quarter": 1,
+      "error_ms": -2.5,
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 9.263
+      }
+    },
+    {
+      "frame": 1958,
+      "seconds": 65.25,
+      "name": "exit-array",
+      "beat": 120,
+      "quarter": 2,
+      "error_ms": 16.667,
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.0,
+        "local_ratio": 8.822
+      }
+    },
+    {
+      "frame": 2385,
+      "seconds": 79.495,
+      "name": "exit-ceramic",
+      "beat": 149,
+      "quarter": 1,
+      "error_ms": 5.0,
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.0,
+        "local_ratio": 18.748
+      }
+    },
+    {
+      "frame": 2570,
+      "seconds": 85.6725,
+      "name": "exit-gallery",
+      "beat": 161,
+      "quarter": 1,
+      "error_ms": -5.833,
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 2.941
+      }
+    },
+    {
+      "frame": 2729,
+      "seconds": 90.9625,
+      "name": "exit-constellation",
+      "beat": 173,
+      "quarter": 0,
+      "error_ms": 4.167,
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 5.933
+      }
+    },
+    {
+      "frame": 3107,
+      "seconds": 103.57,
+      "name": "exit-stage",
+      "beat": 193,
+      "quarter": 2,
+      "error_ms": -3.333,
+      "decoded_onset": {
+        "offset_to_marker_ms": -0.998,
+        "local_ratio": 8.369
+      }
+    }
+  ],
+  "changes": 61,
+  "local_peak_matches": 61,
+  "mean_absolute_offset_ms": 8.484,
+  "max_absolute_offset_ms": 16.667,
+  "decoded_onset_within_20ms": 61,
+  "min_difference_at_cut": 18.203,
+  "note": "Adjacent mean absolute luma differences after FFmpeg area resize to 288x162. Peak within +/-2 frames is diagnostic. Beat anchors estimated by score.py at 2.5 ms hops. Timing against these estimates does not measure perceptual sync.",
+  "cuts": [
+    {
+      "scene": "title",
+      "label": "四箭亮相",
+      "frame": 173,
+      "target_s": 5.75,
+      "pts_s": 5.766667,
+      "error_ms": 16.667,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 53.9
+      },
+      "luma_difference": 26.921,
+      "local_peak_delta": 0,
+      "previous_next": [
+        8.53,
+        7.78,
+        26.92,
+        3.66,
+        5.81
+      ]
+    },
+    {
+      "scene": "pioneer",
+      "label": "猎鹰一号",
+      "frame": 241,
+      "target_s": 8.0225,
+      "pts_s": 8.033333,
+      "error_ms": 10.833,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 30.607
+      },
+      "luma_difference": 142.118,
+      "local_peak_delta": 0,
+      "previous_next": [
+        14.75,
+        10.08,
+        142.12,
+        1.74,
+        4.26
+      ]
+    },
+    {
+      "scene": "vacuum",
+      "label": "灰白背景下展开红隼与紧固件",
+      "frame": 331,
+      "target_s": 11.045,
+      "pts_s": 11.033333,
+      "error_ms": -11.667,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 34.351
+      },
+      "luma_difference": 179.071,
+      "local_peak_delta": 0,
+      "previous_next": [
+        3.8,
+        2.43,
+        179.07,
+        4.76,
+        19.37
+      ]
+    },
+    {
+      "scene": "first",
+      "label": "梅林点火",
+      "frame": 475,
+      "target_s": 15.835,
+      "pts_s": 15.833333,
+      "error_ms": -1.667,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 2.993,
+        "local_ratio": 16.464
+      },
+      "luma_difference": 94.761,
+      "local_peak_delta": 0,
+      "previous_next": [
+        37.03,
+        27.86,
+        94.76,
+        4.6,
+        5.14
+      ]
+    },
+    {
+      "scene": "square",
+      "label": "九机方阵",
+      "frame": 513,
+      "target_s": 17.095,
+      "pts_s": 17.1,
+      "error_ms": 5.0,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 2.993,
+        "local_ratio": 23.642
+      },
+      "luma_difference": 123.829,
+      "local_peak_delta": 0,
+      "previous_next": [
+        8.35,
+        8.1,
+        123.83,
+        2.14,
+        4.74
+      ]
+    },
+    {
+      "scene": "octa",
+      "label": "九机环形",
+      "frame": 573,
+      "target_s": 19.1125,
+      "pts_s": 19.1,
+      "error_ms": -12.5,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 13.083
+      },
+      "luma_difference": 134.21,
+      "local_peak_delta": 0,
+      "previous_next": [
+        11.99,
+        7.41,
+        134.21,
+        2.3,
+        3.92
+      ]
+    },
+    {
+      "scene": "nine",
+      "label": "猎鹰九号全貌",
+      "frame": 634,
+      "target_s": 21.13,
+      "pts_s": 21.133333,
+      "error_ms": 3.333,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 2.993,
+        "local_ratio": 8.356
+      },
+      "luma_difference": 132.158,
+      "local_peak_delta": 0,
+      "previous_next": [
+        10.39,
+        7.38,
+        132.16,
+        0.88,
+        3.0
+      ]
+    },
+    {
+      "scene": "interstage",
+      "label": "级间抽离",
+      "frame": 694,
+      "target_s": 23.1475,
+      "pts_s": 23.133333,
+      "error_ms": -14.167,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 7.142
+      },
+      "luma_difference": 45.361,
+      "local_peak_delta": 0,
+      "previous_next": [
+        4.51,
+        3.27,
+        45.36,
+        3.17,
+        3.27
+      ]
+    },
+    {
+      "scene": "hinge",
+      "label": "栅格翼悬停与展开",
+      "frame": 725,
+      "target_s": 24.155,
+      "pts_s": 24.166667,
+      "error_ms": 11.667,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 9.388
+      },
+      "luma_difference": 124.043,
+      "local_peak_delta": 0,
+      "previous_next": [
+        14.28,
+        10.5,
+        124.04,
+        3.98,
+        4.28
+      ]
+    },
+    {
+      "scene": "legs",
+      "label": "着陆腿展开",
+      "frame": 815,
+      "target_s": 27.1825,
+      "pts_s": 27.166667,
+      "error_ms": -15.833,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 6.779
+      },
+      "luma_difference": 88.363,
+      "local_peak_delta": 0,
+      "previous_next": [
+        20.11,
+        18.84,
+        88.36,
+        7.98,
+        10.7
+      ]
+    },
+    {
+      "scene": "return",
+      "label": "一级反推",
+      "frame": 876,
+      "target_s": 29.1975,
+      "pts_s": 29.2,
+      "error_ms": 2.5,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 8.797
+      },
+      "luma_difference": 106.467,
+      "local_peak_delta": 0,
+      "previous_next": [
+        14.27,
+        16.39,
+        106.47,
+        3.5,
+        4.99
+      ]
+    },
+    {
+      "scene": "foot",
+      "label": "接地缓冲",
+      "frame": 959,
+      "target_s": 31.97,
+      "pts_s": 31.966667,
+      "error_ms": -3.333,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 9.814
+      },
+      "luma_difference": 59.886,
+      "local_peak_delta": 0,
+      "previous_next": [
+        8.08,
+        6.19,
+        59.89,
+        15.2,
+        17.62
+      ]
+    },
+    {
+      "scene": "trio",
+      "label": "三芯合拢",
+      "frame": 997,
+      "target_s": 33.2325,
+      "pts_s": 33.233333,
+      "error_ms": 0.833,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 6.159
+      },
+      "luma_difference": 78.679,
+      "local_peak_delta": 0,
+      "previous_next": [
+        10.9,
+        10.55,
+        78.68,
+        1.31,
+        1.66
+      ]
+    },
+    {
+      "scene": "forest",
+      "label": "三列并联发动机悬浮分解",
+      "frame": 1057,
+      "target_s": 35.2475,
+      "pts_s": 35.233333,
+      "error_ms": -14.167,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 12.376
+      },
+      "luma_difference": 157.436,
+      "local_peak_delta": 0,
+      "previous_next": [
+        9.37,
+        8.55,
+        157.44,
+        13.28,
+        24.9
+      ]
+    },
+    {
+      "scene": "ready",
+      "label": "三芯喷口预热",
+      "frame": 1178,
+      "target_s": 39.2825,
+      "pts_s": 39.266667,
+      "error_ms": -15.833,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 6.154
+      },
+      "luma_difference": 25.168,
+      "local_peak_delta": 0,
+      "previous_next": [
+        18.93,
+        11.51,
+        25.17,
+        0.56,
+        0.64
+      ]
+    },
+    {
+      "scene": "ignition",
+      "label": "二十七机点火",
+      "frame": 1239,
+      "target_s": 41.3,
+      "pts_s": 41.3,
+      "error_ms": 0.0,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 6.818
+      },
+      "luma_difference": 103.241,
+      "local_peak_delta": 0,
+      "previous_next": [
+        28.57,
+        22.2,
+        103.24,
+        7.76,
+        12.55
+      ]
+    },
+    {
+      "scene": "peel",
+      "label": "两侧分离",
+      "frame": 1277,
+      "target_s": 42.5575,
+      "pts_s": 42.566667,
+      "error_ms": 9.167,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 7.292
+      },
+      "luma_difference": 66.323,
+      "local_peak_delta": 0,
+      "previous_next": [
+        6.02,
+        3.99,
+        66.32,
+        16.75,
+        15.97
+      ]
+    },
+    {
+      "scene": "double",
+      "label": "双芯反推",
+      "frame": 1299,
+      "target_s": 43.315,
+      "pts_s": 43.3,
+      "error_ms": -15.0,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 10.632
+      },
+      "luma_difference": 62.435,
+      "local_peak_delta": 0,
+      "previous_next": [
+        8.05,
+        7.85,
+        62.44,
+        5.88,
+        7.97
+      ]
+    },
+    {
+      "scene": "outriggers",
+      "label": "着陆腿铰链",
+      "frame": 1360,
+      "target_s": 45.3325,
+      "pts_s": 45.333333,
+      "error_ms": 0.833,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 9.626
+      },
+      "luma_difference": 28.059,
+      "local_peak_delta": 0,
+      "previous_next": [
+        13.2,
+        11.36,
+        28.06,
+        6.7,
+        10.46
+      ]
+    },
+    {
+      "scene": "touch",
+      "label": "双芯着陆",
+      "frame": 1398,
+      "target_s": 46.59,
+      "pts_s": 46.6,
+      "error_ms": 10.0,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 2.993,
+        "local_ratio": 7.317
+      },
+      "luma_difference": 50.635,
+      "local_peak_delta": 0,
+      "previous_next": [
+        14.12,
+        11.1,
+        50.64,
+        2.94,
+        5.95
+      ]
+    },
+    {
+      "scene": "ring",
+      "label": "靠泊环衔接",
+      "frame": 1481,
+      "target_s": 49.3675,
+      "pts_s": 49.366667,
+      "error_ms": -0.833,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 9.174
+      },
+      "luma_difference": 136.415,
+      "local_peak_delta": 0,
+      "previous_next": [
+        6.6,
+        5.91,
+        136.41,
+        5.08,
+        7.83
+      ]
+    },
+    {
+      "scene": "cargo",
+      "label": "一代货运龙",
+      "frame": 1511,
+      "target_s": 50.3775,
+      "pts_s": 50.366667,
+      "error_ms": -10.833,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": -1.995,
+        "local_ratio": 6.368
+      },
+      "luma_difference": 72.291,
+      "local_peak_delta": 0,
+      "previous_next": [
+        25.61,
+        25.23,
+        72.29,
+        5.1,
+        7.04
+      ]
+    },
+    {
+      "scene": "crew",
+      "label": "载人龙",
+      "frame": 1602,
+      "target_s": 53.4,
+      "pts_s": 53.4,
+      "error_ms": 0.0,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": -0.998,
+        "local_ratio": 13.81
+      },
+      "luma_difference": 126.422,
+      "local_peak_delta": 0,
+      "previous_next": [
+        5.8,
+        4.8,
+        126.42,
+        4.26,
+        5.52
+      ]
+    },
+    {
+      "scene": "capture",
+      "label": "软捕获对接环分开与收合",
+      "frame": 1662,
+      "target_s": 55.415,
+      "pts_s": 55.4,
+      "error_ms": -15.0,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 10.434
+      },
+      "luma_difference": 156.454,
+      "local_peak_delta": 0,
+      "previous_next": [
+        5.43,
+        4.1,
+        156.45,
+        12.58,
+        27.56
+      ]
+    },
+    {
+      "scene": "shell",
+      "label": "整流罩打开",
+      "frame": 1784,
+      "target_s": 59.45,
+      "pts_s": 59.466667,
+      "error_ms": 16.667,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.0,
+        "local_ratio": 11.856
+      },
+      "luma_difference": 121.262,
+      "local_peak_delta": 0,
+      "previous_next": [
+        49.75,
+        37.07,
+        121.26,
+        0.43,
+        0.43
+      ]
+    },
+    {
+      "scene": "lasers",
+      "label": "光学通信终端分层复装",
+      "frame": 1806,
+      "target_s": 60.205,
+      "pts_s": 60.2,
+      "error_ms": -5.0,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 2.993,
+        "local_ratio": 8.387
+      },
+      "luma_difference": 191.581,
+      "local_peak_delta": 0,
+      "previous_next": [
+        4.77,
+        2.53,
+        191.58,
+        12.39,
+        13.92
+      ]
+    },
+    {
+      "scene": "array",
+      "label": "电池片从太阳翼逐排升起后归位",
+      "frame": 1844,
+      "target_s": 61.465,
+      "pts_s": 61.466667,
+      "error_ms": 1.667,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 16.463
+      },
+      "luma_difference": 64.038,
+      "local_peak_delta": 0,
+      "previous_next": [
+        14.13,
+        10.97,
+        64.04,
+        2.78,
+        5.23
+      ]
+    },
+    {
+      "scene": "orbit",
+      "label": "星链组网",
+      "frame": 1965,
+      "target_s": 65.5,
+      "pts_s": 65.5,
+      "error_ms": 0.0,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 9.972
+      },
+      "luma_difference": 39.456,
+      "local_peak_delta": 0,
+      "previous_next": [
+        9.28,
+        6.55,
+        39.46,
+        3.33,
+        3.42
+      ]
+    },
+    {
+      "scene": "iris2",
+      "label": "金属环焊缝扫光",
+      "frame": 2026,
+      "target_s": 67.5225,
+      "pts_s": 67.533333,
+      "error_ms": 10.833,
+      "source": "soft-onset",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.0,
+        "local_ratio": 1.61
+      },
+      "luma_difference": 49.639,
+      "local_peak_delta": 0,
+      "previous_next": [
+        5.48,
+        5.35,
+        49.64,
+        28.83,
+        34.56
+      ]
+    },
+    {
+      "scene": "hop",
+      "label": "星虫试验箭",
+      "frame": 2060,
+      "target_s": 68.6575,
+      "pts_s": 68.666667,
+      "error_ms": 9.167,
+      "source": "soft-onset",
+      "decoded_onset": {
+        "offset_to_marker_ms": 2.993,
+        "local_ratio": 1.792
+      },
+      "luma_difference": 95.022,
+      "local_peak_delta": 0,
+      "previous_next": [
+        39.26,
+        37.58,
+        95.02,
+        16.17,
+        20.04
+      ]
+    },
+    {
+      "scene": "stainless",
+      "label": "早期猛禽局部",
+      "frame": 2116,
+      "target_s": 70.5475,
+      "pts_s": 70.533333,
+      "error_ms": -14.167,
+      "source": "soft-onset",
+      "decoded_onset": {
+        "offset_to_marker_ms": 2.993,
+        "local_ratio": 1.739
+      },
+      "luma_difference": 100.036,
+      "local_peak_delta": 0,
+      "previous_next": [
+        16.69,
+        15.86,
+        100.04,
+        42.5,
+        44.76
+      ]
+    },
+    {
+      "scene": "fall",
+      "label": "腹部迎风",
+      "frame": 2169,
+      "target_s": 72.31,
+      "pts_s": 72.3,
+      "error_ms": -10.0,
+      "source": "soft-onset",
+      "decoded_onset": {
+        "offset_to_marker_ms": 2.993,
+        "local_ratio": 1.645
+      },
+      "luma_difference": 76.071,
+      "local_peak_delta": 0,
+      "previous_next": [
+        36.06,
+        41.03,
+        76.07,
+        14.43,
+        15.39
+      ]
+    },
+    {
+      "scene": "flip",
+      "label": "翻身点火",
+      "frame": 2215,
+      "target_s": 73.825,
+      "pts_s": 73.833333,
+      "error_ms": 8.333,
+      "source": "soft-onset",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.0,
+        "local_ratio": 3.275
+      },
+      "luma_difference": 50.838,
+      "local_peak_delta": 0,
+      "previous_next": [
+        14.89,
+        12.71,
+        50.84,
+        6.12,
+        8.46
+      ]
+    },
+    {
+      "scene": "ceramic",
+      "label": "隔热瓦掀起后悬浮波动",
+      "frame": 2268,
+      "target_s": 75.5925,
+      "pts_s": 75.6,
+      "error_ms": 7.5,
+      "source": "soft-onset",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 2.222
+      },
+      "luma_difference": 106.116,
+      "local_peak_delta": 0,
+      "previous_next": [
+        7.78,
+        5.31,
+        106.12,
+        4.55,
+        9.39
+      ]
+    },
+    {
+      "scene": "towered",
+      "label": "全箭叠装",
+      "frame": 2389,
+      "target_s": 79.62,
+      "pts_s": 79.633333,
+      "error_ms": 13.333,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.0,
+        "local_ratio": 16.347
+      },
+      "luma_difference": 126.724,
+      "local_peak_delta": 0,
+      "previous_next": [
+        16.98,
+        12.59,
+        126.72,
+        6.64,
+        6.27
+      ]
+    },
+    {
+      "scene": "gallery",
+      "label": "三代猛禽悬停并合对照",
+      "frame": 2449,
+      "target_s": 81.635,
+      "pts_s": 81.633333,
+      "error_ms": -1.667,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 23.045
+      },
+      "luma_difference": 192.078,
+      "local_peak_delta": 0,
+      "previous_next": [
+        4.94,
+        3.65,
+        192.08,
+        7.93,
+        11.73
+      ]
+    },
+    {
+      "scene": "layout1",
+      "label": "一台梅林",
+      "frame": 2578,
+      "target_s": 85.9225,
+      "pts_s": 85.933333,
+      "error_ms": 10.833,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 8.764
+      },
+      "luma_difference": 32.232,
+      "local_peak_delta": 0,
+      "previous_next": [
+        26.32,
+        14.54,
+        32.23,
+        10.63,
+        5.91
+      ]
+    },
+    {
+      "scene": "layout2",
+      "label": "九机方阵",
+      "frame": 2593,
+      "target_s": 86.4275,
+      "pts_s": 86.433333,
+      "error_ms": 5.833,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": -0.998,
+        "local_ratio": 12.5
+      },
+      "luma_difference": 19.628,
+      "local_peak_delta": 0,
+      "previous_next": [
+        0.45,
+        3.04,
+        19.63,
+        15.22,
+        12.69
+      ]
+    },
+    {
+      "scene": "layout3",
+      "label": "九机环形",
+      "frame": 2600,
+      "target_s": 86.665,
+      "pts_s": 86.666667,
+      "error_ms": 1.667,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 7.962
+      },
+      "luma_difference": 18.203,
+      "local_peak_delta": 0,
+      "previous_next": [
+        1.11,
+        6.91,
+        18.2,
+        10.48,
+        8.97
+      ]
+    },
+    {
+      "scene": "layout4",
+      "label": "三芯二十七机",
+      "frame": 2608,
+      "target_s": 86.935,
+      "pts_s": 86.933333,
+      "error_ms": -1.667,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 5.819
+      },
+      "luma_difference": 19.937,
+      "local_peak_delta": 0,
+      "previous_next": [
+        0.87,
+        5.51,
+        19.94,
+        9.9,
+        8.1
+      ]
+    },
+    {
+      "scene": "constellation",
+      "label": "三十三台猛禽径向展开与三环合拢",
+      "frame": 2615,
+      "target_s": 87.1725,
+      "pts_s": 87.166667,
+      "error_ms": -5.833,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": -1.995,
+        "local_ratio": 3.566
+      },
+      "luma_difference": 20.347,
+      "local_peak_delta": 0,
+      "previous_next": [
+        1.1,
+        6.35,
+        20.35,
+        1.17,
+        2.56
+      ]
+    },
+    {
+      "scene": "hot",
+      "label": "猛禽集中点火",
+      "frame": 2752,
+      "target_s": 91.7175,
+      "pts_s": 91.733333,
+      "error_ms": 15.833,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 2.993,
+        "local_ratio": 9.953
+      },
+      "luma_difference": 131.434,
+      "local_peak_delta": 0,
+      "previous_next": [
+        6.16,
+        3.34,
+        131.43,
+        10.12,
+        12.41
+      ]
+    },
+    {
+      "scene": "release",
+      "label": "发射台支承机构退开",
+      "frame": 2789,
+      "target_s": 92.9775,
+      "pts_s": 92.966667,
+      "error_ms": -10.833,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 7.818
+      },
+      "luma_difference": 88.976,
+      "local_peak_delta": 0,
+      "previous_next": [
+        11.87,
+        12.39,
+        88.98,
+        28.31,
+        34.48
+      ]
+    },
+    {
+      "scene": "launch",
+      "label": "一级升空",
+      "frame": 2812,
+      "target_s": 93.735,
+      "pts_s": 93.733333,
+      "error_ms": -1.667,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 10.365
+      },
+      "luma_difference": 61.837,
+      "local_peak_delta": 0,
+      "previous_next": [
+        20.28,
+        19.47,
+        61.84,
+        14.03,
+        15.64
+      ]
+    },
+    {
+      "scene": "clear",
+      "label": "快断接口掠过",
+      "frame": 2842,
+      "target_s": 94.7425,
+      "pts_s": 94.733333,
+      "error_ms": -9.167,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 12.957
+      },
+      "luma_difference": 75.313,
+      "local_peak_delta": 0,
+      "previous_next": [
+        9.48,
+        8.63,
+        75.31,
+        30.88,
+        33.4
+      ]
+    },
+    {
+      "scene": "ascent",
+      "label": "随箭穿云",
+      "frame": 2873,
+      "target_s": 95.7525,
+      "pts_s": 95.766667,
+      "error_ms": 14.167,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 4.251
+      },
+      "luma_difference": 69.741,
+      "local_peak_delta": 0,
+      "previous_next": [
+        13.3,
+        10.67,
+        69.74,
+        3.34,
+        4.44
+      ]
+    },
+    {
+      "scene": "stage",
+      "label": "热分级与六机尾焰慢放",
+      "frame": 2994,
+      "target_s": 99.785,
+      "pts_s": 99.8,
+      "error_ms": 15.0,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 10.454
+      },
+      "luma_difference": 53.876,
+      "local_peak_delta": 0,
+      "previous_next": [
+        4.87,
+        3.83,
+        53.88,
+        13.46,
+        18.08
+      ]
+    },
+    {
+      "scene": "brake",
+      "label": "助推器减速",
+      "frame": 3115,
+      "target_s": 103.8225,
+      "pts_s": 103.833333,
+      "error_ms": 10.833,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 5.015
+      },
+      "luma_difference": 58.427,
+      "local_peak_delta": 0,
+      "previous_next": [
+        4.59,
+        2.66,
+        58.43,
+        27.28,
+        33.12
+      ]
+    },
+    {
+      "scene": "fins",
+      "label": "助推器栅格翼顶风",
+      "frame": 3137,
+      "target_s": 104.5775,
+      "pts_s": 104.566667,
+      "error_ms": -10.833,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 8.626
+      },
+      "luma_difference": 60.887,
+      "local_peak_delta": 0,
+      "previous_next": [
+        27.35,
+        25.5,
+        60.89,
+        12.91,
+        13.8
+      ]
+    },
+    {
+      "scene": "catch1",
+      "label": "捕获臂接住一级",
+      "frame": 3175,
+      "target_s": 105.8375,
+      "pts_s": 105.833333,
+      "error_ms": -4.167,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 2.993,
+        "local_ratio": 5.422
+      },
+      "luma_difference": 81.963,
+      "local_peak_delta": 0,
+      "previous_next": [
+        38.21,
+        33.49,
+        81.96,
+        5.17,
+        7.06
+      ]
+    },
+    {
+      "scene": "capture1",
+      "label": "助推器承力点",
+      "frame": 3236,
+      "target_s": 107.8525,
+      "pts_s": 107.866667,
+      "error_ms": 14.167,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 11.504
+      },
+      "luma_difference": 55.287,
+      "local_peak_delta": 0,
+      "previous_next": [
+        15.99,
+        16.3,
+        55.29,
+        28.99,
+        35.8
+      ]
+    },
+    {
+      "scene": "limb",
+      "label": "飞船入轨",
+      "frame": 3266,
+      "target_s": 108.8625,
+      "pts_s": 108.866667,
+      "error_ms": 4.167,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": -0.998,
+        "local_ratio": 10.464
+      },
+      "luma_difference": 81.171,
+      "local_peak_delta": 0,
+      "previous_next": [
+        20.3,
+        20.05,
+        81.17,
+        9.48,
+        13.65
+      ]
+    },
+    {
+      "scene": "packet",
+      "label": "十二层双排星链",
+      "frame": 3296,
+      "target_s": 109.87,
+      "pts_s": 109.866667,
+      "error_ms": -3.333,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.0,
+        "local_ratio": 14.785
+      },
+      "luma_difference": 67.628,
+      "local_peak_delta": 0,
+      "previous_next": [
+        12.68,
+        13.46,
+        67.63,
+        5.16,
+        5.54
+      ]
+    },
+    {
+      "scene": "shield",
+      "label": "隔热面重返",
+      "frame": 3357,
+      "target_s": 111.8875,
+      "pts_s": 111.9,
+      "error_ms": 12.5,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.0,
+        "local_ratio": 11.863
+      },
+      "luma_difference": 67.15,
+      "local_peak_delta": 0,
+      "previous_next": [
+        11.48,
+        9.17,
+        67.15,
+        1.29,
+        1.52
+      ]
+    },
+    {
+      "scene": "tail",
+      "label": "舵面掠镜",
+      "frame": 3478,
+      "target_s": 115.92,
+      "pts_s": 115.933333,
+      "error_ms": 13.333,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 14.272
+      },
+      "luma_difference": 51.485,
+      "local_peak_delta": 0,
+      "previous_next": [
+        24.7,
+        17.47,
+        51.48,
+        12.86,
+        16.81
+      ]
+    },
+    {
+      "scene": "light",
+      "label": "复燃翻正",
+      "frame": 3500,
+      "target_s": 116.6775,
+      "pts_s": 116.666667,
+      "error_ms": -10.833,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 2.993,
+        "local_ratio": 4.935
+      },
+      "luma_difference": 56.257,
+      "local_peak_delta": 0,
+      "previous_next": [
+        13.61,
+        11.91,
+        56.26,
+        7.83,
+        12.2
+      ]
+    },
+    {
+      "scene": "catch2",
+      "label": "飞船回塔",
+      "frame": 3538,
+      "target_s": 117.9375,
+      "pts_s": 117.933333,
+      "error_ms": -4.167,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.0,
+        "local_ratio": 14.648
+      },
+      "luma_difference": 61.908,
+      "local_peak_delta": 0,
+      "previous_next": [
+        14.81,
+        11.83,
+        61.91,
+        5.39,
+        5.5
+      ]
+    },
+    {
+      "scene": "clasp",
+      "label": "承力点靠近托轨与两臂锁合",
+      "frame": 3576,
+      "target_s": 119.1975,
+      "pts_s": 119.2,
+      "error_ms": 2.5,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.998,
+        "local_ratio": 5.278
+      },
+      "luma_difference": 85.247,
+      "local_peak_delta": 0,
+      "previous_next": [
+        7.17,
+        6.78,
+        85.25,
+        1.93,
+        2.3
+      ]
+    },
+    {
+      "scene": "galleryEnd",
+      "label": "四款一级发动机底视排布对照",
+      "frame": 3720,
+      "target_s": 123.9875,
+      "pts_s": 124.0,
+      "error_ms": 12.5,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 1.995,
+        "local_ratio": 9.321
+      },
+      "luma_difference": 68.14,
+      "local_peak_delta": 0,
+      "previous_next": [
+        27.58,
+        20.4,
+        68.14,
+        0.23,
+        0.25
+      ]
+    },
+    {
+      "scene": "family",
+      "label": "同尺度合影",
+      "frame": 3901,
+      "target_s": 130.045,
+      "pts_s": 130.033333,
+      "error_ms": -11.667,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": 0.0,
+        "local_ratio": 4.143
+      },
+      "luma_difference": 172.187,
+      "local_peak_delta": 0,
+      "previous_next": [
+        8.69,
+        7.33,
+        172.19,
+        0.26,
+        0.24
+      ]
+    },
+    {
+      "scene": "end",
+      "label": "片名与音乐署名",
+      "frame": 4143,
+      "target_s": 138.11,
+      "pts_s": 138.1,
+      "error_ms": -10.0,
+      "source": "percussion",
+      "decoded_onset": {
+        "offset_to_marker_ms": -0.998,
+        "local_ratio": 5.309
+      },
+      "luma_difference": 196.11,
+      "local_peak_delta": 0,
+      "previous_next": [
+        4.97,
+        4.59,
+        196.11,
+        0.17,
+        0.23
+      ]
+    }
+  ]
+}

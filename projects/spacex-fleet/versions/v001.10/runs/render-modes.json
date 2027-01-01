@@ -1,0 +1,50 @@
+{
+  "method": "Native 1:1 crops from decoded MP4s. Two different kinds of comparison. Wall values from the aligned timing logs. No extrapolation to the missing part of an interrupted run.",
+  "frames": [
+    {
+      "frame": 218,
+      "source": "overlap",
+      "crop_xywh": [
+        2120,
+        1080,
+        812,
+        388
+      ]
+    },
+    {
+      "frame": 950,
+      "source": "overlap",
+      "crop_xywh": [
+        1890,
+        485,
+        812,
+        388
+      ]
+    },
+    {
+      "frame": 4097,
+      "source": "paired stress clips",
+      "crop_xywh": [
+        2038,
+        373,
+        812,
+        388
+      ]
+    },
+    {
+      "frame": 4122,
+      "source": "paired stress clips",
+      "crop_xywh": [
+        1839,
+        430,
+        812,
+        388
+      ]
+    }
+  ],
+  "earlier_partial": "923c891d35820da921788aa0de21f8bb3ca0cd4811028dea921d710386df75cb",
+  "delivery": "96dbdb6087b38cc970f4f236bb079146e6104ea036cf1a1e5ed1d79cedfe137b",
+  "slow_stress": "5c6bd667eaaa87b92a8152cbcec8aa9ab7c28c0244374c830ecb0a787720dcd2",
+  "fast_stress": "1ba10035df56656fb658ecf47ce706bbe2d4756a09d3386c22d92e4d049868bd",
+  "board_sha256": "4ddd191306c5d176c77156f6e21795800e860766bbe06f97aeafe118ecec4930"
+}

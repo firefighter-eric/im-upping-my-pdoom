@@ -1,0 +1,79 @@
+{
+  "older_sha256": "673d583ef8bd135a6b8109a2bafcac2a561b297be5c319212fe6893f6a54ea05",
+  "current_sha256": "1725efe698fb6dd84c7e719900762af205f5e1c613f8595d9faed8269d1f1f24",
+  "image_sha256": "87a9e5c23889a065ce51d9c92db1ab0635145079e26d557f3b098a97f81a273b",
+  "rows": [
+    {
+      "subject": "梅林 1C",
+      "shot": "喷口与尾焰衔接",
+      "old_frame": 492,
+      "new_frame": 475,
+      "crop_ltrb": [
+        281,
+        137,
+        1131,
+        625
+      ],
+      "display": [
+        850,
+        488
+      ]
+    },
+    {
+      "subject": "重型猎鹰",
+      "shot": "27 台梅林并联",
+      "old_frame": 1257,
+      "new_frame": 897,
+      "crop_ltrb": [
+        0,
+        0,
+        1280,
+        668
+      ],
+      "display": [
+        850,
+        444
+      ]
+    },
+    {
+      "subject": "超级重型助推器",
+      "shot": "33 台猛禽点火",
+      "old_frame": 2770,
+      "new_frame": 2061,
+      "crop_ltrb": [
+        0,
+        0,
+        1280,
+        668
+      ],
+      "display": [
+        850,
+        444
+      ]
+    },
+    {
+      "subject": "星舰",
+      "shot": "热分离",
+      "old_frame": 3048,
+      "new_frame": 2241,
+      "crop_ltrb": [
+        0,
+        0,
+        1280,
+        668
+      ],
+      "display": [
+        850,
+        444
+      ]
+    }
+  ],
+  "note": "Decoded frames of independent movie versions. Different music and movement. Closest first-row engine pose selected by bandpass correlation in the hardware region. No geometric alignment or grading applied.",
+  "roi_ltrb": [
+    638,
+    42,
+    930,
+    291
+  ],
+  "correlation": 0.45581
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "project_id": "SPACEX_FLEET",
+  "version": "v001",
+  "parent_version": null,
+  "status": "draft",
+  "created_at": "2027-01-01T08:29:03.828Z",
+  "request": [
+    "新建一部一到两分钟的 SpaceX 火箭、飞行器及设备介绍短片，先规划型号、数据、风格和串联方式。",
+    "参考用户指定的 B 站 R6 视频质感，给出火箭与其他素材的数量和选型。"
+  ],
+  "model": "TBD",
+  "method": "策划稿。分析本地 GLB 和已有图版，按外观模型的一级发动机节点排布制作底视图。拟采用 Blender Cycles 与独立图文合成。",
+  "renderer": {
+    "path": "renderer/index.html",
+    "entrypoint": "renderFrame",
+    "engine": "three-webgl",
+    "build": "vite",
+    "source_directory": "renderer",
+    "sha256": "0125661886c83878a15845b9d8b8354e056afb839fc4121f498232473b17091b"
+  },
+  "settings": {
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "duration_seconds": 110,
+    "target_frames": 6600,
+    "frame_transport": "rgba-websocket"
+  },
+  "inputs": {
+    "audio": {
+      "source_id": "TBD",
+      "path": "TBD",
+      "sha256": "TBD"
+    }
+  },
+  "data": {
+    "inventory": "data/inventory.json",
+    "storyboard": "data/storyboard.json",
+    "engine_layouts": "data/engine-layouts.json",
+    "plates": "data/plates.json"
+  },
+  "data_hashes": {
+    "inventory": "08b00837f3dcbb382b0891894e50a4e7ccb65ce78c1fdc0fa228163708d3bc65",
+    "storyboard": "1a6be35a5130a0cc945db5bafbd8af0ee559782f3ecd7c34bef0e36628f082cb",
+    "engine_layouts": "87eb066ef252eceb9a6f3fadeedae166a74382d3e90bb056a67d869c171a84f5",
+    "plates": "2ecde027372c89564f77924412458eccc28d8f1e89fecd859db97c974f8fadaf"
+  },
+  "rights": {
+    "status": "TBD"
+  },
+  "validation": {},
+  "variants": [
+    {
+      "id": "main",
+      "label": "SpaceX 飞行器图鉴 · 横屏主版",
+      "generation_id": "SPACEX_FLEET_V001_001",
+      "description": "110 秒，10 段 30 镜，4 个主力运载系列，26 个候选模型文件。",
+      "known_issues": [
+        "仅完成策划。WebGL 入口为项目初始模板，实片场景、音频及实际制作输入待准备。"
+      ],
+      "output": null
+    }
+  ],
+  "reference": [
+    "SPACEX_FLEET_R6_REF_V001",
+    "SPACEX_FLEET_STUDIO_REF_V001"
+  ],
+  "planning": {
+    "date": "2027-01-01",
+    "status": "draft",
+    "tools": [
+      "Node.js v25.8.2",
+      "Three.js Matrix4",
+      "Python 3.12",
+      "ReportLab",
+      "Pillow",
+      "Poppler"
+    ],
+    "artifacts": [
+      {
+        "path": "TREATMENT.md",
+        "sha256": "2a6f85a70c5ebcca5aca0a1c2b4595a2d0808a71c45348c344f1510ca77dccf4"
+      },
+      {
+        "path": "planning/book.py",
+        "sha256": "bd1c7a4fac439e6c3c7852015c7c7780661035dfa0e3b707b19c906b3f51dc37"
+      },
+      {
+        "path": "planning/engines.mjs",
+        "sha256": "91516bfeaa9fb09158bfa1c9006a0a04e4d3f19eb016ed82e8172b228137a194"
+      },
+      {
+        "path": "output/pdf/SpaceX-Fleet.pdf",
+        "sha256": "94059aee50772a913398dbc328356eb070a310c48c6b1478ea213b638293b6c1"
+      },
+      {
+        "path": "output/pdf/engine-layouts.png",
+        "sha256": "a16873f566363c40fb124e0a5bb261890239b9e3d30291cf24362e40828d3972"
+      }
+    ]
+  }
+}

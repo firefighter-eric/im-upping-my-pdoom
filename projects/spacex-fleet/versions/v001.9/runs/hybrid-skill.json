@@ -1,0 +1,178 @@
+{
+  "device": {
+    "barycentrics": true,
+    "clipped_cones": true,
+    "device": "Apple M5 Pro",
+    "native_720p_and_reset_checks": true,
+    "ray_tracing": true,
+    "ray_tracing_from_render": true,
+    "temporal_denoiser": true,
+    "tier2": true,
+    "triangle_queries": true
+  },
+  "project_skill": {
+    ".agents/skills/metal-hybrid-render/SKILL.md": "ab5ad9380f8302e4ed3a81d4dda4b3b906e3545c40b9c70b69f486fc09aafff8",
+    ".agents/skills/metal-hybrid-render/agents/openai.yaml": "7bd35ca67d9c0ec9fc6dbc2be66c4d6a8a22effd21e628a23556bec824ccb137",
+    ".agents/skills/metal-hybrid-render/assets/MetalGuides.metal": "8afdd045d1abb51af222b862d1aa9a822b220318648e163b0abe6ef65df5d142",
+    ".agents/skills/metal-hybrid-render/assets/MetalHistory.h": "c6086a4f9244e74dc50635602b4477c260ab8cf2fd05b2334e9e4e0f12964aa1",
+    ".agents/skills/metal-hybrid-render/assets/MetalVisibility.metal": "2e597996919ec70f5000b2c2ab235c13b69b5bf20464be4a73ae97cb94e8d612",
+    ".agents/skills/metal-hybrid-render/references/pipeline.md": "7bfdf1ffe4812ba64438c1865d85a41c7e621dde3ec5d92ca84cf6498b271fee",
+    ".agents/skills/metal-hybrid-render/references/plumes.md": "4de100a99ce1927a51d563927d46973404e1088ca0ccb6c6e220ede5167773fc",
+    ".agents/skills/metal-hybrid-render/scripts/check-rays.metal": "7895ddcb4f416585a52738127f3efab6d61642fd8b35a4c3c19e31a6a1693cbc",
+    ".agents/skills/metal-hybrid-render/scripts/probe.mm": "5c58b13c23a7314ced3acc5661a5f5bf5c81d8ce29bdf826dd3ceea0dc1513b6",
+    ".agents/skills/metal-hybrid-render/scripts/probe.sh": "cde3b8603d9c1a1cf4f2ef019ea8c71f04f6212937b9d14f1d72ac2042ea180f",
+    ".agents/skills/metal-hybrid-render/scripts/timings.py": "943798062f20191c81a8537ed1f0310b249b0ab2bec726c9b1fca8e9ee029bb9"
+  },
+  "renderer_files": {
+    "MetalGuides.metal": "8afdd045d1abb51af222b862d1aa9a822b220318648e163b0abe6ef65df5d142",
+    "MetalHistory.h": "c6086a4f9244e74dc50635602b4477c260ab8cf2fd05b2334e9e4e0f12964aa1",
+    "acceleration.h": "9407458de96ccd45dfb2e22edc188397c45f7fa9b896a82484fa686c37e13a70",
+    "captions.h": "78fec3feb1c7e967c2edbc54d84a8392fd1db9055ee8a2e2dca20497ea10f2e8",
+    "chapters.h": "6297ebe8a3ea2dd400c062a2dd4436366dc65012aa5d6a794ba2502322eae807",
+    "combustion.metal": "32a9e2dc5df38a261642be8ae8d8dd85c1828e7d141726f3644d877b53c09881",
+    "direction.h": "32f9be80143603975ac8b2758a2b5f985b8db534876033c9cf3c569ee33435ef",
+    "dragon-insets.h": "09a1d6af9a69832052338dfe858e28534b8b8995492acf2e8473a9b6f5f4583e",
+    "dragon.h": "532ba4044cc17b1e298ade14c99546c923f61557aa2552a94c3e0fc1a6b6ca96",
+    "falcon-insets.h": "6c251ba2b6fcf973ab6016ba64056433d22e8a83bbb586aead5cf81b31aa174f",
+    "falcon.h": "1dd41acfeb95195a12afa32ecc2806fa7d390a7d804e924582b2c6179b1cf253",
+    "film.mm": "de2cb231b52f44b737dc0dc0351869670e8132f50186cc4e47fd951cc04d56fe",
+    "graphics.h": "b8d510fcc54545e7a180d136f3ba2d83633281d9de40c599362c4a2a971d380c",
+    "heavy-close.h": "73445c97e40129f7d9b46aa9d572f44b2af9b27538943b39ee36dd6d82c3e12a",
+    "legends.h": "11b92278f578f6286db94683046128cd984cdc784f07517db94d5c2db4ebd5ca",
+    "mission-insets.h": "b17aceffe0f9a152ced214a2023691fd56e9fef1be1e7f993882f36a72b87964",
+    "mission.h": "c417dc7351b9aaffc9d531ab4cd6016905ae434dd5863c8142002ba0a543d6ec",
+    "optics.metal": "a756c189c9e2ebfff3a08bbb8d5156995ac499b41fa179f7ac44214dbc531f18",
+    "orbital-close.h": "f1b4a87257d725267c2a75e50ada8c4ff076fc3197b5835dc624c585e2c24774",
+    "plates.h": "f4bd9aa224f58f93e255c5e70501cf5196e7aa8f8575b99b64fba5c5f505d909",
+    "plumes.h": "a443801b58031fa9de980883b811a91619dc2c99a2eb887dc739d054e48da317",
+    "shots.h": "11c42ce1b4d7dd3cd35b5c6e540e3bfb2de14608bf3a47e7485badd616a3fca0",
+    "starship-close.h": "74ea4e9f8c249a9590060b5b9a202aa29722acd0a9f3b1df744a4165e9715cb1",
+    "steel-insets.h": "d3000c7a8a4d66837a9817a6cff6658e064a595b38c2d9d85d974e2ba8cf3057",
+    "steel.h": "17a6bc4bb3ee93771f659b8ff60f8145c2db000f9952b7e7f92685f00a452b70",
+    "studio.metal": "5772e68545a7e7646032553ab7eaa02cfcb5b4fca52de90c73111cb41d972995",
+    "surfaces.metal": "53fdba7a4ecb86276f6e00e95024292440c7d595e9873ce22d1ec3756d47d7b8",
+    "timing.h": "f9c824fe2c56c79603f655672cb3d67061c0f3ddfddd3ba26d1b96d0d7e165e7"
+  },
+  "camera_sampling": {
+    "mean_aim_angle_deg": [
+      1.468067,
+      0.119258
+    ],
+    "mean_abs_log_scale": [
+      0.079018,
+      0.003836
+    ],
+    "mean_camera_center_delta_over_height": [
+      0.20847,
+      0.011976
+    ]
+  },
+  "checksum_sha256": "de2cb231b52f44b737dc0dc0351869670e8132f50186cc4e47fd951cc04d56fe",
+  "full_timeline_check": [
+    "Camera/jet shutter samples: 93392",
+    "Frames: primary=5837, insert1=1129, insert2=532, background=913"
+  ],
+  "preflight_log": [
+    "Camera/jet shutter samples: 93392",
+    "Frames: primary=5837, insert1=1129, insert2=532, background=913",
+    "6/6 frames  42.84s  0.14 fps",
+    "MetalFX native 3840 x 2160, 6 frames / 5 resets / 42583.553 GPU ms / 16 exposures",
+    "Metal RT Apple M5 Pro, 96 views, 52 rigid groups, 0 flex groups, 0 refits",
+    "Submission count 224, peak 385.406 GPU ms",
+    "Decoded 6 samples hvc1 Main 10 yuv420p10le bt709",
+    "Preflight passed. 11 chapters. Audio {",
+    "  duration: 97.268163,",
+    "  packetHash: 'SHA256=5c1f7250dcd7bc7f01c99c5e06f59deb665f7e2e0ebbe4a2777e237452c345f9'",
+    "}"
+  ],
+  "test_clock": {
+    "name": "Chapter and audio transport on a separate blank 256x144 HEVC track",
+    "apple_chapter_test": true,
+    "AVPlayer": "passed"
+  },
+  "timing_note": "GPU/wall frame times cover native scene production through the final GPU command, excluding stdout, external encoding and display. All three tests use the current v001.9 cameras and geometry. Every image is read back. 60 fps is the intended playback cadence. The monitor values are measured throughput without a display, not a guarantee of real-time rendering.",
+  "full_monitor_720p": {
+    "frames": 5837,
+    "history_resets": 61,
+    "csv_sha256": "72b6f307a4d7d6db174a8f089da031df38b786da3e695ae323563231b68b8d2b",
+    "summary": {
+      "frames": 5837,
+      "gpu": {
+        "mean_ms": 10.351,
+        "p95_ms": 19.952,
+        "max_ms": 106.737,
+        "over_budget": 509
+      },
+      "wall": {
+        "mean_ms": 12.185,
+        "p95_ms": 21.653,
+        "max_ms": 169.874,
+        "over_budget": 731
+      },
+      "measured_fps": 82.07,
+      "submissions": 5837,
+      "longest_pass_ms": 106.737
+    },
+    "shutter": 1,
+    "msaa": 1,
+    "encoded": false,
+    "process_seconds": 72.28959479100001
+  },
+  "hot_monitor_native_uhd": {
+    "frames": 72,
+    "history_resets": 1,
+    "csv_sha256": "5c54061ab3dfc8cab6b1d953394529e1a2a9d3ff26bfaeec314e9943e6e8af3d",
+    "summary": {
+      "frames": 72,
+      "gpu": {
+        "mean_ms": 74.596,
+        "p95_ms": 115.135,
+        "max_ms": 153.795,
+        "over_budget": 72
+      },
+      "wall": {
+        "mean_ms": 84.247,
+        "p95_ms": 124.46,
+        "max_ms": 200.439,
+        "over_budget": 72
+      },
+      "measured_fps": 11.87,
+      "submissions": 72,
+      "longest_pass_ms": 153.795
+    },
+    "first": 4085,
+    "last": 4156,
+    "shutter": 1,
+    "msaa": 1,
+    "encoded": false
+  },
+  "hot_stress_native_uhd": {
+    "frames": 72,
+    "history_resets": 1,
+    "csv_sha256": "aa556d533b6b2fa6586daafcea5ff8c86a8900a98631318aa9d40181ace3fe6d",
+    "summary": {
+      "frames": 72,
+      "gpu": {
+        "mean_ms": 9624.86,
+        "p95_ms": 22140.23,
+        "max_ms": 22809.898,
+        "over_budget": 72
+      },
+      "wall": {
+        "mean_ms": 9657.018,
+        "p95_ms": 22180.347,
+        "max_ms": 22887.196,
+        "over_budget": 72
+      },
+      "measured_fps": 0.1,
+      "submissions": 5040,
+      "longest_pass_ms": 428.062
+    },
+    "first": 4085,
+    "last": 4156,
+    "shutter": 16,
+    "msaa": 4,
+    "encoded": "HEVC Main 10 CRF 14, 60 Hz in ignored cache, validation only"
+  },
+  "software": "Local native macOS Metal and MetalFX. Measured times pertain to this device and these scenes only."
+}

@@ -1,0 +1,73 @@
+{
+  "scope": "Isolated diagnostic only. Same continuous pairs 217/218, 949/950, 3612/3613. Nine reset frames. Absolute differences measured before encoding after conversion of the same high bytes of RGB16. The delivered render stays pinned to the original velocity shutter. The reusable skill adds per-texel depth tests at mixed silhouettes.",
+  "width": 3840,
+  "height": 2160,
+  "version_kernel_sha256": "05c398dcc57edc2e5a757a1a90933f948f5905a635c0d66c2d09b2bb3f9bbfae",
+  "skill_kernel_sha256": "238e121f94fa28be0f9a40107518c2c46309b9a6a9f21396cf9464ad4c176069",
+  "samples": [
+    {
+      "frame": 217,
+      "identical": true
+    },
+    {
+      "frame": 218,
+      "identical": true
+    },
+    {
+      "frame": 949,
+      "identical": true
+    },
+    {
+      "frame": 950,
+      "identical": false,
+      "mae": 0.010938,
+      "delta_over_8_pct": 0.02474,
+      "delta_over_32_px": 26,
+      "peak": 49,
+      "xy": [
+        2372,
+        693
+      ]
+    },
+    {
+      "frame": 2358,
+      "identical": true
+    },
+    {
+      "frame": 3294,
+      "identical": true
+    },
+    {
+      "frame": 3612,
+      "identical": true
+    },
+    {
+      "frame": 3613,
+      "identical": true
+    },
+    {
+      "frame": 3630,
+      "identical": true
+    },
+    {
+      "frame": 3990,
+      "identical": true
+    },
+    {
+      "frame": 4122,
+      "identical": true
+    },
+    {
+      "frame": 4482,
+      "identical": false,
+      "mae": 0.0,
+      "delta_over_8_pct": 0.0,
+      "delta_over_32_px": 0,
+      "peak": 0,
+      "xy": [
+        0,
+        0
+      ]
+    }
+  ]
+}
