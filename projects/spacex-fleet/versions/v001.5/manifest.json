@@ -248,7 +248,12 @@
         "frame_count": 3840,
         "audio_packet_hash": "SHA256=3a696a21bd5ba0c5003d1c1732e0a11461887cf89838347b0e8e9a7b1772a996",
         "status": "review",
-        "run_id": "RUN_20270101122450442_16147266"
+        "run_id": "RUN_20270101122450442_16147266",
+        "retention": {
+          "state": "removed-by-user",
+          "record": "provenance/media-cleanup-2027-01-01.json",
+          "record_sha256": "b1f2574efd5c93906d5bf7a9659fa0aec651c5388318a33801fa9af567168c9c"
+        }
       },
       "poster": null,
       "known_issues": [

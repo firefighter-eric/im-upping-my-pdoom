@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "project_id": "SPACEX_FLEET",
+  "renderer": {
+    "engine": "metal",
+    "path": "production/export.mjs",
+    "entrypoint": "native",
+    "sha256": "bde65babab77a9d0e9b1a0dacc3a1c7fcdf9431b6a33a066866008277b8482b9",
+    "files": {
+      "production/export.mjs": "bde65babab77a9d0e9b1a0dacc3a1c7fcdf9431b6a33a066866008277b8482b9"
+    }
+  },
+  "settings": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "duration_seconds": 128,
+    "target_frames": 3840,
+    "sampling": {
+      "mode": "fixed",
+      "samples": 4,
+      "shutter": 0.55
+    },
+    "seed": 147,
+    "profile": "preview",
+    "spatial_msaa": 4,
+    "audio": "AAC stream copy, full stereo original mix"
+  },
+  "inputs": {
+    "audio": {
+      "source_id": "SPACEX_FLEET_R6_AUDIO_V001",
+      "path": "sources/audio/SPACEX_FLEET_R6_v001.m4a",
+      "sha256": "e0db9b02f38690dfc6a75b7c944ae243f723e5b897dfb854700e693660712842"
+    },
+    "spacex_fleet_falcon_1_v001": {
+      "source_id": "SPACEX_FLEET_FALCON_1_V001",
+      "path": "sources/models/falcon-1_v001.glb",
+      "sha256": "7a5453cf490cc1dfc67f4bbe83959ba8bb2cb2befaa0c1bdb267ec58c75d994e"
+    },
+    "spacex_fleet_falcon_9_v1_0_v001": {
+      "source_id": "SPACEX_FLEET_FALCON_9_V1_0_V001",
+      "path": "sources/models/falcon-9-v1-0_v001.glb",
+      "sha256": "f0e55923dc4b943a6e10093605b71301564f21e4f98b358d71c7a2b72ae0d219"
+    },
+    "spacex_fleet_falcon_9_v001": {
+      "source_id": "SPACEX_FLEET_FALCON_9_V001",
+      "path": "sources/models/falcon-9_v001.glb",
+      "sha256": "ca7765a2f4a421ad2f9804669a0197d3a572fbfd43f94444a962475bb0ccc138"
+    },
+    "spacex_fleet_falcon_heavy_v001": {
+      "source_id": "SPACEX_FLEET_FALCON_HEAVY_V001",
+      "path": "sources/models/falcon-heavy_v001.glb",
+      "sha256": "f1432b4f034eb438811ef7774c86fe63b9a103d303292b34b1f2fd81637a7094"
+    },
+    "spacex_fleet_dragon_1_v001": {
+      "source_id": "SPACEX_FLEET_DRAGON_1_V001",
+      "path": "sources/models/dragon-1_v001.glb",
+      "sha256": "a2fb94feabb294e72e3a2daa032e5047f0f2a4c1ee23e1622b5fd1d1e2bc0d0c"
+    },
+    "spacex_fleet_crew_dragon_v001": {
+      "source_id": "SPACEX_FLEET_CREW_DRAGON_V001",
+      "path": "sources/models/crew-dragon_v001.glb",
+      "sha256": "4fc665f94d64ff44cc3aca768be40953cb5ad206df7fa0a7cd165749730ccc9c"
+    },
+    "spacex_fleet_starlink_v2_mini_v001": {
+      "source_id": "SPACEX_FLEET_STARLINK_V2_MINI_V001",
+      "path": "sources/models/starlink-v2-mini_v001.glb",
+      "sha256": "45db2588cfce432325dc3a582cebe13b13fe78ea3f972d578ef0dc426b6b82e6"
+    },
+    "spacex_fleet_starhopper_v001": {
+      "source_id": "SPACEX_FLEET_STARHOPPER_V001",
+      "path": "sources/models/starhopper_v001.glb",
+      "sha256": "7b37cf0189d8cdd3287d65d5a1a7c7f2582fa2f03f8daed7a3aabb372a897d42"
+    },
+    "spacex_fleet_starship_sn15_v001": {
+      "source_id": "SPACEX_FLEET_STARSHIP_SN15_V001",
+      "path": "sources/models/starship-sn15_v001.glb",
+      "sha256": "4f12c13633afa99ac6f91da3633d3e67780aa27138c7e6726d4933c8ad6bd0d5"
+    },
+    "spacex_fleet_starship_s43_v001": {
+      "source_id": "SPACEX_FLEET_STARSHIP_S43_V001",
+      "path": "sources/models/starship-s43_v001.glb",
+      "sha256": "391ee856e22cf3db2f67037f79a2434205a04b05fc66ed64cd95fe2a47f77ab6"
+    },
+    "spacex_fleet_super_heavy_b23_v001": {
+      "source_id": "SPACEX_FLEET_SUPER_HEAVY_B23_V001",
+      "path": "sources/models/super-heavy-b23_v001.glb",
+      "sha256": "b9e79e4b9fc480912b41bf9970d6f8c5ff376ef318a476c083d1660a38bd2aca"
+    },
+    "spacex_fleet_starbase_tower_2_v001": {
+      "source_id": "SPACEX_FLEET_STARBASE_TOWER_2_V001",
+      "path": "sources/models/starbase-tower-2_v001.glb",
+      "sha256": "40c054b7795f4035ed077dd864fddc907cd7da3a99c5addefb208f69e9cfc7d1"
+    },
+    "spacex_fleet_starbase_chopsticks_v001": {
+      "source_id": "SPACEX_FLEET_STARBASE_CHOPSTICKS_V001",
+      "path": "sources/models/starbase-chopsticks_v001.glb",
+      "sha256": "2327a7dbc42b46ae450cda8196e79d5036604a5d086bebdc996d4c6964808210"
+    }
+  },
+  "rights": {
+    "status": "TBD"
+  },
+  "reference": [
+    "SPACEX_FLEET_R6_REF_V001",
+    "SPACEX_FLEET_STUDIO_REF_V001"
+  ],
+  "data": {
+    "production_audit_py": "production/audit.py",
+    "production_build_sh": "production/build.sh",
+    "production_cuts_txt": "production/cuts.txt",
+    "production_film_mm": "production/film.mm",
+    "production_graphics_h": "production/graphics.h",
+    "production_playback_swift": "production/playback.swift",
+    "production_prepare_mjs": "production/prepare.mjs",
+    "production_score_py": "production/score.py",
+    "production_shots_h": "production/shots.h",
+    "production_studio_metal": "production/studio.metal",
+    "engine_layouts": "data/engine-layouts.json",
+    "geometry": "data/geometry.json",
+    "inventory": "data/inventory.json",
+    "score": "data/score.json"
+  },
+  "data_hashes": {
+    "production_audit_py": "96681220ff8ddaeaf9b103037e0e9dcdb6b4b0be938e0a1789a24c058647af1f",
+    "production_build_sh": "99dedaa412dddb9a7a2721bd83da697cf3ace1c01f58f8d4e103f5aec47e37c9",
+    "production_cuts_txt": "b01e115a5661135b35374da57adbb7e72867684f8457d05c606f9a93fdc38793",
+    "production_film_mm": "d72f2be401cf2f265882944aeb4e755729a42b5cd352a4508cdb5915199c4604",
+    "production_graphics_h": "017152b125533eb6dd6ec9d0c9f44e064c16394495cc3efb0def6c09f2cb7e2d",
+    "production_playback_swift": "660681e3c318f0b9ab95c89a01bd38274d62ee70d53c890d1b677b7ff0ea5638",
+    "production_prepare_mjs": "f1c9f9d8992b10ad901d04ca13a9e743e26a0663b21782bc386e3049f4ea912a",
+    "production_score_py": "34269062e3a920084aef22cf39028da04f9bd318059f039450e3847d38858654",
+    "production_shots_h": "65e435d19dea1a4265ef29e41c7890d6dbed58337881d0f81f9b0e63f6fa562a",
+    "production_studio_metal": "b55894d714b684422cf24c11fa648d9320d23d679f39a3af37ed540aa16fb65e",
+    "engine_layouts": "87eb066ef252eceb9a6f3fadeedae166a74382d3e90bb056a67d869c171a84f5",
+    "geometry": "9438888bbd8c1307d61e912d4bb01fdc0197759222ae3157180a316aed44c04e",
+    "inventory": "08b00837f3dcbb382b0891894e50a4e7ccb65ce78c1fdc0fa228163708d3bc65",
+    "score": "63b2d0321e6d263e5e83e0308762c8ee149693029c4a58a7215ef3f19d8256b5"
+  },
+  "version": "v001.1",
+  "parent_version": "v001",
+  "status": "review",
+  "created_at": "2027-01-01T08:43:37.710Z",
+  "request": [
+    "参考 R6 视频做 720p 首版，原片音乐卡点、视觉变速，加入火箭发动机排布与集中火焰，挑选部分型号。"
+  ],
+  "model": "TBD",
+  "method": "Three.js Meshopt 解码，Metal 离线三维光栅化、程序化材质和喷流，CoreText 图形，FFmpeg H.264 与原 AAC 复用",
+  "validation": {
+    "full_decode": "passed",
+    "source_audio_packets": "identical",
+    "registered_at": "2027-01-01T09:08:44.895Z",
+    "human_review": "pending"
+  },
+  "variants": [
+    {
+      "id": "main",
+      "label": "飞回 · 720p 音乐预览",
+      "description": "13 个三维资产，原混音，发动机排布与两级回收。",
+      "generation_id": "SPACEX_FLEET_V001_R001_001",
+      "output": {
+        "path": "outputs/SPACEX_FLEET_V001_R001_001_main_v001.1.mp4",
+        "sha256": "657f3e238205e4851576f6b5c02e116cf4cfb7c678dcaad8288eba1dd76b5e09",
+        "size_bytes": 118709079,
+        "duration_seconds": 128,
+        "codec": "h264",
+        "width": 1280,
+        "height": 720,
+        "frame_rate": "30/1",
+        "frame_count": 3840,
+        "audio_packet_hash": "SHA256=3a696a21bd5ba0c5003d1c1732e0a11461887cf89838347b0e8e9a7b1772a996",
+        "status": "review",
+        "run_id": "RUN_20270101090745160_bd5dd10b"
+      },
+      "poster": null,
+      "known_issues": [
+        "原片为完整混音，仍含原有音效与人声采样。公开使用权待确认。",
+        "场地、飞行和火焰为三维示意，任务时间经过压缩。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "project_id": "SPACEX_FLEET",
+  "version": "v001.1",
+  "variant_id": "main",
+  "generation_id": "SPACEX_FLEET_V001_R001_001",
+  "action": "remove-local-output",
+  "authorized_by": "conversation-user",
+  "user_statement": "是只留最后一个的成品视频，就那个1.1.11的，其他的不需要了，就这个图件里面的。",
+  "scope": "仅移除此版本已登记的本地 MP4，保留原始输入、制作代码、执行记录和历史审核状态。",
+  "prepared_at": "2027-01-01T17:06:05.839758Z",
+  "output": {
+    "path": "outputs/SPACEX_FLEET_V001_R001_001_main_v001.1.mp4",
+    "sha256": "657f3e238205e4851576f6b5c02e116cf4cfb7c678dcaad8288eba1dd76b5e09",
+    "size_bytes": 118709079,
+    "duration_seconds": 128,
+    "codec": "h264",
+    "width": 1280,
+    "height": 720,
+    "frame_rate": "30/1",
+    "frame_count": 3840,
+    "audio_packet_hash": "SHA256=3a696a21bd5ba0c5003d1c1732e0a11461887cf89838347b0e8e9a7b1772a996",
+    "status": "review",
+    "run_id": "RUN_20270101090745160_bd5dd10b"
+  },
+  "manifest_before": {
+    "path": "provenance/manifest-before-media-cleanup-2027-01-01.json",
+    "sha256": "c3aefb7ff5462a81907f1bf23555483ff5460ca717b19fae02ef68aefb52e492"
+  },
+  "run_before": {
+    "path": "runs/RUN_20270101090745160_bd5dd10b.json",
+    "sha256": "400a784e5de63da7348699c22074e752b9a79113f95af93499254dca51ef7542"
+  },
+  "pre_delete_media_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "duration": "128.000000",
+        "nb_frames": "3840"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "duration": "128.000000",
+        "nb_frames": "6000"
+      }
+    ],
+    "format": {
+      "duration": "128.000000",
+      "size": "118709079"
+    }
+  },
+  "latest_retained_generation_id": "SPACEX_FLEET_V001_R011_001",
+  "latest_retained_output_sha256": "7ba0713ae45b6d7986b628bf93ea64455c1857ad4bcccfb1ebe97dbf1c493e26",
+  "restoration": "如需重新制作，建立独立草稿并重新登记。原文件字节已移除，重新生成的文件可能有差异。",
+  "deleted_at": "2027-01-01T17:06:05.842020Z",
+  "status": "completed"
+}

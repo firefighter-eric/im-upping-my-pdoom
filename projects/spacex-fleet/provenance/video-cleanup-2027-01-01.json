@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "project_id": "SPACEX_FLEET",
+  "action": "retain-latest-local-video-only",
+  "authorized_by": "conversation-user",
+  "user_statement": "是只留最后一个的成品视频，就那个1.1.11的，其他的不需要了，就这个图件里面的。",
+  "started_at": "2027-01-01T17:06:05.837399Z",
+  "scope": "仅限《SpaceX 飞行器图鉴》旧版成片、两次中断的输出和对应的临时视频。保留原始参考片、音频、模型、代码、制作记录和历史审核状态。",
+  "retained": {
+    "version": "v001.11",
+    "generation_id": "SPACEX_FLEET_V001_R011_001",
+    "run_id": "RUN_20270101164757791_1660e7a2",
+    "path": "versions/v001.11/outputs/SPACEX_FLEET_V001_R011_001_main_v001.11.mp4",
+    "sha256": "7ba0713ae45b6d7986b628bf93ea64455c1857ad4bcccfb1ebe97dbf1c493e26",
+    "size_bytes": 1176901631
+  },
+  "removed_registered": [
+    {
+      "version": "v001.1",
+      "generation_id": "SPACEX_FLEET_V001_R001_001",
+      "path": "versions/v001.1/outputs/SPACEX_FLEET_V001_R001_001_main_v001.1.mp4",
+      "sha256": "657f3e238205e4851576f6b5c02e116cf4cfb7c678dcaad8288eba1dd76b5e09",
+      "size_bytes": 118709079,
+      "receipt": {
+        "path": "versions/v001.1/provenance/media-cleanup-2027-01-01.json",
+        "sha256": "9745f30834196460bcb707681699f486ded55b20ab378539c776be33d4cec853"
+      }
+    },
+    {
+      "version": "v001.2",
+      "generation_id": "SPACEX_FLEET_V001_R002_001",
+      "path": "versions/v001.2/outputs/SPACEX_FLEET_V001_R002_001_main_v001.2.mp4",
+      "sha256": "7496778f668d8ea3c3fec7a98e12e21f4469cbd81326aeb93a1038cadc247fbe",
+      "size_bytes": 213738634,
+      "receipt": {
+        "path": "versions/v001.2/provenance/media-cleanup-2027-01-01.json",
+        "sha256": "f8b40a79bb013bf03b394d8b909d025b11a5d727a32f3815ee8755a8f0dd319e"
+      }
+    },
+    {
+      "version": "v001.3",
+      "generation_id": "SPACEX_FLEET_V001_R003_001",
+      "path": "versions/v001.3/outputs/SPACEX_FLEET_V001_R003_001_main_v001.3.mp4",
+      "sha256": "fea6a1db99285c4771a8f7016300da7dedc308a90e5d287657b25caa3bb08290",
+      "size_bytes": 179318855,
+      "receipt": {
+        "path": "versions/v001.3/provenance/media-cleanup-2027-01-01.json",
+        "sha256": "fa40823d67101511aa1b669575150c98c3c47ce272e15a417d2ee292b683d2cc"
+      }
+    },
+    {
+      "version": "v001.4",
+      "generation_id": "SPACEX_FLEET_V001_R004_001",
+      "path": "versions/v001.4/outputs/SPACEX_FLEET_V001_R004_001_main_v001.4.mp4",
+      "sha256": "4f52ab7517162b27c4e0d75087326611f09948e9f688a8e37c334cfa851c939d",
+      "size_bytes": 172210170,
+      "receipt": {
+        "path": "versions/v001.4/provenance/media-cleanup-2027-01-01.json",
+        "sha256": "35ac8ed43def331f4de95a81e1143b513af2adf7063f4d2e4e81e7b41714f364"
+      }
+    },
+    {
+      "version": "v001.5",
+      "generation_id": "SPACEX_FLEET_V001_R005_001",
+      "path": "versions/v001.5/outputs/SPACEX_FLEET_V001_R005_001_main_v001.5.mp4",
+      "sha256": "283ac1556ee6a762d1eb08e24c88a7673effbb485e52f4ba1aba42b2b261b201",
+      "size_bytes": 171430697,
+      "receipt": {
+        "path": "versions/v001.5/provenance/media-cleanup-2027-01-01.json",
+        "sha256": "b1f2574efd5c93906d5bf7a9659fa0aec651c5388318a33801fa9af567168c9c"
+      }
+    },
+    {
+      "version": "v001.6",
+      "generation_id": "SPACEX_FLEET_V001_R006_001",
+      "path": "versions/v001.6/outputs/SPACEX_FLEET_V001_R006_001_main_v001.6.mp4",
+      "sha256": "673d583ef8bd135a6b8109a2bafcac2a561b297be5c319212fe6893f6a54ea05",
+      "size_bytes": 179220239,
+      "receipt": {
+        "path": "versions/v001.6/provenance/media-cleanup-2027-01-01.json",
+        "sha256": "593ec001bec9d32435bece1b180a68802c21a9eff0749b66e59f12da9512f340"
+      }
+    },
+    {
+      "version": "v001.8",
+      "generation_id": "SPACEX_FLEET_V001_R008_001",
+      "path": "versions/v001.8/outputs/SPACEX_FLEET_V001_R008_001_main_v001.8.mp4",
+      "sha256": "1725efe698fb6dd84c7e719900762af205f5e1c613f8595d9faed8269d1f1f24",
+      "size_bytes": 136355393,
+      "receipt": {
+        "path": "versions/v001.8/provenance/media-cleanup-2027-01-01.json",
+        "sha256": "9c8587e2b5e7dd9f4170ee87462c8e719e8308a4df104f1c7509e20f1d5b57b2"
+      }
+    },
+    {
+      "version": "v001.10",
+      "generation_id": "SPACEX_FLEET_V001_R010_001",
+      "path": "versions/v001.10/outputs/SPACEX_FLEET_V001_R010_001_main_v001.10.mp4",
+      "sha256": "96dbdb6087b38cc970f4f236bb079146e6104ea036cf1a1e5ed1d79cedfe137b",
+      "size_bytes": 1179695177,
+      "receipt": {
+        "path": "versions/v001.10/provenance/media-cleanup-2027-01-01.json",
+        "sha256": "9aaf1d499e87023b8b4170f4929ae5b1fefd52e971b13f9a96f75d03293ac247"
+      }
+    }
+  ],
+  "removed_partials": [
+    {
+      "version": "v001.7",
+      "generation_id": "SPACEX_FLEET_V001_R007_001",
+      "run": {
+        "path": "versions/v001.7/runs/RUN_20270101131123903_56a89674.json",
+        "sha256": "ed6a1b1ca45ef9bfc0ce86b84592d6419f305bb176bb9f5a914170eb43aa95cc"
+      },
+      "path": "versions/v001.7/outputs/SPACEX_FLEET_V001_R007_001_main_v001.7.partial.mp4",
+      "sha256": "d8d27e877d2fc835270fbf22cd5acf05099abbfcdb513539f9b683acb6261f7f",
+      "size_bytes": 128619142,
+      "deleted_at": "2027-01-01T17:06:05.914581Z"
+    },
+    {
+      "version": "v001.9",
+      "generation_id": "SPACEX_FLEET_V001_R009_001",
+      "run": {
+        "path": "versions/v001.9/runs/RUN_20270101153354027_3ba6974c.json",
+        "sha256": "c7f1d3d8ad0df19d419f6729f285ce9d50d89ed9f93e1955a1e76841451f4330"
+      },
+      "path": "versions/v001.9/outputs/SPACEX_FLEET_V001_R009_001_main_v001.9.partial.mp4",
+      "sha256": "923c891d35820da921788aa0de21f8bb3ca0cd4811028dea921d710386df75cb",
+      "size_bytes": 140581590,
+      "deleted_at": "2027-01-01T17:06:05.918648Z"
+    }
+  ],
+  "temporary_video_files": {
+    "counts": {
+      "video-test-or-segment": 20,
+      "rgb-video-proxy": 3
+    },
+    "size_bytes": 3685651252
+  },
+  "removed_file_count": 33,
+  "removed_size_bytes": 6305530228,
+  "reuse": "v001.11 是独立可播放的完整成片。后续局部剪辑可使用它作为前段来源。v001.11 的原制作脚本依赖已清理的 v001.10，保留该依赖的原始哈希与接缝校验记录。",
+  "verified_after_cleanup": {
+    "retained_output_sha256": "7ba0713ae45b6d7986b628bf93ea64455c1857ad4bcccfb1ebe97dbf1c493e26",
+    "unchanged_source_files": 22,
+    "remaining_rendered_videos": 1
+  },
+  "completed_at": "2027-01-01T17:06:06.435302Z",
+  "status": "completed"
+}
