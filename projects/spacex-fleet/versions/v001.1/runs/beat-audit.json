@@ -1,0 +1,1124 @@
+{
+  "video_sha256": "657f3e238205e4851576f6b5c02e116cf4cfb7c678dcaad8288eba1dd76b5e09",
+  "generation_id": "SPACEX_FLEET_V001_R001_001",
+  "frames": 3840,
+  "resolution": "1280x720",
+  "frame_rate": 30,
+  "monotonic_cfr": true,
+  "first_pts": 0.0,
+  "last_pts": 127.966667,
+  "aac_payload_and_timestamps_identical": 6000,
+  "audio_samples_per_channel": 6144000,
+  "frames_low_mean_and_contrast": [
+    1,
+    3825,
+    3826,
+    3827,
+    3828,
+    3829,
+    3830,
+    3831,
+    3832,
+    3833,
+    3834,
+    3835,
+    3836,
+    3837,
+    3838,
+    3839
+  ],
+  "identical_adjacent_reduced_frames": [
+    3836,
+    3837,
+    3838,
+    3839
+  ],
+  "changes": 60,
+  "local_peak_matches": 60,
+  "mean_absolute_offset_ms": 7.917,
+  "max_absolute_offset_ms": 16.667,
+  "min_difference_at_cut": 7.191,
+  "note": "Adjacent mean absolute luma differences after FFmpeg area resize to 288x162. Peak within +/-2 frames is diagnostic. Beat anchors estimated by score.py at 5ms hops. Timing against these estimates does not measure perceptual sync.",
+  "cuts": [
+    {
+      "scene": "bore",
+      "label": "单喷口锁焦",
+      "frame": 26,
+      "target_s": 0.88,
+      "pts_s": 0.866667,
+      "error_ms": -13.333,
+      "source": "attack",
+      "luma_difference": 28.976,
+      "local_peak_delta": 0,
+      "previous_next": [
+        4.3,
+        3.39,
+        28.98,
+        1.3,
+        1.48
+      ]
+    },
+    {
+      "scene": "valve",
+      "label": "泵管横移",
+      "frame": 74,
+      "target_s": 2.465,
+      "pts_s": 2.466667,
+      "error_ms": 1.667,
+      "source": "attack",
+      "luma_difference": 142.23,
+      "local_peak_delta": 0,
+      "previous_next": [
+        8.29,
+        7.67,
+        142.23,
+        8.96,
+        9.48
+      ]
+    },
+    {
+      "scene": "flash",
+      "label": "闪切排布预告",
+      "frame": 121,
+      "target_s": 4.04,
+      "pts_s": 4.033333,
+      "error_ms": -6.667,
+      "source": "attack",
+      "luma_difference": 148.086,
+      "local_peak_delta": 0,
+      "previous_next": [
+        11.77,
+        10.98,
+        148.09,
+        35.34,
+        36.71
+      ]
+    },
+    {
+      "scene": "title",
+      "label": "四箭亮相",
+      "frame": 137,
+      "target_s": 4.57,
+      "pts_s": 4.566667,
+      "error_ms": -3.333,
+      "source": "attack",
+      "luma_difference": 14.558,
+      "local_peak_delta": 0,
+      "previous_next": [
+        9.77,
+        8.74,
+        14.56,
+        0.54,
+        0.77
+      ]
+    },
+    {
+      "scene": "pioneer",
+      "label": "猎鹰一号",
+      "frame": 232,
+      "target_s": 7.73,
+      "pts_s": 7.733333,
+      "error_ms": 3.333,
+      "source": "attack",
+      "luma_difference": 156.341,
+      "local_peak_delta": 0,
+      "previous_next": [
+        0.61,
+        0.51,
+        156.34,
+        1.72,
+        2.53
+      ]
+    },
+    {
+      "scene": "single",
+      "label": "单机底视",
+      "frame": 327,
+      "target_s": 10.89,
+      "pts_s": 10.9,
+      "error_ms": 10.0,
+      "source": "attack",
+      "luma_difference": 189.762,
+      "local_peak_delta": 0,
+      "previous_next": [
+        1.08,
+        0.95,
+        189.76,
+        2.03,
+        2.24
+      ]
+    },
+    {
+      "scene": "split",
+      "label": "一级二级分解",
+      "frame": 390,
+      "target_s": 12.995,
+      "pts_s": 13.0,
+      "error_ms": 5.0,
+      "source": "attack",
+      "luma_difference": 191.295,
+      "local_peak_delta": 0,
+      "previous_next": [
+        8.27,
+        8.34,
+        191.3,
+        1.01,
+        0.99
+      ]
+    },
+    {
+      "scene": "first",
+      "label": "梅林点火",
+      "frame": 453,
+      "target_s": 15.1,
+      "pts_s": 15.1,
+      "error_ms": 0.0,
+      "source": "attack",
+      "luma_difference": 166.214,
+      "local_peak_delta": 0,
+      "previous_next": [
+        1.75,
+        1.56,
+        166.21,
+        3.37,
+        3.25
+      ]
+    },
+    {
+      "scene": "square",
+      "label": "九机方阵",
+      "frame": 485,
+      "target_s": 16.155,
+      "pts_s": 16.166667,
+      "error_ms": 11.667,
+      "source": "attack",
+      "luma_difference": 122.8,
+      "local_peak_delta": 0,
+      "previous_next": [
+        4.3,
+        3.18,
+        122.8,
+        2.58,
+        2.72
+      ]
+    },
+    {
+      "scene": "octa",
+      "label": "环形九机",
+      "frame": 548,
+      "target_s": 18.26,
+      "pts_s": 18.266667,
+      "error_ms": 6.667,
+      "source": "attack",
+      "luma_difference": 170.491,
+      "local_peak_delta": 0,
+      "previous_next": [
+        0.91,
+        0.79,
+        170.49,
+        0.72,
+        1.0
+      ]
+    },
+    {
+      "scene": "nine",
+      "label": "整箭卷转",
+      "frame": 611,
+      "target_s": 20.36,
+      "pts_s": 20.366667,
+      "error_ms": 6.667,
+      "source": "attack",
+      "luma_difference": 181.353,
+      "local_peak_delta": 0,
+      "previous_next": [
+        0.97,
+        0.86,
+        181.35,
+        2.98,
+        3.97
+      ]
+    },
+    {
+      "scene": "interstage",
+      "label": "级间抽离",
+      "frame": 674,
+      "target_s": 22.465,
+      "pts_s": 22.466667,
+      "error_ms": 1.667,
+      "source": "attack",
+      "luma_difference": 45.503,
+      "local_peak_delta": 0,
+      "previous_next": [
+        2.05,
+        1.86,
+        45.5,
+        1.25,
+        1.39
+      ]
+    },
+    {
+      "scene": "grid",
+      "label": "栅格翼展开",
+      "frame": 737,
+      "target_s": 24.57,
+      "pts_s": 24.566667,
+      "error_ms": -3.333,
+      "source": "attack",
+      "luma_difference": 144.297,
+      "local_peak_delta": 0,
+      "previous_next": [
+        1.47,
+        1.22,
+        144.3,
+        5.29,
+        5.67
+      ]
+    },
+    {
+      "scene": "legs",
+      "label": "着陆腿展开",
+      "frame": 800,
+      "target_s": 26.675,
+      "pts_s": 26.666667,
+      "error_ms": -8.333,
+      "source": "attack",
+      "luma_difference": 135.437,
+      "local_peak_delta": 0,
+      "previous_next": [
+        7.45,
+        7.06,
+        135.44,
+        1.41,
+        1.76
+      ]
+    },
+    {
+      "scene": "return",
+      "label": "一级反推",
+      "frame": 863,
+      "target_s": 28.78,
+      "pts_s": 28.766667,
+      "error_ms": -13.333,
+      "source": "attack",
+      "luma_difference": 42.9,
+      "local_peak_delta": 0,
+      "previous_next": [
+        1.03,
+        0.92,
+        42.9,
+        0.77,
+        1.18
+      ]
+    },
+    {
+      "scene": "foot",
+      "label": "接地缓冲",
+      "frame": 942,
+      "target_s": 31.415,
+      "pts_s": 31.4,
+      "error_ms": -15.0,
+      "source": "attack",
+      "luma_difference": 35.818,
+      "local_peak_delta": 0,
+      "previous_next": [
+        0.88,
+        0.76,
+        35.82,
+        3.04,
+        5.57
+      ]
+    },
+    {
+      "scene": "trio",
+      "label": "三芯合拢",
+      "frame": 990,
+      "target_s": 32.99,
+      "pts_s": 33.0,
+      "error_ms": 10.0,
+      "source": "attack",
+      "luma_difference": 65.766,
+      "local_peak_delta": 0,
+      "previous_next": [
+        1.86,
+        1.55,
+        65.77,
+        0.61,
+        0.72
+      ]
+    },
+    {
+      "scene": "coupling",
+      "label": "支架特写",
+      "frame": 1084,
+      "target_s": 36.15,
+      "pts_s": 36.133333,
+      "error_ms": -16.667,
+      "source": "attack",
+      "luma_difference": 170.691,
+      "local_peak_delta": 0,
+      "previous_next": [
+        2.0,
+        1.81,
+        170.69,
+        12.12,
+        11.53
+      ]
+    },
+    {
+      "scene": "engines",
+      "label": "三组九机",
+      "frame": 1116,
+      "target_s": 37.205,
+      "pts_s": 37.2,
+      "error_ms": -5.0,
+      "source": "attack",
+      "luma_difference": 85.699,
+      "local_peak_delta": 0,
+      "previous_next": [
+        24.74,
+        23.56,
+        85.7,
+        11.99,
+        19.15
+      ]
+    },
+    {
+      "scene": "thrust",
+      "label": "并联点火",
+      "frame": 1163,
+      "target_s": 38.78,
+      "pts_s": 38.766667,
+      "error_ms": -13.333,
+      "source": "attack",
+      "luma_difference": 114.895,
+      "local_peak_delta": 0,
+      "previous_next": [
+        0.88,
+        0.81,
+        114.9,
+        5.77,
+        7.47
+      ]
+    },
+    {
+      "scene": "peel",
+      "label": "两侧分离",
+      "frame": 1243,
+      "target_s": 41.425,
+      "pts_s": 41.433333,
+      "error_ms": 8.333,
+      "source": "attack",
+      "luma_difference": 62.851,
+      "local_peak_delta": 0,
+      "previous_next": [
+        6.3,
+        4.95,
+        62.85,
+        4.47,
+        3.72
+      ]
+    },
+    {
+      "scene": "double",
+      "label": "双芯反推",
+      "frame": 1306,
+      "target_s": 43.52,
+      "pts_s": 43.533333,
+      "error_ms": 13.333,
+      "source": "attack",
+      "luma_difference": 146.774,
+      "local_peak_delta": 0,
+      "previous_next": [
+        3.42,
+        2.84,
+        146.77,
+        1.31,
+        0.87
+      ]
+    },
+    {
+      "scene": "touch",
+      "label": "双芯着陆",
+      "frame": 1400,
+      "target_s": 46.675,
+      "pts_s": 46.666667,
+      "error_ms": -8.333,
+      "source": "attack",
+      "luma_difference": 29.088,
+      "local_peak_delta": 0,
+      "previous_next": [
+        0.49,
+        0.45,
+        29.09,
+        1.08,
+        2.07
+      ]
+    },
+    {
+      "scene": "ring",
+      "label": "靠泊环衔接",
+      "frame": 1463,
+      "target_s": 48.78,
+      "pts_s": 48.766667,
+      "error_ms": -13.333,
+      "source": "attack",
+      "luma_difference": 88.394,
+      "local_peak_delta": 0,
+      "previous_next": [
+        0.67,
+        0.61,
+        88.39,
+        16.83,
+        17.14
+      ]
+    },
+    {
+      "scene": "cargo",
+      "label": "一代货运龙",
+      "frame": 1495,
+      "target_s": 49.835,
+      "pts_s": 49.833333,
+      "error_ms": -1.667,
+      "source": "attack",
+      "luma_difference": 127.609,
+      "local_peak_delta": 0,
+      "previous_next": [
+        10.77,
+        10.63,
+        127.61,
+        1.91,
+        2.52
+      ]
+    },
+    {
+      "scene": "crew",
+      "label": "载人龙",
+      "frame": 1590,
+      "target_s": 52.99,
+      "pts_s": 53.0,
+      "error_ms": 10.0,
+      "source": "attack",
+      "luma_difference": 140.483,
+      "local_peak_delta": 0,
+      "previous_next": [
+        2.04,
+        1.63,
+        140.48,
+        1.97,
+        2.14
+      ]
+    },
+    {
+      "scene": "dock",
+      "label": "鼻罩打开",
+      "frame": 1684,
+      "target_s": 56.15,
+      "pts_s": 56.133333,
+      "error_ms": -16.667,
+      "source": "attack",
+      "luma_difference": 173.61,
+      "local_peak_delta": 0,
+      "previous_next": [
+        1.02,
+        0.87,
+        173.61,
+        1.58,
+        1.91
+      ]
+    },
+    {
+      "scene": "shell",
+      "label": "整流罩打开",
+      "frame": 1748,
+      "target_s": 58.255,
+      "pts_s": 58.266667,
+      "error_ms": 11.667,
+      "source": "attack",
+      "luma_difference": 159.385,
+      "local_peak_delta": 0,
+      "previous_next": [
+        13.79,
+        13.38,
+        159.38,
+        1.7,
+        1.38
+      ]
+    },
+    {
+      "scene": "panels",
+      "label": "太阳翼掠过",
+      "frame": 1811,
+      "target_s": 60.36,
+      "pts_s": 60.366667,
+      "error_ms": 6.667,
+      "source": "attack",
+      "luma_difference": 168.989,
+      "local_peak_delta": 0,
+      "previous_next": [
+        3.9,
+        3.56,
+        168.99,
+        2.73,
+        3.28
+      ]
+    },
+    {
+      "scene": "link",
+      "label": "星链组网",
+      "frame": 1874,
+      "target_s": 62.465,
+      "pts_s": 62.466667,
+      "error_ms": 1.667,
+      "source": "attack",
+      "luma_difference": 57.094,
+      "local_peak_delta": 0,
+      "previous_next": [
+        8.68,
+        8.1,
+        57.09,
+        2.23,
+        2.9
+      ]
+    },
+    {
+      "scene": "iris2",
+      "label": "金属环焊缝扫光",
+      "frame": 1969,
+      "target_s": 65.625,
+      "pts_s": 65.633333,
+      "error_ms": 8.333,
+      "source": "attack",
+      "luma_difference": 73.172,
+      "local_peak_delta": 0,
+      "previous_next": [
+        2.54,
+        2.44,
+        73.17,
+        16.85,
+        18.7
+      ]
+    },
+    {
+      "scene": "hop",
+      "label": "星虫试验箭",
+      "frame": 2000,
+      "target_s": 66.675,
+      "pts_s": 66.666667,
+      "error_ms": -8.333,
+      "source": "attack",
+      "luma_difference": 85.096,
+      "local_peak_delta": 0,
+      "previous_next": [
+        18.63,
+        16.55,
+        85.1,
+        4.65,
+        5.25
+      ]
+    },
+    {
+      "scene": "fall",
+      "label": "腹部迎风",
+      "frame": 2095,
+      "target_s": 69.83,
+      "pts_s": 69.833333,
+      "error_ms": 3.333,
+      "source": "attack",
+      "luma_difference": 59.938,
+      "local_peak_delta": 0,
+      "previous_next": [
+        3.23,
+        3.01,
+        59.94,
+        1.79,
+        1.76
+      ]
+    },
+    {
+      "scene": "flip",
+      "label": "翻身点火",
+      "frame": 2174,
+      "target_s": 72.46,
+      "pts_s": 72.466667,
+      "error_ms": 6.667,
+      "source": "attack",
+      "luma_difference": 57.589,
+      "local_peak_delta": 0,
+      "previous_next": [
+        2.16,
+        2.22,
+        57.59,
+        2.73,
+        1.83
+      ]
+    },
+    {
+      "scene": "steel",
+      "label": "星舰钢面",
+      "frame": 2253,
+      "target_s": 75.115,
+      "pts_s": 75.1,
+      "error_ms": -15.0,
+      "source": "attack",
+      "luma_difference": 99.408,
+      "local_peak_delta": 0,
+      "previous_next": [
+        1.22,
+        1.28,
+        99.41,
+        4.82,
+        5.12
+      ]
+    },
+    {
+      "scene": "tile",
+      "label": "隔热瓦移焦",
+      "frame": 2316,
+      "target_s": 77.205,
+      "pts_s": 77.2,
+      "error_ms": -5.0,
+      "source": "attack",
+      "luma_difference": 74.689,
+      "local_peak_delta": 0,
+      "previous_next": [
+        14.78,
+        13.62,
+        74.69,
+        10.66,
+        12.1
+      ]
+    },
+    {
+      "scene": "towered",
+      "label": "全箭叠装",
+      "frame": 2379,
+      "target_s": 79.31,
+      "pts_s": 79.3,
+      "error_ms": -10.0,
+      "source": "attack",
+      "luma_difference": 176.555,
+      "local_peak_delta": 0,
+      "previous_next": [
+        10.69,
+        9.82,
+        176.55,
+        0.99,
+        1.07
+      ]
+    },
+    {
+      "scene": "truss",
+      "label": "热分级桁架",
+      "frame": 2474,
+      "target_s": 82.465,
+      "pts_s": 82.466667,
+      "error_ms": 1.667,
+      "source": "attack",
+      "luma_difference": 135.716,
+      "local_peak_delta": 0,
+      "previous_next": [
+        1.22,
+        1.07,
+        135.72,
+        16.13,
+        16.8
+      ]
+    },
+    {
+      "scene": "raptor",
+      "label": "猛禽阵列",
+      "frame": 2506,
+      "target_s": 83.52,
+      "pts_s": 83.533333,
+      "error_ms": 13.333,
+      "source": "attack",
+      "luma_difference": 53.418,
+      "local_peak_delta": 0,
+      "previous_next": [
+        25.51,
+        22.78,
+        53.42,
+        2.52,
+        2.22
+      ]
+    },
+    {
+      "scene": "layout1",
+      "label": "一台梅林",
+      "frame": 2584,
+      "target_s": 86.15,
+      "pts_s": 86.133333,
+      "error_ms": -16.667,
+      "source": "attack",
+      "luma_difference": 193.001,
+      "local_peak_delta": 0,
+      "previous_next": [
+        1.6,
+        1.15,
+        193.0,
+        0.36,
+        0.64
+      ]
+    },
+    {
+      "scene": "layout2",
+      "label": "九机方阵",
+      "frame": 2616,
+      "target_s": 87.195,
+      "pts_s": 87.2,
+      "error_ms": 5.0,
+      "source": "attack",
+      "luma_difference": 7.191,
+      "local_peak_delta": 0,
+      "previous_next": [
+        0.12,
+        0.14,
+        7.19,
+        1.97,
+        1.66
+      ]
+    },
+    {
+      "scene": "layout3",
+      "label": "九机环形",
+      "frame": 2648,
+      "target_s": 88.255,
+      "pts_s": 88.266667,
+      "error_ms": 11.667,
+      "source": "attack",
+      "luma_difference": 8.688,
+      "local_peak_delta": 0,
+      "previous_next": [
+        0.12,
+        0.11,
+        8.69,
+        1.81,
+        1.37
+      ]
+    },
+    {
+      "scene": "layout4",
+      "label": "三芯二十七机",
+      "frame": 2679,
+      "target_s": 89.3,
+      "pts_s": 89.3,
+      "error_ms": 0.0,
+      "source": "attack",
+      "luma_difference": 8.58,
+      "local_peak_delta": 0,
+      "previous_next": [
+        0.11,
+        0.1,
+        8.58,
+        0.81,
+        0.79
+      ]
+    },
+    {
+      "scene": "layout5",
+      "label": "三十三台猛禽",
+      "frame": 2711,
+      "target_s": 90.365,
+      "pts_s": 90.366667,
+      "error_ms": 1.667,
+      "source": "attack",
+      "luma_difference": 7.351,
+      "local_peak_delta": 0,
+      "previous_next": [
+        0.12,
+        0.1,
+        7.35,
+        1.95,
+        1.95
+      ]
+    },
+    {
+      "scene": "match",
+      "label": "箭底底视配准",
+      "frame": 2742,
+      "target_s": 91.415,
+      "pts_s": 91.4,
+      "error_ms": -15.0,
+      "source": "attack",
+      "luma_difference": 189.931,
+      "local_peak_delta": 0,
+      "previous_next": [
+        0.1,
+        0.11,
+        189.93,
+        0.63,
+        0.78
+      ]
+    },
+    {
+      "scene": "hot",
+      "label": "猛禽集中点火",
+      "frame": 2758,
+      "target_s": 91.935,
+      "pts_s": 91.933333,
+      "error_ms": -1.667,
+      "source": "attack",
+      "luma_difference": 82.633,
+      "local_peak_delta": 0,
+      "previous_next": [
+        12.26,
+        11.8,
+        82.63,
+        8.4,
+        11.8
+      ]
+    },
+    {
+      "scene": "launch",
+      "label": "一级升空",
+      "frame": 2821,
+      "target_s": 94.045,
+      "pts_s": 94.033333,
+      "error_ms": -11.667,
+      "source": "attack",
+      "luma_difference": 88.904,
+      "local_peak_delta": 0,
+      "previous_next": [
+        5.1,
+        4.95,
+        88.9,
+        4.63,
+        3.04
+      ]
+    },
+    {
+      "scene": "ascent",
+      "label": "随箭穿云",
+      "frame": 2884,
+      "target_s": 96.15,
+      "pts_s": 96.133333,
+      "error_ms": -16.667,
+      "source": "attack",
+      "luma_difference": 74.456,
+      "local_peak_delta": 0,
+      "previous_next": [
+        1.75,
+        1.51,
+        74.46,
+        1.24,
+        1.44
+      ]
+    },
+    {
+      "scene": "stage",
+      "label": "热分级",
+      "frame": 2948,
+      "target_s": 98.255,
+      "pts_s": 98.266667,
+      "error_ms": 11.667,
+      "source": "attack",
+      "luma_difference": 131.588,
+      "local_peak_delta": 0,
+      "previous_next": [
+        0.7,
+        0.96,
+        131.59,
+        3.99,
+        4.39
+      ]
+    },
+    {
+      "scene": "separate",
+      "label": "助推器转向",
+      "frame": 3011,
+      "target_s": 100.36,
+      "pts_s": 100.366667,
+      "error_ms": 6.667,
+      "source": "attack",
+      "luma_difference": 21.18,
+      "local_peak_delta": 0,
+      "previous_next": [
+        4.13,
+        3.68,
+        21.18,
+        1.87,
+        1.82
+      ]
+    },
+    {
+      "scene": "brake",
+      "label": "助推器减速",
+      "frame": 3074,
+      "target_s": 102.465,
+      "pts_s": 102.466667,
+      "error_ms": 1.667,
+      "source": "attack",
+      "luma_difference": 83.335,
+      "local_peak_delta": 0,
+      "previous_next": [
+        3.2,
+        3.03,
+        83.34,
+        3.67,
+        5.74
+      ]
+    },
+    {
+      "scene": "catch1",
+      "label": "捕获臂接住一级",
+      "frame": 3137,
+      "target_s": 104.57,
+      "pts_s": 104.566667,
+      "error_ms": -3.333,
+      "source": "attack",
+      "luma_difference": 13.342,
+      "local_peak_delta": 0,
+      "previous_next": [
+        5.41,
+        4.34,
+        13.34,
+        1.43,
+        2.3
+      ]
+    },
+    {
+      "scene": "limb",
+      "label": "飞船入轨",
+      "frame": 3232,
+      "target_s": 107.725,
+      "pts_s": 107.733333,
+      "error_ms": 8.333,
+      "source": "attack",
+      "luma_difference": 70.38,
+      "local_peak_delta": 0,
+      "previous_next": [
+        2.65,
+        2.0,
+        70.38,
+        1.31,
+        1.72
+      ]
+    },
+    {
+      "scene": "shield",
+      "label": "隔热面重返",
+      "frame": 3327,
+      "target_s": 110.89,
+      "pts_s": 110.9,
+      "error_ms": 10.0,
+      "source": "attack",
+      "luma_difference": 38.723,
+      "local_peak_delta": 0,
+      "previous_next": [
+        3.19,
+        2.78,
+        38.72,
+        6.04,
+        6.56
+      ]
+    },
+    {
+      "scene": "dive",
+      "label": "腹降",
+      "frame": 3390,
+      "target_s": 112.995,
+      "pts_s": 113.0,
+      "error_ms": 5.0,
+      "source": "attack",
+      "luma_difference": 116.937,
+      "local_peak_delta": 0,
+      "previous_next": [
+        5.26,
+        4.28,
+        116.94,
+        2.0,
+        1.79
+      ]
+    },
+    {
+      "scene": "light",
+      "label": "复燃翻正",
+      "frame": 3453,
+      "target_s": 115.1,
+      "pts_s": 115.1,
+      "error_ms": 0.0,
+      "source": "attack",
+      "luma_difference": 40.585,
+      "local_peak_delta": 0,
+      "previous_next": [
+        2.6,
+        2.42,
+        40.59,
+        1.81,
+        0.85
+      ]
+    },
+    {
+      "scene": "catch2",
+      "label": "飞船回塔",
+      "frame": 3516,
+      "target_s": 117.205,
+      "pts_s": 117.2,
+      "error_ms": -5.0,
+      "source": "attack",
+      "luma_difference": 19.209,
+      "local_peak_delta": 0,
+      "previous_next": [
+        0.59,
+        0.53,
+        19.21,
+        1.13,
+        1.14
+      ]
+    },
+    {
+      "scene": "clasp",
+      "label": "承力点定格",
+      "frame": 3595,
+      "target_s": 119.835,
+      "pts_s": 119.833333,
+      "error_ms": -1.667,
+      "source": "attack",
+      "luma_difference": 107.955,
+      "local_peak_delta": 0,
+      "previous_next": [
+        1.44,
+        1.28,
+        107.96,
+        23.31,
+        21.58
+      ]
+    },
+    {
+      "scene": "family",
+      "label": "同尺度合影",
+      "frame": 3642,
+      "target_s": 121.41,
+      "pts_s": 121.4,
+      "error_ms": -10.0,
+      "source": "attack",
+      "luma_difference": 118.72,
+      "local_peak_delta": 0,
+      "previous_next": [
+        20.8,
+        20.24,
+        118.72,
+        0.24,
+        0.41
+      ]
+    },
+    {
+      "scene": "end",
+      "label": "片名与音乐署名",
+      "frame": 3769,
+      "target_s": 125.62,
+      "pts_s": 125.633333,
+      "error_ms": 13.333,
+      "source": "attack",
+      "luma_difference": 214.338,
+      "local_peak_delta": 0,
+      "previous_next": [
+        0.29,
+        0.26,
+        214.34,
+        0.73,
+        0.73
+      ]
+    }
+  ]
+}

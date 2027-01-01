@@ -1,0 +1,18 @@
+{
+  "reason": "按用户指令终止 16 次曝光的运行，切换至使用运动矢量快门的实时混合光追。",
+  "event": "user-requested-stop",
+  "run": "RUN_20270101153354027_3ba6974c",
+  "run_sha256": "c7f1d3d8ad0df19d419f6729f285ce9d50d89ed9f93e1955a1e76841451f4330",
+  "stop_time": "2027-01-01T16:06:50.828Z",
+  "source_version": "v001.9",
+  "new_version": "v001.10",
+  "native_timing_rows": 1505,
+  "timings_sha256": "6990c321c0d06e3892a13d0b884a316a0bfc43c734cdc358ba1694a601862d70",
+  "encoded_partial_frames": 1504,
+  "partial": {
+    "path": "outputs/SPACEX_FLEET_V001_R009_001_main_v001.9.partial.mp4",
+    "sha256": "923c891d35820da921788aa0de21f8bb3ca0cd4811028dea921d710386df75cb",
+    "size_bytes": 140581590
+  },
+  "delivery": false
+}

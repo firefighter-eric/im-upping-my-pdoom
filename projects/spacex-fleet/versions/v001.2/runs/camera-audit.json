@@ -1,0 +1,121 @@
+{
+  "notes": "Sample the center camera via Shot(frame,0). l.eye.w is the nominal vertical span in metres at the look-at plane. Use the same 3759 adjacent pairs that do not cross any cut in either version. abs(delta log span) omits additional optical multipliers, object, tilt, editing and lighting changes. It describes programmed changes in framing, not playback speed.",
+  "procedure": "// Only the master camera. Run twice with the include directory of each version.\n#define main production_main\n#include \"film.mm\"\n#undef main\nint main(int argc, const char** argv){\n @autoreleasepool{\n  loadData([NSString stringWithUTF8String:argv[1]]);\n  for(int f=0;f<3840;f++){\n   Shot s(f,0.f);\n   auto &l=s.l;\n   printf(\"%d,%d,%f,%f,%f,%f,%f,%f,%f,%f,%f\\n\",f,s.cut.beat,l.eye.w,l.ax.w,l.eye.x,l.eye.y,l.eye.z,l.az.x,l.az.y,l.az.z,atan2f(l.ax.y,l.ay.y)/rad);\n  }\n }\n return 0;\n}\n",
+  "number_of_adjacent_pairs": 3759,
+  "insert_A": 1823,
+  "insert_B": 979,
+  "at_least_one_insert": 1972,
+  "simultaneous_inserts": 830,
+  "drawing_projection": 1467,
+  "v001.1": {
+    "generation": "SPACEX_FLEET_V001_R001_001",
+    "source_hashes": {
+      "film.mm": "d72f2be401cf2f265882944aeb4e755729a42b5cd352a4508cdb5915199c4604",
+      "shots.h": "65e435d19dea1a4265ef29e41c7890d6dbed58337881d0f81f9b0e63f6fa562a",
+      "graphics.h": "017152b125533eb6dd6ec9d0c9f44e064c16394495cc3efb0def6c09f2cb7e2d"
+    },
+    "quantiles_pct": [
+      50,
+      75,
+      90,
+      95,
+      99
+    ],
+    "abs_log_change_quantiles": [
+      0.0024549,
+      0.0105186,
+      0.025826,
+      0.048567,
+      0.0835803
+    ],
+    "number_over_005": 184,
+    "nozzle_pass": [
+      {
+        "t_s": 38.78,
+        "frame": 1163,
+        "span_m": 10.012
+      },
+      {
+        "t_s": 39.57,
+        "frame": 1187,
+        "span_m": 17.238
+      },
+      {
+        "t_s": 40.1,
+        "frame": 1203,
+        "span_m": 17.77
+      },
+      {
+        "t_s": 40.625,
+        "frame": 1219,
+        "span_m": 18.302
+      },
+      {
+        "t_s": 41.145,
+        "frame": 1234,
+        "span_m": 21.707
+      }
+    ]
+  },
+  "v001.2": {
+    "generation": "SPACEX_FLEET_V001_R002_001",
+    "source_hashes": {
+      "steel.h": "2dbb0984003f446abd47a5ef44e6f7099db993e98e2d32944ed27612614a580c",
+      "steel-insets.h": "6caae23fb5fcb599eb60a5f705247976be3025938df371027f6b83c4815df109",
+      "falcon.h": "f1898eb5863515e18ba707860ca1456e30eb79a84c0ac8fda23526385463cd8a",
+      "mission-insets.h": "5c34c840370fa152eddfc4d8c883b022ceac0b61137afa624902be3b875fc605",
+      "plates.h": "b7d702ed7846e34a88369bbf1f6dd0bde786bc6384aeaafb6f1ad2557eea86c6",
+      "dragon-insets.h": "d5854de9c628ac8d591d8e05253edcd60b5129f3358a01328e33f91d1e028c2b",
+      "direction.h": "a6b120c72807f1e4db33823638ef6b8e41cad8753821e05ace154c651e8143f3",
+      "film.mm": "9293e6586bf19e26c4584c0e46fc3f050e52870fa96664aa4663c6c5ac967341",
+      "dragon.h": "e0f36471034f73f153c070eea1a09ac12c54f5c39ad83e651014e807fb0459c9",
+      "shots.h": "3bad2f5d9bdbd524dc2eb91d5a079e40f2aca691e1c046f3790ef90703c74a2d",
+      "captions.h": "fb482931879e8b3adb4f37876d654817cf8bc24d0741548a70db6c81eacddb50",
+      "graphics.h": "bf3fe1929e8900b3774ce10d291f2e995def744ede73a0a0b9e2ac3b00f30158",
+      "falcon-insets.h": "8035ff718eb7552a47a1c1c5dd6b9fd8a9f9a3933e8422c660c61e650374c32c",
+      "mission.h": "34e7ab321bd36a7f20d370ec8e1cc45ca1fdc4da84c8b4594b3ace2e5a513da3"
+    },
+    "quantiles_pct": [
+      50,
+      75,
+      90,
+      95,
+      99
+    ],
+    "abs_log_change_quantiles": [
+      0.0106358,
+      0.0436966,
+      0.0879241,
+      0.1206991,
+      0.1805817
+    ],
+    "number_over_005": 831,
+    "nozzle_pass": [
+      {
+        "t_s": 38.78,
+        "frame": 1163,
+        "span_m": 6.5
+      },
+      {
+        "t_s": 39.57,
+        "frame": 1187,
+        "span_m": 10.072
+      },
+      {
+        "t_s": 40.1,
+        "frame": 1203,
+        "span_m": 5.928
+      },
+      {
+        "t_s": 40.625,
+        "frame": 1219,
+        "span_m": 15.864
+      },
+      {
+        "t_s": 41.145,
+        "frame": 1234,
+        "span_m": 20.762
+      }
+    ]
+  }
+}

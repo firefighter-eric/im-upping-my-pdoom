@@ -1,0 +1,1550 @@
+{
+  "version": "v001.9",
+  "unit": "m",
+  "scope": "Local GLB meshes only. Model mouth ring fit, not a vehicle dimension or CFD claim.",
+  "method": "Select tag 6 vertices in a 1 mm axial by 1 mm radial tolerance around each plume base. Least squares fit in XZ. Check angular coverage and compare height, centre and radius to plumes.h plus the engine layout table. The SN prototype has 12 unique points at the chosen lip, with maximum angular gap below 32 degrees. Other meshes require at least 32 and a gap below 12 degrees.",
+  "plumes": "a443801b58031fa9de980883b811a91619dc2c99a2eb887dc739d054e48da317",
+  "layouts": "87eb066ef252eceb9a6f3fadeedae166a74382d3e90bb056a67d869c171a84f5",
+  "models": {
+    "one": {
+      "count": 1,
+      "derived_sha256": "a0abdf7f6dfb11a636fa3e39f3ec2599cab796d6e99ce27bc05000ac5ddb9213",
+      "openings": [
+        {
+          "id": 1,
+          "jet": [
+            0,
+            0,
+            0,
+            0.469
+          ],
+          "ring": [
+            -0.0,
+            0.0,
+            0.0,
+            0.469
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 0.0,
+          "radius_error_mm": 1e-05
+        }
+      ]
+    },
+    "nine": {
+      "count": 9,
+      "derived_sha256": "382c4c131b68033494b07ea5d7e9d7ab0cc8d342d09880e3d3867be90c65e5c4",
+      "openings": [
+        {
+          "id": 1,
+          "jet": [
+            0,
+            0,
+            0,
+            0.444
+          ],
+          "ring": [
+            -0.0,
+            0.0,
+            -0.0,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 0.0,
+          "radius_error_mm": 0.0
+        },
+        {
+          "id": 2,
+          "jet": [
+            0,
+            0,
+            1.197,
+            0.444
+          ],
+          "ring": [
+            0.0,
+            0.0,
+            1.197,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 2e-05,
+          "radius_error_mm": 0.0
+        },
+        {
+          "id": 3,
+          "jet": [
+            0.8464,
+            0,
+            0.8464,
+            0.444
+          ],
+          "ring": [
+            0.8464068,
+            0.0,
+            0.8464068,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 0.00965,
+          "radius_error_mm": 2e-05
+        },
+        {
+          "id": 4,
+          "jet": [
+            1.197,
+            0,
+            0,
+            0.444
+          ],
+          "ring": [
+            1.197,
+            0.0,
+            0.0,
+            0.4440001
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 3e-05,
+          "radius_error_mm": 6e-05
+        },
+        {
+          "id": 5,
+          "jet": [
+            0.8464,
+            0,
+            -0.8464,
+            0.444
+          ],
+          "ring": [
+            0.8464068,
+            0.0,
+            -0.8464068,
+            0.4440001
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 0.00964,
+          "radius_error_mm": 5e-05
+        },
+        {
+          "id": 6,
+          "jet": [
+            0,
+            0,
+            -1.197,
+            0.444
+          ],
+          "ring": [
+            0.0,
+            0.0,
+            -1.197,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 3e-05,
+          "radius_error_mm": 0.0
+        },
+        {
+          "id": 7,
+          "jet": [
+            -0.8464,
+            0,
+            -0.8464,
+            0.444
+          ],
+          "ring": [
+            -0.8464068,
+            0.0,
+            -0.8464068,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 0.00964,
+          "radius_error_mm": 3e-05
+        },
+        {
+          "id": 8,
+          "jet": [
+            -1.197,
+            0,
+            0,
+            0.444
+          ],
+          "ring": [
+            -1.197,
+            0.0,
+            0.0,
+            0.4440001
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 3e-05,
+          "radius_error_mm": 6e-05
+        },
+        {
+          "id": 9,
+          "jet": [
+            -0.8464,
+            0,
+            0.8464,
+            0.444
+          ],
+          "ring": [
+            -0.8464068,
+            0.0,
+            0.8464068,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 0.00965,
+          "radius_error_mm": 0.0
+        }
+      ]
+    },
+    "heavy": {
+      "count": 27,
+      "derived_sha256": "9d4357be763b8a8bd0d885ea5f4102412de6accd150d6521225577b0f194bc89",
+      "openings": [
+        {
+          "id": 1,
+          "jet": [
+            0,
+            0,
+            0,
+            0.444
+          ],
+          "ring": [
+            -0.0,
+            0.0,
+            -0.0,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 0.0,
+          "radius_error_mm": 0.0
+        },
+        {
+          "id": 2,
+          "jet": [
+            0,
+            0,
+            1.197,
+            0.444
+          ],
+          "ring": [
+            0.0,
+            0.0,
+            1.197,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 2e-05,
+          "radius_error_mm": 0.0
+        },
+        {
+          "id": 3,
+          "jet": [
+            0.8464,
+            0,
+            0.8464,
+            0.444
+          ],
+          "ring": [
+            0.8464068,
+            0.0,
+            0.8464068,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 0.00965,
+          "radius_error_mm": 2e-05
+        },
+        {
+          "id": 4,
+          "jet": [
+            1.197,
+            0,
+            0,
+            0.444
+          ],
+          "ring": [
+            1.197,
+            0.0,
+            0.0,
+            0.4440001
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 3e-05,
+          "radius_error_mm": 6e-05
+        },
+        {
+          "id": 5,
+          "jet": [
+            0.8464,
+            0,
+            -0.8464,
+            0.444
+          ],
+          "ring": [
+            0.8464068,
+            0.0,
+            -0.8464068,
+            0.4440001
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 0.00964,
+          "radius_error_mm": 5e-05
+        },
+        {
+          "id": 6,
+          "jet": [
+            0,
+            0,
+            -1.197,
+            0.444
+          ],
+          "ring": [
+            0.0,
+            0.0,
+            -1.197,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 3e-05,
+          "radius_error_mm": 0.0
+        },
+        {
+          "id": 7,
+          "jet": [
+            -0.8464,
+            0,
+            -0.8464,
+            0.444
+          ],
+          "ring": [
+            -0.8464068,
+            0.0,
+            -0.8464068,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 0.00964,
+          "radius_error_mm": 3e-05
+        },
+        {
+          "id": 8,
+          "jet": [
+            -1.197,
+            0,
+            0,
+            0.444
+          ],
+          "ring": [
+            -1.197,
+            0.0,
+            0.0,
+            0.4440001
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 3e-05,
+          "radius_error_mm": 6e-05
+        },
+        {
+          "id": 9,
+          "jet": [
+            -0.8464,
+            0,
+            0.8464,
+            0.444
+          ],
+          "ring": [
+            -0.8464068,
+            0.0,
+            0.8464068,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 0.00965,
+          "radius_error_mm": 0.0
+        },
+        {
+          "id": 10,
+          "jet": [
+            -4.25,
+            0,
+            0,
+            0.444
+          ],
+          "ring": [
+            -4.25,
+            0.0,
+            0.0,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 1e-05,
+          "radius_error_mm": 0.0
+        },
+        {
+          "id": 11,
+          "jet": [
+            -4.25,
+            0,
+            1.197,
+            0.444
+          ],
+          "ring": [
+            -4.25,
+            0.0,
+            1.197,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 2e-05,
+          "radius_error_mm": 0.0
+        },
+        {
+          "id": 12,
+          "jet": [
+            -3.4036,
+            0,
+            0.8464,
+            0.444
+          ],
+          "ring": [
+            -3.4035931,
+            0.0,
+            0.8464068,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 0.00973,
+          "radius_error_mm": 0.0
+        },
+        {
+          "id": 13,
+          "jet": [
+            -3.053,
+            0,
+            0,
+            0.444
+          ],
+          "ring": [
+            -3.053,
+            0.0,
+            0.0,
+            0.4440001
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 3e-05,
+          "radius_error_mm": 6e-05
+        },
+        {
+          "id": 14,
+          "jet": [
+            -3.4036,
+            0,
+            -0.8464,
+            0.444
+          ],
+          "ring": [
+            -3.4035931,
+            0.0,
+            -0.8464068,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 0.00972,
+          "radius_error_mm": 5e-05
+        },
+        {
+          "id": 15,
+          "jet": [
+            -4.25,
+            0,
+            -1.197,
+            0.444
+          ],
+          "ring": [
+            -4.25,
+            0.0,
+            -1.197,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 4e-05,
+          "radius_error_mm": 0.0
+        },
+        {
+          "id": 16,
+          "jet": [
+            -5.0964,
+            0,
+            -0.8464,
+            0.444
+          ],
+          "ring": [
+            -5.0964069,
+            0.0,
+            -0.8464068,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 0.00972,
+          "radius_error_mm": 2e-05
+        },
+        {
+          "id": 17,
+          "jet": [
+            -5.447,
+            0,
+            0,
+            0.444
+          ],
+          "ring": [
+            -5.447,
+            0.0,
+            -0.0,
+            0.4440001
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 3e-05,
+          "radius_error_mm": 7e-05
+        },
+        {
+          "id": 18,
+          "jet": [
+            -5.0964,
+            0,
+            0.8464,
+            0.444
+          ],
+          "ring": [
+            -5.0964069,
+            0.0,
+            0.8464068,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 0.00973,
+          "radius_error_mm": 1e-05
+        },
+        {
+          "id": 19,
+          "jet": [
+            4.25,
+            0,
+            0,
+            0.444
+          ],
+          "ring": [
+            4.25,
+            0.0,
+            0.0,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 1e-05,
+          "radius_error_mm": 0.0
+        },
+        {
+          "id": 20,
+          "jet": [
+            4.25,
+            0,
+            1.197,
+            0.444
+          ],
+          "ring": [
+            4.25,
+            0.0,
+            1.197,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 2e-05,
+          "radius_error_mm": 0.0
+        },
+        {
+          "id": 21,
+          "jet": [
+            5.0964,
+            0,
+            0.8464,
+            0.444
+          ],
+          "ring": [
+            5.0964069,
+            0.0,
+            0.8464068,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 0.00973,
+          "radius_error_mm": 1e-05
+        },
+        {
+          "id": 22,
+          "jet": [
+            5.447,
+            0,
+            0,
+            0.444
+          ],
+          "ring": [
+            5.447,
+            0.0,
+            -0.0,
+            0.4440001
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 3e-05,
+          "radius_error_mm": 7e-05
+        },
+        {
+          "id": 23,
+          "jet": [
+            5.0964,
+            0,
+            -0.8464,
+            0.444
+          ],
+          "ring": [
+            5.0964069,
+            0.0,
+            -0.8464068,
+            0.4440001
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 0.00972,
+          "radius_error_mm": 8e-05
+        },
+        {
+          "id": 24,
+          "jet": [
+            4.25,
+            0,
+            -1.197,
+            0.444
+          ],
+          "ring": [
+            4.25,
+            0.0,
+            -1.197,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 3e-05,
+          "radius_error_mm": 0.0
+        },
+        {
+          "id": 25,
+          "jet": [
+            3.4036,
+            0,
+            -0.8464,
+            0.444
+          ],
+          "ring": [
+            3.4035931,
+            0.0,
+            -0.8464068,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 0.00972,
+          "radius_error_mm": 1e-05
+        },
+        {
+          "id": 26,
+          "jet": [
+            3.053,
+            0,
+            0,
+            0.444
+          ],
+          "ring": [
+            3.053,
+            0.0,
+            0.0,
+            0.4440001
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 3e-05,
+          "radius_error_mm": 6e-05
+        },
+        {
+          "id": 27,
+          "jet": [
+            3.4036,
+            0,
+            0.8464,
+            0.444
+          ],
+          "ring": [
+            3.4035931,
+            0.0,
+            0.8464068,
+            0.444
+          ],
+          "samples": 80,
+          "angular_gap_deg": 4.5,
+          "centre_error_mm": 0.00973,
+          "radius_error_mm": 0.0
+        }
+      ]
+    },
+    "boost": {
+      "count": 33,
+      "derived_sha256": "2000e98a9a750a0ad0ea720a94e1ee3e8f22e01af3bbbc27d938a06cb3eaf60f",
+      "openings": [
+        {
+          "id": 1,
+          "jet": [
+            0.6835,
+            0.247,
+            4.3152,
+            0.571
+          ],
+          "ring": [
+            0.6834622,
+            0.247,
+            4.3152103,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.03918,
+          "radius_error_mm": 3e-05
+        },
+        {
+          "id": 2,
+          "jet": [
+            1.9835,
+            0.247,
+            3.8928,
+            0.571
+          ],
+          "ring": [
+            1.9834845,
+            0.247,
+            3.8928074,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.01719,
+          "radius_error_mm": 2e-05
+        },
+        {
+          "id": 3,
+          "jet": [
+            3.0893,
+            0.247,
+            3.0893,
+            0.571
+          ],
+          "ring": [
+            3.0893495,
+            0.247,
+            3.0893495,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.07002,
+          "radius_error_mm": 3e-05
+        },
+        {
+          "id": 4,
+          "jet": [
+            3.8928,
+            0.247,
+            1.9835,
+            0.571
+          ],
+          "ring": [
+            3.8928075,
+            0.247,
+            1.9834845,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.01721,
+          "radius_error_mm": 1e-05
+        },
+        {
+          "id": 5,
+          "jet": [
+            4.3152,
+            0.247,
+            0.6835,
+            0.571
+          ],
+          "ring": [
+            4.3152103,
+            0.247,
+            0.6834622,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.03918,
+          "radius_error_mm": 2e-05
+        },
+        {
+          "id": 6,
+          "jet": [
+            4.3152,
+            0.247,
+            -0.6835,
+            0.571
+          ],
+          "ring": [
+            4.3152103,
+            0.247,
+            -0.6834622,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.03918,
+          "radius_error_mm": 4e-05
+        },
+        {
+          "id": 7,
+          "jet": [
+            3.8928,
+            0.247,
+            -1.9835,
+            0.571
+          ],
+          "ring": [
+            3.8928074,
+            0.247,
+            -1.9834845,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.01719,
+          "radius_error_mm": 3e-05
+        },
+        {
+          "id": 8,
+          "jet": [
+            3.0893,
+            0.247,
+            -3.0893,
+            0.571
+          ],
+          "ring": [
+            3.0893495,
+            0.247,
+            -3.0893495,
+            0.5710001
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.07002,
+          "radius_error_mm": 7e-05
+        },
+        {
+          "id": 9,
+          "jet": [
+            1.9835,
+            0.247,
+            -3.8928,
+            0.571
+          ],
+          "ring": [
+            1.9834845,
+            0.247,
+            -3.8928075,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.0172,
+          "radius_error_mm": 2e-05
+        },
+        {
+          "id": 10,
+          "jet": [
+            0.6835,
+            0.247,
+            -4.3152,
+            0.571
+          ],
+          "ring": [
+            0.6834622,
+            0.247,
+            -4.3152103,
+            0.5710002
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.03918,
+          "radius_error_mm": 0.0002
+        },
+        {
+          "id": 11,
+          "jet": [
+            -0.6835,
+            0.247,
+            -4.3152,
+            0.571
+          ],
+          "ring": [
+            -0.6834622,
+            0.247,
+            -4.3152103,
+            0.5710002
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.03918,
+          "radius_error_mm": 0.00018
+        },
+        {
+          "id": 12,
+          "jet": [
+            -1.9835,
+            0.247,
+            -3.8928,
+            0.571
+          ],
+          "ring": [
+            -1.9834845,
+            0.247,
+            -3.8928075,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.0172,
+          "radius_error_mm": 4e-05
+        },
+        {
+          "id": 13,
+          "jet": [
+            -3.0893,
+            0.247,
+            -3.0893,
+            0.571
+          ],
+          "ring": [
+            -3.0893495,
+            0.247,
+            -3.0893495,
+            0.5710001
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.07002,
+          "radius_error_mm": 5e-05
+        },
+        {
+          "id": 14,
+          "jet": [
+            -3.8928,
+            0.247,
+            -1.9835,
+            0.571
+          ],
+          "ring": [
+            -3.8928074,
+            0.247,
+            -1.9834845,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.01719,
+          "radius_error_mm": 3e-05
+        },
+        {
+          "id": 15,
+          "jet": [
+            -4.3152,
+            0.247,
+            -0.6835,
+            0.571
+          ],
+          "ring": [
+            -4.3152103,
+            0.247,
+            -0.6834622,
+            0.5710001
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.03919,
+          "radius_error_mm": 8e-05
+        },
+        {
+          "id": 16,
+          "jet": [
+            -4.3152,
+            0.247,
+            0.6835,
+            0.571
+          ],
+          "ring": [
+            -4.3152104,
+            0.247,
+            0.6834622,
+            0.5710001
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.03918,
+          "radius_error_mm": 5e-05
+        },
+        {
+          "id": 17,
+          "jet": [
+            -3.8928,
+            0.247,
+            1.9835,
+            0.571
+          ],
+          "ring": [
+            -3.8928075,
+            0.247,
+            1.9834845,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.0172,
+          "radius_error_mm": 3e-05
+        },
+        {
+          "id": 18,
+          "jet": [
+            -3.0893,
+            0.247,
+            3.0893,
+            0.571
+          ],
+          "ring": [
+            -3.0893495,
+            0.247,
+            3.0893495,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.07002,
+          "radius_error_mm": 0.0
+        },
+        {
+          "id": 19,
+          "jet": [
+            -1.9835,
+            0.247,
+            3.8928,
+            0.571
+          ],
+          "ring": [
+            -1.9834845,
+            0.247,
+            3.8928074,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.01719,
+          "radius_error_mm": 2e-05
+        },
+        {
+          "id": 20,
+          "jet": [
+            -0.6835,
+            0.247,
+            4.3152,
+            0.571
+          ],
+          "ring": [
+            -0.6834622,
+            0.247,
+            4.3152103,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.03918,
+          "radius_error_mm": 2e-05
+        },
+        {
+          "id": 21,
+          "jet": [
+            0,
+            0.068,
+            2.541,
+            0.571
+          ],
+          "ring": [
+            -0.0,
+            0.068,
+            2.5409999,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.0001,
+          "radius_error_mm": 0.0
+        },
+        {
+          "id": 22,
+          "jet": [
+            1.4936,
+            0.068,
+            2.0557,
+            0.571
+          ],
+          "ring": [
+            1.4935623,
+            0.068,
+            2.0557122,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.03959,
+          "radius_error_mm": 0.0
+        },
+        {
+          "id": 23,
+          "jet": [
+            2.4166,
+            0.068,
+            0.7852,
+            0.571
+          ],
+          "ring": [
+            2.4166346,
+            0.068,
+            0.7852122,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.03663,
+          "radius_error_mm": 2e-05
+        },
+        {
+          "id": 24,
+          "jet": [
+            2.4166,
+            0.068,
+            -0.7852,
+            0.571
+          ],
+          "ring": [
+            2.4166345,
+            0.068,
+            -0.7852122,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.03663,
+          "radius_error_mm": 4e-05
+        },
+        {
+          "id": 25,
+          "jet": [
+            1.4936,
+            0.068,
+            -2.0557,
+            0.571
+          ],
+          "ring": [
+            1.4935623,
+            0.068,
+            -2.0557122,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.03961,
+          "radius_error_mm": 0.0
+        },
+        {
+          "id": 26,
+          "jet": [
+            0,
+            0.068,
+            -2.541,
+            0.571
+          ],
+          "ring": [
+            0.0,
+            0.068,
+            -2.5409999,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.0001,
+          "radius_error_mm": 1e-05
+        },
+        {
+          "id": 27,
+          "jet": [
+            -1.4936,
+            0.068,
+            -2.0557,
+            0.571
+          ],
+          "ring": [
+            -1.4935624,
+            0.068,
+            -2.0557122,
+            0.5710002
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.03959,
+          "radius_error_mm": 0.00022
+        },
+        {
+          "id": 28,
+          "jet": [
+            -2.4166,
+            0.068,
+            -0.7852,
+            0.571
+          ],
+          "ring": [
+            -2.4166346,
+            0.068,
+            -0.7852122,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.03663,
+          "radius_error_mm": 1e-05
+        },
+        {
+          "id": 29,
+          "jet": [
+            -2.4166,
+            0.068,
+            0.7852,
+            0.571
+          ],
+          "ring": [
+            -2.4166345,
+            0.068,
+            0.7852122,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.03662,
+          "radius_error_mm": 0.0
+        },
+        {
+          "id": 30,
+          "jet": [
+            -1.4936,
+            0.068,
+            2.0557,
+            0.571
+          ],
+          "ring": [
+            -1.4935623,
+            0.068,
+            2.0557122,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.03959,
+          "radius_error_mm": 1e-05
+        },
+        {
+          "id": 31,
+          "jet": [
+            0,
+            0,
+            0.926,
+            0.571
+          ],
+          "ring": [
+            -0.0,
+            0.0,
+            0.926,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.0,
+          "radius_error_mm": 1e-05
+        },
+        {
+          "id": 32,
+          "jet": [
+            0.8019,
+            0,
+            -0.463,
+            0.571
+          ],
+          "ring": [
+            0.8019396,
+            0.0,
+            -0.463,
+            0.5709999
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.03956,
+          "radius_error_mm": 6e-05
+        },
+        {
+          "id": 33,
+          "jet": [
+            -0.8019,
+            0,
+            -0.463,
+            0.571
+          ],
+          "ring": [
+            -0.8019395,
+            0.0,
+            -0.463,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.03955,
+          "radius_error_mm": 3e-05
+        }
+      ]
+    },
+    "ship": {
+      "count": 6,
+      "derived_sha256": "51de462f6405e7338e4a3d8c231bb251866c45d5efd675b1db3abffcf2123658",
+      "openings": [
+        {
+          "id": 1,
+          "jet": [
+            0,
+            0.072,
+            1.089,
+            0.571
+          ],
+          "ring": [
+            0.0,
+            0.072,
+            1.089,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 1e-05,
+          "radius_error_mm": 1e-05
+        },
+        {
+          "id": 2,
+          "jet": [
+            0.9431,
+            0.072,
+            -0.5445,
+            0.571
+          ],
+          "ring": [
+            0.9431016,
+            0.072,
+            -0.5445,
+            0.5709999
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.00164,
+          "radius_error_mm": 7e-05
+        },
+        {
+          "id": 3,
+          "jet": [
+            -0.9431,
+            0.072,
+            -0.5445,
+            0.571
+          ],
+          "ring": [
+            -0.9431016,
+            0.072,
+            -0.5445,
+            0.571
+          ],
+          "samples": 76,
+          "angular_gap_deg": 4.737,
+          "centre_error_mm": 0.00164,
+          "radius_error_mm": 3e-05
+        },
+        {
+          "id": 4,
+          "jet": [
+            2.58335,
+            0.026,
+            1.4915,
+            1.143
+          ],
+          "ring": [
+            2.5833538,
+            0.026,
+            1.4915,
+            1.143
+          ],
+          "samples": 88,
+          "angular_gap_deg": 4.091,
+          "centre_error_mm": 0.00375,
+          "radius_error_mm": 3e-05
+        },
+        {
+          "id": 5,
+          "jet": [
+            0,
+            0.026,
+            -2.983,
+            1.143
+          ],
+          "ring": [
+            0.0,
+            0.026,
+            -2.983,
+            1.143
+          ],
+          "samples": 88,
+          "angular_gap_deg": 4.091,
+          "centre_error_mm": 4e-05,
+          "radius_error_mm": 0.0
+        },
+        {
+          "id": 6,
+          "jet": [
+            -2.58335,
+            0.026,
+            1.4915,
+            1.143
+          ],
+          "ring": [
+            -2.5833538,
+            0.026,
+            1.4915,
+            1.143
+          ],
+          "samples": 88,
+          "angular_gap_deg": 4.091,
+          "centre_error_mm": 0.00375,
+          "radius_error_mm": 3e-05
+        }
+      ]
+    },
+    "sn": {
+      "count": 3,
+      "derived_sha256": "9c360dd99f71b056874a8d4771f14afff3d1239ea51b4acc5a37e2a1a95ae9c2",
+      "openings": [
+        {
+          "id": 1,
+          "jet": [
+            0,
+            0.94958,
+            0.964,
+            0.5435
+          ],
+          "ring": [
+            0.0,
+            0.9496536,
+            0.964,
+            0.5435436
+          ],
+          "samples": 12,
+          "angular_gap_deg": 30.97,
+          "centre_error_mm": 0.07363,
+          "radius_error_mm": 0.04359
+        },
+        {
+          "id": 2,
+          "jet": [
+            0.83485,
+            0.94958,
+            -0.482,
+            0.5435
+          ],
+          "ring": [
+            0.8348484,
+            0.9496536,
+            -0.482,
+            0.5435436
+          ],
+          "samples": 12,
+          "angular_gap_deg": 30.97,
+          "centre_error_mm": 0.07364,
+          "radius_error_mm": 0.04355
+        },
+        {
+          "id": 3,
+          "jet": [
+            -0.83485,
+            0.94958,
+            -0.482,
+            0.5435
+          ],
+          "ring": [
+            -0.8348485,
+            0.9496536,
+            -0.482,
+            0.5435436
+          ],
+          "samples": 12,
+          "angular_gap_deg": 30.97,
+          "centre_error_mm": 0.07364,
+          "radius_error_mm": 0.04358
+        }
+      ]
+    }
+  },
+  "checked_rings": 79,
+  "max_centre_error_mm": 0.07364,
+  "max_radius_error_mm": 0.04359
+}

@@ -1,0 +1,19 @@
+{
+  "project_id": "SPACEX_FLEET",
+  "version": "v001.10",
+  "variant": "main",
+  "generation_id": "SPACEX_FLEET_V001_R010_001",
+  "run_id": "RUN_20270101161724452_f6eb9f90",
+  "path": "outputs/SPACEX_FLEET_V001_R010_001_main_v001.10.mp4",
+  "size_bytes": 1179695177,
+  "sha256": "96dbdb6087b38cc970f4f236bb079146e6104ea036cf1a1e5ed1d79cedfe137b",
+  "video_codec": "hvc1",
+  "video_timescale": 15360,
+  "first_new_frame": 5621,
+  "frame_count": 5837,
+  "master_fps": 60,
+  "leading_video_packets": 5621,
+  "recomputed_video_packets": 216,
+  "audio_source_id": "SPACEX_FLEET_TRAP_AUDIO_V001",
+  "scope": "Preserve every original coded video packet before the last hard cut. Only the closing shot changes. Reuse the original complete AAC stream as a separate input."
+}

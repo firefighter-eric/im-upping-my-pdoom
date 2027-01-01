@@ -1,0 +1,38 @@
+{
+  "frames": 72,
+  "first": 4085,
+  "last": 4156,
+  "history_resets": 1,
+  "target_fps": 60.0,
+  "speedup": {
+    "gpu": 30.93,
+    "wall": 29.928
+  },
+  "slow": {
+    "full_csv_sha256": "aa556d533b6b2fa6586daafcea5ff8c86a8900a98631318aa9d40181ace3fe6d",
+    "gpu": {
+      "mean_ms": 9624.8596,
+      "p95_ms": 22140.23,
+      "sum_seconds": 692.98989
+    },
+    "wall": {
+      "mean_ms": 9657.0182,
+      "p95_ms": 22180.3468,
+      "sum_seconds": 695.305308
+    }
+  },
+  "fast": {
+    "full_csv_sha256": "b5505532d7365edd15a0d3b9364ad83385ac267541651f3eda404464d733c9c5",
+    "gpu": {
+      "mean_ms": 311.1788,
+      "p95_ms": 692.0024,
+      "sum_seconds": 22.404872
+    },
+    "wall": {
+      "mean_ms": 322.6707,
+      "p95_ms": 715.817,
+      "sum_seconds": 23.232293
+    }
+  },
+  "scope": "Matched timing rows including resets. Check resolution, camera, source hashes and timing boundaries separately. Excludes mux, verification and any pipe work outside wall_ms."
+}

@@ -1,0 +1,516 @@
+{
+  "sha256": "96dbdb6087b38cc970f4f236bb079146e6104ea036cf1a1e5ed1d79cedfe137b",
+  "map_sha256": "e0cb4a33099d4d9b882f843515efa5bf6f5d6ac37c2a2b38fea3ec09acd433c9",
+  "score": "7d5d09e9ba04b881a52513465a93871e352ee67c5b7d9f5ff1d02dc0bd387d54",
+  "motion_source": "604ff1bd9bc1826b59536cbe5fd8427ecd1a56cc71bc9c4f66eaed9942b17a84",
+  "definition": "Analytical time derivative of normalized shot travel relative to constant travel in the same shot. Actual image change is audited independently in motion.json.",
+  "tests": "Recomputed at 32 intervals per frame. Strictly positive derivative, unit travel, and centered finite difference checked on 58 shots.",
+  "artwork": {
+    "seconds_per_segment": 6.8,
+    "frame_rate": 60,
+    "displayed_frame_ids": [
+      [
+        1458,
+        1584,
+        1717,
+        1794
+      ],
+      [
+        3810,
+        3948,
+        4050,
+        4122
+      ]
+    ],
+    "segments": [
+      [
+        1421,
+        1829
+      ],
+      [
+        3749,
+        4157
+      ]
+    ],
+    "paired_markers": [
+      [
+        "port",
+        "core",
+        "starboard",
+        "ignite"
+      ],
+      [
+        "lock-centre",
+        "lock-middle",
+        "lock-outer",
+        "lift"
+      ]
+    ]
+  },
+  "shots": [
+    {
+      "shot": "suspension",
+      "start": 0,
+      "end_exclusive": 437,
+      "ratio_min": 0.33,
+      "ratio_peak": 12.6206,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "title",
+      "start": 437,
+      "end_exclusive": 533,
+      "ratio_min": 0.54,
+      "ratio_peak": 2.6775,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "pioneer",
+      "start": 533,
+      "end_exclusive": 629,
+      "ratio_min": 0.54,
+      "ratio_peak": 2.6775,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "vacuum",
+      "start": 629,
+      "end_exclusive": 917,
+      "ratio_min": 0.33,
+      "ratio_peak": 11.13,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "first",
+      "start": 917,
+      "end_exclusive": 989,
+      "ratio_min": 0.15,
+      "ratio_peak": 3.4125,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "square",
+      "start": 989,
+      "end_exclusive": 1037,
+      "ratio_min": 0.26,
+      "ratio_peak": 2.585,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "octa",
+      "start": 1037,
+      "end_exclusive": 1109,
+      "ratio_min": 0.26,
+      "ratio_peak": 3.7475,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "nine",
+      "start": 1109,
+      "end_exclusive": 1205,
+      "ratio_min": 0.54,
+      "ratio_peak": 2.6775,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "hinge",
+      "start": 1205,
+      "end_exclusive": 1253,
+      "ratio_min": 0.26,
+      "ratio_peak": 2.585,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "legs",
+      "start": 1253,
+      "end_exclusive": 1301,
+      "ratio_min": 0.26,
+      "ratio_peak": 2.585,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "return",
+      "start": 1301,
+      "end_exclusive": 1373,
+      "ratio_min": 0.26,
+      "ratio_peak": 3.7475,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "foot",
+      "start": 1373,
+      "end_exclusive": 1421,
+      "ratio_min": 0.29,
+      "ratio_peak": 2.315,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "trio",
+      "start": 1421,
+      "end_exclusive": 1493,
+      "ratio_min": 0.54,
+      "ratio_peak": 2.1431,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "forest",
+      "start": 1493,
+      "end_exclusive": 1673,
+      "ratio_min": 0.33,
+      "ratio_peak": 7.3613,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "ready",
+      "start": 1673,
+      "end_exclusive": 1757,
+      "ratio_min": 0.26,
+      "ratio_peak": 4.3288,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "ignition",
+      "start": 1757,
+      "end_exclusive": 1829,
+      "ratio_min": 0.15,
+      "ratio_peak": 3.4125,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "peel",
+      "start": 1829,
+      "end_exclusive": 1877,
+      "ratio_min": 0.26,
+      "ratio_peak": 2.585,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "double",
+      "start": 1877,
+      "end_exclusive": 1961,
+      "ratio_min": 0.26,
+      "ratio_peak": 4.3288,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "touch",
+      "start": 1961,
+      "end_exclusive": 2069,
+      "ratio_min": 0.29,
+      "ratio_peak": 4.8462,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "ring",
+      "start": 2069,
+      "end_exclusive": 2117,
+      "ratio_min": 0.26,
+      "ratio_peak": 2.585,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "cargo",
+      "start": 2117,
+      "end_exclusive": 2189,
+      "ratio_min": 0.54,
+      "ratio_peak": 2.1431,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "crew",
+      "start": 2189,
+      "end_exclusive": 2261,
+      "ratio_min": 0.54,
+      "ratio_peak": 2.1431,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "capture",
+      "start": 2261,
+      "end_exclusive": 2453,
+      "ratio_min": 0.33,
+      "ratio_peak": 5.73,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "shell",
+      "start": 2453,
+      "end_exclusive": 2501,
+      "ratio_min": 0.26,
+      "ratio_peak": 2.585,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "lasers",
+      "start": 2501,
+      "end_exclusive": 2573,
+      "ratio_min": 0.26,
+      "ratio_peak": 3.7475,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "array",
+      "start": 2573,
+      "end_exclusive": 2754,
+      "ratio_min": 0.33,
+      "ratio_peak": 7.1175,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "orbit",
+      "start": 2754,
+      "end_exclusive": 2789,
+      "ratio_min": 0.26,
+      "ratio_peak": 2.2461,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "iris2",
+      "start": 2789,
+      "end_exclusive": 2836,
+      "ratio_min": 0.26,
+      "ratio_peak": 2.5366,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "hop",
+      "start": 2836,
+      "end_exclusive": 2909,
+      "ratio_min": 0.26,
+      "ratio_peak": 3.7959,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "stainless",
+      "start": 2909,
+      "end_exclusive": 2957,
+      "ratio_min": 0.26,
+      "ratio_peak": 2.585,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "fall",
+      "start": 2957,
+      "end_exclusive": 3029,
+      "ratio_min": 0.26,
+      "ratio_peak": 3.7475,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "flip",
+      "start": 3029,
+      "end_exclusive": 3173,
+      "ratio_min": 0.29,
+      "ratio_peak": 6.365,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "ceramic",
+      "start": 3173,
+      "end_exclusive": 3413,
+      "ratio_min": 0.33,
+      "ratio_peak": 7.3613,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "towered",
+      "start": 3413,
+      "end_exclusive": 3509,
+      "ratio_min": 0.54,
+      "ratio_peak": 2.6775,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "gallery",
+      "start": 3509,
+      "end_exclusive": 3749,
+      "ratio_min": 0.33,
+      "ratio_peak": 7.08,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "layout1",
+      "start": 3749,
+      "end_exclusive": 3773,
+      "ratio_min": 0.36,
+      "ratio_peak": 2.61,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "layout2",
+      "start": 3773,
+      "end_exclusive": 3797,
+      "ratio_min": 0.36,
+      "ratio_peak": 2.61,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "layout3",
+      "start": 3797,
+      "end_exclusive": 3821,
+      "ratio_min": 0.36,
+      "ratio_peak": 2.61,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "layout4",
+      "start": 3821,
+      "end_exclusive": 3845,
+      "ratio_min": 0.36,
+      "ratio_peak": 2.61,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "constellation",
+      "start": 3845,
+      "end_exclusive": 4085,
+      "ratio_min": 0.33,
+      "ratio_peak": 8.0443,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "hot",
+      "start": 4085,
+      "end_exclusive": 4157,
+      "ratio_min": 0.15,
+      "ratio_peak": 3.4125,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "release",
+      "start": 4157,
+      "end_exclusive": 4205,
+      "ratio_min": 0.26,
+      "ratio_peak": 2.585,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "launch",
+      "start": 4205,
+      "end_exclusive": 4277,
+      "ratio_min": 0.26,
+      "ratio_peak": 3.7475,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "ascent",
+      "start": 4277,
+      "end_exclusive": 4373,
+      "ratio_min": 0.26,
+      "ratio_peak": 4.91,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "stage",
+      "start": 4373,
+      "end_exclusive": 4589,
+      "ratio_min": 0.33,
+      "ratio_peak": 6.405,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "brake",
+      "start": 4589,
+      "end_exclusive": 4637,
+      "ratio_min": 0.26,
+      "ratio_peak": 2.585,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "fins",
+      "start": 4637,
+      "end_exclusive": 4686,
+      "ratio_min": 0.26,
+      "ratio_peak": 2.6334,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "catch1",
+      "start": 4686,
+      "end_exclusive": 4757,
+      "ratio_min": 0.29,
+      "ratio_peak": 3.2853,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "capture1",
+      "start": 4757,
+      "end_exclusive": 4805,
+      "ratio_min": 0.26,
+      "ratio_peak": 2.585,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "limb",
+      "start": 4805,
+      "end_exclusive": 4853,
+      "ratio_min": 0.26,
+      "ratio_peak": 2.585,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "packet",
+      "start": 4853,
+      "end_exclusive": 4901,
+      "ratio_min": 0.26,
+      "ratio_peak": 2.585,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "shield",
+      "start": 4901,
+      "end_exclusive": 4997,
+      "ratio_min": 0.26,
+      "ratio_peak": 4.91,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "light",
+      "start": 4997,
+      "end_exclusive": 5093,
+      "ratio_min": 0.26,
+      "ratio_peak": 4.91,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "catch2",
+      "start": 5093,
+      "end_exclusive": 5166,
+      "ratio_min": 0.29,
+      "ratio_peak": 3.3697,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "clasp",
+      "start": 5166,
+      "end_exclusive": 5285,
+      "ratio_min": 0.29,
+      "ratio_peak": 5.3103,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "galleryEnd",
+      "start": 5285,
+      "end_exclusive": 5453,
+      "ratio_min": 0.54,
+      "ratio_peak": 4.2806,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "family",
+      "start": 5453,
+      "end_exclusive": 5621,
+      "ratio_min": 0.54,
+      "ratio_peak": 4.2806,
+      "ratio_mean": 1.0
+    },
+    {
+      "shot": "end",
+      "start": 5621,
+      "end_exclusive": 5837,
+      "ratio_min": 0.54,
+      "ratio_peak": 5.3494,
+      "ratio_mean": 1.0
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "fps": 30,
+  "frames": 3840,
+  "chapters": [
+    {
+      "title": "猎鹰一号",
+      "beat": -1,
+      "frame": 0,
+      "end_frame": 485
+    },
+    {
+      "title": "猎鹰九号",
+      "beat": 30,
+      "frame": 485,
+      "end_frame": 990
+    },
+    {
+      "title": "重型猎鹰",
+      "beat": 62,
+      "frame": 990,
+      "end_frame": 1463
+    },
+    {
+      "title": "龙飞船",
+      "beat": 92,
+      "frame": 1463,
+      "end_frame": 1763
+    },
+    {
+      "title": "星链",
+      "beat": 111,
+      "frame": 1763,
+      "end_frame": 1969
+    },
+    {
+      "title": "星舰原型",
+      "beat": 124,
+      "frame": 1969,
+      "end_frame": 2253
+    },
+    {
+      "title": "星舰",
+      "beat": 142,
+      "frame": 2253,
+      "end_frame": 2442
+    },
+    {
+      "title": "猛禽发动机",
+      "beat": 154,
+      "frame": 2442,
+      "end_frame": 2758
+    },
+    {
+      "title": "发射与分级",
+      "beat": 174,
+      "frame": 2758,
+      "end_frame": 3074
+    },
+    {
+      "title": "两级回收",
+      "beat": 194,
+      "frame": 3074,
+      "end_frame": 3642
+    },
+    {
+      "title": "总览",
+      "beat": 230,
+      "frame": 3642,
+      "end_frame": 3840
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "video_sha256": "7ba0713ae45b6d7986b628bf93ea64455c1857ad4bcccfb1ebe97dbf1c493e26",
+  "previous_video_sha256": "96dbdb6087b38cc970f4f236bb079146e6104ea036cf1a1e5ed1d79cedfe137b",
+  "original_video_packets_preserved": 5621,
+  "packet_fields": [
+    "pts",
+    "dts",
+    "duration",
+    "size",
+    "flags",
+    "data_hash"
+  ],
+  "previous_and_current_prefix_sha256": "0966c7ffaf1b529d8ac84f2bc25b0eb720a056ea6ff79f0dc2ff575cd1001ac2",
+  "first_new_video_frame": 5621,
+  "new_frames": 216,
+  "first_new_keyframe": true,
+  "frame_rate": "60/1",
+  "pixel_format": "yuv420p10le",
+  "presentation_times_preserved": 5837,
+  "chapter_count": 11,
+  "same_chapter_track": true,
+  "chapter_keyframes": 11,
+  "audio_packets_identical_to_both_sources": 4189,
+  "aac_packet_list_sha256": "3f6321367a8ae634f4385061dd81eaeaa4da1d6d36c165a7e962615f1993ccbf",
+  "audio_sample_count": 4289526,
+  "new_duration_seconds": 97.283333,
+  "credit_check": {
+    "method": "Decoded all 216 end frames. 1280x720 logical luma, x=235..1044, y=528..639 covering both removed lines. Separately checked the title and rail in frame 5680. Decode started 3 frames before the cut.",
+    "frames_checked": 216,
+    "old_count_over_1000_bright_pixels": 160,
+    "max_new_value": 68,
+    "max_new_pixels_over_100": 0,
+    "title_bright_pixels_f5680": 14795,
+    "rail_bright_pixels_f5680": 4266,
+    "seam_frames_unchanged": [
+      5618,
+      5619,
+      5620
+    ]
+  },
+  "still_sha256": "cf64ac00b0415961a43a3be3487f3b579188ce4a1d8b61e6149a406c6a150323"
+}

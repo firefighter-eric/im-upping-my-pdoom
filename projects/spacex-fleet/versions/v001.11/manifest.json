@@ -1,0 +1,347 @@
+{
+  "schema_version": 1,
+  "project_id": "SPACEX_FLEET",
+  "renderer": {
+    "engine": "metal",
+    "path": "production/export.mjs",
+    "entrypoint": "native",
+    "sha256": "71120490c59f024df4984018501682bc58371ad909067d5ebe1152b828850b32",
+    "files": {
+      "production/export.mjs": "71120490c59f024df4984018501682bc58371ad909067d5ebe1152b828850b32"
+    }
+  },
+  "settings": {
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "duration_seconds": 97.268163,
+    "target_frames": 5837,
+    "sampling": {
+      "mode": "fixed",
+      "samples": 1,
+      "shutter": 0.4
+    },
+    "seed": 147,
+    "profile": "production",
+    "spatial_msaa": 4,
+    "audio": "Full 44.1 kHz stereo AAC copy, timestamps preserved",
+    "ray_tracing": {
+      "mode": "Metal raster + triangle ray tracing",
+      "occlusion_rays": 1,
+      "specular_bounces": 1,
+      "topology": "per-pose TLAS, unchanged geometry reuse, dynamic refit and rebuild at spread delta greater than 0.156 or mode change",
+      "metal_fx": "native 1:1 temporal denoising after surface-aware lighting gather, 32-position Halton jitter, reset and reactive guard",
+      "volume_steps": {
+        "single": 28,
+        "group": 10,
+        "group_axial": 14,
+        "wake": 14,
+        "inset": 36
+      },
+      "secondary_visibility": "Shadow rays at the first diffuse and specular hits when facing the key light.",
+      "spatial_filter": "5x5 current-frame geometry and material guided filter before MetalFX, directional edge resolve after shutter before typography",
+      "inset_bounces": 1,
+      "plume_visibility": "two near-field shadows and one adjacent light when available"
+    },
+    "music_clock": {
+      "quarter_bpm": 150,
+      "half_time_bpm": 75,
+      "analysis_rate_hz": 24000,
+      "hop_samples": 60,
+      "source_timeline": true,
+      "design_fps": 30,
+      "pose_scale": 2,
+      "stereo_samples_per_frame": 735,
+      "quantization": "independent nearest 60 Hz frame at each musical anchor"
+    },
+    "gpu_submission": "One main view per frame plus independent centre-time inserts as scripted. Full-resolution scissored heavy views, one MetalFX commit per output frame. Two ordered shared output buffers.",
+    "encoding": {
+      "codec": "HEVC Main 10",
+      "encoder": "hevc_videotoolbox",
+      "allow_software": false,
+      "tag": "hvc1",
+      "format": "yuv420p10le",
+      "primaries": "BT.709",
+      "range": "tv",
+      "input": "RGBA64 little endian at native UHD to P010",
+      "target_kbps": 100000,
+      "max_kbps": 150000,
+      "buffer_kbits": 150000,
+      "gop_max": 120,
+      "b_frames": 0,
+      "chapter_random_access": "force keyframe on each chapter"
+    },
+    "motion_shutter": {
+      "method": "previous minus current, unjittered pixels, depth/velocity rejection, one exposure",
+      "max_taps_including_center": 25,
+      "max_unscaled_travel_px": 96,
+      "reset": "cut, seek and object-set discontinuities",
+      "fraction_of_frame": 0.4
+    },
+    "render_mode": "fast",
+    "edit": {
+      "mode": "tail-replacement",
+      "copied_frames": 5621,
+      "first_rendered_frame": 5621,
+      "rendered_frames": 216,
+      "source": "v001.10"
+    }
+  },
+  "inputs": {
+    "audio": {
+      "source_id": "SPACEX_FLEET_TRAP_AUDIO_V001",
+      "path": "sources/audio/SPACEX_FLEET_TRAP_v001.m4a",
+      "sha256": "907c858fe988ef9ad33a4a0172f4db9d38fa2ecb138dbcf4f2ffd098373704c3"
+    },
+    "spacex_fleet_falcon_1_v001": {
+      "source_id": "SPACEX_FLEET_FALCON_1_V001",
+      "path": "sources/models/falcon-1_v001.glb",
+      "sha256": "7a5453cf490cc1dfc67f4bbe83959ba8bb2cb2befaa0c1bdb267ec58c75d994e"
+    },
+    "spacex_fleet_falcon_9_v1_0_v001": {
+      "source_id": "SPACEX_FLEET_FALCON_9_V1_0_V001",
+      "path": "sources/models/falcon-9-v1-0_v001.glb",
+      "sha256": "f0e55923dc4b943a6e10093605b71301564f21e4f98b358d71c7a2b72ae0d219"
+    },
+    "spacex_fleet_falcon_9_v001": {
+      "source_id": "SPACEX_FLEET_FALCON_9_V001",
+      "path": "sources/models/falcon-9_v001.glb",
+      "sha256": "ca7765a2f4a421ad2f9804669a0197d3a572fbfd43f94444a962475bb0ccc138"
+    },
+    "spacex_fleet_falcon_heavy_v001": {
+      "source_id": "SPACEX_FLEET_FALCON_HEAVY_V001",
+      "path": "sources/models/falcon-heavy_v001.glb",
+      "sha256": "f1432b4f034eb438811ef7774c86fe63b9a103d303292b34b1f2fd81637a7094"
+    },
+    "spacex_fleet_dragon_1_v001": {
+      "source_id": "SPACEX_FLEET_DRAGON_1_V001",
+      "path": "sources/models/dragon-1_v001.glb",
+      "sha256": "a2fb94feabb294e72e3a2daa032e5047f0f2a4c1ee23e1622b5fd1d1e2bc0d0c"
+    },
+    "spacex_fleet_crew_dragon_v001": {
+      "source_id": "SPACEX_FLEET_CREW_DRAGON_V001",
+      "path": "sources/models/crew-dragon_v001.glb",
+      "sha256": "4fc665f94d64ff44cc3aca768be40953cb5ad206df7fa0a7cd165749730ccc9c"
+    },
+    "spacex_fleet_starlink_v2_mini_v001": {
+      "source_id": "SPACEX_FLEET_STARLINK_V2_MINI_V001",
+      "path": "sources/models/starlink-v2-mini_v001.glb",
+      "sha256": "45db2588cfce432325dc3a582cebe13b13fe78ea3f972d578ef0dc426b6b82e6"
+    },
+    "spacex_fleet_starhopper_v001": {
+      "source_id": "SPACEX_FLEET_STARHOPPER_V001",
+      "path": "sources/models/starhopper_v001.glb",
+      "sha256": "7b37cf0189d8cdd3287d65d5a1a7c7f2582fa2f03f8daed7a3aabb372a897d42"
+    },
+    "spacex_fleet_starship_sn15_v001": {
+      "source_id": "SPACEX_FLEET_STARSHIP_SN15_V001",
+      "path": "sources/models/starship-sn15_v001.glb",
+      "sha256": "4f12c13633afa99ac6f91da3633d3e67780aa27138c7e6726d4933c8ad6bd0d5"
+    },
+    "spacex_fleet_starship_s43_v001": {
+      "source_id": "SPACEX_FLEET_STARSHIP_S43_V001",
+      "path": "sources/models/starship-s43_v001.glb",
+      "sha256": "391ee856e22cf3db2f67037f79a2434205a04b05fc66ed64cd95fe2a47f77ab6"
+    },
+    "spacex_fleet_super_heavy_b23_v001": {
+      "source_id": "SPACEX_FLEET_SUPER_HEAVY_B23_V001",
+      "path": "sources/models/super-heavy-b23_v001.glb",
+      "sha256": "b9e79e4b9fc480912b41bf9970d6f8c5ff376ef318a476c083d1660a38bd2aca"
+    },
+    "spacex_fleet_starbase_tower_2_v001": {
+      "source_id": "SPACEX_FLEET_STARBASE_TOWER_2_V001",
+      "path": "sources/models/starbase-tower-2_v001.glb",
+      "sha256": "40c054b7795f4035ed077dd864fddc907cd7da3a99c5addefb208f69e9cfc7d1"
+    },
+    "spacex_fleet_starbase_chopsticks_v001": {
+      "source_id": "SPACEX_FLEET_STARBASE_CHOPSTICKS_V001",
+      "path": "sources/models/starbase-chopsticks_v001.glb",
+      "sha256": "2327a7dbc42b46ae450cda8196e79d5036604a5d086bebdc996d4c6964808210"
+    },
+    "reference_picture": {
+      "source_id": "SPACEX_FLEET_R6_PICTURE_V001",
+      "path": "sources/references/SPACEX_FLEET_R6_PICTURE_v001.mp4",
+      "sha256": "8e6bef2e43802a58f9323b464153236df6d03af0153243aa8710616a48c38a00"
+    },
+    "spacex_fleet_starbase_raptor_gallery_v001": {
+      "source_id": "SPACEX_FLEET_STARBASE_RAPTOR_GALLERY_V001",
+      "path": "sources/models/starbase-raptor-gallery_v001.glb",
+      "sha256": "086539d984d1ee20c4bc55827b05a12690ecbe43af05bc187d64d4f37e0cafee"
+    },
+    "spacex_fleet_starbase_mount_2_v001": {
+      "source_id": "SPACEX_FLEET_STARBASE_MOUNT_2_V001",
+      "path": "sources/models/starbase-mount-2_v001.glb",
+      "sha256": "0a820375aa334b23523e78f4aef73ee1ec482694fe31238ce90c532263d282a4"
+    },
+    "spacex_fleet_starbase_ship_qd_v001": {
+      "source_id": "SPACEX_FLEET_STARBASE_SHIP_QD_V001",
+      "path": "sources/models/starbase-ship-qd_v001.glb",
+      "sha256": "e8fc09bb2a272e499c76fbc745e554f4ad62cefe680fe99e8644416dedccecea"
+    },
+    "spacex_fleet_starship_pez_dispenser_v001": {
+      "source_id": "SPACEX_FLEET_STARSHIP_PEZ_DISPENSER_V001",
+      "path": "sources/models/starship-pez-dispenser_v001.glb",
+      "sha256": "739b8fce9b4ee25d1809bfd2619e0adc5e5a1d77226173d9c9b14e42b3386abf"
+    },
+    "spacex_fleet_starlink_group_31_3_v001": {
+      "source_id": "SPACEX_FLEET_STARLINK_GROUP_31_3_V001",
+      "path": "sources/models/starlink-group-31-3_v001.glb",
+      "sha256": "abd5dd9f23e4d693df0b7d1aebdbd6152010e6055eb0b541fb6d83c39db2ea2c"
+    }
+  },
+  "rights": {
+    "status": "TBD"
+  },
+  "reference": [
+    "SPACEX_FLEET_R6_REF_V001",
+    "SPACEX_FLEET_STUDIO_REF_V001"
+  ],
+  "data": {
+    "production_MetalGuides_metal": "production/MetalGuides.metal",
+    "production_MetalHistory_h": "production/MetalHistory.h",
+    "production_MetalShutter_metal": "production/MetalShutter.metal",
+    "production_acceleration_h": "production/acceleration.h",
+    "production_audit_py": "production/audit.py",
+    "production_build_sh": "production/build.sh",
+    "production_captions_h": "production/captions.h",
+    "production_chapters_h": "production/chapters.h",
+    "production_chapters_swift": "production/chapters.swift",
+    "production_combustion_metal": "production/combustion.metal",
+    "production_compare_py": "production/compare.py",
+    "production_components_mjs": "production/components.mjs",
+    "production_cuts_txt": "production/cuts.txt",
+    "production_direction_h": "production/direction.h",
+    "production_dragon-insets_h": "production/dragon-insets.h",
+    "production_dragon_h": "production/dragon.h",
+    "production_falcon-insets_h": "production/falcon-insets.h",
+    "production_falcon_h": "production/falcon.h",
+    "production_film_mm": "production/film.mm",
+    "production_fittings_mjs": "production/fittings.mjs",
+    "production_graphics_h": "production/graphics.h",
+    "production_heavy-close_h": "production/heavy-close.h",
+    "production_legends_h": "production/legends.h",
+    "production_mission-insets_h": "production/mission-insets.h",
+    "production_mission_h": "production/mission.h",
+    "production_optics_metal": "production/optics.metal",
+    "production_orbital-close_h": "production/orbital-close.h",
+    "production_plates_h": "production/plates.h",
+    "production_playback_swift": "production/playback.swift",
+    "production_plumes_h": "production/plumes.h",
+    "production_prepare_mjs": "production/prepare.mjs",
+    "production_preview_mjs": "production/preview.mjs",
+    "production_rig-audit_py": "production/rig-audit.py",
+    "production_score_py": "production/score.py",
+    "production_shots_h": "production/shots.h",
+    "production_starship-close_h": "production/starship-close.h",
+    "production_steel-insets_h": "production/steel-insets.h",
+    "production_steel_h": "production/steel.h",
+    "production_studio_metal": "production/studio.metal",
+    "production_surfaces_metal": "production/surfaces.metal",
+    "production_timing_h": "production/timing.h",
+    "chapters": "data/chapters.json",
+    "components": "data/components.json",
+    "engine_layouts": "data/engine-layouts.json",
+    "finish_classes": "data/finish-classes.json",
+    "finishes": "data/finishes.json",
+    "fittings": "data/fittings.json",
+    "geometry": "data/geometry.json",
+    "inventory": "data/inventory.json",
+    "reused_prefix": "data/reused-prefix.json",
+    "score": "data/score.json",
+    "tempo": "data/tempo.json"
+  },
+  "data_hashes": {
+    "production_MetalGuides_metal": "8afdd045d1abb51af222b862d1aa9a822b220318648e163b0abe6ef65df5d142",
+    "production_MetalHistory_h": "c6086a4f9244e74dc50635602b4477c260ab8cf2fd05b2334e9e4e0f12964aa1",
+    "production_MetalShutter_metal": "05c398dcc57edc2e5a757a1a90933f948f5905a635c0d66c2d09b2bb3f9bbfae",
+    "production_acceleration_h": "9407458de96ccd45dfb2e22edc188397c45f7fa9b896a82484fa686c37e13a70",
+    "production_audit_py": "55976548e88c9fe57cb3886fc4c712a1288c2b178892b2dc710cd396d6dc9d85",
+    "production_build_sh": "97e433d870ffeb1b61c7cd25b2d938e53dcb2a41dcd925971c8da5039e68730e",
+    "production_captions_h": "78fec3feb1c7e967c2edbc54d84a8392fd1db9055ee8a2e2dca20497ea10f2e8",
+    "production_chapters_h": "6297ebe8a3ea2dd400c062a2dd4436366dc65012aa5d6a794ba2502322eae807",
+    "production_chapters_swift": "eb9bd93370787f8829409e67cb1935b4f7550ef327075ba8cebd2dc03ab9dede",
+    "production_combustion_metal": "fc5ec9ff5a351eeac65b42f144895562db55799ccaca07774b55bd99a1e63703",
+    "production_compare_py": "b4f21e4e48eebba4da44375531b80121e74086b112a089d7b79825ad571d1c3b",
+    "production_components_mjs": "1215f27a7322c4873089bf423e4e82ec602411eef8b85dfd5a98d5a0178eec15",
+    "production_cuts_txt": "c72eb312fe52f184f6fccc525e17a3529e3c4f126ead7199c41b5ec5a561af53",
+    "production_direction_h": "32f9be80143603975ac8b2758a2b5f985b8db534876033c9cf3c569ee33435ef",
+    "production_dragon-insets_h": "09a1d6af9a69832052338dfe858e28534b8b8995492acf2e8473a9b6f5f4583e",
+    "production_dragon_h": "532ba4044cc17b1e298ade14c99546c923f61557aa2552a94c3e0fc1a6b6ca96",
+    "production_falcon-insets_h": "6c251ba2b6fcf973ab6016ba64056433d22e8a83bbb586aead5cf81b31aa174f",
+    "production_falcon_h": "1dd41acfeb95195a12afa32ecc2806fa7d390a7d804e924582b2c6179b1cf253",
+    "production_film_mm": "604ff1bd9bc1826b59536cbe5fd8427ecd1a56cc71bc9c4f66eaed9942b17a84",
+    "production_fittings_mjs": "fff373a8cf173d6789964475970ee830580114323250c13d36bdfd61610d31fb",
+    "production_graphics_h": "8dcf3be4d5cdf5a6f1e72bdcf94bb0b0025460d86e937f212e93dd4454a0c0bd",
+    "production_heavy-close_h": "73445c97e40129f7d9b46aa9d572f44b2af9b27538943b39ee36dd6d82c3e12a",
+    "production_legends_h": "11b92278f578f6286db94683046128cd984cdc784f07517db94d5c2db4ebd5ca",
+    "production_mission-insets_h": "b17aceffe0f9a152ced214a2023691fd56e9fef1be1e7f993882f36a72b87964",
+    "production_mission_h": "c417dc7351b9aaffc9d531ab4cd6016905ae434dd5863c8142002ba0a543d6ec",
+    "production_optics_metal": "01f68d369458320127b6c895833dfb0e4caee5cec9e2c3ca7da1c08280b46361",
+    "production_orbital-close_h": "f1b4a87257d725267c2a75e50ada8c4ff076fc3197b5835dc624c585e2c24774",
+    "production_plates_h": "f4bd9aa224f58f93e255c5e70501cf5196e7aa8f8575b99b64fba5c5f505d909",
+    "production_playback_swift": "67db4c5f443d8d32b6857dfd1a932be93f219ffd9881506b4516169f1f693606",
+    "production_plumes_h": "a443801b58031fa9de980883b811a91619dc2c99a2eb887dc739d054e48da317",
+    "production_prepare_mjs": "b12e2e7f994512a4616e4331de4df6810e3e7867908b74d7409096f40e526723",
+    "production_preview_mjs": "2615a23d0f2a273d67f227b41f7d01c2aa72472a0638e498d51b7cc18b4e074f",
+    "production_rig-audit_py": "a3ea6ad1270cbb692c67600cf3f20be7ea410379d39a93120bf3c85d3d3b6854",
+    "production_score_py": "00a3c03812a219d591f389d49b9943e4c58c980afaaeb89a539330246aa14384",
+    "production_shots_h": "11c42ce1b4d7dd3cd35b5c6e540e3bfb2de14608bf3a47e7485badd616a3fca0",
+    "production_starship-close_h": "74ea4e9f8c249a9590060b5b9a202aa29722acd0a9f3b1df744a4165e9715cb1",
+    "production_steel-insets_h": "d3000c7a8a4d66837a9817a6cff6658e064a595b38c2d9d85d974e2ba8cf3057",
+    "production_steel_h": "17a6bc4bb3ee93771f659b8ff60f8145c2db000f9952b7e7f92685f00a452b70",
+    "production_studio_metal": "5ee59347ac5df0ece895e44d561f39025bb994aaca7cf4d79253fb0092bd0e03",
+    "production_surfaces_metal": "1aaeefffba70238b72c66fa8d46a45b3413f01373bb1b30b5756ee5c8ccd7382",
+    "production_timing_h": "f9c824fe2c56c79603f655672cb3d67061c0f3ddfddd3ba26d1b96d0d7e165e7",
+    "chapters": "18153a702bc5464ffd7ea603181cd9c4543be8bd8b3d1dea75c96fc1538be203",
+    "components": "d2a2a6f851cf852eb5384bbb456d681ce289e5b0d6091532d810820c8f9e897d",
+    "engine_layouts": "87eb066ef252eceb9a6f3fadeedae166a74382d3e90bb056a67d869c171a84f5",
+    "finish_classes": "ff1b23f438524e85079a7cdde85b1afbb2da523413042c28a9d27f03bf68cd0c",
+    "finishes": "e1d4143b218a17040e6ecd81fdd8de1687cbea89bfc8ef1c86773a526d95590d",
+    "fittings": "07aa4871328a9a822d7812e65c27c0bb2574f94d1b3852ccfa747dc238a78c5b",
+    "geometry": "64d56e1bab805e539e0bc98251ca211deecffda06e3c257d920a5f43e94203d4",
+    "inventory": "08b00837f3dcbb382b0891894e50a4e7ccb65ce78c1fdc0fa228163708d3bc65",
+    "reused_prefix": "edb856a2fac47ddab94cd7fc5a16ef33f01c7939eb6d9083f336e49981ee1cac",
+    "score": "af86db9aea4694541e9ace6e530297f08ea0e160f472f6f24ccd1313bbfaf187",
+    "tempo": "1b3a0e148b50d91b5e913b1dcb836491206b84b3b2b012c8f9367987995d3e2b"
+  },
+  "version": "v001.11",
+  "parent_version": "v001.10",
+  "status": "review",
+  "created_at": "2027-01-01T16:45:35.244Z",
+  "request": [
+    "去掉片尾的英文曲名、配乐来源、上传者和 BV 号两行文字。只重做最后一段。",
+    "保留片名、底部章节进度条、完整配乐和快慢卡点。前 5,621 帧按原 HEVC 视频包直接复制。"
+  ],
+  "model": "未使用生成式模型",
+  "method": "沿用高速版单次中心曝光、硬件光追、MetalFX 时序降噪和运动矢量快门。片尾从原生硬切第 5621 帧开始独立渲染 216 帧，以新关键帧接入。之前的 HEVC 画面和全部 AAC 音频按包复制及比对。",
+  "validation": {
+    "full_decode": "passed",
+    "source_audio_packets": "identical",
+    "registered_at": "2027-01-01T16:53:57.461Z",
+    "human_review": "pending"
+  },
+  "variants": [
+    {
+      "id": "main",
+      "label": "SpaceX 飞行器图鉴",
+      "description": "《SpaceX 飞行器图鉴》4K60 高速版。片尾只保留中英文片名、动态背景和章节进度条，音频和前段画面沿用原版。",
+      "generation_id": "SPACEX_FLEET_V001_R011_001",
+      "output": {
+        "path": "outputs/SPACEX_FLEET_V001_R011_001_main_v001.11.mp4",
+        "sha256": "7ba0713ae45b6d7986b628bf93ea64455c1857ad4bcccfb1ebe97dbf1c493e26",
+        "size_bytes": 1176901631,
+        "duration_seconds": 97.283333,
+        "codec": "hevc",
+        "width": 3840,
+        "height": 2160,
+        "frame_rate": "60/1",
+        "frame_count": 5837,
+        "audio_packet_hash": "SHA256=5c1f7250dcd7bc7f01c99c5e06f59deb665f7e2e0ebbe4a2777e237452c345f9",
+        "status": "review",
+        "run_id": "RUN_20270101164757791_1660e7a2"
+      },
+      "poster": null,
+      "known_issues": []
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "source": "657f3e238205e4851576f6b5c02e116cf4cfb7c678dcaad8288eba1dd76b5e09",
+  "frames_zero_based": [
+    200,
+    574,
+    1218,
+    1563,
+    2343,
+    2735,
+    2803,
+    3727
+  ],
+  "file": "frames.jpg",
+  "sha256": "c167a1182eb472d65d21518cd0360508b133ae1b136011eed7014d5ecc7b95f9"
+}

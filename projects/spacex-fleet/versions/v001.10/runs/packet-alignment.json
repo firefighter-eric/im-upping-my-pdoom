@@ -1,0 +1,66 @@
+{
+  "sha256": "96dbdb6087b38cc970f4f236bb079146e6104ea036cf1a1e5ed1d79cedfe137b",
+  "video_packets": 5837,
+  "video_keyframes": 54,
+  "video_presentation_times": "i/60",
+  "first_audio_pts": 0,
+  "identical_aac_pts_dts_size_duration_payload": 4189,
+  "audio_samples": 4289526,
+  "chapter_random_access": [
+    {
+      "title": "猎鹰一号",
+      "frame": 0,
+      "keyframe": true
+    },
+    {
+      "title": "猎鹰九号",
+      "frame": 989,
+      "keyframe": true
+    },
+    {
+      "title": "重型猎鹰",
+      "frame": 1421,
+      "keyframe": true
+    },
+    {
+      "title": "龙飞船",
+      "frame": 2069,
+      "keyframe": true
+    },
+    {
+      "title": "星链",
+      "frame": 2453,
+      "keyframe": true
+    },
+    {
+      "title": "星舰原型",
+      "frame": 2789,
+      "keyframe": true
+    },
+    {
+      "title": "星舰",
+      "frame": 3173,
+      "keyframe": true
+    },
+    {
+      "title": "猛禽发动机",
+      "frame": 3509,
+      "keyframe": true
+    },
+    {
+      "title": "发射与分级",
+      "frame": 4085,
+      "keyframe": true
+    },
+    {
+      "title": "两级回收",
+      "frame": 4589,
+      "keyframe": true
+    },
+    {
+      "title": "总览",
+      "frame": 5285,
+      "keyframe": true
+    }
+  ]
+}

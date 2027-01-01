@@ -1,0 +1,372 @@
+{
+  "project_id": "SPACEX_FLEET",
+  "version": "v001",
+  "variant": "main",
+  "duration_seconds": 110,
+  "shots": [
+    {
+      "start": 0,
+      "end": 12,
+      "title": "从一台发动机开始",
+      "models": "猎鹰 1 号",
+      "metric": "2008 首次入轨  /  约 21 m  /  一级 1 台梅林 1C",
+      "action": "黑棚只亮喷口边缘。镜头沿泵管后退，露出整箭。五个发射刻度依次点亮，第四格变红，圆环放大到满屏。",
+      "voice": "猎鹰一号一共飞了五次。直到第四次，它才把载荷送进轨道。",
+      "assets": [
+        "falcon-1"
+      ],
+      "beats": [
+        {
+          "start": 0,
+          "seconds": 3,
+          "detail": "喷口扫光"
+        },
+        {
+          "start": 3,
+          "seconds": 5,
+          "detail": "拉远见整箭"
+        },
+        {
+          "start": 8,
+          "seconds": 4,
+          "detail": "第 4 格点亮"
+        }
+      ],
+      "plates": [
+        "falcon-1/thrust",
+        "falcon-1/joint",
+        "falcon-1"
+      ]
+    },
+    {
+      "start": 12,
+      "end": 24,
+      "title": "九台发动机，两种排法",
+      "models": "猎鹰 9 号 v1.0、v1.1",
+      "metric": "3 × 3 方阵  /  中心 1 台、外圈 8 台",
+      "action": "白纸上出现九个圆。切回真实箭底，以相同轴心从方阵切到环形。侧视短暂对齐两代箭体，标出不同的头部载荷。",
+      "voice": "到了猎鹰九号，一级有了九台发动机。早期排成方阵，后来八台围着中间一台。",
+      "assets": [
+        "falcon-9-v1-0",
+        "falcon-9-v1-1"
+      ],
+      "beats": [
+        {
+          "start": 12,
+          "seconds": 4,
+          "detail": "早期方阵"
+        },
+        {
+          "start": 16,
+          "seconds": 4,
+          "detail": "环形九机"
+        },
+        {
+          "start": 20,
+          "seconds": 4,
+          "detail": "同轴比高"
+        }
+      ],
+      "plates": [
+        "falcon-9-v1-0/base",
+        "falcon-9-v1-1/base",
+        "falcon-9-v1-1"
+      ]
+    },
+    {
+      "start": 24,
+      "end": 36,
+      "title": "降落只是第一步",
+      "models": "蚱蜢、F9R、FT、Block 5",
+      "metric": "2015 首次陆地回收  /  2021 单枚一级十飞十落",
+      "action": "沿固定腿滑到折叠腿。试验箭只做侧影对照，切到 FT 落地。先用文字点出 2017 年首次复飞，再切到 Block 5 的十格计数。",
+      "voice": "蚱蜢先练垂直起降。后来，猎鹰九号的同一枚一级，能飞十次、落十次。",
+      "assets": [
+        "grasshopper",
+        "f9r-dev1",
+        "falcon-9-ft",
+        "falcon-9"
+      ],
+      "beats": [
+        {
+          "start": 24,
+          "seconds": 4,
+          "detail": "固定腿与折叠腿"
+        },
+        {
+          "start": 28,
+          "seconds": 4,
+          "detail": "一级落地"
+        },
+        {
+          "start": 32,
+          "seconds": 4,
+          "detail": "复飞刻度"
+        }
+      ],
+      "plates": [
+        "grasshopper",
+        "falcon-9/leg",
+        "falcon-9/hinge"
+      ]
+    },
+    {
+      "start": 36,
+      "end": 46,
+      "title": "一样高，多了两枚助推器",
+      "models": "猎鹰 9 号 Block 5、重型猎鹰",
+      "metric": "同高 70 m  /  一级 9 台与 27 台梅林",
+      "action": "同一根标尺不动，两侧亮出助推器。底视三组九机，再跟两枚侧芯分离，落地声后留下两个圆形着陆区。",
+      "voice": "同样高七十米。重型猎鹰把三个芯级并排装在一起，两侧的助推器还能一起回来。",
+      "assets": [
+        "falcon-9",
+        "falcon-heavy"
+      ],
+      "beats": [
+        {
+          "start": 36,
+          "seconds": 3,
+          "detail": "三芯并列"
+        },
+        {
+          "start": 39,
+          "seconds": 3,
+          "detail": "二十七台"
+        },
+        {
+          "start": 42,
+          "seconds": 4,
+          "detail": "侧芯双降"
+        }
+      ],
+      "plates": [
+        "falcon-heavy",
+        "falcon-heavy/base",
+        "falcon-heavy/base-join"
+      ]
+    },
+    {
+      "start": 46,
+      "end": 57,
+      "title": "谁坐在火箭顶端？",
+      "models": "一代货运龙、二代货运龙、载人龙",
+      "metric": "2012 货运抵站  /  2020 首次载人",
+      "action": "着陆区圆环切成一代龙的靠泊口。两翼过画，换成二代货运龙的尾舱，再让载人龙打开鼻罩，露出对接环。",
+      "voice": "龙飞船先送货。二〇二〇年，载人龙带着两名宇航员飞向空间站。",
+      "assets": [
+        "dragon-1",
+        "cargo-dragon",
+        "crew-dragon"
+      ],
+      "beats": [
+        {
+          "start": 46,
+          "seconds": 4,
+          "detail": "一代龙进近"
+        },
+        {
+          "start": 50,
+          "seconds": 3,
+          "detail": "两种二代龙"
+        },
+        {
+          "start": 53,
+          "seconds": 4,
+          "detail": "打开鼻罩"
+        }
+      ],
+      "plates": [
+        "dragon-1",
+        "cargo-dragon",
+        "crew-dragon/dock"
+      ]
+    },
+    {
+      "start": 57,
+      "end": 65,
+      "title": "整流罩里能装多少颗星？",
+      "models": "星链 v0.9、V2 Mini",
+      "metric": "2019 年 5 月  /  一次发射 60 颗",
+      "action": "整流罩向两边打开，六十条薄线分开。只让一颗展开太阳翼。切到 V2 Mini，翼面擦过镜头，留一条银边。",
+      "voice": "换成扁平的星链卫星，一枚猎鹰九号一次就送上去六十颗。",
+      "assets": [
+        "falcon-9",
+        "starlink-v0-9",
+        "starlink-v2-mini"
+      ],
+      "beats": [
+        {
+          "start": 57,
+          "seconds": 2,
+          "detail": "整流罩开启"
+        },
+        {
+          "start": 59,
+          "seconds": 3,
+          "detail": "六十颗分离"
+        },
+        {
+          "start": 62,
+          "seconds": 3,
+          "detail": "太阳翼展开"
+        }
+      ],
+      "plates": [
+        "falcon-9",
+        "starlink-v0-9",
+        "starlink-v2-mini"
+      ]
+    },
+    {
+      "start": 65,
+      "end": 76,
+      "title": "从短跳到翻身着陆",
+      "models": "Starhopper、SN8、SN15",
+      "metric": "2019 低空跳跃  /  2021 SN15 着陆",
+      "action": "让银边变成不锈钢环焊缝。短筒、带翼原型同轴切换。SN8 展示腹部迎风，剪到标明编号的 SN15 翻正落地。",
+      "voice": "星舰也从短跳练起。它横过身来减速，再点火翻正。这一次，十五号原型稳稳落地。",
+      "assets": [
+        "starhopper",
+        "starship-sn8",
+        "starship-sn15"
+      ],
+      "beats": [
+        {
+          "start": 65,
+          "seconds": 3,
+          "detail": "低空试跳"
+        },
+        {
+          "start": 68,
+          "seconds": 4,
+          "detail": "腹部迎风"
+        },
+        {
+          "start": 72,
+          "seconds": 4,
+          "detail": "翻身着陆"
+        }
+      ],
+      "plates": [
+        "starhopper",
+        "starship-sn8",
+        "starship-sn15"
+      ]
+    },
+    {
+      "start": 76,
+      "end": 87,
+      "title": "把两级分开看",
+      "models": "星舰 V3 与超级重型助推器",
+      "metric": "约 124 m  /  一级 33 台，飞船 6 台猛禽",
+      "action": "从一片隔热瓦移到前翼，镜头沿箭身滑到级间桁架。白底沿轴拉开两级，先亮助推器，再亮飞船的喷口。",
+      "voice": "下半截是超级重型助推器，三十三台猛禽。上半截是飞船，还有自己的六台发动机。",
+      "assets": [
+        "starship-v3",
+        "super-heavy-b23",
+        "starship-s43"
+      ],
+      "beats": [
+        {
+          "start": 76,
+          "seconds": 3,
+          "detail": "瓦缝掠光"
+        },
+        {
+          "start": 79,
+          "seconds": 4,
+          "detail": "两级拉开"
+        },
+        {
+          "start": 83,
+          "seconds": 4,
+          "detail": "猛禽阵列"
+        }
+      ],
+      "plates": [
+        "starship-s43/tiles",
+        "starship-v3/lattice",
+        "super-heavy-b23/belly"
+      ]
+    },
+    {
+      "start": 87,
+      "end": 103,
+      "title": "同一座塔，接了两次",
+      "models": "第 16 飞 · B23 与 S43",
+      "metric": "24 颗星链 V3  /  飞船在太空约 22 小时",
+      "action": "发射台亮起，快断臂撤离。助推器回塔，切投放器推出星链，再用昼夜变化压缩时间。次日飞船翻正，同机位第二次捕获。",
+      "voice": "星舰第十六飞，塔臂先接住助推器。飞船在轨道上放出二十四颗星链。第二天，它回到同一座塔，也被接住了。",
+      "assets": [
+        "super-heavy-b23",
+        "starship-s43",
+        "starlink-v3",
+        "starlink-group-31-3",
+        "starship-pez-dispenser",
+        "starbase-mount-2",
+        "starbase-ship-qd",
+        "starbase-tower-2",
+        "starbase-chopsticks"
+      ],
+      "beats": [
+        {
+          "start": 87,
+          "seconds": 3,
+          "detail": "快断与分级"
+        },
+        {
+          "start": 90,
+          "seconds": 4,
+          "detail": "一级回塔"
+        },
+        {
+          "start": 94,
+          "seconds": 4,
+          "detail": "星链入轨"
+        },
+        {
+          "start": 98,
+          "seconds": 5,
+          "detail": "次日回塔"
+        }
+      ],
+      "plates": [
+        "starbase-chopsticks/open",
+        "starlink-group-31-3/out",
+        "starship-s43/contact"
+      ]
+    },
+    {
+      "start": 103,
+      "end": 110,
+      "title": "把第一枚火箭放回画面",
+      "models": "猎鹰 1 号、猎鹰 9 号、重型猎鹰、星舰",
+      "metric": "21.3 m  /  70 m  /  70 m  /  约 124 m",
+      "action": "捕获声后收掉图线，四枚整箭共用地平线。沿地面退远，最左边亮起开场那一圈喷口高光。停留两秒。",
+      "voice": "从第一次入轨，到两级都回家。",
+      "assets": [
+        "falcon-1",
+        "falcon-9",
+        "falcon-heavy",
+        "starship-v3"
+      ],
+      "beats": [
+        {
+          "start": 103,
+          "seconds": 3,
+          "detail": "退回标尺"
+        },
+        {
+          "start": 106,
+          "seconds": 4,
+          "detail": "四箭定格"
+        }
+      ],
+      "plates": [
+        "falcon-1",
+        "falcon-9",
+        "starship-v3"
+      ]
+    }
+  ]
+}

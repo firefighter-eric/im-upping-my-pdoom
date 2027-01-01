@@ -1,0 +1,272 @@
+{
+  "test": "16 temporal samples x 4 MSAA at 3840 x 2160. Fresh isolated history per frame. Raw output digest before compression, and RGB measurements before encoding at 8 bits per component. Geometry-guided resolve and all compositing stages remain enabled. Disabling triangle-query illumination preserves studio dome and raster, and removes ray-traced visibility, contact and reflection transport, and ray-tested plume lights. This is an ablation diagnostic, not a quality score.",
+  "split_test": "Using unpartitioned draw calls in a diagnostic run for two otherwise partitioned views. Unsigned 8-bit max channel deltas over the complete image and a four-pixel band straddling the exact join.",
+  "stages": {
+    "MetalGuides.metal": "8afdd045d1abb51af222b862d1aa9a822b220318648e163b0abe6ef65df5d142",
+    "MetalHistory.h": "c6086a4f9244e74dc50635602b4477c260ab8cf2fd05b2334e9e4e0f12964aa1",
+    "acceleration.h": "9407458de96ccd45dfb2e22edc188397c45f7fa9b896a82484fa686c37e13a70",
+    "captions.h": "78fec3feb1c7e967c2edbc54d84a8392fd1db9055ee8a2e2dca20497ea10f2e8",
+    "chapters.h": "6297ebe8a3ea2dd400c062a2dd4436366dc65012aa5d6a794ba2502322eae807",
+    "combustion.metal": "32a9e2dc5df38a261642be8ae8d8dd85c1828e7d141726f3644d877b53c09881",
+    "direction.h": "32f9be80143603975ac8b2758a2b5f985b8db534876033c9cf3c569ee33435ef",
+    "dragon-insets.h": "09a1d6af9a69832052338dfe858e28534b8b8995492acf2e8473a9b6f5f4583e",
+    "dragon.h": "532ba4044cc17b1e298ade14c99546c923f61557aa2552a94c3e0fc1a6b6ca96",
+    "falcon-insets.h": "6c251ba2b6fcf973ab6016ba64056433d22e8a83bbb586aead5cf81b31aa174f",
+    "falcon.h": "1dd41acfeb95195a12afa32ecc2806fa7d390a7d804e924582b2c6179b1cf253",
+    "film.mm": "de2cb231b52f44b737dc0dc0351869670e8132f50186cc4e47fd951cc04d56fe",
+    "graphics.h": "b8d510fcc54545e7a180d136f3ba2d83633281d9de40c599362c4a2a971d380c",
+    "heavy-close.h": "73445c97e40129f7d9b46aa9d572f44b2af9b27538943b39ee36dd6d82c3e12a",
+    "legends.h": "11b92278f578f6286db94683046128cd984cdc784f07517db94d5c2db4ebd5ca",
+    "mission-insets.h": "b17aceffe0f9a152ced214a2023691fd56e9fef1be1e7f993882f36a72b87964",
+    "mission.h": "c417dc7351b9aaffc9d531ab4cd6016905ae434dd5863c8142002ba0a543d6ec",
+    "optics.metal": "a756c189c9e2ebfff3a08bbb8d5156995ac499b41fa179f7ac44214dbc531f18",
+    "orbital-close.h": "f1b4a87257d725267c2a75e50ada8c4ff076fc3197b5835dc624c585e2c24774",
+    "plates.h": "f4bd9aa224f58f93e255c5e70501cf5196e7aa8f8575b99b64fba5c5f505d909",
+    "plumes.h": "a443801b58031fa9de980883b811a91619dc2c99a2eb887dc739d054e48da317",
+    "shots.h": "11c42ce1b4d7dd3cd35b5c6e540e3bfb2de14608bf3a47e7485badd616a3fca0",
+    "starship-close.h": "74ea4e9f8c249a9590060b5b9a202aa29722acd0a9f3b1df744a4165e9715cb1",
+    "steel-insets.h": "d3000c7a8a4d66837a9817a6cff6658e064a595b38c2d9d85d974e2ba8cf3057",
+    "steel.h": "17a6bc4bb3ee93771f659b8ff60f8145c2db000f9952b7e7f92685f00a452b70",
+    "studio.metal": "5772e68545a7e7646032553ab7eaa02cfcb5b4fca52de90c73111cb41d972995",
+    "surfaces.metal": "53fdba7a4ecb86276f6e00e95024292440c7d595e9873ce22d1ec3756d47d7b8",
+    "timing.h": "f9c824fe2c56c79603f655672cb3d67061c0f3ddfddd3ba26d1b96d0d7e165e7"
+  },
+  "light_transport": [
+    {
+      "frame": 218,
+      "time_s": 3.63333,
+      "tracing_disabled_difference": {
+        "rgb_mae": 3.0231,
+        "changed_over_5_codewords": 717822,
+        "peak": 185
+      },
+      "previous_shading_difference": {
+        "rgb_mae": 2.957,
+        "changed_over_5_codewords": 1131844,
+        "peak": 153
+      },
+      "frame_sha256": "123c5b51ef57aa5eb7a2e4d2cd664eff1b55c823ab3629c46a40a3f202ab6e32",
+      "control_sha256": "36e485dd41791398138ef178729c4d165e87351dfe7bd32db2bdc1eb8f219af2",
+      "control_mean": 52.07,
+      "traced_mean": 49.205
+    },
+    {
+      "frame": 950,
+      "time_s": 15.83333,
+      "tracing_disabled_difference": {
+        "rgb_mae": 0.9782,
+        "changed_over_5_codewords": 199482,
+        "peak": 196
+      },
+      "previous_shading_difference": {
+        "rgb_mae": 0.6931,
+        "changed_over_5_codewords": 310154,
+        "peak": 120
+      },
+      "frame_sha256": "ae40c29e370a08c5f7fafff4633e24bc8edd1d23b16ca88141ce0f5a63bd4dcf",
+      "control_sha256": "e1bcc7be689f7149f0183e701bd77273e156502a7fad16bed5f6cb9d0e8c7c81",
+      "control_mean": 51.416,
+      "traced_mean": 50.453
+    },
+    {
+      "frame": 1584,
+      "time_s": 26.4,
+      "tracing_disabled_difference": {
+        "rgb_mae": 14.9811,
+        "changed_over_5_codewords": 2925294,
+        "peak": 196
+      },
+      "previous_shading_difference": {
+        "rgb_mae": 5.102,
+        "changed_over_5_codewords": 2714736,
+        "peak": 150
+      },
+      "frame_sha256": "27c631ed51c43cf94eaec8d461a8b0191f26e534e80d2194aa3b9effc58c07dd",
+      "control_sha256": "63891fe704158da0501e1032c311d2ed429f193b35a918794931c422ed22e6e2",
+      "control_mean": 79.85,
+      "traced_mean": 65.056
+    },
+    {
+      "frame": 2094,
+      "time_s": 34.9,
+      "tracing_disabled_difference": {
+        "rgb_mae": 17.8667,
+        "changed_over_5_codewords": 2752574,
+        "peak": 179
+      },
+      "previous_shading_difference": {
+        "rgb_mae": 11.4114,
+        "changed_over_5_codewords": 3359809,
+        "peak": 176
+      },
+      "frame_sha256": "b355362c237d661f67730089b8e352a80f733f1bf49cc24a394dcb72a3804768",
+      "control_sha256": "b7c0e93291c8a828a846fc4c414e62ca609fe8ec060cc9f0aca1d98ddda8ba1e",
+      "control_mean": 86.901,
+      "traced_mean": 69.541
+    },
+    {
+      "frame": 2358,
+      "time_s": 39.3,
+      "tracing_disabled_difference": {
+        "rgb_mae": 11.0686,
+        "changed_over_5_codewords": 1474662,
+        "peak": 209
+      },
+      "previous_shading_difference": {
+        "rgb_mae": 2.9028,
+        "changed_over_5_codewords": 1318075,
+        "peak": 167
+      },
+      "frame_sha256": "803dac3cb76f84d75415cc3f9b0c47915a668a1231b12da84369c64208a29ab4",
+      "control_sha256": "b042480accdcacf8ef4b68c2fe3aff863aedaf87b7500ec9d26121fb61497f1e",
+      "control_mean": 62.773,
+      "traced_mean": 51.889
+    },
+    {
+      "frame": 2663,
+      "time_s": 44.38333,
+      "tracing_disabled_difference": {
+        "rgb_mae": 12.8799,
+        "changed_over_5_codewords": 4725229,
+        "peak": 131
+      },
+      "previous_shading_difference": {
+        "rgb_mae": 9.0179,
+        "changed_over_5_codewords": 4814087,
+        "peak": 92
+      },
+      "frame_sha256": "26839f493c4658660e101b5da5a20314bba4b4c1a03617c1e32adaa108b40c38",
+      "control_sha256": "b0c7fb4b2dec87d612315a73b9480908066c0ea9581706b4335d597d143c4b6e",
+      "control_mean": 104.275,
+      "traced_mean": 91.436
+    },
+    {
+      "frame": 2812,
+      "time_s": 46.86667,
+      "tracing_disabled_difference": {
+        "rgb_mae": 9.0537,
+        "changed_over_5_codewords": 2191191,
+        "peak": 148
+      },
+      "previous_shading_difference": {
+        "rgb_mae": 15.9697,
+        "changed_over_5_codewords": 5851651,
+        "peak": 145
+      },
+      "frame_sha256": "4033399e2d8bfa438da43a131c57a20d1082ccad3c399e83b069a00bbb7ea9e4",
+      "control_sha256": "af747fcbeed5863eb44281a568d33c28061f2a758db91aaef04402b51848d2c0",
+      "control_mean": 162.219,
+      "traced_mean": 156.418
+    },
+    {
+      "frame": 3294,
+      "time_s": 54.9,
+      "tracing_disabled_difference": {
+        "rgb_mae": 9.3202,
+        "changed_over_5_codewords": 2087962,
+        "peak": 154
+      },
+      "previous_shading_difference": {
+        "rgb_mae": 7.1425,
+        "changed_over_5_codewords": 3007150,
+        "peak": 101
+      },
+      "frame_sha256": "d8486dca0f6878ec53e6ad49e699370dc2f0df270fa2d6207361bb84ef8bcf2e",
+      "control_sha256": "b0f487ebd8d51f669821c46227bc6738dfea964bd5b05d8abf176d85e62f4bcc",
+      "control_mean": 59.925,
+      "traced_mean": 50.637
+    },
+    {
+      "frame": 3630,
+      "time_s": 60.5,
+      "tracing_disabled_difference": {
+        "rgb_mae": 5.309,
+        "changed_over_5_codewords": 1067843,
+        "peak": 190
+      },
+      "previous_shading_difference": {
+        "rgb_mae": 4.2265,
+        "changed_over_5_codewords": 1630653,
+        "peak": 189
+      },
+      "frame_sha256": "17ad566c8635d1daa689bf664684db5a220c2969f396afdecf9c7cfe5f0645c1",
+      "control_sha256": "24f3d3fb1d677035b2287c252d724d8cface7379567cd8b87d460bc9b052978c",
+      "control_mean": 68.448,
+      "traced_mean": 63.439
+    },
+    {
+      "frame": 3990,
+      "time_s": 66.5,
+      "tracing_disabled_difference": {
+        "rgb_mae": 6.801,
+        "changed_over_5_codewords": 666950,
+        "peak": 198
+      },
+      "previous_shading_difference": {
+        "rgb_mae": 1.2807,
+        "changed_over_5_codewords": 523569,
+        "peak": 121
+      },
+      "frame_sha256": "a3657ff74d84bbfdb01d3cc7a6c0b571761065d57c7ce5a752a216ea19274c7c",
+      "control_sha256": "7cae27b6f916c5fb309e7e292518effab99f651fd8e25f3edd28cbdad0ca0d24",
+      "control_mean": 44.374,
+      "traced_mean": 37.626
+    },
+    {
+      "frame": 4122,
+      "time_s": 68.7,
+      "tracing_disabled_difference": {
+        "rgb_mae": 1.9704,
+        "changed_over_5_codewords": 343264,
+        "peak": 191
+      },
+      "previous_shading_difference": {
+        "rgb_mae": 1.2891,
+        "changed_over_5_codewords": 405279,
+        "peak": 123
+      },
+      "frame_sha256": "a32d2ee25019955723fbb64fc879b7e5dfecd3bec5262c448d169430f2b8a14a",
+      "control_sha256": "2f8ce48fd1bead8bc3147d27abf42b0ffb2ced6d4ee74119b1c901e515116015",
+      "control_mean": 68.813,
+      "traced_mean": 66.868
+    },
+    {
+      "frame": 4482,
+      "time_s": 74.7,
+      "tracing_disabled_difference": {
+        "rgb_mae": 2.7194,
+        "changed_over_5_codewords": 740361,
+        "peak": 195
+      },
+      "previous_shading_difference": {
+        "rgb_mae": 1.7719,
+        "changed_over_5_codewords": 919007,
+        "peak": 94
+      },
+      "frame_sha256": "e3c3e61c87248e3c79d5e5a41daf30d9fee524d98b5e874fd0e4c81a6985a3d8",
+      "control_sha256": "dd14b6848628cacd4f4df8857a2fb838ef6bf2fd4bea25731cb9203bf703f2d2",
+      "control_mean": 75.788,
+      "traced_mean": 73.212
+    }
+  ],
+  "scissor_vs_one_region": [
+    {
+      "frame": 1584,
+      "split_x": 1920,
+      "mae": 0.0,
+      "peak": 0,
+      "nonidentical_pixels": 0,
+      "peak_at_seam": 0,
+      "pixels_over_two_codewords": 0
+    },
+    {
+      "frame": 3990,
+      "split_x": 1920,
+      "mae": 0.0,
+      "peak": 0,
+      "nonidentical_pixels": 0,
+      "peak_at_seam": 0,
+      "pixels_over_two_codewords": 0
+    }
+  ]
+}

@@ -1,0 +1,627 @@
+{
+  "procedure": "// Reproduce inside the version environment with production/ as an include directory.\n#define main original_main\n#include \"film.mm\"\n#undef main\nint main(int argc,const char**argv){\n @autoreleasepool{\n  loadData([NSString stringWithUTF8String:argv[1]]);\n  for(int f=0;f<3840;f++){\n   Shot s(f,0.f);\n   auto &l=s.l;\n   auto vec=[](P p){printf(\",%.9g,%.9g,%.9g\",p.x,p.y,p.z);};\n   printf(\"%d,%d,%.9g,%.9g\",f,s.cut.beat,l.eye.w,l.ax.w);\n   vec(l.ax.xyz);vec(l.ay.xyz);vec(l.az.xyz);\n   printf(\",%d,%d,%d,%d,%lu,%lu\\n\",l.boxA.z>0,l.boxB.z>0,l.punch.z>0,0,s.objects.size(),s.jets.size());\n  }\n  return 0;\n }\n}\n",
+  "analysis": "from pathlib import Path\nimport numpy as np\nimport json,hashlib,sys\nv=Path(\"projects/spacex-fleet/versions/v001.3\")\nc=Path(\".cache/spacex-tempo\")\ndef read(f):return json.loads(f.read_text())\nkin=read(v/'data/tempo.json')\nmeta={'procedure':(c/'measured.mm').read_text(),'analysis':Path(__file__).read_text(),\n'definitions':'Camera frame sampled directly from each version at integer display time. Exclude cut frames from both versions. Rotation = principal axis angle between successive camera bases in degrees. Zoom = absolute log change of nominal focal-plane height. Independently, examine each 3+ s gentle inspection and the first accelerating release in the same shot. Scene motion, lighting, translations, post-projection crop and fine screen effects are separate. Nominal viewing angle is not playback speed.'}\nnames=['v001.2','v001.3']\ncams=[np.loadtxt(c/(s+'.csv'),delimiter=',') for s in names]\nassert all(k.shape==(3840,19) for k in cams)\njump=np.logical_or.reduce([np.r_[True,x[1:,1]!=x[:-1,1]] for x in cams])\nfor name,x in zip(names,cams):\n    r=x[:,4:13].reshape(-1,3,3)\n    assert np.max(abs(r @ r.transpose(0,2,1)-np.eye(3))) < 1.e-5\n    # use vector skew and trace to recover small angle reliably\n    d=r[1:] @ r[:-1].transpose(0,2,1)\n    theta=np.r_[0,np.degrees(np.arctan2(np.linalg.norm(d-d.transpose(0,2,1),axis=(1,2))/np.sqrt(2),np.trace(d,axis1=1,axis2=2)-1))]\n    zoom=np.abs(np.diff(np.log(x[:,2]),prepend=np.log(x[0,2])))\n    def stats(mask):\n        b=~jump & mask\n        return dict(pairs=int(np.sum(b)),angular_deg_per_frame_percentiles_10_50_90=np.percentile(theta[b],[10,50,90]).round(4).tolist(),abs_log_framing_change_percentiles_10_50_90=np.percentile(zoom[b],[10,50,90]).round(6).tolist())\n    groups=[]\n    f=np.arange(3840)\n    slow=np.zeros(3840,bool);fast=slow.copy()\n    for e in kin['windows']:\n        a,b,end=e['first_frame'],e['end_exclusive'],e['closing_frame']\n        left=(f>a)&(f<=b)\n        right=(f>b)&(f<=end)\n        slow|=left;fast|=right\n        if name==names[-1]:\n            assert np.all(x[(f>=a)&(f<=end),1]==e['beat'])\n            assert np.all(x[(f>=a)&(f<=end),13:16]==0)\n        groups.append(dict(shot=e['subject'],hold=stats(left),release=stats(right)))\n    src=v.parent/name\n    meta[name]=dict(generation=read(src/'manifest.json')['variants'][0]['generation_id'],\n        score_sha256=hashlib.sha256((src/'data/score.json').read_bytes()).hexdigest(),\n        insert_A=int(x[:,13].sum()),insert_B=int(x[:,14].sum()),at_least_one_insert=int((x[:,13:15].sum(1)>0).sum()),\n        simultaneously=int((x[:,13:15].sum(1)==2).sum()),background=int(x[:,15].sum()),whole=stats(f>0),holds=stats(slow),releases=stats(fast),by_shot=groups)\n    print(name,{k:meta[name][k] for k in ['at_least_one_insert','holds','releases']})\n(c/'camera-audit.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2)+'\\n')\n",
+  "definitions": "Camera frame sampled directly from each version at integer display time. Exclude cut frames from both versions. Rotation = principal axis angle between successive camera bases in degrees. Zoom = absolute log change of nominal focal-plane height. Independently, examine each 3+ s gentle inspection and the first accelerating release in the same shot. Scene motion, lighting, translations, post-projection crop and fine screen effects are separate. Nominal viewing angle is not playback speed.",
+  "v001.2": {
+    "generation": "SPACEX_FLEET_V001_R002_001",
+    "score_sha256": "fc90677e3b5ee557472bfccd52fb165effb7bd0e6efb8946fed2186fe3c4a208",
+    "insert_A": 1823,
+    "insert_B": 979,
+    "at_least_one_insert": 1972,
+    "simultaneously": 830,
+    "background": 1467,
+    "whole": {
+      "pairs": 3751,
+      "angular_deg_per_frame_percentiles_10_50_90": [
+        0.2062,
+        1.6951,
+        5.3361
+      ],
+      "abs_log_framing_change_percentiles_10_50_90": [
+        0.0,
+        0.010771,
+        0.088339
+      ]
+    },
+    "holds": {
+      "pairs": 819,
+      "angular_deg_per_frame_percentiles_10_50_90": [
+        0.3586,
+        2.5059,
+        6.8199
+      ],
+      "abs_log_framing_change_percentiles_10_50_90": [
+        0.0,
+        0.016198,
+        0.103466
+      ]
+    },
+    "releases": {
+      "pairs": 84,
+      "angular_deg_per_frame_percentiles_10_50_90": [
+        0.0,
+        1.9154,
+        6.9421
+      ],
+      "abs_log_framing_change_percentiles_10_50_90": [
+        0.0,
+        0.016418,
+        0.082315
+      ]
+    },
+    "by_shot": [
+      {
+        "shot": "suspension",
+        "hold": {
+          "pairs": 106,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.8262,
+            3.6828,
+            9.2749
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.0,
+            0.014995,
+            0.12505
+          ]
+        },
+        "release": {
+          "pairs": 9,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            1.4713,
+            4.2934,
+            7.9162
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.0,
+            0.063024,
+            0.144052
+          ]
+        }
+      },
+      {
+        "shot": "vacuum",
+        "hold": {
+          "pairs": 90,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.4688,
+            2.8597,
+            7.9397
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.0,
+            0.014647,
+            0.114251
+          ]
+        },
+        "release": {
+          "pairs": 7,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.7344,
+            2.7988,
+            3.5319
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "shot": "forest",
+        "hold": {
+          "pairs": 91,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.6159,
+            3.2358,
+            7.0857
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.0,
+            0.018223,
+            0.11508
+          ]
+        },
+        "release": {
+          "pairs": 9,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.0,
+            0.0,
+            0.7043
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.003445,
+            0.015257,
+            0.032672
+          ]
+        }
+      },
+      {
+        "shot": "capture",
+        "hold": {
+          "pairs": 90,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            1.7521,
+            3.4242,
+            6.4158
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.0,
+            0.005,
+            0.091741
+          ]
+        },
+        "release": {
+          "pairs": 10,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            2.4838,
+            3.7036,
+            6.9167
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.008739,
+            0.05639,
+            0.155681
+          ]
+        }
+      },
+      {
+        "shot": "array",
+        "hold": {
+          "pairs": 89,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.4147,
+            1.8087,
+            3.6542
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.0,
+            0.043774,
+            0.107859
+          ]
+        },
+        "release": {
+          "pairs": 6,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.8285,
+            1.011,
+            1.9211
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.0,
+            0.0,
+            0.00193
+          ]
+        }
+      },
+      {
+        "shot": "ceramic",
+        "hold": {
+          "pairs": 87,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            1.7843,
+            3.0781,
+            6.0718
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.0,
+            0.025767,
+            0.133742
+          ]
+        },
+        "release": {
+          "pairs": 13,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.5981,
+            3.8837,
+            7.5606
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.004875,
+            0.031929,
+            0.064555
+          ]
+        }
+      },
+      {
+        "shot": "gallery",
+        "hold": {
+          "pairs": 89,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.0,
+            1.2974,
+            6.1965
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.0,
+            0.0,
+            0.103575
+          ]
+        },
+        "release": {
+          "pairs": 10,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.0,
+            1.0444,
+            9.7463
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.0,
+            0.002796,
+            0.026176
+          ]
+        }
+      },
+      {
+        "shot": "constellation",
+        "hold": {
+          "pairs": 87,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.0,
+            1.559,
+            7.6994
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.0,
+            0.017992,
+            0.04174
+          ]
+        },
+        "release": {
+          "pairs": 8,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.8705,
+            1.5521,
+            2.1307
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.008535,
+            0.019323,
+            0.033649
+          ]
+        }
+      },
+      {
+        "shot": "stage",
+        "hold": {
+          "pairs": 90,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.269,
+            1.1013,
+            2.0387
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.0,
+            0.018378,
+            0.053686
+          ]
+        },
+        "release": {
+          "pairs": 12,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            1.4095,
+            1.8098,
+            1.992
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.00302,
+            0.048517,
+            0.092052
+          ]
+        }
+      }
+    ]
+  },
+  "v001.3": {
+    "generation": "SPACEX_FLEET_V001_R003_001",
+    "score_sha256": "8a3cd1cfead1d5efdc5b10a62854716cc3559f641b2745460256962c866e0a49",
+    "insert_A": 948,
+    "insert_B": 414,
+    "at_least_one_insert": 978,
+    "simultaneously": 384,
+    "background": 727,
+    "whole": {
+      "pairs": 3751,
+      "angular_deg_per_frame_percentiles_10_50_90": [
+        0.0691,
+        0.6248,
+        4.3509
+      ],
+      "abs_log_framing_change_percentiles_10_50_90": [
+        0.0,
+        0.001286,
+        0.076056
+      ]
+    },
+    "holds": {
+      "pairs": 819,
+      "angular_deg_per_frame_percentiles_10_50_90": [
+        0.0682,
+        0.1546,
+        0.297
+      ],
+      "abs_log_framing_change_percentiles_10_50_90": [
+        0.000168,
+        0.000659,
+        0.001166
+      ]
+    },
+    "releases": {
+      "pairs": 84,
+      "angular_deg_per_frame_percentiles_10_50_90": [
+        0.0594,
+        1.6858,
+        10.433
+      ],
+      "abs_log_framing_change_percentiles_10_50_90": [
+        0.001292,
+        0.027517,
+        0.109931
+      ]
+    },
+    "by_shot": [
+      {
+        "shot": "suspension",
+        "hold": {
+          "pairs": 106,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.162,
+            0.199,
+            0.2208
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.000729,
+            0.000917,
+            0.001017
+          ]
+        },
+        "release": {
+          "pairs": 9,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.7077,
+            8.1399,
+            13.7291
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.006633,
+            0.069732,
+            0.095159
+          ]
+        }
+      },
+      {
+        "shot": "vacuum",
+        "hold": {
+          "pairs": 90,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.2261,
+            0.2723,
+            0.2976
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.00051,
+            0.000612,
+            0.000668
+          ]
+        },
+        "release": {
+          "pairs": 7,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            2.1046,
+            10.4536,
+            20.437
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.01294,
+            0.080022,
+            0.134593
+          ]
+        }
+      },
+      {
+        "shot": "forest",
+        "hold": {
+          "pairs": 91,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.1005,
+            0.1208,
+            0.133
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.000595,
+            0.000714,
+            0.000786
+          ]
+        },
+        "release": {
+          "pairs": 9,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.092,
+            0.404,
+            8.751
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.000527,
+            0.00082,
+            0.0071
+          ]
+        }
+      },
+      {
+        "shot": "capture",
+        "hold": {
+          "pairs": 90,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.1872,
+            0.2229,
+            0.2416
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.000922,
+            0.001124,
+            0.001218
+          ]
+        },
+        "release": {
+          "pairs": 10,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.1059,
+            2.2818,
+            9.6279
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.001089,
+            0.016353,
+            0.039214
+          ]
+        }
+      },
+      {
+        "shot": "array",
+        "hold": {
+          "pairs": 89,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.1195,
+            0.1481,
+            0.1657
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.000962,
+            0.001188,
+            0.001329
+          ]
+        },
+        "release": {
+          "pairs": 6,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            1.0547,
+            3.7103,
+            6.1402
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.020297,
+            0.046315,
+            0.070352
+          ]
+        }
+      },
+      {
+        "shot": "ceramic",
+        "hold": {
+          "pairs": 87,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.0536,
+            0.0659,
+            0.0716
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.000396,
+            0.000475,
+            0.000515
+          ]
+        },
+        "release": {
+          "pairs": 13,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.3492,
+            3.3346,
+            5.0998
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.004263,
+            0.036199,
+            0.067741
+          ]
+        }
+      },
+      {
+        "shot": "gallery",
+        "hold": {
+          "pairs": 89,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.0612,
+            0.0732,
+            0.0799
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.000129,
+            0.000154,
+            0.000168
+          ]
+        },
+        "release": {
+          "pairs": 10,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.0556,
+            0.0576,
+            0.06
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.001012,
+            0.01322,
+            0.022781
+          ]
+        }
+      },
+      {
+        "shot": "constellation",
+        "hold": {
+          "pairs": 87,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.2719,
+            0.331,
+            0.3616
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.000449,
+            0.000557,
+            0.000608
+          ]
+        },
+        "release": {
+          "pairs": 8,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.8097,
+            2.6488,
+            3.9477
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.009477,
+            0.027517,
+            0.040416
+          ]
+        }
+      },
+      {
+        "shot": "stage",
+        "hold": {
+          "pairs": 90,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.1181,
+            0.141,
+            0.154
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.000546,
+            0.000652,
+            0.000712
+          ]
+        },
+        "release": {
+          "pairs": 12,
+          "angular_deg_per_frame_percentiles_10_50_90": [
+            0.1029,
+            0.1075,
+            0.1128
+          ],
+          "abs_log_framing_change_percentiles_10_50_90": [
+            0.021059,
+            0.126945,
+            0.257076
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "method": "Crop to the upper 668 rows, scale to 352 by 198, exclude top and bottom 9 rows. Compare median adjacent luma changes inside each slow interval to the return burst, without cuts. Each version uses its own timeline.",
+  "versions": {
+    "v001.6": {
+      "sha256": "673d583ef8bd135a6b8109a2bafcac2a561b297be5c319212fe6893f6a54ea05",
+      "tempo": {
+        "hold_pairs": 871,
+        "rush_pairs": 86,
+        "hold_edge_pct": 62.5,
+        "hold_delta": 1.587,
+        "rush_delta": 13.088,
+        "delta_ratio": 8.25,
+        "hold_motion_pct": 2.5,
+        "rush_motion_pct": 45.62,
+        "shots_with_larger_rush_delta": 9,
+        "by_shot": [
+          {
+            "subject": "suspension",
+            "start": 1.7333333333333334,
+            "hold_frames": 95,
+            "rush_frames": 10,
+            "hold_motion": 3.75,
+            "rush_motion": 48.44,
+            "hold_edges": 60.0,
+            "hold_delta": 1.637,
+            "rush_delta": 21.793,
+            "rush_over_hold": 13.312
+          },
+          {
+            "subject": "vacuum",
+            "start": 11.4,
+            "hold_frames": 103,
+            "rush_frames": 7,
+            "hold_motion": 1.88,
+            "rush_motion": 33.75,
+            "hold_edges": 49.38,
+            "hold_delta": 1.185,
+            "rush_delta": 12.09,
+            "rush_over_hold": 10.199
+          },
+          {
+            "subject": "forest",
+            "start": 35.5,
+            "hold_frames": 96,
+            "rush_frames": 10,
+            "hold_motion": 19.38,
+            "rush_motion": 75.94,
+            "hold_edges": 84.38,
+            "hold_delta": 3.498,
+            "rush_delta": 22.306,
+            "rush_over_hold": 6.377
+          },
+          {
+            "subject": "capture",
+            "start": 55.666666666666664,
+            "hold_frames": 95,
+            "rush_frames": 11,
+            "hold_motion": 4.38,
+            "rush_motion": 40.62,
+            "hold_edges": 45.62,
+            "hold_delta": 1.525,
+            "rush_delta": 16.213,
+            "rush_over_hold": 10.629
+          },
+          {
+            "subject": "array",
+            "start": 61.7,
+            "hold_frames": 101,
+            "rush_frames": 6,
+            "hold_motion": 1.88,
+            "rush_motion": 82.81,
+            "hold_edges": 67.5,
+            "hold_delta": 3.175,
+            "rush_delta": 11.32,
+            "rush_over_hold": 3.566
+          },
+          {
+            "subject": "ceramic",
+            "start": 75.93333333333334,
+            "hold_frames": 96,
+            "rush_frames": 11,
+            "hold_motion": 1.88,
+            "rush_motion": 89.38,
+            "hold_edges": 74.38,
+            "hold_delta": 2.397,
+            "rush_delta": 19.118,
+            "rush_over_hold": 7.974
+          },
+          {
+            "subject": "gallery",
+            "start": 82.1,
+            "hold_frames": 97,
+            "rush_frames": 10,
+            "hold_motion": 0.0,
+            "rush_motion": 35.31,
+            "hold_edges": 65.0,
+            "hold_delta": 0.946,
+            "rush_delta": 7.553,
+            "rush_over_hold": 7.982
+          },
+          {
+            "subject": "constellation",
+            "start": 87.53333333333333,
+            "hold_frames": 94,
+            "rush_frames": 9,
+            "hold_motion": 7.19,
+            "rush_motion": 38.75,
+            "hold_edges": 50.62,
+            "hold_delta": 1.561,
+            "rush_delta": 8.422,
+            "rush_over_hold": 5.396
+          },
+          {
+            "subject": "stage",
+            "start": 100.03333333333333,
+            "hold_frames": 94,
+            "rush_frames": 12,
+            "hold_motion": 0.0,
+            "rush_motion": 51.88,
+            "hold_edges": 63.75,
+            "hold_delta": 1.391,
+            "rush_delta": 10.499,
+            "rush_over_hold": 7.549
+          }
+        ]
+      }
+    },
+    "v001.8": {
+      "sha256": "1725efe698fb6dd84c7e719900762af205f5e1c613f8595d9faed8269d1f1f24",
+      "tempo": {
+        "hold_pairs": 755,
+        "rush_pairs": 68,
+        "hold_edge_pct": 60.62,
+        "hold_delta": 0.629,
+        "rush_delta": 12.824,
+        "delta_ratio": 20.39,
+        "hold_motion_pct": 0.0,
+        "rush_motion_pct": 46.56,
+        "shots_with_larger_rush_delta": 9,
+        "by_shot": [
+          {
+            "subject": "suspension",
+            "start": 2.7,
+            "hold_frames": 122,
+            "rush_frames": 10,
+            "hold_motion": 0.0,
+            "rush_motion": 49.06,
+            "hold_edges": 60.0,
+            "hold_delta": 0.581,
+            "rush_delta": 23.344,
+            "rush_over_hold": 40.189
+          },
+          {
+            "subject": "vacuum",
+            "start": 10.766666666666667,
+            "hold_frames": 76,
+            "rush_frames": 6,
+            "hold_motion": 0.0,
+            "rush_motion": 33.75,
+            "hold_edges": 48.12,
+            "hold_delta": 0.432,
+            "rush_delta": 11.792,
+            "rush_over_hold": 27.271
+          },
+          {
+            "subject": "forest",
+            "start": 25.1,
+            "hold_frames": 72,
+            "rush_frames": 6,
+            "hold_motion": 0.0,
+            "rush_motion": 83.12,
+            "hold_edges": 85.0,
+            "hold_delta": 1.628,
+            "rush_delta": 25.467,
+            "rush_over_hold": 15.641
+          },
+          {
+            "subject": "capture",
+            "start": 38.0,
+            "hold_frames": 73,
+            "rush_frames": 8,
+            "hold_motion": 0.0,
+            "rush_motion": 40.31,
+            "hold_edges": 46.25,
+            "hold_delta": 0.698,
+            "rush_delta": 19.2,
+            "rush_over_hold": 27.504
+          },
+          {
+            "subject": "array",
+            "start": 43.13333333333333,
+            "hold_frames": 71,
+            "rush_frames": 6,
+            "hold_motion": 0.0,
+            "rush_motion": 83.75,
+            "hold_edges": 84.38,
+            "hold_delta": 2.185,
+            "rush_delta": 11.366,
+            "rush_over_hold": 5.201
+          },
+          {
+            "subject": "ceramic",
+            "start": 53.166666666666664,
+            "hold_frames": 92,
+            "rush_frames": 8,
+            "hold_motion": 0.0,
+            "rush_motion": 79.69,
+            "hold_edges": 76.25,
+            "hold_delta": 0.805,
+            "rush_delta": 17.284,
+            "rush_over_hold": 21.478
+          },
+          {
+            "subject": "gallery",
+            "start": 58.96666666666667,
+            "hold_frames": 86,
+            "rush_frames": 8,
+            "hold_motion": 0.0,
+            "rush_motion": 40.31,
+            "hold_edges": 65.62,
+            "hold_delta": 0.507,
+            "rush_delta": 9.278,
+            "rush_over_hold": 18.291
+          },
+          {
+            "subject": "constellation",
+            "start": 64.43333333333334,
+            "hold_frames": 79,
+            "rush_frames": 7,
+            "hold_motion": 0.0,
+            "rush_motion": 30.0,
+            "hold_edges": 48.12,
+            "hold_delta": 0.641,
+            "rush_delta": 5.441,
+            "rush_over_hold": 8.494
+          },
+          {
+            "subject": "stage",
+            "start": 73.2,
+            "hold_frames": 84,
+            "rush_frames": 9,
+            "hold_motion": 0.0,
+            "rush_motion": 56.88,
+            "hold_edges": 54.37,
+            "hold_delta": 0.535,
+            "rush_delta": 11.638,
+            "rush_over_hold": 21.734
+          }
+        ]
+      }
+    }
+  }
+}

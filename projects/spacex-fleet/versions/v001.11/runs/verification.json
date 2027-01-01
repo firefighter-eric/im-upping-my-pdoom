@@ -1,0 +1,39 @@
+{
+  "output_sha256": "7ba0713ae45b6d7986b628bf93ea64455c1857ad4bcccfb1ebe97dbf1c493e26",
+  "prior_sha256": "96dbdb6087b38cc970f4f236bb079146e6104ea036cf1a1e5ed1d79cedfe137b",
+  "skill": "metal-hybrid-render",
+  "mode": "fast",
+  "scope": "Only the last 216 frames at the original last hard cut. All pre-cut HEVC and all AAC packets verified identical. Playback and source binding independently checked.",
+  "graphics_change": "Two closing music credit draw calls removed. Retained title, line, rail and background.",
+  "unchanged_source": "44 inherited dependencies with identical hashes",
+  "review": "Music outro monitored separately. Automated playback was muted. Human approval pending.",
+  "skill_hashes": {
+    "SKILL.md": "fc25422df52ebae170a3512941e95555a692d4440f8f3082d06ecd4f918bc709",
+    "agents/openai.yaml": "edce0a2960c1afc387fd11761d8f1200fbb119ac4c11a23d2a95b395ab716898",
+    "assets/MetalExposure.h": "4cff0145319379a0e1d4d55b4d2defd1af04224bb9c439837de3b212879e3586",
+    "assets/MetalExposure.metal": "0f7f2adb85b2a8fe576eefe78e60bfe109c24002de1bc30fd62020d4f07e7f87",
+    "assets/MetalGuides.metal": "8afdd045d1abb51af222b862d1aa9a822b220318648e163b0abe6ef65df5d142",
+    "assets/MetalHistory.h": "c6086a4f9244e74dc50635602b4477c260ab8cf2fd05b2334e9e4e0f12964aa1",
+    "assets/MetalShutter.metal": "238e121f94fa28be0f9a40107518c2c46309b9a6a9f21396cf9464ad4c176069",
+    "assets/MetalVisibility.metal": "2e597996919ec70f5000b2c2ab235c13b69b5bf20464be4a73ae97cb94e8d612",
+    "references/modes.md": "b5fea1757b10cac2c5ef58f90e83dc91a4bd616da3b04f7b9051646d1fc992df",
+    "references/pipeline.md": "b8cc1ce511d2cfeaeb8566be73bebdd1e36348407e3f311155fda3cb7a051a5c",
+    "references/plumes.md": "4de100a99ce1927a51d563927d46973404e1088ca0ccb6c6e220ede5167773fc",
+    "scripts/check-exposures.h": "d3496c69cb8b7d3197d8d46ab57b9ba400ec37d2a650aa68fda40528c1822952",
+    "scripts/check-rays.metal": "7895ddcb4f416585a52738127f3efab6d61642fd8b35a4c3c19e31a6a1693cbc",
+    "scripts/compare.py": "c854ca9f18345a696a9f82e73c8a897004664e4a65ca1640c702583b77085400",
+    "scripts/probe.mm": "a6b883d6ca0a5f37ee244cb2cfd9e71c60626bc7e15ec64a347e5cb9ce1e4672",
+    "scripts/probe.sh": "cde3b8603d9c1a1cf4f2ef019ea8c71f04f6212937b9d14f1d72ac2042ea180f",
+    "scripts/timings.py": "943798062f20191c81a8537ed1f0310b249b0ab2bec726c9b1fca8e9ee029bb9"
+  },
+  "evidence": {
+    "RUN_20270101164757791_1660e7a2.json": "6a9b89f1d61b6e2599a87754af2f0983f43d190ab39e8758f04ee8ff5f72caa0",
+    "apple-chapters.json": "959faa9227e8182d59043fd7ed649bfb3f6a2787eef1e535ef108c703a7c61db",
+    "ending-sequence.jpg": "a6fdaa27f65f4b1ea9e0241bb5950525d432d0be9b886d2761d35962b0d35c23",
+    "ending.jpg": "cf64ac00b0415961a43a3be3487f3b579188ce4a1d8b61e6149a406c6a150323",
+    "native-times.csv": "738bd68e4d97fbf683bdffafe3a956334063eba714e8bd422357a0970453da49",
+    "playback.json": "0e80cd7ab4fecc03b2ecd841a5891439d68678dd4fa76283d333ec9ab3956da3",
+    "tail-audit.json": "ba36eb2c6b0221b97333d9d2350457c72fa743099bbf308de3db05ea4eb6f54f",
+    "tail-timing.json": "068a1cc9380c5b9d821b4ec6a1e2901d8744af92e9beaf5e8f26748a22b83a2c"
+  }
+}

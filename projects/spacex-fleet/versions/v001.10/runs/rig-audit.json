@@ -1,0 +1,858 @@
+{
+  "date": "2027-01-01T16:16:52.466557+00:00",
+  "reference": "v001.8",
+  "edition": "v001.10",
+  "registered_inputs": 20,
+  "unchanged_indices_positions_normals_bones_rgb_metal_and_layer_tables": true,
+  "combined_triangles_including_reused_subsets": 21148852,
+  "standalone_glbs": 18,
+  "derived_assemblies": 31,
+  "extra_procedural_accessory": 1,
+  "named_materials": 209,
+  "reassigned": 81,
+  "class_count": 21,
+  "classes": [
+    {
+      "index": 0,
+      "name": "原始复合表面",
+      "named_materials": 7
+    },
+    {
+      "index": 1,
+      "name": "耐热陶瓷",
+      "named_materials": 12
+    },
+    {
+      "index": 2,
+      "name": "轧制钢铝",
+      "named_materials": 30
+    },
+    {
+      "index": 3,
+      "name": "碳纤维与石墨",
+      "named_materials": 9
+    },
+    {
+      "index": 4,
+      "name": "光学玻璃",
+      "named_materials": 8
+    },
+    {
+      "index": 5,
+      "name": "彩色漆层",
+      "named_materials": 12
+    },
+    {
+      "index": 6,
+      "name": "喷管合金",
+      "named_materials": 4
+    },
+    {
+      "index": 7,
+      "name": "铜与青铜",
+      "named_materials": 4
+    },
+    {
+      "index": 8,
+      "name": "焊道",
+      "named_materials": 7
+    },
+    {
+      "index": 9,
+      "name": "机加工合金",
+      "named_materials": 31
+    },
+    {
+      "index": 10,
+      "name": "太阳电池",
+      "named_materials": 12
+    },
+    {
+      "index": 11,
+      "name": "浅色搪瓷与涂层",
+      "named_materials": 13
+    },
+    {
+      "index": 12,
+      "name": "隔热毯与铝箔",
+      "named_materials": 9
+    },
+    {
+      "index": 13,
+      "name": "霜与底漆",
+      "named_materials": 4
+    },
+    {
+      "index": 14,
+      "name": "氧化和烟渍",
+      "named_materials": 15
+    },
+    {
+      "index": 15,
+      "name": "密封圈与软管",
+      "named_materials": 9
+    },
+    {
+      "index": 16,
+      "name": "编织物",
+      "named_materials": 5
+    },
+    {
+      "index": 17,
+      "name": "混凝土",
+      "named_materials": 6
+    },
+    {
+      "index": 18,
+      "name": "镀金隔热膜",
+      "named_materials": 1
+    },
+    {
+      "index": 19,
+      "name": "光伏互连片",
+      "named_materials": 7
+    },
+    {
+      "index": 20,
+      "name": "精抛反光面",
+      "named_materials": 4
+    }
+  ],
+  "anchors_unchanged": {
+    "shots": 58,
+    "accents": 28,
+    "chapters": 11
+  },
+  "max_cut_quantization_error_ms": {
+    "before": 15.8333,
+    "after": 7.5
+  },
+  "buffers": [
+    {
+      "mesh": "arms",
+      "vertices": 595928,
+      "triangles": 735824,
+      "changed_finish_codes": 89952,
+      "parent_sha256": "4aeda01863ae00c7118f32fb2a82e5e5116a595f189a5c5fe55f8f8c22ed6441",
+      "derived_sha256": "86fce1d7a405edbd787772fb2857e62d9635d5c1c9bce6f9476845cdbf455bcf"
+    },
+    {
+      "mesh": "bfin",
+      "vertices": 9384,
+      "triangles": 7168,
+      "changed_finish_codes": 0,
+      "parent_sha256": "185201539e629af90cbff125fb23ef072b3e0e14ee0f087a6f6e14d0bfe58b46",
+      "derived_sha256": "185201539e629af90cbff125fb23ef072b3e0e14ee0f087a6f6e14d0bfe58b46"
+    },
+    {
+      "mesh": "boost",
+      "vertices": 1613213,
+      "triangles": 1916588,
+      "changed_finish_codes": 17920,
+      "parent_sha256": "5d4d44516783aa96be13ffd8a93e2a82a0a86aad5123924b4f211c626854e23d",
+      "derived_sha256": "2000e98a9a750a0ad0ea720a94e1ee3e8f22e01af3bbbc27d938a06cb3eaf60f"
+    },
+    {
+      "mesh": "box",
+      "vertices": 254232,
+      "triangles": 407916,
+      "changed_finish_codes": 0,
+      "parent_sha256": "98ddb803630a9c269ff1ba42523476a04dfb83fae6319a0aa0b1fd36f399cc3b",
+      "derived_sha256": "98ddb803630a9c269ff1ba42523476a04dfb83fae6319a0aa0b1fd36f399cc3b"
+    },
+    {
+      "mesh": "bus",
+      "vertices": 197151,
+      "triangles": 255044,
+      "changed_finish_codes": 94271,
+      "parent_sha256": "27d541f90cf6b93b0298900cd4f06e9e87a817a3c1fa3b8272bacda3c1de291e",
+      "derived_sha256": "3069fd8c6597951369164f350073dbad601dd552a4027c0ce0d5dc38ed6c7d3c"
+    },
+    {
+      "mesh": "cap",
+      "vertices": 222517,
+      "triangles": 317335,
+      "changed_finish_codes": 22241,
+      "parent_sha256": "8e4cc1df4eb932813bd9e436dca374b7d8a8eee5853eb51e9a9ea33f0c85f1cf",
+      "derived_sha256": "6f18ea87651f3b8c1c3b4f6ab7f63bf16682ff21a2958b263d36acff0c196672"
+    },
+    {
+      "mesh": "cargo",
+      "vertices": 531313,
+      "triangles": 401800,
+      "changed_finish_codes": 161704,
+      "parent_sha256": "eeedb7fb23d4d868c37b40f70b45535a38067add08fc823f5209ba18566678ff",
+      "derived_sha256": "65e128263e66a7b9b6cb3fcdc0067d53ada112c94898d2e33c844c2f3a3ea0b0"
+    },
+    {
+      "mesh": "cbm",
+      "vertices": 98187,
+      "triangles": 79688,
+      "changed_finish_codes": 38978,
+      "parent_sha256": "eb9321ce3b7f871e418a664640c7f7d6691fd66b2e0b69d1b30f9811919572bc",
+      "derived_sha256": "d4eaa50c8f1488a787a0276781f3a49975d7314f6bdc646b6f0c2a9568c12917"
+    },
+    {
+      "mesh": "ceramic",
+      "vertices": 310626,
+      "triangles": 276112,
+      "changed_finish_codes": 207084,
+      "parent_sha256": "61e5de111442f4a61196e3e6bb8b4b39fcb17fa97f36125fa1277600a022bb89",
+      "derived_sha256": "6d4a1d1f5dd558e307fca07cb797f6455e8d611bc7c56073d166d6b0026c8df6"
+    },
+    {
+      "mesh": "collar",
+      "vertices": 169216,
+      "triangles": 84608,
+      "changed_finish_codes": 0,
+      "parent_sha256": "76bb41cb18ea0e9218f4ee836fdd5307d537ef0762880b6533e153e1196c622c",
+      "derived_sha256": "76bb41cb18ea0e9218f4ee836fdd5307d537ef0762880b6533e153e1196c622c"
+    },
+    {
+      "mesh": "crew",
+      "vertices": 321286,
+      "triangles": 405119,
+      "changed_finish_codes": 34805,
+      "parent_sha256": "b161d0a4a861207ff0c8962ff5487109382961cd02642787ae74d3197c857516",
+      "derived_sha256": "1c6c19389ee8359fb66fca37d88a586796fab6e988bbba1dd3794205564d231e"
+    },
+    {
+      "mesh": "dock",
+      "vertices": 39666,
+      "triangles": 53320,
+      "changed_finish_codes": 5040,
+      "parent_sha256": "459d6430e9231b3eaf96860a9a73f3ade32cf498a630ecae0cfe32833f194da1",
+      "derived_sha256": "531678b183e096d8c355ea4746d05330b45b028fc9eccada21bb15b09dfdc883"
+    },
+    {
+      "mesh": "drive",
+      "vertices": 299560,
+      "triangles": 220924,
+      "changed_finish_codes": 182392,
+      "parent_sha256": "403eff1c283868af67f55617e4a372277cbb7c3f0607e5356ab2df37682b3f21",
+      "derived_sha256": "bf9a53bc6f242fac295686c8f3ec112d4e402d685d2874e0193553bc0f4aa97e"
+    },
+    {
+      "mesh": "fin",
+      "vertices": 2072,
+      "triangles": 1260,
+      "changed_finish_codes": 192,
+      "parent_sha256": "269b9489f6a22bf42736bfab8af26d5b2d5304b805012840df8ac4de42fc8a8c",
+      "derived_sha256": "de4c4c7c9e2d95a9bcc7c3e07b1c1e7d511ca272c44478f68b8346c6acc8508f"
+    },
+    {
+      "mesh": "gallery",
+      "vertices": 168267,
+      "triangles": 215598,
+      "changed_finish_codes": 53044,
+      "parent_sha256": "0affa02147e4cd2c38a98090a85c8c07479f11b22f356b525a429363c616e7ce",
+      "derived_sha256": "83ff8a04c6a1921fe2e7d3c40b8d6460b8989c637ce7f938379be9d7875020a4"
+    },
+    {
+      "mesh": "hatch",
+      "vertices": 59374,
+      "triangles": 51632,
+      "changed_finish_codes": 5716,
+      "parent_sha256": "5ab600164fa51e23b5ac1cb5ff71864c8ba7506761af8be3da74e053b9f8becb",
+      "derived_sha256": "f66f7555deee55cefa7e67bb5831a24a033cf8f650d7b62b9565e1d37d7d1802"
+    },
+    {
+      "mesh": "heavy",
+      "vertices": 806614,
+      "triangles": 1057984,
+      "changed_finish_codes": 44922,
+      "parent_sha256": "853da4860c282895cb92c1d28af85c1f80e3cbb007b878642ee1f6fbe65462ee",
+      "derived_sha256": "9d4357be763b8a8bd0d885ea5f4102412de6accd150d6521225577b0f194bc89"
+    },
+    {
+      "mesh": "hop",
+      "vertices": 273175,
+      "triangles": 293798,
+      "changed_finish_codes": 432,
+      "parent_sha256": "67a09175335ac3c4c9ca0578498d58af2417ee12d45c3ed3d4b8c2636172bc0d",
+      "derived_sha256": "80950e1010250076c3413399c35ef007ea1e82121823cb954f7dcd3d46372244"
+    },
+    {
+      "mesh": "kestrel",
+      "vertices": 16136,
+      "triangles": 23928,
+      "changed_finish_codes": 0,
+      "parent_sha256": "ab113779e864cf5b8281e7792abfee418d91674eef0b4f8ddb2b4db3d5f20fe2",
+      "derived_sha256": "ab113779e864cf5b8281e7792abfee418d91674eef0b4f8ddb2b4db3d5f20fe2"
+    },
+    {
+      "mesh": "laser",
+      "vertices": 10320,
+      "triangles": 13916,
+      "changed_finish_codes": 5824,
+      "parent_sha256": "5e1dd9124487ad445cc80676440b33f094027a0b42f1534fb612d50e6c8d6ba7",
+      "derived_sha256": "c7aacf556fd829f8cd1a490c905bbd2b3d60a4915f3274d43c8f82c42515bc50"
+    },
+    {
+      "mesh": "latch",
+      "vertices": 10000,
+      "triangles": 7444,
+      "changed_finish_codes": 744,
+      "parent_sha256": "1511532d37591f2c1f214851b668c8f40398a2a43bfa6e9babdd41d3aec5180f",
+      "derived_sha256": "e7daf648f805397d153ad552f44bae19d6b75241835eedb7577398f3a999fdc4"
+    },
+    {
+      "mesh": "leg",
+      "vertices": 3822,
+      "triangles": 4872,
+      "changed_finish_codes": 1060,
+      "parent_sha256": "be53047f61fc297a8082c75d5c1892304b465ea3350096eb1c8818b3ccc128e5",
+      "derived_sha256": "8b40b3769849a582a513261b35e99677c0de2bedc403028123ae295b982c1682"
+    },
+    {
+      "mesh": "link",
+      "vertices": 1565023,
+      "triangles": 1068860,
+      "changed_finish_codes": 719903,
+      "parent_sha256": "09ca14ccf31d8fe6afdff55914c73abfaf54aa79c98f7c0017cbfa606b1dcbe6",
+      "derived_sha256": "4364403ff7735103341228692140bdbfd30f671bca403ccc623a230dc0f23eb6"
+    },
+    {
+      "mesh": "mag",
+      "vertices": 3561936,
+      "triangles": 3069120,
+      "changed_finish_codes": 2102400,
+      "parent_sha256": "0652968be094339b56ab042daffa54c23db855731fea1efd5c94f09efe42e08a",
+      "derived_sha256": "2050bc68315aaa6eaab07b4644b853c3ede901b7e08e9a4fdc0665ce5680b2b9"
+    },
+    {
+      "mesh": "md",
+      "vertices": 15504,
+      "triangles": 24164,
+      "changed_finish_codes": 0,
+      "parent_sha256": "f5d532ac1f451fdb4a2e2b37c397a4c700143e4d64c0548107892fea5fa8eabb",
+      "derived_sha256": "f5d532ac1f451fdb4a2e2b37c397a4c700143e4d64c0548107892fea5fa8eabb"
+    },
+    {
+      "mesh": "merlin",
+      "vertices": 31382,
+      "triangles": 49100,
+      "changed_finish_codes": 0,
+      "parent_sha256": "75dfa4a18adb05a190c1bc016585fd6e92ca0b748433fd192a6d8f7c2d67fe6a",
+      "derived_sha256": "75dfa4a18adb05a190c1bc016585fd6e92ca0b748433fd192a6d8f7c2d67fe6a"
+    },
+    {
+      "mesh": "mount",
+      "vertices": 1402352,
+      "triangles": 1346960,
+      "changed_finish_codes": 396260,
+      "parent_sha256": "7a0c73e153ef195a27ac9821dac30a288ff4b93026ed1c8fd48c9a5874be12fa",
+      "derived_sha256": "cecf588d5f4b127f97e99827e13b2bc891d8e0e0a355cb36d3b26c82c094a7f1"
+    },
+    {
+      "mesh": "mvac",
+      "vertices": 17968,
+      "triangles": 26616,
+      "changed_finish_codes": 0,
+      "parent_sha256": "c7c8d2a9d0844d46d2ba75e9b1c49d990fd22ba4523e393e4fa8e5040c476e30",
+      "derived_sha256": "c7c8d2a9d0844d46d2ba75e9b1c49d990fd22ba4523e393e4fa8e5040c476e30"
+    },
+    {
+      "mesh": "nine",
+      "vertices": 336056,
+      "triangles": 421460,
+      "changed_finish_codes": 19384,
+      "parent_sha256": "d94b5c9dfe371af3168f5e9ee657976b7b6ee596979d2ad103a1a96daac05dcd",
+      "derived_sha256": "382c4c131b68033494b07ea5d7e9d7ab0cc8d342d09880e3d3867be90c65e5c4"
+    },
+    {
+      "mesh": "octa",
+      "vertices": 159768,
+      "triangles": 235968,
+      "changed_finish_codes": 384,
+      "parent_sha256": "b7d4e8d5a9973027e8eb9170e9a2fd94065a96fb8b0ccc7c51887af2e672ff07",
+      "derived_sha256": "5eb5cb5c6fd98a71829c0e9e614cb8374acccbba4d3f3c06413aa402bb23bdb5"
+    },
+    {
+      "mesh": "one",
+      "vertices": 135575,
+      "triangles": 168830,
+      "changed_finish_codes": 8872,
+      "parent_sha256": "315bf88cbdd7166f64b1a2bf5754f0a9a81fef4349bdb03f295c367b2ad21827",
+      "derived_sha256": "a0abdf7f6dfb11a636fa3e39f3ec2599cab796d6e99ce27bc05000ac5ddb9213"
+    },
+    {
+      "mesh": "panel",
+      "vertices": 1367872,
+      "triangles": 813816,
+      "changed_finish_codes": 625632,
+      "parent_sha256": "517be9465c7e92c1805398a4fd0bd5bb2b3485e3cfc621e6e3f19e06d57b5f7d",
+      "derived_sha256": "656f0dae36dc21d84fd9f7dbf0b9b2b9ece8d179625395c68ab56a74c2768f18"
+    },
+    {
+      "mesh": "pez",
+      "vertices": 841400,
+      "triangles": 666904,
+      "changed_finish_codes": 530760,
+      "parent_sha256": "f274929c0d799568d64a568fe4e27942f305e6148f514335c8b7e6c32380f803",
+      "derived_sha256": "f0e3472c8dcb9c7e758ac33704a7be64cae7ff856d183e2779f1666ee6fcbf92"
+    },
+    {
+      "mesh": "plugs",
+      "vertices": 54872,
+      "triangles": 46708,
+      "changed_finish_codes": 5184,
+      "parent_sha256": "5c735cbda7c1ae9f80063df1a27e6c61b59e4f5131dce6d017f67a2b798b3749",
+      "derived_sha256": "ccaebbcc273ce03168f21b499d28d086a4a49795a25ca87769f4ff6b39a023d3"
+    },
+    {
+      "mesh": "pump",
+      "vertices": 17408,
+      "triangles": 28932,
+      "changed_finish_codes": 0,
+      "parent_sha256": "5138579c42f37684a06653d9c900f4300dfc87c77ec8444a2f4a22c7063cf897",
+      "derived_sha256": "5138579c42f37684a06653d9c900f4300dfc87c77ec8444a2f4a22c7063cf897"
+    },
+    {
+      "mesh": "qd",
+      "vertices": 270352,
+      "triangles": 240992,
+      "changed_finish_codes": 20432,
+      "parent_sha256": "6799dfb0345a739c09d712231f79b9a51e16d1d6073c476d1951e0ab9b619df4",
+      "derived_sha256": "db6e14aedde749ea57973a6f73d2d6aaf79d2c25ba281f0e5d8a2e69a129dcf9"
+    },
+    {
+      "mesh": "r1",
+      "vertices": 78898,
+      "triangles": 97796,
+      "changed_finish_codes": 26275,
+      "parent_sha256": "912070daf49abddfff953964295e0ef9ed93377beb8a4f96d8a26091af7afdc2",
+      "derived_sha256": "c10f25730b883dd8f658dff395e85c6ec2d749fcdb34c39d2de04172a0281e9a"
+    },
+    {
+      "mesh": "r2",
+      "vertices": 58945,
+      "triangles": 74464,
+      "changed_finish_codes": 11162,
+      "parent_sha256": "a1eb065ea0e57ac8e1a0728b4ca5376988923e63c8f76436b6d4eec0d6168028",
+      "derived_sha256": "f33a814e57ea87f6328e5029b32a4bc852c0edd865de123123fb0ae497e18271"
+    },
+    {
+      "mesh": "r3",
+      "vertices": 30424,
+      "triangles": 43338,
+      "changed_finish_codes": 15607,
+      "parent_sha256": "7b2aef36a26b3a420ea724a524d347a4eb7a82f7c2cf95d2584460b99d847c29",
+      "derived_sha256": "1652d434f3e8f23527cf30272d7d40cbfd0f56682e0366ef9eb2a3c4909e098c"
+    },
+    {
+      "mesh": "rail",
+      "vertices": 146528,
+      "triangles": 201744,
+      "changed_finish_codes": 31248,
+      "parent_sha256": "3322d2fd6c6ef0be180be647b5f5a9a72be8ae78b5dc623ab39bd9ef7b37d278",
+      "derived_sha256": "852ed98fd9d76dc8ae0ca4dc9db43efc293cc4f2dcfb3e5a71c9b860ee1301e8"
+    },
+    {
+      "mesh": "rbank",
+      "vertices": 719808,
+      "triangles": 1182800,
+      "changed_finish_codes": 0,
+      "parent_sha256": "814d859445e653e46bb9eb5823054cfe5664650d7b8461f6d64e06292cb2fdfd",
+      "derived_sha256": "814d859445e653e46bb9eb5823054cfe5664650d7b8461f6d64e06292cb2fdfd"
+    },
+    {
+      "mesh": "sat",
+      "vertices": 148414,
+      "triangles": 127880,
+      "changed_finish_codes": 87600,
+      "parent_sha256": "8bcf257110d008d5ea709e7ea771361b4085157db875b7dc32cb4a1761943798",
+      "derived_sha256": "3ec2ce0db7a687126d4ce4fd0682d288a281146c640b8f5852b436399fd5b2ae"
+    },
+    {
+      "mesh": "sbay",
+      "vertices": 161916,
+      "triangles": 267400,
+      "changed_finish_codes": 0,
+      "parent_sha256": "cf7317ce6e0e8b07a68a6361855355138c0da4ad7338748f602a79e9ae2cb36a",
+      "derived_sha256": "cf7317ce6e0e8b07a68a6361855355138c0da4ad7338748f602a79e9ae2cb36a"
+    },
+    {
+      "mesh": "ship",
+      "vertices": 841836,
+      "triangles": 890170,
+      "changed_finish_codes": 277181,
+      "parent_sha256": "cd1f3999f279b14dcdbaaede8ec9870e52e13af7f837faa90699aed5ef7b9ffd",
+      "derived_sha256": "51de462f6405e7338e4a3d8c231bb251866c45d5efd675b1db3abffcf2123658"
+    },
+    {
+      "mesh": "shoe",
+      "vertices": 3884,
+      "triangles": 2484,
+      "changed_finish_codes": 2220,
+      "parent_sha256": "b899c5fa9003f141dd5ab6d4fa45bf62c667c4348ec25cbf3c114f9c666aab34",
+      "derived_sha256": "fd9621b00d68ed4103a370fd84ee99cb98aba4879e3fd822f7a05c12d07d90de"
+    },
+    {
+      "mesh": "sn",
+      "vertices": 613074,
+      "triangles": 605582,
+      "changed_finish_codes": 22365,
+      "parent_sha256": "9156dc7ddbbc749790d3a9ad0f64e41ed0a8a5d451044fb98e476c7c474be33b",
+      "derived_sha256": "9c360dd99f71b056874a8d4771f14afff3d1239ea51b4acc5a37e2a1a95ae9c2"
+    },
+    {
+      "mesh": "square",
+      "vertices": 625148,
+      "triangles": 670246,
+      "changed_finish_codes": 127359,
+      "parent_sha256": "aa307b8f0f97a4e91d53e9be0e79b8b57b8f204ae5c1b9221aa87950218dffcb",
+      "derived_sha256": "df8d3a6046642186da88eb1470528abb4cacb29624640490e4d9b468131b38b7"
+    },
+    {
+      "mesh": "tower",
+      "vertices": 1671198,
+      "triangles": 1189644,
+      "changed_finish_codes": 93442,
+      "parent_sha256": "09553837d53a11b882ad857c9eca65cbe0ed6bfa767b89f5136094788aab59d8",
+      "derived_sha256": "875279267a4d703374e783f4279736bbcd719ffb696e53f11201377011ae9e4a"
+    },
+    {
+      "mesh": "truss",
+      "vertices": 45205,
+      "triangles": 47092,
+      "changed_finish_codes": 0,
+      "parent_sha256": "84ec762c0a62d2cd364fa5d2d1fef6c04fd640cdc6232c1a55539df6e14fbf31",
+      "derived_sha256": "84ec762c0a62d2cd364fa5d2d1fef6c04fd640cdc6232c1a55539df6e14fbf31"
+    },
+    {
+      "mesh": "twentyseven",
+      "vertices": 479304,
+      "triangles": 707904,
+      "changed_finish_codes": 1152,
+      "parent_sha256": "792d8adcef12e4139464180c8596c5076df83abf318023e8b959319e0a8d691e",
+      "derived_sha256": "a0becf12c4729782e339f8d9943a9ada8ce140a73eb17c8bb1c881b23c1e5fb6"
+    }
+  ],
+  "changes": {
+    "air-hood": [
+      0,
+      15
+    ],
+    "backsheet": [
+      0,
+      11
+    ],
+    "black-screw": [
+      0,
+      9
+    ],
+    "blizzard": [
+      0,
+      11
+    ],
+    "capsule-silk": [
+      11,
+      16
+    ],
+    "cargo-braid": [
+      12,
+      16
+    ],
+    "cargo-reflector": [
+      0,
+      20
+    ],
+    "cargo-ring": [
+      0,
+      2
+    ],
+    "cargo-riser": [
+      0,
+      2
+    ],
+    "cargo-sash": [
+      0,
+      16
+    ],
+    "cargo-shield": [
+      0,
+      2
+    ],
+    "cargo-stopper": [
+      0,
+      9
+    ],
+    "cargo-strut": [
+      0,
+      2
+    ],
+    "cargo-tape": [
+      0,
+      12
+    ],
+    "cargo-trace": [
+      10,
+      19
+    ],
+    "ceramic-black": [
+      0,
+      1
+    ],
+    "charred-rim": [
+      9,
+      14
+    ],
+    "contact": [
+      0,
+      9
+    ],
+    "coverlay": [
+      0,
+      19
+    ],
+    "d1-back": [
+      0,
+      3
+    ],
+    "draco": [
+      0,
+      9
+    ],
+    "early-blue": [
+      0,
+      5
+    ],
+    "eg-cap": [
+      0,
+      5
+    ],
+    "eg-ceramic": [
+      0,
+      1
+    ],
+    "eg-cord": [
+      0,
+      15
+    ],
+    "eg-enamel": [
+      11,
+      5
+    ],
+    "eg-oil": [
+      0,
+      14
+    ],
+    "eg-soft": [
+      0,
+      15
+    ],
+    "eg-tape": [
+      0,
+      12
+    ],
+    "f16-edge": [
+      0,
+      9
+    ],
+    "flat-mirror": [
+      4,
+      20
+    ],
+    "foil-gold": [
+      7,
+      18
+    ],
+    "gasket": [
+      0,
+      15
+    ],
+    "intercell-dark": [
+      10,
+      19
+    ],
+    "link-face": [
+      0,
+      9
+    ],
+    "m2-cap": [
+      0,
+      2
+    ],
+    "m2-door": [
+      0,
+      2
+    ],
+    "m2-hood": [
+      0,
+      2
+    ],
+    "m2-light": [
+      0,
+      11
+    ],
+    "m2-liner": [
+      0,
+      9
+    ],
+    "m2-streak": [
+      0,
+      14
+    ],
+    "mc-linen": [
+      0,
+      16
+    ],
+    "mc-wall": [
+      0,
+      11
+    ],
+    "mirror-hemming": [
+      4,
+      20
+    ],
+    "nadir-damper": [
+      0,
+      15
+    ],
+    "navy": [
+      0,
+      5
+    ],
+    "parachute-door": [
+      0,
+      11
+    ],
+    "pez-blue": [
+      0,
+      5
+    ],
+    "pez-clear": [
+      0,
+      4
+    ],
+    "pez-cord": [
+      0,
+      16
+    ],
+    "pez-drive": [
+      0,
+      9
+    ],
+    "pez-edge": [
+      0,
+      9
+    ],
+    "pez-grease": [
+      0,
+      14
+    ],
+    "pez-lead": [
+      0,
+      15
+    ],
+    "pez-nut": [
+      0,
+      9
+    ],
+    "pez-pocket": [
+      0,
+      9
+    ],
+    "pez-sock": [
+      0,
+      5
+    ],
+    "polished-face": [
+      4,
+      20
+    ],
+    "pv-film": [
+      10,
+      19
+    ],
+    "pv-interconnect": [
+      10,
+      19
+    ],
+    "pv-tab": [
+      10,
+      19
+    ],
+    "pv-terminal": [
+      10,
+      19
+    ],
+    "radiator": [
+      0,
+      11
+    ],
+    "s43-seal": [
+      0,
+      15
+    ],
+    "s43-seam": [
+      0,
+      8
+    ],
+    "sb-base": [
+      0,
+      17
+    ],
+    "sb-cable": [
+      0,
+      15
+    ],
+    "sb-cap": [
+      0,
+      9
+    ],
+    "sb-concrete": [
+      0,
+      17
+    ],
+    "sb-expansion": [
+      0,
+      17
+    ],
+    "scorched": [
+      0,
+      14
+    ],
+    "seal": [
+      0,
+      15
+    ],
+    "seam": [
+      0,
+      8
+    ],
+    "shield-edge": [
+      0,
+      9
+    ],
+    "t2-board": [
+      0,
+      17
+    ],
+    "t2-form": [
+      0,
+      17
+    ],
+    "t2-fresh": [
+      0,
+      17
+    ],
+    "track-eye": [
+      0,
+      4
+    ],
+    "trunk-frame": [
+      0,
+      9
+    ],
+    "v3-billet": [
+      0,
+      9
+    ],
+    "wing-web": [
+      0,
+      3
+    ]
+  }
+}

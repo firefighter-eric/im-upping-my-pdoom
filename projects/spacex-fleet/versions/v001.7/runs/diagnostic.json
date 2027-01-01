@@ -1,0 +1,39 @@
+{
+  "run": "RUN_20270101131123903_56a89674",
+  "status": "failed",
+  "cause": "MTLCommandBufferErrorDomain 2 kIOGPUCommandBufferCallbackErrorTimeout at the 33-engine shot. SIGABRT during shutdown.",
+  "attempts": 1,
+  "submitted_again": false,
+  "partial_evidence": {
+    "path": "outputs/SPACEX_FLEET_V001_R007_001_main_v001.7.partial.mp4",
+    "sha256": "d8d27e877d2fc835270fbf22cd5acf05099abbfcdb513539f9b683acb6261f7f",
+    "video_only_properties": {
+      "width": 1280,
+      "height": 720,
+      "duration": "91.766667",
+      "nb_read_frames": "2753"
+    },
+    "not_for_playback": true
+  },
+  "last_completed_frame": 2752,
+  "gpu_ms_last_complete": 4019.315417,
+  "timing_sha256": "09580bccced727d8ba36754cd1f0a0c93af2072cf1d9d5438d50214eea7b5ed2",
+  "image": {
+    "path": "runs/nozzle-compare.jpg",
+    "match": "Closest old frame by normalized grayscale correlation over nozzle and engine. User image was used only to locate the shot.",
+    "pair": [
+      "673d583ef8bd135a6b8109a2bafcac2a561b297be5c319212fe6893f6a54ea05",
+      "d8d27e877d2fc835270fbf22cd5acf05099abbfcdb513539f9b683acb6261f7f"
+    ],
+    "frame_zero_based": 492,
+    "region": [
+      281,
+      137,
+      850,
+      488
+    ],
+    "seconds": 16.4,
+    "sha256": "c0602efdb03e6d811981de493125e38f7c295f354ef1a51ad6a9670e529355e9"
+  },
+  "outcome": "Stopped. Failed draft and its output retained only for diagnosis. The independently requested music edition has a separate version and output identity."
+}

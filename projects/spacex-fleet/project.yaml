@@ -1,0 +1,234 @@
+schema_version: 1
+id: SPACEX_FLEET
+slug: spacex-fleet
+title: SpaceX 飞行器图鉴｜从猎鹰 1 号到星舰
+created_at: 2027-01-01T08:29:03.828Z
+type: code-video
+sources:
+  - id: SPACEX_FLEET_R6_AUDIO_V001
+    path: sources/audio/SPACEX_FLEET_R6_v001.m4a
+    source: https://www.bilibili.com/video/BV1bGmRzzEJv/
+    author: 豹儿zzz
+    cid: "44519261469"
+    format_id: "30280"
+    tool: yt-dlp 2026.12.12
+    acquired_at: 2027-01-01T08:45:41.163Z
+    usage: 原片混音，含音乐、音效和人声采样。仅供本地审看。
+    codec: aac
+    channels: 2
+    sample_rate: 48000
+    duration_seconds: 128
+    size_bytes: 3171961
+    sha256: e0db9b02f38690dfc6a75b7c944ae243f723e5b897dfb854700e693660712842
+    rights: TBD
+    local_only: true
+  - id: SPACEX_FLEET_FALCON_1_V001
+    path: sources/models/falcon-1_v001.glb
+    sha256: 7a5453cf490cc1dfc67f4bbe83959ba8bb2cb2befaa0c1bdb267ec58c75d994e
+    size_bytes: 2359780
+    format: glTF binary, metres
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/falcon-1.glb
+    rights: TBD
+    local_only: true
+  - id: SPACEX_FLEET_FALCON_9_V1_0_V001
+    path: sources/models/falcon-9-v1-0_v001.glb
+    sha256: f0e55923dc4b943a6e10093605b71301564f21e4f98b358d71c7a2b72ae0d219
+    size_bytes: 6326748
+    format: glTF binary, metres
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/falcon-9-v1-0.glb
+    rights: TBD
+    local_only: true
+  - id: SPACEX_FLEET_FALCON_9_V001
+    path: sources/models/falcon-9_v001.glb
+    sha256: ca7765a2f4a421ad2f9804669a0197d3a572fbfd43f94444a962475bb0ccc138
+    size_bytes: 3157120
+    format: glTF binary, metres
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/falcon-9.glb
+    rights: TBD
+    local_only: true
+  - id: SPACEX_FLEET_FALCON_HEAVY_V001
+    path: sources/models/falcon-heavy_v001.glb
+    sha256: f1432b4f034eb438811ef7774c86fe63b9a103d303292b34b1f2fd81637a7094
+    size_bytes: 4135680
+    format: glTF binary, metres
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/falcon-heavy.glb
+    rights: TBD
+    local_only: true
+  - id: SPACEX_FLEET_DRAGON_1_V001
+    path: sources/models/dragon-1_v001.glb
+    sha256: a2fb94feabb294e72e3a2daa032e5047f0f2a4c1ee23e1622b5fd1d1e2bc0d0c
+    size_bytes: 4283544
+    format: glTF binary, metres
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/dragon-1.glb
+    rights: TBD
+    local_only: true
+  - id: SPACEX_FLEET_CREW_DRAGON_V001
+    path: sources/models/crew-dragon_v001.glb
+    sha256: 4fc665f94d64ff44cc3aca768be40953cb5ad206df7fa0a7cd165749730ccc9c
+    size_bytes: 5148180
+    format: glTF binary, metres
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/crew-dragon.glb
+    rights: TBD
+    local_only: true
+  - id: SPACEX_FLEET_STARLINK_V2_MINI_V001
+    path: sources/models/starlink-v2-mini_v001.glb
+    sha256: 45db2588cfce432325dc3a582cebe13b13fe78ea3f972d578ef0dc426b6b82e6
+    size_bytes: 2857268
+    format: glTF binary, metres
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/starlink-v2-mini.glb
+    rights: TBD
+    local_only: true
+  - id: SPACEX_FLEET_STARHOPPER_V001
+    path: sources/models/starhopper_v001.glb
+    sha256: 7b37cf0189d8cdd3287d65d5a1a7c7f2582fa2f03f8daed7a3aabb372a897d42
+    size_bytes: 5164736
+    format: glTF binary, metres
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/starhopper.glb
+    rights: TBD
+    local_only: true
+  - id: SPACEX_FLEET_STARSHIP_SN15_V001
+    path: sources/models/starship-sn15_v001.glb
+    sha256: 4f12c13633afa99ac6f91da3633d3e67780aa27138c7e6726d4933c8ad6bd0d5
+    size_bytes: 5688916
+    format: glTF binary, metres
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/starship-sn15.glb
+    rights: TBD
+    local_only: true
+  - id: SPACEX_FLEET_STARSHIP_S43_V001
+    path: sources/models/starship-s43_v001.glb
+    sha256: 391ee856e22cf3db2f67037f79a2434205a04b05fc66ed64cd95fe2a47f77ab6
+    size_bytes: 7096808
+    format: glTF binary, metres
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/starship-s43.glb
+    rights: TBD
+    local_only: true
+  - id: SPACEX_FLEET_SUPER_HEAVY_B23_V001
+    path: sources/models/super-heavy-b23_v001.glb
+    sha256: b9e79e4b9fc480912b41bf9970d6f8c5ff376ef318a476c083d1660a38bd2aca
+    size_bytes: 4472228
+    format: glTF binary, metres
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/super-heavy-b23.glb
+    rights: TBD
+    local_only: true
+  - id: SPACEX_FLEET_STARBASE_TOWER_2_V001
+    path: sources/models/starbase-tower-2_v001.glb
+    sha256: 40c054b7795f4035ed077dd864fddc907cd7da3a99c5addefb208f69e9cfc7d1
+    size_bytes: 2517764
+    format: glTF binary, metres
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/starbase-tower-2.glb
+    rights: TBD
+    local_only: true
+  - id: SPACEX_FLEET_STARBASE_CHOPSTICKS_V001
+    path: sources/models/starbase-chopsticks_v001.glb
+    sha256: 2327a7dbc42b46ae450cda8196e79d5036604a5d086bebdc996d4c6964808210
+    size_bytes: 2079512
+    format: glTF binary, metres
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/starbase-chopsticks.glb
+    rights: TBD
+    local_only: true
+  - id: SPACEX_FLEET_R6_PICTURE_V001
+    path: sources/references/SPACEX_FLEET_R6_PICTURE_v001.mp4
+    source: https://www.bilibili.com/video/BV1bGmRzzEJv/
+    author: 豹儿zzz
+    cid: "44519261469"
+    format_id: "30064"
+    tool: yt-dlp 2026.12.12
+    acquired_at: 2027-01-01T09:18:43.062Z
+    usage: v001.2 同时码画面分析专用，未进入成片
+    codec: h264
+    resolution: 1280x720
+    frame_rate: 30/1
+    duration_seconds: 128.001062
+    size_bytes: 28530053
+    sha256: 8e6bef2e43802a58f9323b464153236df6d03af0153243aa8710616a48c38a00
+    rights: TBD
+    local_only: true
+  - id: SPACEX_FLEET_STARBASE_RAPTOR_GALLERY_V001
+    path: sources/models/starbase-raptor-gallery_v001.glb
+    sha256: 086539d984d1ee20c4bc55827b05a12690ecbe43af05bc187d64d4f37e0cafee
+    size_bytes: 6881304
+    format: glTF binary, metres
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/starbase-raptor-gallery.glb
+    rights: TBD
+    local_only: true
+  - id: SPACEX_FLEET_STARBASE_MOUNT_2_V001
+    path: sources/models/starbase-mount-2_v001.glb
+    sha256: 0a820375aa334b23523e78f4aef73ee1ec482694fe31238ce90c532263d282a4
+    size_bytes: 2159120
+    format: glTF binary, metres
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/starbase-mount-2.glb
+    rights: TBD
+    local_only: true
+  - id: SPACEX_FLEET_STARBASE_SHIP_QD_V001
+    path: sources/models/starbase-ship-qd_v001.glb
+    sha256: e8fc09bb2a272e499c76fbc745e554f4ad62cefe680fe99e8644416dedccecea
+    size_bytes: 3689192
+    format: glTF binary, metres
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/starbase-ship-qd.glb
+    rights: TBD
+    local_only: true
+  - id: SPACEX_FLEET_STARSHIP_PEZ_DISPENSER_V001
+    path: sources/models/starship-pez-dispenser_v001.glb
+    sha256: 739b8fce9b4ee25d1809bfd2619e0adc5e5a1d77226173d9c9b14e42b3386abf
+    size_bytes: 2631468
+    format: glTF binary, metres
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/starship-pez-dispenser.glb
+    rights: TBD
+    local_only: true
+  - id: SPACEX_FLEET_STARLINK_GROUP_31_3_V001
+    path: sources/models/starlink-group-31-3_v001.glb
+    sha256: abd5dd9f23e4d693df0b7d1aebdbd6152010e6055eb0b541fb6d83c39db2ea2c
+    size_bytes: 2205560
+    format: glTF binary, metres
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/starlink-group-31-3.glb
+    rights: TBD
+    local_only: true
+  - id: SPACEX_FLEET_DIGITAL_AUDIO_V001
+    path: sources/audio/SPACEX_FLEET_DIGITAL_v001.m4a
+    source: https://www.bilibili.com/video/BV12M411N7Pr/
+    title: Electronic Corporate Digital Technology
+    uploader: 剪辑牛马
+    composer: TBD
+    format_id: "30280"
+    tool: yt-dlp 2026.12.12
+    acquired_at: 2027-01-01T12:28:09.947Z
+    usage: 用户指定配乐，本地审看。含原音轨人声采样，未作分离。
+    codec: aac
+    channels: 2
+    sample_rate: 44100
+    duration_seconds: 143.940272
+    size_bytes: 2342370
+    sha256: 713b5f16f1c60536e3b8131ec737b7a4605a01fab75ed73b431c58e55cd4e602
+    rights: TBD
+    local_only: true
+  - id: SPACEX_FLEET_TRAP_AUDIO_V001
+    path: sources/audio/SPACEX_FLEET_TRAP_v001.m4a
+    source: https://www.bilibili.com/video/BV1T54y1F7YQ/
+    title: Hip-hop Sports Rock Background Music For Videos
+    uploader: 剪辑牛马
+    composer: TBD
+    format_id: "30280"
+    tool: yt-dlp 2026.12.12
+    acquired_at: 2027-01-01T13:17:40.000Z
+    usage: 用户指定的 Trap 混音，保留原有音效、人声采样和首尾。仅限本地审看。
+    codec: aac
+    channels: 2
+    sample_rate: 44100
+    duration_seconds: 97.268163
+    size_bytes: 1434079
+    sha256: 907c858fe988ef9ad33a4a0172f4db9d38fa2ecb138dbcf4f2ffd098373704c3
+    rights: TBD
+    local_only: true
+rights:
+  status: TBD
+references:
+  - id: SPACEX_FLEET_R6_REF_V001
+    url: https://www.bilibili.com/video/BV1bGmRzzEJv/
+    author: 豹儿zzz
+    usage: v001 分段抽看画面，v001.1 仅使用原片完整音轨做本地预览
+    rights: TBD
+  - id: SPACEX_FLEET_STUDIO_REF_V001
+    repository: 3d-studio
+    commit: 6180e6766dd49867b7d8e09faf617a0bf782d04a
+    usage: 本地模型选型与内部图版
+    rights: TBD

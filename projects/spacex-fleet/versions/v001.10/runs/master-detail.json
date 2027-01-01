@@ -1,0 +1,68 @@
+{
+  "rows": [
+    {
+      "subject": "梅林 1C",
+      "crop_4k": [
+        1900,
+        456,
+        828,
+        426
+      ],
+      "seconds": 15.833333,
+      "old_frame": 475,
+      "new_frame": 950
+    },
+    {
+      "subject": "龙飞船",
+      "crop_4k": [
+        1920,
+        637,
+        828,
+        426
+      ],
+      "seconds": 39.3,
+      "old_frame": 1179,
+      "new_frame": 2358
+    },
+    {
+      "subject": "星舰",
+      "crop_4k": [
+        1106,
+        382,
+        828,
+        426
+      ],
+      "seconds": 54.9,
+      "old_frame": 1647,
+      "new_frame": 3294
+    },
+    {
+      "subject": "猛禽 1",
+      "crop_4k": [
+        546,
+        342,
+        828,
+        426
+      ],
+      "seconds": 60.5,
+      "old_frame": 1815,
+      "new_frame": 3630
+    },
+    {
+      "subject": "超级重型",
+      "crop_4k": [
+        1839,
+        317,
+        828,
+        426
+      ],
+      "seconds": 68.7,
+      "old_frame": 2061,
+      "new_frame": 4122
+    }
+  ],
+  "method": "Same elapsed PTS, decoded with select and showinfo. Reference upsampled by factor 3 via Lanczos. Native 1:1 crop on right. Same framing coordinates. Actual animation poses can differ with the new frame cadence.",
+  "parent": "1725efe698fb6dd84c7e719900762af205f5e1c613f8595d9faed8269d1f1f24",
+  "new": "96dbdb6087b38cc970f4f236bb079146e6104ea036cf1a1e5ed1d79cedfe137b",
+  "sheet_sha256": "50b78bfd9172b46b8884ce8e3634affcfb3f72f29ce7439b97905253001f2b9d"
+}

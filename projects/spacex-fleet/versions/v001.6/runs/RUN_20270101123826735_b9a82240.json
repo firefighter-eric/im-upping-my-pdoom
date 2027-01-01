@@ -1,0 +1,260 @@
+{
+  "id": "RUN_20270101123826735_b9a82240",
+  "purpose": "full-render",
+  "status": "completed",
+  "project_id": "SPACEX_FLEET",
+  "version": "v001.6",
+  "request": [
+    "使用用户指定的 BV12M411N7Pr 配乐，重新按音乐卡点。保留 720p、快慢交替的细节展示、11 章底栏和播放器章标。"
+  ],
+  "settings": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "duration_seconds": 143.940272,
+    "target_frames": 4319,
+    "sampling": {
+      "mode": "fixed",
+      "samples": 16,
+      "shutter": 0.4
+    },
+    "seed": 147,
+    "profile": "preview",
+    "spatial_msaa": 4,
+    "audio": "Full 44.1 kHz stereo AAC copy, timestamps preserved"
+  },
+  "renderer_sha256": "59da784f4df713c945ee677350bd63fe4451984a856225ef17240ff3e57ff4e5",
+  "renderer_files": {
+    "production/export.mjs": "59da784f4df713c945ee677350bd63fe4451984a856225ef17240ff3e57ff4e5"
+  },
+  "treatment_sha256": "1c873b83e51b73b9534a19eb9aefcbe199922257246d0b10c99d322fd6b00ff5",
+  "audio_sha256": "713b5f16f1c60536e3b8131ec737b7a4605a01fab75ed73b431c58e55cd4e602",
+  "source_audio_packet_hash": "SHA256=0cf7be3d011388e15cd34c7ba0905c8eedd1fd15e4a2772ce94002f60b81857b",
+  "input_sha256": {
+    "SPACEX_FLEET_DIGITAL_AUDIO_V001": "713b5f16f1c60536e3b8131ec737b7a4605a01fab75ed73b431c58e55cd4e602",
+    "SPACEX_FLEET_FALCON_1_V001": "7a5453cf490cc1dfc67f4bbe83959ba8bb2cb2befaa0c1bdb267ec58c75d994e",
+    "SPACEX_FLEET_FALCON_9_V1_0_V001": "f0e55923dc4b943a6e10093605b71301564f21e4f98b358d71c7a2b72ae0d219",
+    "SPACEX_FLEET_FALCON_9_V001": "ca7765a2f4a421ad2f9804669a0197d3a572fbfd43f94444a962475bb0ccc138",
+    "SPACEX_FLEET_FALCON_HEAVY_V001": "f1432b4f034eb438811ef7774c86fe63b9a103d303292b34b1f2fd81637a7094",
+    "SPACEX_FLEET_DRAGON_1_V001": "a2fb94feabb294e72e3a2daa032e5047f0f2a4c1ee23e1622b5fd1d1e2bc0d0c",
+    "SPACEX_FLEET_CREW_DRAGON_V001": "4fc665f94d64ff44cc3aca768be40953cb5ad206df7fa0a7cd165749730ccc9c",
+    "SPACEX_FLEET_STARLINK_V2_MINI_V001": "45db2588cfce432325dc3a582cebe13b13fe78ea3f972d578ef0dc426b6b82e6",
+    "SPACEX_FLEET_STARHOPPER_V001": "7b37cf0189d8cdd3287d65d5a1a7c7f2582fa2f03f8daed7a3aabb372a897d42",
+    "SPACEX_FLEET_STARSHIP_SN15_V001": "4f12c13633afa99ac6f91da3633d3e67780aa27138c7e6726d4933c8ad6bd0d5",
+    "SPACEX_FLEET_STARSHIP_S43_V001": "391ee856e22cf3db2f67037f79a2434205a04b05fc66ed64cd95fe2a47f77ab6",
+    "SPACEX_FLEET_SUPER_HEAVY_B23_V001": "b9e79e4b9fc480912b41bf9970d6f8c5ff376ef318a476c083d1660a38bd2aca",
+    "SPACEX_FLEET_STARBASE_TOWER_2_V001": "40c054b7795f4035ed077dd864fddc907cd7da3a99c5addefb208f69e9cfc7d1",
+    "SPACEX_FLEET_STARBASE_CHOPSTICKS_V001": "2327a7dbc42b46ae450cda8196e79d5036604a5d086bebdc996d4c6964808210",
+    "SPACEX_FLEET_R6_PICTURE_V001": "8e6bef2e43802a58f9323b464153236df6d03af0153243aa8710616a48c38a00",
+    "SPACEX_FLEET_STARBASE_RAPTOR_GALLERY_V001": "086539d984d1ee20c4bc55827b05a12690ecbe43af05bc187d64d4f37e0cafee",
+    "SPACEX_FLEET_STARBASE_MOUNT_2_V001": "0a820375aa334b23523e78f4aef73ee1ec482694fe31238ce90c532263d282a4",
+    "SPACEX_FLEET_STARBASE_SHIP_QD_V001": "e8fc09bb2a272e499c76fbc745e554f4ad62cefe680fe99e8644416dedccecea",
+    "SPACEX_FLEET_STARSHIP_PEZ_DISPENSER_V001": "739b8fce9b4ee25d1809bfd2619e0adc5e5a1d77226173d9c9b14e42b3386abf",
+    "SPACEX_FLEET_STARLINK_GROUP_31_3_V001": "abd5dd9f23e4d693df0b7d1aebdbd6152010e6055eb0b541fb6d83c39db2ea2c"
+  },
+  "data_hashes": {
+    "production_audit_py": "76c8d388e8ad0109b7b24d4b00f1487a50051686e470d9a0e125daa3bc187ee5",
+    "production_build_sh": "158637df60d6ec910bf824b66ba79ec4df12d71b6db353d97892fab3a4fa1b28",
+    "production_captions_h": "05393b682e96d15ff126e8d57ffdc8980aba0127a28d73a468d8a20a23f188b6",
+    "production_chapters_h": "d917ddc177a48d92087e2b20c7a8035456ecace7b8eece8268f156610f3613cd",
+    "production_compare_py": "7c043fa9698cedc972507a2714bd1e5149636126a26f5fef5f29b769ee8522e2",
+    "production_components_mjs": "1215f27a7322c4873089bf423e4e82ec602411eef8b85dfd5a98d5a0178eec15",
+    "production_cuts_txt": "1fc3f583a33da15f9a528190bd1665dd167a6f5452f9e84fd7a723e583e22137",
+    "production_direction_h": "317f0ac8decb7945b5816df2c8046c821072db641f12d5f42ef116ffd923ec97",
+    "production_dragon-insets_h": "09a1d6af9a69832052338dfe858e28534b8b8995492acf2e8473a9b6f5f4583e",
+    "production_dragon_h": "532ba4044cc17b1e298ade14c99546c923f61557aa2552a94c3e0fc1a6b6ca96",
+    "production_falcon-insets_h": "0c8616fa1dcc45b28ca545e3674b7e26f36e9a7cab7e9b675d30d4a21c6b6f11",
+    "production_falcon_h": "68fab83c1e01cab6b3f88c6a4852dd4a09913e83672a1704c0bafde3aa2ac129",
+    "production_film_mm": "97ad3e69cb9483ea83100a0ef3b92d11dbccde8030b1f2cb0bb994eeaec73886",
+    "production_fittings_mjs": "fff373a8cf173d6789964475970ee830580114323250c13d36bdfd61610d31fb",
+    "production_graphics_h": "31e081c488e4854f1809bf8bcb4425862d0a15c5db41124f718ecbfed436eec1",
+    "production_heavy-close_h": "2d79e1ca3e7f3c8b52867de8059a2403c6a76829981d7383f58734eb87c78385",
+    "production_legends_h": "ff05bcceed6de1e1246779487cef8a546867d6a474da3e6cdedef6d6c515fc72",
+    "production_mission-insets_h": "b17aceffe0f9a152ced214a2023691fd56e9fef1be1e7f993882f36a72b87964",
+    "production_mission_h": "995d7806b114d22c8ae10b774d8670f066558d7d10855fb57d720796106230c1",
+    "production_orbital-close_h": "526dcdff41cf2aa81eaaba93c1a1d94cf75a155f941adb9e47e17a35544d16e4",
+    "production_plates_h": "f4bd9aa224f58f93e255c5e70501cf5196e7aa8f8575b99b64fba5c5f505d909",
+    "production_playback_swift": "34f48d89599d492285d9ce005bb31b4998bffcff72f93d384a8496a1d41b8ce3",
+    "production_prepare_mjs": "4e9a0e1a5bdbac369f132f7504be2f18b4aa9f633a5c30978c0984bb1b54cdd2",
+    "production_score_py": "8a6e54216f92b695e33b6f9f90593b3388b48bf1eb2ed1ae9118e9f810ac400c",
+    "production_shots_h": "57ca64d2b2e13ef66f656769558aece8084a53ff7211fa44d4dd153cf244165e",
+    "production_starship-close_h": "1404b07cfde5ca2ad6171104e928ac71b4a60f219c000b2b802e556edddea802",
+    "production_steel-insets_h": "c632177fc38ca0c010001c65f23307009f8d11f2874791df60c0553ee0483ca6",
+    "production_steel_h": "3343791ba55dd4e278cd69ffc27a118c641b20eba8c58a1b43087988241227c2",
+    "production_studio_metal": "01411668c5286f70a660d2cd36284102daac9f244b1cb7632db30fc85941ab6e",
+    "production_timing_h": "c893392325f81ed8be408e236dd46bbb6357b4a9b32100dfa8dc2e9fef9b1a1c",
+    "chapters": "cbd4ab6e9335db79a70314ef4a7881d18781afb089ebff45ac1d5973bfdf8268",
+    "components": "d1067d3138cab16a558a87aaab107ebe2f1bb6135e7ab06b67f999d28d901b01",
+    "engine_layouts": "87eb066ef252eceb9a6f3fadeedae166a74382d3e90bb056a67d869c171a84f5",
+    "fittings": "07aa4871328a9a822d7812e65c27c0bb2574f94d1b3852ccfa747dc238a78c5b",
+    "geometry": "5aa5d0ecf24bcdd610d200ac064bc1c2e8a9741ae91dceec348a48623ab6e890",
+    "inventory": "08b00837f3dcbb382b0891894e50a4e7ccb65ce78c1fdc0fa228163708d3bc65",
+    "score": "c8568f33677c75a4666ea5597f7aece36e10083f9ad05e07f9b12ac2555f8573",
+    "tempo": "b6f8ad1a1c7f9e8f933dd4198ee4545e327bdd7d3967628b2600ec3cbff6dd57"
+  },
+  "outputs": [
+    {
+      "variant": "main",
+      "generation_id": "SPACEX_FLEET_V001_R006_001",
+      "path": "outputs/SPACEX_FLEET_V001_R006_001_main_v001.6.mp4",
+      "sha256": "673d583ef8bd135a6b8109a2bafcac2a561b297be5c319212fe6893f6a54ea05",
+      "size_bytes": 179220239
+    }
+  ],
+  "rights": {
+    "status": "TBD"
+  },
+  "started_at": "2027-01-01T12:38:26.736Z",
+  "tools": {
+    "macOS": "27.3",
+    "chip": "Apple M5 Pro",
+    "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+    "clang": "Apple clang version 21.0.0 (clang-2100.5.3.3)",
+    "node": "v25.8.2",
+    "three": "0.186.1",
+    "compiler_product_sha256": "6d80f78b9f6a1fd8cbd5ed3460b9895b6fa88e884cf051dd1cd51b9a993bd6a8",
+    "package_lock_sha256": "a885147696f389789815a436cb9fb73b01700ef186061958f029fda6c9fd3b47"
+  },
+  "chapters": [
+    {
+      "title": "猎鹰一号",
+      "beat": -1,
+      "frame": 0,
+      "end_frame": 513
+    },
+    {
+      "title": "猎鹰九号",
+      "beat": 30,
+      "frame": 513,
+      "end_frame": 997
+    },
+    {
+      "title": "重型猎鹰",
+      "beat": 62,
+      "frame": 997,
+      "end_frame": 1481
+    },
+    {
+      "title": "龙飞船",
+      "beat": 92,
+      "frame": 1481,
+      "end_frame": 1784
+    },
+    {
+      "title": "星链",
+      "beat": 111,
+      "frame": 1784,
+      "end_frame": 2026
+    },
+    {
+      "title": "星舰原型",
+      "beat": 124,
+      "frame": 2026,
+      "end_frame": 2268
+    },
+    {
+      "title": "星舰",
+      "beat": 142,
+      "frame": 2268,
+      "end_frame": 2449
+    },
+    {
+      "title": "猛禽发动机",
+      "beat": 154,
+      "frame": 2449,
+      "end_frame": 2752
+    },
+    {
+      "title": "发射与分级",
+      "beat": 174,
+      "frame": 2752,
+      "end_frame": 3115
+    },
+    {
+      "title": "两级回收",
+      "beat": 194,
+      "frame": 3115,
+      "end_frame": 3720
+    },
+    {
+      "title": "总览",
+      "beat": 229,
+      "frame": 3720,
+      "end_frame": 4319
+    }
+  ],
+  "ffmetadata": ";FFMETADATA1\n[CHAPTER]\nTIMEBASE=1/30\nSTART=0\nEND=513\ntitle=猎鹰一号\n[CHAPTER]\nTIMEBASE=1/30\nSTART=513\nEND=997\ntitle=猎鹰九号\n[CHAPTER]\nTIMEBASE=1/30\nSTART=997\nEND=1481\ntitle=重型猎鹰\n[CHAPTER]\nTIMEBASE=1/30\nSTART=1481\nEND=1784\ntitle=龙飞船\n[CHAPTER]\nTIMEBASE=1/30\nSTART=1784\nEND=2026\ntitle=星链\n[CHAPTER]\nTIMEBASE=1/30\nSTART=2026\nEND=2268\ntitle=星舰原型\n[CHAPTER]\nTIMEBASE=1/30\nSTART=2268\nEND=2449\ntitle=星舰\n[CHAPTER]\nTIMEBASE=1/30\nSTART=2449\nEND=2752\ntitle=猛禽发动机\n[CHAPTER]\nTIMEBASE=1/30\nSTART=2752\nEND=3115\ntitle=发射与分级\n[CHAPTER]\nTIMEBASE=1/30\nSTART=3115\nEND=3720\ntitle=两级回收\n[CHAPTER]\nTIMEBASE=1/30\nSTART=3720\nEND=4319\ntitle=总览\n",
+  "encoder": [
+    "-nostdin",
+    "-n",
+    "-v",
+    "error",
+    "-f",
+    "rawvideo",
+    "-pixel_format",
+    "rgba",
+    "-video_size",
+    "1280x720",
+    "-framerate",
+    "30",
+    "-i",
+    "pipe:0",
+    "-i",
+    "sources/audio/SPACEX_FLEET_DIGITAL_v001.m4a",
+    "-f",
+    "ffmetadata",
+    "-i",
+    "track.ffmeta",
+    "-map",
+    "0:v:0",
+    "-map",
+    "1:a:0",
+    "-map_metadata",
+    "2",
+    "-map_chapters",
+    "2",
+    "-vf",
+    "scale=in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p",
+    "-c:v",
+    "libx264",
+    "-preset",
+    "medium",
+    "-crf",
+    "15",
+    "-threads",
+    "8",
+    "-g",
+    "60",
+    "-force_key_frames",
+    "expr:eq(n,0)+eq(n,513)+eq(n,997)+eq(n,1481)+eq(n,1784)+eq(n,2026)+eq(n,2268)+eq(n,2449)+eq(n,2752)+eq(n,3115)+eq(n,3720)",
+    "-color_range",
+    "tv",
+    "-color_primaries",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-colorspace",
+    "bt709",
+    "-c:a",
+    "copy",
+    "-movie_timescale",
+    "441000",
+    "-movflags",
+    "+faststart",
+    "-metadata",
+    "title=SpaceX 飞行器图鉴"
+  ],
+  "frames_per_packet": 1,
+  "driver": "production/film.mm full, Metal, 16 shutter samples at shutter 0.40 (main camera), centered inserts, 4x MSAA, CoreText, 2048 square depth shadow",
+  "working_source": "3D Studio local GLB snapshots and Electronic Corporate Digital Technology (BV12M411N7Pr), no generated media models",
+  "validation": {
+    "chapters": 11,
+    "title": "SpaceX 飞行器图鉴",
+    "full_decode": "passed",
+    "audio_packets": "identical",
+    "picture_frames": 4319,
+    "audio_sample_rate": 44100
+  },
+  "finished_at": "2027-01-01T12:40:35.101Z",
+  "elapsed_seconds": 128.365
+}

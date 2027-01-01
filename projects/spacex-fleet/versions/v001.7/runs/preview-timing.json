@@ -1,0 +1,172 @@
+{
+  "source_sha256": "c4c2baca609c748b982f55d6c8183d27c0d65440aac1ceaa4dbe7c2af4efc242",
+  "target_fps": 30.0,
+  "skip_after_reset": 2,
+  "history_resets": 6,
+  "all_samples": {
+    "frames": 499,
+    "gpu": {
+      "mean_ms": 10.091,
+      "p95_ms": 17.814,
+      "max_ms": 54.615,
+      "over_budget": 3
+    },
+    "wall": {
+      "mean_ms": 11.988,
+      "p95_ms": 19.17,
+      "max_ms": 97.129,
+      "over_budget": 4
+    },
+    "measured_fps": 83.42
+  },
+  "steady": {
+    "frames": 487,
+    "gpu": {
+      "mean_ms": 9.752,
+      "p95_ms": 14.688,
+      "max_ms": 26.582,
+      "over_budget": 0
+    },
+    "wall": {
+      "mean_ms": 11.399,
+      "p95_ms": 15.471,
+      "max_ms": 27.998,
+      "over_budget": 0
+    },
+    "measured_fps": 87.72
+  },
+  "segments": [
+    {
+      "cut": 475,
+      "start": 475,
+      "last": 512,
+      "first_ms": 31.929,
+      "steady": {
+        "frames": 36,
+        "gpu": {
+          "mean_ms": 6.488,
+          "p95_ms": 7.8,
+          "max_ms": 7.928,
+          "over_budget": 0
+        },
+        "wall": {
+          "mean_ms": 7.189,
+          "p95_ms": 8.633,
+          "max_ms": 8.851,
+          "over_budget": 0
+        },
+        "measured_fps": 139.1
+      }
+    },
+    {
+      "cut": 1239,
+      "start": 1239,
+      "last": 1276,
+      "first_ms": 52.992,
+      "steady": {
+        "frames": 36,
+        "gpu": {
+          "mean_ms": 12.844,
+          "p95_ms": 20.511,
+          "max_ms": 21.454,
+          "over_budget": 0
+        },
+        "wall": {
+          "mean_ms": 13.549,
+          "p95_ms": 21.134,
+          "max_ms": 22.173,
+          "over_budget": 0
+        },
+        "measured_fps": 73.81
+      }
+    },
+    {
+      "cut": 1844,
+      "start": 1844,
+      "last": 1964,
+      "first_ms": 46.193,
+      "steady": {
+        "frames": 119,
+        "gpu": {
+          "mean_ms": 10.474,
+          "p95_ms": 12.027,
+          "max_ms": 13.096,
+          "over_budget": 0
+        },
+        "wall": {
+          "mean_ms": 12.053,
+          "p95_ms": 13.62,
+          "max_ms": 14.719,
+          "over_budget": 0
+        },
+        "measured_fps": 82.97
+      }
+    },
+    {
+      "cut": 2268,
+      "start": 2268,
+      "last": 2388,
+      "first_ms": 16.446,
+      "steady": {
+        "frames": 119,
+        "gpu": {
+          "mean_ms": 6.898,
+          "p95_ms": 8.031,
+          "max_ms": 8.795,
+          "over_budget": 0
+        },
+        "wall": {
+          "mean_ms": 8.356,
+          "p95_ms": 9.463,
+          "max_ms": 10.391,
+          "over_budget": 0
+        },
+        "measured_fps": 119.68
+      }
+    },
+    {
+      "cut": 2752,
+      "start": 2752,
+      "last": 2788,
+      "first_ms": 84.504,
+      "steady": {
+        "frames": 35,
+        "gpu": {
+          "mean_ms": 16.26,
+          "p95_ms": 26.495,
+          "max_ms": 26.582,
+          "over_budget": 0
+        },
+        "wall": {
+          "mean_ms": 17.846,
+          "p95_ms": 27.947,
+          "max_ms": 27.998,
+          "over_budget": 0
+        },
+        "measured_fps": 56.03
+      }
+    },
+    {
+      "cut": 3576,
+      "start": 3576,
+      "last": 3719,
+      "first_ms": 97.129,
+      "steady": {
+        "frames": 142,
+        "gpu": {
+          "mean_ms": 9.98,
+          "p95_ms": 11.276,
+          "max_ms": 13.527,
+          "over_budget": 0
+        },
+        "wall": {
+          "mean_ms": 12.336,
+          "p95_ms": 13.756,
+          "max_ms": 15.996,
+          "over_budget": 0
+        },
+        "measured_fps": 81.06
+      }
+    }
+  ]
+}

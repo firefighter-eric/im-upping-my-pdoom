@@ -1,0 +1,90 @@
+{
+  "video_sha256": "96dbdb6087b38cc970f4f236bb079146e6104ea036cf1a1e5ed1d79cedfe137b",
+  "title": "SpaceX 飞行器图鉴",
+  "chapters": [
+    {
+      "title": "猎鹰一号",
+      "frame": 0,
+      "keyframe": true,
+      "container_start_s": 0.0,
+      "error_ms": 0.0003
+    },
+    {
+      "title": "猎鹰九号",
+      "frame": 989,
+      "keyframe": true,
+      "container_start_s": 16.483333,
+      "error_ms": 0.0003
+    },
+    {
+      "title": "重型猎鹰",
+      "frame": 1421,
+      "keyframe": true,
+      "container_start_s": 23.683333,
+      "error_ms": 0.0003
+    },
+    {
+      "title": "龙飞船",
+      "frame": 2069,
+      "keyframe": true,
+      "container_start_s": 34.483333,
+      "error_ms": 0.0003
+    },
+    {
+      "title": "星链",
+      "frame": 2453,
+      "keyframe": true,
+      "container_start_s": 40.883333,
+      "error_ms": 0.0003
+    },
+    {
+      "title": "星舰原型",
+      "frame": 2789,
+      "keyframe": true,
+      "container_start_s": 46.483333,
+      "error_ms": 0.0003
+    },
+    {
+      "title": "星舰",
+      "frame": 3173,
+      "keyframe": true,
+      "container_start_s": 52.883333,
+      "error_ms": 0.0003
+    },
+    {
+      "title": "猛禽发动机",
+      "frame": 3509,
+      "keyframe": true,
+      "container_start_s": 58.483333,
+      "error_ms": 0.0003
+    },
+    {
+      "title": "发射与分级",
+      "frame": 4085,
+      "keyframe": true,
+      "container_start_s": 68.083333,
+      "error_ms": 0.0003
+    },
+    {
+      "title": "两级回收",
+      "frame": 4589,
+      "keyframe": true,
+      "container_start_s": 76.483333,
+      "error_ms": 0.0003
+    },
+    {
+      "title": "总览",
+      "frame": 5285,
+      "keyframe": true,
+      "container_start_s": 88.083333,
+      "error_ms": 0.0003
+    }
+  ],
+  "logical_width": 1280,
+  "native_width": 3840,
+  "checked_highlight_frames": 5721,
+  "excluded": "Closing fade starting at 95.35 seconds.",
+  "wrong_highlight_frames": [],
+  "cursor_error_px_median": 0.838,
+  "cursor_error_px_max": 2.078
+}
