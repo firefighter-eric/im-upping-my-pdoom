@@ -236,7 +236,8 @@
         "retention": {
           "state": "removed-by-user",
           "record": "provenance/media-cleanup-2027-01-02.json",
-          "record_sha256": "75828d459925889c576d903ff2d789fcc012a747b5fdbb85b3850332414c9726"
+          "record_sha256": "75828d459925889c576d903ff2d789fcc012a747b5fdbb85b3850332414c9726",
+          "watch_redirect_version": "v002.4"
         }
       },
       "poster": null,
