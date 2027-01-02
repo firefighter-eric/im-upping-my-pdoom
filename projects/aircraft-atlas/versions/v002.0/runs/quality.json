@@ -1,0 +1,58 @@
+{
+  "project_id": "AIRCRAFT_ATLAS",
+  "version": "v002.0",
+  "variant": "main",
+  "generation_id": "AIRCRAFT_ATLAS_V002_R000_001",
+  "run_id": "RUN_20270102053322343_ATLAS",
+  "output_sha256": "badc7413c324f66265fe2566076918e9fde236aabcb53eb6d33cebbd1f54eadc",
+  "checked_at": "2027-01-02T05:37:02.650Z",
+  "files": [
+    {
+      "path": "playback.json",
+      "sha256": "d43b94dfb22d1509aa11f81522bdf5605bda6601daa10a17d04f154c2db86594"
+    },
+    {
+      "path": "inspection.json",
+      "sha256": "ef8207a18ff7bc69471f1cd7ea101bb90e9315851dad5464c3342f43dcfc9c78"
+    },
+    {
+      "path": "lineup.jpg",
+      "sha256": "9042acdb165fe67c675120d10f4b8bb8af522938117d1a4b6393c6f1357fe4ee"
+    },
+    {
+      "path": "highlights.jpg",
+      "sha256": "9aaebe8fe458448ee3ba14d9d48ba8719a3382b7923fa1c80c301de98617203d"
+    },
+    {
+      "path": "AIRCRAFT_ATLAS_V002_R000_001-ffprobe.json",
+      "sha256": "55863a14a23ca6de18bd70e562aa1b4aa93bb1e48fb1047510272639012e7644"
+    }
+  ],
+  "proof": {
+    "continuous_muted_playback": "passed",
+    "player_errors": 0,
+    "successful_seeks": 25,
+    "frame_count": 2919,
+    "chapters": 8,
+    "packet_count": 4189,
+    "ffprobe_packet_comparison": "PTS, DTS, duration, size, payload digest and skip/discard samples match source and reference movie.",
+    "picture_end_minus_audio_seconds": 0.031836999999995896,
+    "visual_sampling": "Inspected midpoints for all 45 shots, 40 views across eight disassembly shots, and 40 additional samples of joints and framing.",
+    "low_motion": {
+      "start": 92.766667,
+      "end": 94.466667,
+      "assessment": "Intentional hold for the reading of the two scale markers at the end of the zoom. All 119 decoded image checksums in the comparison shot are distinct."
+    },
+    "codec_keyframes": "42 shot starts have an IDR/keyframe, three have the nearest keyframe one frame later (458, 2030, 2846). Frame presentation timestamps are continuous.",
+    "project_checks": [
+      "npm run check",
+      "npm test (19/19)",
+      "npm run verify",
+      "npm run verify:media -- --project aircraft-atlas --version v002.0",
+      "npm run verify:source -- --project aircraft-atlas"
+    ]
+  },
+  "human_review": "pending",
+  "rights": "TBD",
+  "release": "local review only"
+}

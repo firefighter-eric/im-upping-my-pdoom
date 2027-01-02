@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "project_id": "AIRCRAFT_ATLAS",
+  "version": "v002.0",
+  "variant_id": "main",
+  "generation_id": "AIRCRAFT_ATLAS_V002_R000_001",
+  "action": "remove-local-output",
+  "authorized_by": "conversation-user",
+  "user_statement": "pr and accept，并且清理之前多余的中间视频",
+  "scope": "本片已被 v002.4 替代的 720p 动态审看样片。保留原始输入、三维制作代码、历史审核状态、输出身份、执行与验收记录。",
+  "prepared_at": "2027-01-02T10:11:07.648Z",
+  "output": {
+    "path": "outputs/AIRCRAFT_ATLAS_V002_R000_001_main_v002.0.mp4",
+    "sha256": "badc7413c324f66265fe2566076918e9fde236aabcb53eb6d33cebbd1f54eadc",
+    "size_bytes": 59305518,
+    "duration_seconds": 97.3,
+    "codec": "h264",
+    "width": 1280,
+    "height": 720,
+    "frame_rate": "30/1",
+    "frame_count": 2919,
+    "audio_packet_hash": "SHA256=5c1f7250dcd7bc7f01c99c5e06f59deb665f7e2e0ebbe4a2777e237452c345f9",
+    "status": "review",
+    "run_id": "RUN_20270102053322343_ATLAS"
+  },
+  "run_id": "RUN_20270102053322343_ATLAS",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "r_frame_rate": "30/1",
+        "nb_frames": "2919"
+      },
+      {
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "r_frame_rate": "0/0",
+        "nb_frames": "4189"
+      },
+      {
+        "codec_name": "bin_data",
+        "codec_type": "data",
+        "r_frame_rate": "0/0",
+        "nb_frames": "8"
+      }
+    ],
+    "format": {
+      "duration": "97.300000",
+      "size": "59305518"
+    }
+  },
+  "latest_retained_generation_id": "AIRCRAFT_ATLAS_V002_R004_001",
+  "latest_retained_output_sha256": "138291c8579a7f254fcd69a3ec9275f63229537fc90206c67ab12e14ed0c77cd",
+  "restoration": "重新制作时从独立草稿生成并登记。历史拼接流程须另行恢复其上一版样片，重新生成文件的字节可能不同。",
+  "status": "completed",
+  "deleted_at": "2027-01-02T10:12:56.863Z"
+}

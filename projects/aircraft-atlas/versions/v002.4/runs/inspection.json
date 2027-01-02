@@ -1,0 +1,284 @@
+{
+  "date": "2027-01-02T09:53:10.283Z",
+  "project_id": "AIRCRAFT_ATLAS",
+  "version": "v002.4",
+  "variant": "main",
+  "generation_id": "AIRCRAFT_ATLAS_V002_R004_001",
+  "output_sha256": "138291c8579a7f254fcd69a3ec9275f63229537fc90206c67ab12e14ed0c77cd",
+  "script_sha256": "29ae28677a15db06c6e0e98cd45d9c4534c5d650b652674a2c6f04b2837b3960",
+  "human_review": "pending",
+  "audio_packets": 4189,
+  "audio_detail_sha256": [
+    "8e2d86b8dc44be4fbc5c9877c5d20048d6165c15ffe8a69995a106f53881e718",
+    "8e2d86b8dc44be4fbc5c9877c5d20048d6165c15ffe8a69995a106f53881e718",
+    "8e2d86b8dc44be4fbc5c9877c5d20048d6165c15ffe8a69995a106f53881e718"
+  ],
+  "identical_payloads_sizes_times_and_padding": {
+    "original": true,
+    "spacex": true
+  },
+  "media": {
+    "duration": 97.283333,
+    "audio_duration": 97.268163,
+    "delta_ms": 15.169999999997685,
+    "bytes": 446603565,
+    "bitrate": 36596336,
+    "audio_rate": 44100,
+    "channels": 2,
+    "width": 3840,
+    "height": 2160,
+    "frame_rate": "60/1",
+    "codec": "h264",
+    "profile": "High",
+    "level": 52,
+    "color": "bt709"
+  },
+  "chapters": [
+    {
+      "title": "四叶螺旋桨 · P-51D 野马",
+      "start": 0,
+      "end": 8.883
+    },
+    {
+      "title": "18片弯掠扇叶 · C919",
+      "start": 8.883,
+      "end": 18.483
+    },
+    {
+      "title": "锯齿形短舱后缘 · 787-9",
+      "start": 18.483,
+      "end": 22.883
+    },
+    {
+      "title": "黑色风挡边框 · A350-1000",
+      "start": 22.883,
+      "end": 29.283
+    },
+    {
+      "title": "前段双层客舱 · 747-8I",
+      "start": 29.283,
+      "end": 32.483
+    },
+    {
+      "title": "全长双层客舱 · A380-800",
+      "start": 32.483,
+      "end": 36.483
+    },
+    {
+      "title": "上翻式货舱门 · 白鲸 XL",
+      "start": 36.483,
+      "end": 40.483
+    },
+    {
+      "title": "六台发动机 · 安-225 梦想号",
+      "start": 40.483,
+      "end": 46.483
+    },
+    {
+      "title": "尾部装卸平台 · 运-20A 鲲鹏",
+      "start": 46.483,
+      "end": 50.483
+    },
+    {
+      "title": "船形机腹 · AG600M 鲲龙",
+      "start": 50.483,
+      "end": 54.883
+    },
+    {
+      "title": "倾转旋翼 · MV-22B 鱼鹰",
+      "start": 54.883,
+      "end": 58.083
+    },
+    {
+      "title": "升力风扇与转向喷口 · F-35B",
+      "start": 58.083,
+      "end": 62.883
+    },
+    {
+      "title": "矩形双喷口 · F-22A 猛禽",
+      "start": 62.883,
+      "end": 65.683
+    },
+    {
+      "title": "圆形双喷口 · 苏-57",
+      "start": 65.683,
+      "end": 68.883
+    },
+    {
+      "title": "外倾双垂尾 · 歼-35A",
+      "start": 68.883,
+      "end": 70.9
+    },
+    {
+      "title": "主翼前的鸭翼 · 歼-20",
+      "start": 70.9,
+      "end": 77.683
+    },
+    {
+      "title": "主翼可后掠 · F-14D 雄猫",
+      "start": 77.683,
+      "end": 81.683
+    },
+    {
+      "title": "可下垂的机鼻 · 协和式客机",
+      "start": 81.683,
+      "end": 85.683
+    },
+    {
+      "title": "内倾双垂尾 · SR-71A 黑鸟",
+      "start": 85.683,
+      "end": 88.083
+    },
+    {
+      "title": "无尾飞翼 · B-2A 幽灵",
+      "start": 88.083,
+      "end": 90.883
+    },
+    {
+      "title": "翼展 88.40 米与 11.28 米 · 安-225 和 P-51D",
+      "start": 90.883,
+      "end": 97.283
+    }
+  ],
+  "bad_timestamps": 0,
+  "cuts_at_keyframes": 45,
+  "n_shots": 45,
+  "max_cut_error_seconds": 0.00750000000000739,
+  "flight_seconds": 80.88333333333334,
+  "ground_seconds": 16.39999999999999,
+  "scene_coverage": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "disassembly_groups": [
+    1,
+    2,
+    4,
+    8,
+    14,
+    16
+  ],
+  "motion_check": {
+    "filter": "blackdetect=d=0.17:pic_th=0.95:pix_th=0.1,freezedetect=n=-48dB:d=0.33",
+    "detected": [
+      "lavfi.freezedetect.freeze_start: 92.583333",
+      "lavfi.freezedetect.freeze_duration: 2.183333",
+      "lavfi.freezedetect.freeze_end: 94.766667"
+    ],
+    "size": "384 x 216 luma",
+    "distinct_downsampled_images": 5836,
+    "nonunique_downsampled_frames": [
+      5836
+    ],
+    "decoded_luma_sha256": "282d5fc8b0efb9c8ea44fb23f1e2e941fc86027efcdb9e186085c53446c7d56a"
+  },
+  "frames": 5837,
+  "stills": [
+    {
+      "frame": 120,
+      "path": "runs/cover.jpg",
+      "width": 1920
+    },
+    {
+      "frame": 5755,
+      "path": "runs/end.jpg",
+      "width": 1920
+    },
+    {
+      "frame": 787,
+      "path": "runs/c919-fan.jpg",
+      "width": 3840
+    },
+    {
+      "frame": 1036,
+      "path": "runs/c919.jpg",
+      "width": 3840
+    },
+    {
+      "frame": 3578,
+      "path": "runs/f35b-canopy.jpg",
+      "width": 3840
+    },
+    {
+      "frame": 3729,
+      "path": "runs/f35b.jpg",
+      "width": 3840
+    },
+    {
+      "frame": 4481,
+      "path": "runs/j20.jpg",
+      "width": 3840
+    },
+    {
+      "frame": 3812,
+      "path": "runs/f22a.jpg",
+      "width": 3840
+    }
+  ],
+  "cut_frames": [
+    44,
+    107,
+    278,
+    485,
+    581,
+    687,
+    787,
+    873,
+    1036,
+    1162,
+    1315,
+    1439,
+    1614,
+    1820,
+    1916,
+    2009,
+    2139,
+    2395,
+    2502,
+    2756,
+    2920,
+    2990,
+    3101,
+    3263,
+    3367,
+    3578,
+    3729,
+    3812,
+    3907,
+    3992,
+    4101,
+    4189,
+    4312,
+    4481,
+    4622,
+    4697,
+    4860,
+    4949,
+    5105,
+    5184,
+    5249,
+    5321,
+    5432,
+    5637,
+    5773
+  ],
+  "rail_errors": 0
+}

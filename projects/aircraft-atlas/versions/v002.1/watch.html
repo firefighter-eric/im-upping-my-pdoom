@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>世界飞机图鉴 · 云上篇</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;background:#090e15;color:#f2f6fc;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+body{display:grid;min-height:100dvh;place-items:center}
+main{width:min(96vw,calc((100dvh - 136px)*16/9),1680px);margin:auto}
+header,footer,.controls{display:flex;align-items:center}
+header{padding:7px 1px 14px;justify-content:space-between}
+h1{font-size:18px;letter-spacing:1.5px;margin:0;font-weight:620}
+h1 span{color:#adc0d7;font-size:.8em;font-weight:500;letter-spacing:1px;margin-left:14px}
+header small,footer{font-size:13px;color:#acbbc9}
+header small{font-variant-numeric:tabular-nums}
+#player{background:#080d14;position:relative;box-shadow:0 12px 58px #0004;display:grid;place-content:center}
+#stage{position:relative;aspect-ratio:16/9;width:100%;user-select:none}
+#stage[data-ended]::after{content:'';position:absolute;inset:0;background:center / contain no-repeat url('runs/end.jpg');pointer-events:none}
+video{width:100%;height:100%;display:block;cursor:pointer;background:#06090e;object-fit:contain}
+button,input{padding:0;border:0;margin:0;cursor:pointer;color:inherit;background:none;font:inherit}
+button:focus-visible,input:focus-visible{outline:2px solid #acf;outline-offset:-3px}
+#rail{position:absolute;bottom:0;width:100%;height:max(6.11111%,28px);display:grid;grid-template-columns:repeat(21,1fr);touch-action:none;cursor:ew-resize}
+#rail button{width:100%;height:100%;min-width:0;-webkit-tap-highlight-color:transparent}
+#rail button:is(:hover,:focus-visible){background:#fff1;box-shadow:inset 0 0 0 1.5px #f5faffcf}
+#rail.seeking button{cursor:grabbing}
+#tip{position:absolute;font-size:clamp(14px,1.15vw,16px);font-weight:550;pointer-events:none;bottom:calc(100% + 8px);padding:.48em .8em;background:#081627ee;color:white;border:1px solid #ffffff35;border-radius:5px;white-space:nowrap;box-shadow:0 2px 8px #0004}
+.controls{gap:12px;height:48px;padding:0 8px;background:#111a26}
+.controls button{height:36px;min-width:34px;display:grid;place-content:center;border-radius:5px}
+.controls button:hover{background:#e1f3ff1a}
+svg{width:20px;height:20px;fill:currentColor}
+[hidden]{display:none!important}
+#clock{font:500 13px/1 ui-monospace,Menlo,monospace;font-variant-numeric:tabular-nums;white-space:nowrap}
+#clock span{color:#93a5b8}
+input[type=range]{width:100%;min-width:30px;flex:1;height:32px;accent-color:#afc2d9}
+footer{justify-content:center;gap:14px;margin-top:11px;line-height:20px;text-align:center}
+footer span+span:before{content:'·';padding-right:14px}
+#player{grid-template-columns:100%}
+#player:fullscreen{background:#000;justify-content:center;grid-template-columns:min(100vw,calc((100dvh - 48px)*16/9))}
+#player:fullscreen #stage{width:100%}
+#msg{background:#341c27;padding:1em;text-align:center;margin:0}
+a{color:inherit}
+@media(max-width:760px),(max-height:530px){
+  main{width:min(100vw,calc((100dvh - 42px)*16/9))}
+  .controls{height:42px;gap:4px;padding:0 4px}#clock{font-size:11px}header{padding:10px}h1{font-size:15px}
+  footer{font-size:12px}footer span+span,header small{display:none}
+}
+@media(max-height:530px){header,footer{display:none}}
+</style>
+<main>
+<header><h1>世界飞机图鉴<span>云上篇</span></h1><small>20 架飞机　/　翼展对照</small></header>
+<section id="player" aria-label="飞机图鉴播放器">
+<div id="stage">
+<video id="film" playsinline poster="runs/cover.jpg" preload="auto" src="outputs/AIRCRAFT_ATLAS_V002_R001_001_main_v002.1.mp4"></video>
+<nav id="rail" aria-label="全部机型和翼展对照"><output id="tip" hidden></output></nav>
+</div>
+<div class="controls">
+<button id="play" aria-label="播放" title="播放 / 暂停（空格）"><svg viewBox="0 0 24 24"><path id="playIcon" d="M6 3v18l15-9z"/></svg></button>
+<div id="clock"><b id="now">00:00.0</b><span> / 01:37.3</span></div>
+<input id="seek" type="range" aria-label="时间进度" min="0" max="2919" value="0" step="1">
+<button id="sound" aria-label="静音" title="静音 / 恢复声音（M）"><svg viewBox="0 0 24 24"><path d="M2 9h4l6-5v16l-6-5H2z"/><path id="waves" d="M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+<button id="full" aria-label="全屏" title="全屏（F）"><svg viewBox="0 0 24 24"><path id="fullIcon" d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5" stroke="currentColor" stroke-width="2.2" fill="none"/></svg></button>
+</div>
+</section>
+<p id="msg" hidden>未能载入视频。请保留本页与 outputs 的相对位置，或<a href="outputs/AIRCRAFT_ATLAS_V002_R001_001_main_v002.1.mp4">直接播放 MP4</a>。</p>
+<footer><span>点击底部型号跳转，按住左右拖动浏览</span><span>← → 切换机型</span><span>空格播放或暂停</span></footer>
+</main>
+<script>
+'use strict'
+const chapters=[{"name":"P-51D","frame":0,"end":267},{"name":"C919","frame":267,"end":555},{"name":"787-9","frame":555,"end":687},{"name":"A350","frame":687,"end":879},{"name":"747-8I","frame":879,"end":975},{"name":"A380","frame":975,"end":1095},{"name":"白鲸","frame":1095,"end":1215},{"name":"安-225","frame":1215,"end":1395},{"name":"运-20","frame":1395,"end":1515},{"name":"AG600","frame":1515,"end":1647},{"name":"MV-22","frame":1647,"end":1743},{"name":"F-35B","frame":1743,"end":1887},{"name":"F-22A","frame":1887,"end":1971},{"name":"苏-57","frame":1971,"end":2067},{"name":"歼-35A","frame":2067,"end":2127},{"name":"歼-20","frame":2127,"end":2331},{"name":"F-14D","frame":2331,"end":2451},{"name":"协和","frame":2451,"end":2571},{"name":"SR-71","frame":2571,"end":2643},{"name":"B-2A","frame":2643,"end":2727},{"name":"翼展","frame":2727,"end":2919}]
+const byId=id=>document.getElementById(id)
+const video=byId('film'),rail=byId('rail'),tip=byId('tip'),seek=byId('seek')
+const rate=30,total=chapters.at(-1).end,count=chapters.length
+const clamp=(x,min,max)=>Math.max(min,Math.min(x,max))
+const time=f=>[Math.floor(f/(60*rate)),Math.floor(f/rate)%60].map(n=>String(n).padStart(2,'0')).join(':')+'.'+(Math.floor(f/3)%10)
+const idx=f=>chapters.findIndex(c=>f<c.end)
+const frame=()=>clamp(Math.floor(video.currentTime*rate+.001),0,total-1)
+const seekFrame=f=>{
+ const n=clamp(Math.floor(f),0,total-1)
+ video.currentTime=(n+.025)/rate
+ update()
+}
+// A paused selection lands on the first frame with the whole caption visible.
+const go=i=>{
+ const chapter=chapters[clamp(i,0,count-1)]
+ const playing=drag?.playing??!video.paused
+ seekFrame(chapter.frame+(playing?0:chapter.frame===0?10:4))
+}
+const play=()=>video.play().catch(e=>{if(e.name!=='AbortError'&&video.error)byId('msg').hidden=false})
+function toggle(){if(video.paused)play();else video.pause()}
+let current=-1,drag=null,raf=0
+function update(){
+ byId('stage').toggleAttribute('data-ended',video.ended)
+ const f=frame(),i=idx(f)
+ if(current!==i){
+  if(current>=0)buttons[current].removeAttribute('aria-current')
+  buttons[i].setAttribute('aria-current','true')
+  current=i
+ }
+ const stamp=time(video.ended?total:f)
+ byId('now').textContent=stamp
+ seek.value=video.ended?total:f
+ seek.setAttribute('aria-valuetext',stamp+' '+chapters[i].name)
+}
+function show(x){
+ const rect=rail.getBoundingClientRect()
+ const at=clamp((x-rect.left)/rect.width*count,0,count-.0001)
+ const i=Math.floor(at),c=chapters[i],f=c.frame+(at-i)*(c.end-c.frame)
+ tip.textContent=c.name+'　'+time(drag?.moving?f:c.frame)
+ tip.hidden=false
+ tip.style.left=clamp((i+.5)*rect.width/count-tip.offsetWidth*.5,0,rect.width-tip.offsetWidth)+'px'
+ return {i,f}
+}
+const buttons=chapters.map((c,i)=>{
+ const b=document.createElement('button')
+ b.type='button'
+ b.setAttribute('aria-label',c.name+' '+time(c.frame))
+ b.addEventListener('click',e=>{if(e.detail===0)go(i)})
+ b.addEventListener('focus',()=>{if(b.matches(':focus-visible')){const r=b.getBoundingClientRect();show(r.left+r.width/2)}})
+ b.addEventListener('blur',()=>{if(!drag)tip.hidden=true})
+ rail.appendChild(b)
+ return b
+})
+rail.onpointerdown=e=>{
+ if(!e.isPrimary||e.button!==0||drag)return
+ e.preventDefault()
+ rail.setPointerCapture(e.pointerId)
+ drag={id:e.pointerId,x:e.clientX,playing:!video.paused,moving:false}
+ video.pause()
+ show(e.clientX)
+}
+rail.onpointermove=e=>{
+ if(drag&&e.pointerId!==drag.id)return
+ if(drag&&Math.abs(e.clientX-drag.x)>3){drag.moving=true;rail.classList.add('seeking')}
+ const {f}=show(e.clientX)
+ if(drag?.moving)seekFrame(f)
+}
+function finish(e){
+ if(!drag||drag.id!==e.pointerId)return
+ const {i,f}=show(e.clientX)
+ if(e.type==='pointerup'){
+  if(drag.moving||Math.abs(e.clientX-drag.x)>3)seekFrame(f)
+  else go(i)
+ }
+ const resume=drag.playing
+ drag=null
+ rail.classList.remove('seeking')
+ tip.hidden=true
+ if(resume)play()
+}
+rail.onpointerup=rail.onpointercancel=rail.onlostpointercapture=finish
+rail.onpointerleave=()=>{if(!drag)tip.hidden=true}
+video.onclick=byId('play').onclick=toggle
+function syncPlay(){
+ const paused=video.paused
+ byId('playIcon').setAttribute('d',paused?'M6 3v18l15-9z':'M5 4h5v16H5zM14 4h5v16h-5z')
+ byId('play').setAttribute('aria-label',paused?'播放':'暂停')
+ cancelAnimationFrame(raf)
+ const tick=()=>{update();if(!video.paused)raf=requestAnimationFrame(tick)}
+ tick()
+}
+video.onplay=video.onpause=video.onended=syncPlay
+video.onseeked=video.ontimeupdate=update
+video.onerror=()=>byId('msg').hidden=false
+video.onloadedmetadata=()=>{
+ const t=Number(new URLSearchParams(location.hash.slice(1)).get('t'))
+ if(t>0&&Number.isFinite(t))seekFrame(Math.round(t*rate))
+ else update()
+}
+window.addEventListener('hashchange',()=>{
+ if(video.readyState>=1)video.onloadedmetadata()
+})
+if(video.readyState>=1)video.onloadedmetadata()
+if(video.error)video.onerror()
+seek.oninput=()=>seekFrame(Number(seek.value))
+byId('sound').onclick=()=>{video.muted=!video.muted}
+video.onvolumechange=()=>{
+ byId('sound').setAttribute('aria-label',video.muted?'恢复声音':'静音')
+ byId('waves').setAttribute('d',video.muted?'M15 9l6 6m0-6-6 6':'M15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14')
+}
+byId('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():byId('player').requestFullscreen()
+document.onfullscreenchange=()=>byId('full').setAttribute('aria-label',document.fullscreenElement?'退出全屏':'全屏')
+document.onkeydown=e=>{
+ if(e.metaKey||e.altKey||e.ctrlKey||drag)return
+ if(e.code==='Space'&&!rail.contains(e.target))toggle()
+ else if(e.code==='ArrowLeft'||e.code==='ArrowRight'){
+  const i=clamp(idx(frame())+(e.code==='ArrowLeft'?-1:1),0,count-1)
+  go(i)
+  if(rail.contains(e.target))buttons[i].focus({preventScroll:true})
+ }else if(e.code==='KeyM')byId('sound').click()
+ else if(e.code==='KeyF')byId('full').click()
+ else return
+ e.preventDefault()
+}
+</script>
+</html>

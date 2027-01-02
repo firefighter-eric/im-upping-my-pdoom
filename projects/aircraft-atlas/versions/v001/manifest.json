@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "project_id": "AIRCRAFT_ATLAS",
+  "version": "v001",
+  "parent_version": null,
+  "status": "draft",
+  "created_at": "2027-01-02T05:02:48.780Z",
+  "request": [
+    "飞机图鉴你先帮我排版排一下怎么做比较好呢？或者缺哪些飞机你也可以跟我说，然后都可以把它列出来。"
+  ],
+  "model": "TBD",
+  "method": "基于 3D Studio 现有模型和静态检查图编排分镜。仅制作 PDF 与排版示意。",
+  "renderer": {
+    "path": "renderer/index.html",
+    "entrypoint": "renderFrame",
+    "engine": "three-webgl",
+    "build": "vite",
+    "source_directory": "renderer",
+    "sha256": "0125661886c83878a15845b9d8b8354e056afb839fc4121f498232473b17091b"
+  },
+  "settings": {
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "duration_seconds": 120,
+    "target_frames": 7200,
+    "frame_transport": "rgba-websocket"
+  },
+  "inputs": {
+    "audio": {
+      "source_id": "TBD",
+      "path": "TBD",
+      "sha256": "TBD"
+    }
+  },
+  "data": {
+    "inventory": "data/inventory.json",
+    "storyboard": "data/storyboard.json"
+  },
+  "data_hashes": {
+    "inventory": "a4cd7ee91c1e9ab3dbe474a47d4aaa588ee85e108715bb1680f8d30f3735b39d",
+    "storyboard": "10bb0e7a3032c31b82dfcf90c306840e7bc75e88139c9028c4ad21080d98a31a"
+  },
+  "rights": {
+    "status": "TBD"
+  },
+  "validation": {},
+  "variants": [
+    {
+      "id": "main",
+      "label": "世界飞机图鉴 · 横屏主版",
+      "generation_id": "AIRCRAFT_ATLAS_V001_001",
+      "description": "拟定 120 秒，五章 20 架，另有 8 秒首尾呼应计入总时长。",
+      "known_issues": [
+        "仅有分镜提案与原始模板，音轨、生产输入和实片场景待定。"
+      ],
+      "output": null
+    }
+  ],
+  "reference": [
+    "AIRCRAFT_ATLAS_STUDIO_REF_V001"
+  ],
+  "planning": {
+    "status": "draft",
+    "date": "2027-01-02",
+    "tools": [
+      "Python 3.12.16",
+      "Pillow 13.0.0",
+      "ReportLab 4.4.10",
+      "Poppler pdftoppm",
+      "pypdf 6.21.4"
+    ],
+    "artifacts": [
+      {
+        "path": "TREATMENT.md",
+        "sha256": "c55e5138028bd1cdac7771be0b095d0fe1cc3bbaffb9304aa912da5d4372f492"
+      },
+      {
+        "path": "planning/book.py",
+        "sha256": "3b81a123764fd36f510b0296e05a112825905e66721d07cbe9648470d32af862"
+      },
+      {
+        "path": "planning/inventory.py",
+        "sha256": "41a9e9ad348b6d7050bd702d8a7493e86b0482fb7f38c89b421b4ea350bd8f86"
+      },
+      {
+        "path": "output/pdf/Aircraft-Atlas.pdf",
+        "sha256": "46eaa568f3d4ee41376297513eda86e0d13c4042fee593a9fdd6efe4b10d25c4"
+      },
+      {
+        "path": "output/pdf/frame.png",
+        "sha256": "1e5c0d4a789a540c1a16389ecdc5a7dc1430b5689e0035f3e3f3575be7141152"
+      },
+      {
+        "path": "output/pdf/lineup.png",
+        "sha256": "19164da3f70ea1db265f503785ceb7530e59fe60b50e3bb3c53b234a1c646ad0"
+      }
+    ]
+  }
+}

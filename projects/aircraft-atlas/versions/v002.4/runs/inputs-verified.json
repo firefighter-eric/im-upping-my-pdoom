@@ -1,0 +1,628 @@
+{
+  "project_id": "AIRCRAFT_ATLAS",
+  "version": "v002.4",
+  "variant": "main",
+  "run_id": "RUN_20270102093324332_ATLAS",
+  "checked_at": "2027-01-02T09:35:49.220Z",
+  "script_sha256": "073b9bb16b195260567d4f74408c4464dcf1bd55ccb0d75d2d6aad6a8f0094bd",
+  "models": [
+    {
+      "id": 1,
+      "source": "AIRCRAFT_ATLAS_MODEL_01_V001",
+      "vertices": 1090602,
+      "checkedColors": 350310,
+      "outOfUnitRange": [],
+      "material_records": 81,
+      "primitives": 641,
+      "channels": "passed"
+    },
+    {
+      "id": 2,
+      "source": "AIRCRAFT_ATLAS_MODEL_02_V001",
+      "vertices": 1199977,
+      "checkedColors": 0,
+      "outOfUnitRange": [],
+      "material_records": 46,
+      "primitives": 1004,
+      "channels": "passed"
+    },
+    {
+      "id": 3,
+      "source": "AIRCRAFT_ATLAS_MODEL_03_V001",
+      "vertices": 1741938,
+      "checkedColors": 310016,
+      "outOfUnitRange": [],
+      "material_records": 63,
+      "primitives": 1195,
+      "channels": "passed"
+    },
+    {
+      "id": 4,
+      "source": "AIRCRAFT_ATLAS_MODEL_04_V001",
+      "vertices": 2321898,
+      "checkedColors": 0,
+      "outOfUnitRange": [],
+      "material_records": 59,
+      "primitives": 1389,
+      "channels": "passed"
+    },
+    {
+      "id": 5,
+      "source": "AIRCRAFT_ATLAS_MODEL_05_V001",
+      "vertices": 1813165,
+      "checkedColors": 0,
+      "outOfUnitRange": [],
+      "material_records": 43,
+      "primitives": 831,
+      "channels": "passed"
+    },
+    {
+      "id": 6,
+      "source": "AIRCRAFT_ATLAS_MODEL_06_V001",
+      "vertices": 2651485,
+      "checkedColors": 0,
+      "outOfUnitRange": [],
+      "material_records": 57,
+      "primitives": 2479,
+      "channels": "passed"
+    },
+    {
+      "id": 7,
+      "source": "AIRCRAFT_ATLAS_MODEL_07_V001",
+      "vertices": 1582899,
+      "checkedColors": 0,
+      "outOfUnitRange": [],
+      "material_records": 53,
+      "primitives": 651,
+      "channels": "passed"
+    },
+    {
+      "id": 8,
+      "source": "AIRCRAFT_ATLAS_MODEL_08_V001",
+      "vertices": 1717856,
+      "checkedColors": 0,
+      "outOfUnitRange": [],
+      "material_records": 44,
+      "primitives": 969,
+      "channels": "passed"
+    },
+    {
+      "id": 9,
+      "source": "AIRCRAFT_ATLAS_MODEL_09_V001",
+      "vertices": 1878477,
+      "checkedColors": 0,
+      "outOfUnitRange": [],
+      "material_records": 44,
+      "primitives": 987,
+      "channels": "passed"
+    },
+    {
+      "id": 10,
+      "source": "AIRCRAFT_ATLAS_MODEL_10_V001",
+      "vertices": 1346309,
+      "checkedColors": 0,
+      "outOfUnitRange": [],
+      "material_records": 39,
+      "primitives": 876,
+      "channels": "passed"
+    },
+    {
+      "id": 11,
+      "source": "AIRCRAFT_ATLAS_MODEL_11_V001",
+      "vertices": 1390014,
+      "checkedColors": 334956,
+      "outOfUnitRange": [],
+      "material_records": 81,
+      "primitives": 816,
+      "channels": "passed"
+    },
+    {
+      "id": 12,
+      "source": "AIRCRAFT_ATLAS_MODEL_12_V001",
+      "vertices": 1463183,
+      "checkedColors": 1048498,
+      "outOfUnitRange": [],
+      "material_records": 51,
+      "primitives": 354,
+      "channels": "passed"
+    },
+    {
+      "id": 13,
+      "source": "AIRCRAFT_ATLAS_MODEL_13_V001",
+      "vertices": 1103706,
+      "checkedColors": 326189,
+      "outOfUnitRange": [
+        {
+          "part": "exhaust_cheeks",
+          "material": "lockheed-f-22a / smoke",
+          "values": 33,
+          "least": -0.014684219844639301,
+          "greatest": -0.000013154258340364322
+        }
+      ],
+      "material_records": 62,
+      "primitives": 348,
+      "channels": "passed"
+    },
+    {
+      "id": 14,
+      "source": "AIRCRAFT_ATLAS_MODEL_14_V001",
+      "vertices": 1274063,
+      "checkedColors": 801103,
+      "outOfUnitRange": [],
+      "material_records": 58,
+      "primitives": 323,
+      "channels": "passed"
+    },
+    {
+      "id": 15,
+      "source": "AIRCRAFT_ATLAS_MODEL_15_V001",
+      "vertices": 1344781,
+      "checkedColors": 745873,
+      "outOfUnitRange": [],
+      "material_records": 60,
+      "primitives": 342,
+      "channels": "passed"
+    },
+    {
+      "id": 16,
+      "source": "AIRCRAFT_ATLAS_MODEL_16_V001",
+      "vertices": 882531,
+      "checkedColors": 338791,
+      "outOfUnitRange": [],
+      "material_records": 43,
+      "primitives": 366,
+      "channels": "passed"
+    },
+    {
+      "id": 17,
+      "source": "AIRCRAFT_ATLAS_MODEL_17_V001",
+      "vertices": 1276876,
+      "checkedColors": 607510,
+      "outOfUnitRange": [],
+      "material_records": 83,
+      "primitives": 500,
+      "channels": "passed"
+    },
+    {
+      "id": 18,
+      "source": "AIRCRAFT_ATLAS_MODEL_18_V001",
+      "vertices": 2406191,
+      "checkedColors": 10442,
+      "outOfUnitRange": [],
+      "material_records": 75,
+      "primitives": 875,
+      "channels": "passed"
+    },
+    {
+      "id": 19,
+      "source": "AIRCRAFT_ATLAS_MODEL_19_V001",
+      "vertices": 1402362,
+      "checkedColors": 533656,
+      "outOfUnitRange": [],
+      "material_records": 63,
+      "primitives": 393,
+      "channels": "passed"
+    },
+    {
+      "id": 20,
+      "source": "AIRCRAFT_ATLAS_MODEL_20_V001",
+      "vertices": 1062438,
+      "checkedColors": 557618,
+      "outOfUnitRange": [],
+      "material_records": 64,
+      "primitives": 421,
+      "channels": "passed"
+    }
+  ],
+  "shots": [
+    {
+      "index": 0,
+      "aircraft": 1,
+      "bones": 2,
+      "from": 0,
+      "to": 77,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 1,
+      "aircraft": 1,
+      "bones": 2,
+      "from": 77,
+      "to": 149,
+      "flow_frames": 70,
+      "peak_streams": 1
+    },
+    {
+      "index": 2,
+      "aircraft": 1,
+      "bones": 7,
+      "from": 149,
+      "to": 437,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 3,
+      "aircraft": 1,
+      "bones": 2,
+      "from": 437,
+      "to": 533,
+      "flow_frames": 94,
+      "peak_streams": 1
+    },
+    {
+      "index": 4,
+      "aircraft": 2,
+      "bones": 2,
+      "from": 533,
+      "to": 629,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 5,
+      "aircraft": 2,
+      "bones": 28,
+      "from": 629,
+      "to": 749,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 6,
+      "aircraft": 2,
+      "bones": 28,
+      "from": 749,
+      "to": 821,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 7,
+      "aircraft": 2,
+      "bones": 28,
+      "from": 821,
+      "to": 917,
+      "flow_frames": 32,
+      "peak_streams": 3
+    },
+    {
+      "index": 8,
+      "aircraft": 2,
+      "bones": 3,
+      "from": 917,
+      "to": 1109,
+      "flow_frames": 192,
+      "peak_streams": 4
+    },
+    {
+      "index": 9,
+      "aircraft": 3,
+      "bones": 3,
+      "from": 1109,
+      "to": 1205,
+      "flow_frames": 96,
+      "peak_streams": 2
+    },
+    {
+      "index": 10,
+      "aircraft": 3,
+      "bones": 3,
+      "from": 1205,
+      "to": 1373,
+      "flow_frames": 168,
+      "peak_streams": 6
+    },
+    {
+      "index": 11,
+      "aircraft": 4,
+      "bones": 3,
+      "from": 1373,
+      "to": 1493,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 12,
+      "aircraft": 4,
+      "bones": 60,
+      "from": 1493,
+      "to": 1757,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 13,
+      "aircraft": 5,
+      "bones": 5,
+      "from": 1757,
+      "to": 1877,
+      "flow_frames": 120,
+      "peak_streams": 8
+    },
+    {
+      "index": 14,
+      "aircraft": 5,
+      "bones": 5,
+      "from": 1877,
+      "to": 1949,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 15,
+      "aircraft": 6,
+      "bones": 5,
+      "from": 1949,
+      "to": 2069,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 16,
+      "aircraft": 6,
+      "bones": 5,
+      "from": 2069,
+      "to": 2189,
+      "flow_frames": 120,
+      "peak_streams": 4
+    },
+    {
+      "index": 17,
+      "aircraft": 7,
+      "bones": 18,
+      "from": 2189,
+      "to": 2429,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 18,
+      "aircraft": 8,
+      "bones": 12,
+      "from": 2429,
+      "to": 2597,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 19,
+      "aircraft": 8,
+      "bones": 8,
+      "from": 2597,
+      "to": 2789,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 20,
+      "aircraft": 9,
+      "bones": 9,
+      "from": 2789,
+      "to": 2957,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 21,
+      "aircraft": 9,
+      "bones": 9,
+      "from": 2957,
+      "to": 3029,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 22,
+      "aircraft": 10,
+      "bones": 26,
+      "from": 3029,
+      "to": 3173,
+      "flow_frames": 142,
+      "peak_streams": 4
+    },
+    {
+      "index": 23,
+      "aircraft": 10,
+      "bones": 26,
+      "from": 3173,
+      "to": 3293,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 24,
+      "aircraft": 11,
+      "bones": 29,
+      "from": 3293,
+      "to": 3485,
+      "flow_frames": 190,
+      "peak_streams": 2
+    },
+    {
+      "index": 25,
+      "aircraft": 12,
+      "bones": 18,
+      "from": 3485,
+      "to": 3606,
+      "flow_frames": 74,
+      "peak_streams": 1
+    },
+    {
+      "index": 26,
+      "aircraft": 12,
+      "bones": 18,
+      "from": 3606,
+      "to": 3773,
+      "flow_frames": 167,
+      "peak_streams": 3
+    },
+    {
+      "index": 27,
+      "aircraft": 13,
+      "bones": 5,
+      "from": 3773,
+      "to": 3845,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 28,
+      "aircraft": 13,
+      "bones": 1,
+      "from": 3845,
+      "to": 3941,
+      "flow_frames": 94,
+      "peak_streams": 2
+    },
+    {
+      "index": 29,
+      "aircraft": 14,
+      "bones": 11,
+      "from": 3941,
+      "to": 4060,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 30,
+      "aircraft": 14,
+      "bones": 1,
+      "from": 4060,
+      "to": 4133,
+      "flow_frames": 71,
+      "peak_streams": 2
+    },
+    {
+      "index": 31,
+      "aircraft": 15,
+      "bones": 1,
+      "from": 4133,
+      "to": 4254,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 32,
+      "aircraft": 16,
+      "bones": 3,
+      "from": 4254,
+      "to": 4373,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 33,
+      "aircraft": 16,
+      "bones": 18,
+      "from": 4373,
+      "to": 4589,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 34,
+      "aircraft": 16,
+      "bones": 1,
+      "from": 4589,
+      "to": 4661,
+      "flow_frames": 70,
+      "peak_streams": 2
+    },
+    {
+      "index": 35,
+      "aircraft": 17,
+      "bones": 1,
+      "from": 4661,
+      "to": 4733,
+      "flow_frames": 70,
+      "peak_streams": 2
+    },
+    {
+      "index": 36,
+      "aircraft": 17,
+      "bones": 5,
+      "from": 4733,
+      "to": 4901,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 37,
+      "aircraft": 18,
+      "bones": 1,
+      "from": 4901,
+      "to": 4997,
+      "flow_frames": 94,
+      "peak_streams": 4
+    },
+    {
+      "index": 38,
+      "aircraft": 18,
+      "bones": 3,
+      "from": 4997,
+      "to": 5141,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 39,
+      "aircraft": 19,
+      "bones": 1,
+      "from": 5141,
+      "to": 5213,
+      "flow_frames": 70,
+      "peak_streams": 2
+    },
+    {
+      "index": 40,
+      "aircraft": 19,
+      "bones": 1,
+      "from": 5213,
+      "to": 5285,
+      "flow_frames": 70,
+      "peak_streams": 2
+    },
+    {
+      "index": 41,
+      "aircraft": 20,
+      "bones": 1,
+      "from": 5285,
+      "to": 5357,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 42,
+      "aircraft": 20,
+      "bones": 1,
+      "from": 5357,
+      "to": 5453,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 43,
+      "aircraft": 8,
+      "bones": 9,
+      "from": 5453,
+      "to": 5692,
+      "flow_frames": 0,
+      "peak_streams": 0
+    },
+    {
+      "index": 44,
+      "aircraft": 8,
+      "bones": 7,
+      "from": 5692,
+      "to": 5837,
+      "flow_frames": 0,
+      "peak_streams": 0
+    }
+  ],
+  "frames": 5837,
+  "vertices": 30950751,
+  "materials": 1169
+}

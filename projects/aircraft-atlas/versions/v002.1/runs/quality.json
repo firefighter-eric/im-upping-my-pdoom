@@ -1,0 +1,139 @@
+{
+  "project_id": "AIRCRAFT_ATLAS",
+  "version": "v002.1",
+  "variant": "main",
+  "generation_id": "AIRCRAFT_ATLAS_V002_R001_001",
+  "run_id": "RUN_20270102080552928_ATLAS",
+  "output_sha256": "c1c7163880ca738f2b40f4e5fae18d6c0f6623a6c8a4acdcb7400823b5ee8b71",
+  "checked_at": "2027-01-02T08:12:24.890Z",
+  "files": [
+    {
+      "path": "AIRCRAFT_ATLAS_V002_R001_001-ffprobe.json",
+      "sha256": "73e4ed9b4b8119dd2297afead8a83d2e6d667b45e744483791f3bf8b3aa9252e"
+    },
+    {
+      "path": "airflow.jpg",
+      "sha256": "0ea8ba4c1d09ddb5da117ef812cb7eefaf0d2144931f35656ec25c0f25996d38"
+    },
+    {
+      "path": "cover.jpg",
+      "sha256": "e8069923997f0c3ea9f43baddbdf7da4539d2879b8a5edb5bb327e018ebfa2f6"
+    },
+    {
+      "path": "directory.json",
+      "sha256": "a2c40e82f587fc38fd75abc8679ff7925436692318ebe331a28d2d02da0f5676"
+    },
+    {
+      "path": "end.jpg",
+      "sha256": "23230aced03f7157b3c1bde0e4c40a37477a377366942fa56f57fdaf58d1d293"
+    },
+    {
+      "path": "highlights.jpg",
+      "sha256": "bcc7fb628b21f74087ae67f03a5cf042edf43d744933e190c28e55b33dabae2d"
+    },
+    {
+      "path": "inspection.json",
+      "sha256": "f44437380a1657be9681e5545bf782936c35b09caa5451ae55ae46069bdae486"
+    },
+    {
+      "path": "lineup.jpg",
+      "sha256": "2e6e84d3101f71d523f53b37694c18bf3134d1eaa3ffe504cdc4d6318b869dd4"
+    },
+    {
+      "path": "playback.json",
+      "sha256": "01c49735dacd6fc4e11bcd16eb1dbe1fa797c8be9414787ed01f0cc94231e3a8"
+    }
+  ],
+  "proof": {
+    "full_decode": "passed",
+    "continuous_muted_playback": "passed",
+    "player_errors": 0,
+    "playback_checkpoints": 51,
+    "successful_seeks": 38,
+    "frame_count": 2919,
+    "chapters": 21,
+    "packet_count": 4189,
+    "ffprobe_packet_comparison": "Payload SHA-256, PTS, DTS, duration, byte size, skip and discard samples agree with the registered audio and SpaceX v001.11.",
+    "picture_end_minus_audio_seconds": 0.031836999999995896,
+    "visual_sampling": "All 45 shots, 40 checks across eight disassembly and reassembly shots, 16 additional C919, MV-22B and F-35B flow samples, first and last frames. Checked headline placement, labels, moving streams and directory.",
+    "directory": "All 21 sequential highlights correspond to embedded chapters across 2917 non-black rail frames. At the very end the full picture fades to black for 2 frames. The review page displays an end still at playback end.",
+    "low_motion": [
+      {
+        "start": 81.266667,
+        "end": 81.6,
+        "view": "F-14D after wings stop moving",
+        "distinct_frames_in_shot": 84
+      },
+      {
+        "start": 92.6,
+        "end": 94.766667,
+        "view": "Held for reading the two wingspan labels",
+        "distinct_frames_in_shot": 119
+      }
+    ],
+    "decoded_frame_digests": {
+      "method": "ffmpeg framemd5",
+      "unique": 2919
+    },
+    "codec_keyframes": 45,
+    "frame_timestamp_errors": 0,
+    "project_checks": [
+      "npm run check",
+      "npm test (19/19)",
+      "npm run verify",
+      "npm run verify:media -- --project aircraft-atlas --version v002.1",
+      "npm run verify:source -- --project aircraft-atlas"
+    ]
+  },
+  "companion": {
+    "path": "watch.html",
+    "sha256": "769030ae5a675678fc1167c8338afd6ddb2a6ee7ff98bd9cb7508a676a1da944",
+    "type": "local review companion only",
+    "browser": "Existing Chrome session, loopback HTTP preview",
+    "visible_buttons": 21,
+    "observed_paused_selection_frames": [
+      10,
+      271,
+      559,
+      691,
+      883,
+      979,
+      1099,
+      1219,
+      1399,
+      1519,
+      1651,
+      1747,
+      1891,
+      1975,
+      2071,
+      2131,
+      2335,
+      2455,
+      2575,
+      2647,
+      2731
+    ],
+    "drag_to_frames": [
+      1858,
+      505
+    ],
+    "deep_link_frames": [
+      465,
+      1749,
+      1857
+    ],
+    "tested": [
+      "pause and resume",
+      "muted playback with drag and resume",
+      "left and right arrows",
+      "all 21 directory buttons",
+      "forward and backward drag",
+      "jump links"
+    ],
+    "console_warnings_or_errors": 0
+  },
+  "human_review": "pending",
+  "rights": "TBD",
+  "release": "local review only"
+}

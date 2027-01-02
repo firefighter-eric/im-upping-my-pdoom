@@ -1,0 +1,508 @@
+{
+  "schema_version": 1,
+  "project_id": "AIRCRAFT_ATLAS",
+  "action": "remove-redundant-intermediate-video",
+  "authorized_by": "conversation-user",
+  "user_statement": "pr and accept，并且清理之前多余的中间视频",
+  "prepared_at": "2027-01-02T10:11:07.648Z",
+  "completed_at": "2027-01-02T10:13:05.249Z",
+  "status": "completed",
+  "scope": "仅限飞机图鉴的四份低分辨率审看样片、第一次封装与拼接、测试及逐帧检查用视频数据。项目内外的制作缓存、模型、音乐和其余作品均保留。",
+  "paths_relative_to": "repository root",
+  "retained": [
+    {
+      "type": "source",
+      "path": "projects/aircraft-atlas/sources/audio/AIRCRAFT_ATLAS_MUSIC_v001.m4a",
+      "sha256": "907c858fe988ef9ad33a4a0172f4db9d38fa2ecb138dbcf4f2ffd098373704c3",
+      "size_bytes": 1434079,
+      "source_id": "AIRCRAFT_ATLAS_MUSIC_V001"
+    },
+    {
+      "type": "source",
+      "path": "projects/aircraft-atlas/sources/models/north-american-p-51d_v001.glb",
+      "sha256": "d1f51bddf5605bf8d99ddd0e07f07e6f0bcf6db6e6695b497f03a199a762cbf2",
+      "size_bytes": 21905944,
+      "source_id": "AIRCRAFT_ATLAS_MODEL_01_V001"
+    },
+    {
+      "type": "source",
+      "path": "projects/aircraft-atlas/sources/models/comac-c919_v001.glb",
+      "sha256": "ff23f5b359fc849e9a4a7af5b651f55b3b1ac2ae86fdfc0d29dc7c650f75cc22",
+      "size_bytes": 20663340,
+      "source_id": "AIRCRAFT_ATLAS_MODEL_02_V001"
+    },
+    {
+      "type": "source",
+      "path": "projects/aircraft-atlas/sources/models/boeing-787-9_v001.glb",
+      "sha256": "8f10da3842dd622859e29e3e7f786aa10db03d860e1c4931d270b825ceda686b",
+      "size_bytes": 28905596,
+      "source_id": "AIRCRAFT_ATLAS_MODEL_03_V001"
+    },
+    {
+      "type": "source",
+      "path": "projects/aircraft-atlas/sources/models/airbus-a350-1000_v001.glb",
+      "sha256": "650e184f73e3b7e9b0ddcf7fcb9a9547a59170ef8ef2c150f56ac29d1af09421",
+      "size_bytes": 36777000,
+      "source_id": "AIRCRAFT_ATLAS_MODEL_04_V001"
+    },
+    {
+      "type": "source",
+      "path": "projects/aircraft-atlas/sources/models/boeing-747-8i_v001.glb",
+      "sha256": "50582c7443ef0e1362d35c7064a8e511303ba701a28640ba34551abe85e3e9d3",
+      "size_bytes": 24443068,
+      "source_id": "AIRCRAFT_ATLAS_MODEL_05_V001"
+    },
+    {
+      "type": "source",
+      "path": "projects/aircraft-atlas/sources/models/airbus-a380-800_v001.glb",
+      "sha256": "01faf7c75bce3f089ba3af1b2d8604daee5ebbcdb88951fcaa19e914bbd442fa",
+      "size_bytes": 34299380,
+      "source_id": "AIRCRAFT_ATLAS_MODEL_06_V001"
+    },
+    {
+      "type": "source",
+      "path": "projects/aircraft-atlas/sources/models/airbus-belugaxl_v001.glb",
+      "sha256": "459569a2a3aa3701c17c32bdaca64572a5e844db54f75031796f2323054ef57b",
+      "size_bytes": 25774600,
+      "source_id": "AIRCRAFT_ATLAS_MODEL_07_V001"
+    },
+    {
+      "type": "source",
+      "path": "projects/aircraft-atlas/sources/models/antonov-an-225_v001.glb",
+      "sha256": "e5fa76d6868ebec5442b6cb704e1b8e7f1859a34538e0bbacca0af75cc13d726",
+      "size_bytes": 22654340,
+      "source_id": "AIRCRAFT_ATLAS_MODEL_08_V001"
+    },
+    {
+      "type": "source",
+      "path": "projects/aircraft-atlas/sources/models/xian-y-20_v001.glb",
+      "sha256": "24137fbbea66be6d137d7d38429e9106f4f022a48ea5962706ee13535c0e5771",
+      "size_bytes": 28560864,
+      "source_id": "AIRCRAFT_ATLAS_MODEL_09_V001"
+    },
+    {
+      "type": "source",
+      "path": "projects/aircraft-atlas/sources/models/avic-ag600_v001.glb",
+      "sha256": "a93428a3a77c5d4668feccd56d78e0f8a7d14e44e0649e7d724a32ca13070a6f",
+      "size_bytes": 19373888,
+      "source_id": "AIRCRAFT_ATLAS_MODEL_10_V001"
+    },
+    {
+      "type": "source",
+      "path": "projects/aircraft-atlas/sources/models/bell-boeing-v-22_v001.glb",
+      "sha256": "14626f3bada2b2c5dd331f2aea0cc7ad481cf80a4bc876aec46e297bdae572a9",
+      "size_bytes": 25154104,
+      "source_id": "AIRCRAFT_ATLAS_MODEL_11_V001"
+    },
+    {
+      "type": "source",
+      "path": "projects/aircraft-atlas/sources/models/lockheed-f-35b_v001.glb",
+      "sha256": "8722afde61b5ad0fc40748f5cf2793364e1b63f6a209134d1ac51276bfbf8f42",
+      "size_bytes": 31746884,
+      "source_id": "AIRCRAFT_ATLAS_MODEL_12_V001"
+    },
+    {
+      "type": "source",
+      "path": "projects/aircraft-atlas/sources/models/lockheed-f-22a_v001.glb",
+      "sha256": "a20de5e62ae32ec36dc55abac8a06f84405b4495d79af15c96cd03aebd64b10f",
+      "size_bytes": 23244752,
+      "source_id": "AIRCRAFT_ATLAS_MODEL_13_V001"
+    },
+    {
+      "type": "source",
+      "path": "projects/aircraft-atlas/sources/models/sukhoi-su-57_v001.glb",
+      "sha256": "f9708e0050d80f79c3137ceb6f6914d05915ea995140fbc5b70ea97556cc1ac5",
+      "size_bytes": 31244152,
+      "source_id": "AIRCRAFT_ATLAS_MODEL_14_V001"
+    },
+    {
+      "type": "source",
+      "path": "projects/aircraft-atlas/sources/models/shenyang-j-35a_v001.glb",
+      "sha256": "8b94fdeace2b2c3b054b129817aa49f7324614a7b8ac3b82fb3ff3dec1fd6eea",
+      "size_bytes": 26313988,
+      "source_id": "AIRCRAFT_ATLAS_MODEL_15_V001"
+    },
+    {
+      "type": "source",
+      "path": "projects/aircraft-atlas/sources/models/chengdu-j-20_v001.glb",
+      "sha256": "026e1f25e730c7bd759ceaf322e7babd634601d7d6704f13f7f473e37b255860",
+      "size_bytes": 17144648,
+      "source_id": "AIRCRAFT_ATLAS_MODEL_16_V001"
+    },
+    {
+      "type": "source",
+      "path": "projects/aircraft-atlas/sources/models/grumman-f-14d_v001.glb",
+      "sha256": "ca111ed610055c9f1e6c92f9abc51bd4a4086a2d10615e8aac86e3c07d30e18c",
+      "size_bytes": 26762200,
+      "source_id": "AIRCRAFT_ATLAS_MODEL_17_V001"
+    },
+    {
+      "type": "source",
+      "path": "projects/aircraft-atlas/sources/models/concorde_v001.glb",
+      "sha256": "25dbd023e053e7d1ae72bb10defa36c83ed831d80ac991d0f5c7f73bdebc6335",
+      "size_bytes": 38601992,
+      "source_id": "AIRCRAFT_ATLAS_MODEL_18_V001"
+    },
+    {
+      "type": "source",
+      "path": "projects/aircraft-atlas/sources/models/lockheed-sr-71a_v001.glb",
+      "sha256": "adf44693257529465f0a7d2af7674179809cb2bdd92aab71420904128cf1af32",
+      "size_bytes": 26577588,
+      "source_id": "AIRCRAFT_ATLAS_MODEL_19_V001"
+    },
+    {
+      "type": "source",
+      "path": "projects/aircraft-atlas/sources/models/northrop-b-2a_v001.glb",
+      "sha256": "f2bd7eae667cdc901911f9b76d6d607e3c8872ec693d195a9ae5a2f3a6504367",
+      "size_bytes": 19662848,
+      "source_id": "AIRCRAFT_ATLAS_MODEL_20_V001"
+    },
+    {
+      "type": "master",
+      "path": "projects/aircraft-atlas/versions/v002.4/outputs/AIRCRAFT_ATLAS_V002_R004_001_main_v002.4.mp4",
+      "sha256": "138291c8579a7f254fcd69a3ec9275f63229537fc90206c67ab12e14ed0c77cd",
+      "size_bytes": 446603565,
+      "generation_id": "AIRCRAFT_ATLAS_V002_R004_001"
+    },
+    {
+      "type": "material-comparison",
+      "path": "projects/aircraft-atlas/versions/v002.3/runs/materials.mp4",
+      "sha256": "89ad0ac2cf844b2cc7cb7a71558ae58d742476862aea997d2902b5baca58800e",
+      "size_bytes": 11449092
+    },
+    {
+      "type": "material-comparison",
+      "path": "projects/aircraft-atlas/versions/v002.3/runs/sync.mp4",
+      "sha256": "d617d5d730e217f550a0b4428a6abb5042a9485efe384fef0646ada996a73bc7",
+      "size_bytes": 26116187
+    },
+    {
+      "type": "material-comparison",
+      "path": "projects/aircraft-atlas/versions/v002.3/runs/sequence.mp4",
+      "sha256": "4d1e7b488f1864324d0aa0f74b23caa7caa95c6ccd3647124024e8053658a505",
+      "size_bytes": 32255861
+    }
+  ],
+  "removed": [
+    {
+      "type": "superseded-720p-preview",
+      "path": "projects/aircraft-atlas/versions/v002.0/outputs/AIRCRAFT_ATLAS_V002_R000_001_main_v002.0.mp4",
+      "sha256": "badc7413c324f66265fe2566076918e9fde236aabcb53eb6d33cebbd1f54eadc",
+      "size_bytes": 59305518,
+      "generation_id": "AIRCRAFT_ATLAS_V002_R000_001",
+      "deleted_at": "2027-01-02T10:12:56.863Z",
+      "version": "v002.0",
+      "receipt": {
+        "path": "projects/aircraft-atlas/versions/v002.0/provenance/media-cleanup-2027-01-02.json",
+        "sha256": "2b6eca93058e58c97699d9cbf6481b2300e66c1c5bccbd965055c3b8de7fcaad"
+      },
+      "run_id": "RUN_20270102053322343_ATLAS"
+    },
+    {
+      "type": "superseded-720p-preview",
+      "path": "projects/aircraft-atlas/versions/v002.1/outputs/AIRCRAFT_ATLAS_V002_R001_001_main_v002.1.mp4",
+      "sha256": "c1c7163880ca738f2b40f4e5fae18d6c0f6623a6c8a4acdcb7400823b5ee8b71",
+      "size_bytes": 58755841,
+      "generation_id": "AIRCRAFT_ATLAS_V002_R001_001",
+      "deleted_at": "2027-01-02T10:12:57.195Z",
+      "version": "v002.1",
+      "receipt": {
+        "path": "projects/aircraft-atlas/versions/v002.1/provenance/media-cleanup-2027-01-02.json",
+        "sha256": "c3054416e21fd19c79e824e56893555bbe36cf6321c94aa4e381f20fda13d880"
+      },
+      "run_id": "RUN_20270102080552928_ATLAS"
+    },
+    {
+      "type": "superseded-720p-preview",
+      "path": "projects/aircraft-atlas/versions/v002.2/outputs/AIRCRAFT_ATLAS_V002_R002_001_main_v002.2.mp4",
+      "sha256": "eb87c3e7281094d31d33bcc21fc7644ded76117e2efe5260e981b304301c110c",
+      "size_bytes": 58699330,
+      "generation_id": "AIRCRAFT_ATLAS_V002_R002_001",
+      "deleted_at": "2027-01-02T10:12:57.522Z",
+      "version": "v002.2",
+      "receipt": {
+        "path": "projects/aircraft-atlas/versions/v002.2/provenance/media-cleanup-2027-01-02.json",
+        "sha256": "75828d459925889c576d903ff2d789fcc012a747b5fdbb85b3850332414c9726"
+      },
+      "run_id": "RUN_20270102081757996_ATLAS"
+    },
+    {
+      "type": "superseded-720p-preview",
+      "path": "projects/aircraft-atlas/versions/v002.3/outputs/AIRCRAFT_ATLAS_V002_R003_001_main_v002.3.mp4",
+      "sha256": "f52d7accc731398456cea23332fd551ae1364bc65261bec12461de6fca8f4b51",
+      "size_bytes": 59132273,
+      "generation_id": "AIRCRAFT_ATLAS_V002_R003_001",
+      "deleted_at": "2027-01-02T10:12:57.848Z",
+      "version": "v002.3",
+      "receipt": {
+        "path": "projects/aircraft-atlas/versions/v002.3/provenance/media-cleanup-2027-01-02.json",
+        "sha256": "3b604db8bb39a4a7cc5b6e9aa3fcf0dd430c72c2ebf1812935c439970b34dbfd"
+      },
+      "run_id": "RUN_20270102084511819_ATLAS"
+    },
+    {
+      "type": "first-mux",
+      "path": "projects/aircraft-atlas/versions/v002.4/provenance/first-mux.mp4",
+      "sha256": "e82d2f5012d46b311e0c28057bd216c6aec76b98024141f40efb05d18d7d0a3a",
+      "size_bytes": 446603546,
+      "deleted_at": "2027-01-02T10:12:58.315Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/clean-flow/c919.mp4",
+      "sha256": "43499c7d32aecc4ab8d116a26970c7558f29581167679960de4c751e050b27be",
+      "size_bytes": 1811392,
+      "deleted_at": "2027-01-02T10:12:58.472Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/clean-flow/prefix.mp4",
+      "sha256": "693e23e2aa447353931d135141e3f4afb4ec0f6f826e3d446bb3f87877379964",
+      "size_bytes": 11333275,
+      "deleted_at": "2027-01-02T10:12:58.636Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/clean-flow/suffix.mp4",
+      "sha256": "679c54d80699f6eeceac115fbb75be229abea0614e43718aa637e7879e568eef",
+      "size_bytes": 44070097,
+      "deleted_at": "2027-01-02T10:12:58.813Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/clean-flow/test-head.mp4",
+      "sha256": "e91e9b8a2ca7ef92f4f1eba9ac1daff4a8580b666fda808cecc8c0dd5b9faff2",
+      "size_bytes": 913390,
+      "deleted_at": "2027-01-02T10:12:58.970Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/clean-flow/test-mid.mp4",
+      "sha256": "27009ade116847153d504a0b634b677a526fc6a794bf54a5b2ec6f33361bdd93",
+      "size_bytes": 1999299,
+      "deleted_at": "2027-01-02T10:12:59.129Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/clean-flow/test-out.mp4",
+      "sha256": "ccf854f2d50b64d3807d2653ffc23885f20bfe69eea694ab1329fc27712675e0",
+      "size_bytes": 4333285,
+      "deleted_at": "2027-01-02T10:12:59.289Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/clean-flow/test-tail.mp4",
+      "sha256": "8f3740479e29afca96c030eed6ef853f67abbcaa4f1679c8d7e7d6508fa3c41d",
+      "size_bytes": 1422286,
+      "deleted_at": "2027-01-02T10:12:59.450Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/materials-23/after.mkv",
+      "sha256": "3e7399810e3640d1e3e80d0e60d601181c629d00c6ce648e70e98d680dadf1cb",
+      "size_bytes": 312587777,
+      "deleted_at": "2027-01-02T10:12:59.766Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/materials-23/before.mkv",
+      "sha256": "b76fd2d4c4cd4617f388db74c0058ed0e19df0e3fd29f9e8f4ef41ab2ba6dc0d",
+      "size_bytes": 310695905,
+      "deleted_at": "2027-01-02T10:13:00.075Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/materials-23/c919.mp4",
+      "sha256": "7dbeb9a1739e6b551c523acd53585b8352f49ad904543e221cd4f1a6c37b2d7d",
+      "size_bytes": 6940970,
+      "deleted_at": "2027-01-02T10:13:00.264Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/materials-23/f35b.mp4",
+      "sha256": "8e5ac1eb254b81fa2e8c71294491c2779f0f51ee0378bd752998578f4114ea95",
+      "size_bytes": 2995535,
+      "deleted_at": "2027-01-02T10:13:00.455Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/materials-23/middle.mp4",
+      "sha256": "5ccf3ae971660ebe907e0732cd929486c5ecb42baa823c8083e5f97e976e13ab",
+      "size_bytes": 22984031,
+      "deleted_at": "2027-01-02T10:13:00.656Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/materials-23/prefix.mp4",
+      "sha256": "518979d130e73bdb954ab41f5586fea824a74fd0eb1633a0f3335b6a4c8826c9",
+      "size_bytes": 6569779,
+      "deleted_at": "2027-01-02T10:13:00.838Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/materials-23/suffix.mp4",
+      "sha256": "53cc8a9209be02ab7ff2e88d5892789328453a3ac82f7d78494ed965d9ef21fb",
+      "size_bytes": 18159118,
+      "deleted_at": "2027-01-02T10:13:01.017Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/materials-23/test-splice/c919.mp4",
+      "sha256": "2cd945d1b1d24d0d8465c5a13f2f16a7fba8b71a6f2314ff8d6c4bf8fac03290",
+      "size_bytes": 6574892,
+      "deleted_at": "2027-01-02T10:13:01.204Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/materials-23/test-splice/f35b.mp4",
+      "sha256": "1c8cac64616cf3a68bd2f5d321f6b3fabbdd70a37e2b60bdf224423c5a220bd6",
+      "size_bytes": 2928658,
+      "deleted_at": "2027-01-02T10:13:01.391Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/materials-23/test-splice/middle.mp4",
+      "sha256": "5ccf3ae971660ebe907e0732cd929486c5ecb42baa823c8083e5f97e976e13ab",
+      "size_bytes": 22984031,
+      "deleted_at": "2027-01-02T10:13:01.576Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/materials-23/test-splice/prefix.mp4",
+      "sha256": "518979d130e73bdb954ab41f5586fea824a74fd0eb1633a0f3335b6a4c8826c9",
+      "size_bytes": 6569779,
+      "deleted_at": "2027-01-02T10:13:01.751Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/materials-23/test-splice/suffix.mp4",
+      "sha256": "53cc8a9209be02ab7ff2e88d5892789328453a3ac82f7d78494ed965d9ef21fb",
+      "size_bytes": 18159118,
+      "deleted_at": "2027-01-02T10:13:01.936Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/materials-23/test-splice/trial.mp4",
+      "sha256": "5efa2b3762bb0b5b54bfa61f4dac478902a8665460c862903ef7c2129e72b0e9",
+      "size_bytes": 58699330,
+      "deleted_at": "2027-01-02T10:13:02.143Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/native-24/tests/check709-base.mp4",
+      "sha256": "80acb904862be2f418f3673194ef8036f59ef65bf147fcec08f4d01cdeae9b59",
+      "size_bytes": 7080,
+      "deleted_at": "2027-01-02T10:13:02.306Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/native-24/tests/check709-explicit.mp4",
+      "sha256": "f25a48ad0774260d831cdc803247e1d5de13ae7100515767d73eb0b4d455b677",
+      "size_bytes": 7099,
+      "deleted_at": "2027-01-02T10:13:02.481Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/native-24/tests/clock.mp4",
+      "sha256": "24b8cf20b51c3f7bf05f5d9fec9643db3256f3816a51cee63b0aecd6ad6a24ec",
+      "size_bytes": 1663886,
+      "deleted_at": "2027-01-02T10:13:02.700Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/native-24/tests/oneSecondTags.mp4",
+      "sha256": "79e9f13cd638fac3eda2a8f9805d58badded8c1775d93c68b4eec62b1787a3ad",
+      "size_bytes": 7360718,
+      "deleted_at": "2027-01-02T10:13:02.897Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/native-24/tests/stress.mp4",
+      "sha256": "8718ee5162fa425a7184923624ebcaf6526ab6d1eba7054ef8a205c495718703",
+      "size_bytes": 17470907,
+      "deleted_at": "2027-01-02T10:13:03.086Z"
+    },
+    {
+      "type": "temporary-raw-frames",
+      "path": ".cache/aircraft-atlas/native-24/tests/check709.rgba",
+      "sha256": "20d1bc15edd78bc4c3aac3852168afaa459ff1c9e615aa295c62f3e6bcc874fa",
+      "size_bytes": 460800,
+      "deleted_at": "2027-01-02T10:13:03.267Z"
+    },
+    {
+      "type": "temporary-raw-frames",
+      "path": ".cache/aircraft-atlas/native-24/read-B1rmou/luma.y",
+      "sha256": "282d5fc8b0efb9c8ea44fb23f1e2e941fc86027efcdb9e186085c53446c7d56a",
+      "size_bytes": 484144128,
+      "deleted_at": "2027-01-02T10:13:03.646Z"
+    },
+    {
+      "type": "temporary-raw-frames",
+      "path": ".cache/aircraft-atlas/native-24/read-B1rmou/rail.rgb",
+      "sha256": "a9f43c0ddaf76560a83eeb982b0b2949d1ed3576fb46ad72da88b0ab1c4c47bc",
+      "size_bytes": 44127720,
+      "deleted_at": "2027-01-02T10:13:03.845Z"
+    },
+    {
+      "type": "temporary-raw-frames",
+      "path": ".cache/aircraft-atlas/native-24/test-read-8ggr0l/luma.y",
+      "sha256": "3e667953a128ca145884f70575d4bd77c38187b20f7d21319c5ffdad528c207d",
+      "size_bytes": 15925248,
+      "deleted_at": "2027-01-02T10:13:04.035Z"
+    },
+    {
+      "type": "temporary-raw-frames",
+      "path": ".cache/aircraft-atlas/native-24/test-read-8ggr0l/rail.rgb",
+      "sha256": "6548be7d313cf41ceb7a519aa21479eb2e02452ecced24b6c568ea791123caf3",
+      "size_bytes": 1451520,
+      "deleted_at": "2027-01-02T10:13:04.208Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/sky/mux-2.mp4",
+      "sha256": "da328811c22934c77421082658d6579785ff2f241f038d7a1abd540c7bf35598",
+      "size_bytes": 1564635,
+      "deleted_at": "2027-01-02T10:13:04.379Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/sky/mux-3.mp4",
+      "sha256": "72fa9d0993e69d75c7c1e7c152a37ea400f93be161d56cab63ebfd78fb143ffc",
+      "size_bytes": 1565554,
+      "deleted_at": "2027-01-02T10:13:04.550Z"
+    },
+    {
+      "type": "temporary-video",
+      "path": ".cache/aircraft-atlas/sky/mux-check.mp4",
+      "sha256": "3fa463d420e92cec223992fc2883cd6794758b4f9f40de87e270ab92be517a9f",
+      "size_bytes": 1564717,
+      "deleted_at": "2027-01-02T10:13:04.724Z"
+    }
+  ],
+  "totals_by_type": {
+    "first-mux": {
+      "files": 1,
+      "size_bytes": 446603546
+    },
+    "superseded-720p-preview": {
+      "files": 4,
+      "size_bytes": 235892962
+    },
+    "temporary-raw-frames": {
+      "files": 5,
+      "size_bytes": 546109416
+    },
+    "temporary-video": {
+      "files": 28,
+      "size_bytes": 893936543
+    }
+  },
+  "removed_count": 38,
+  "removed_size_bytes": 2122542467,
+  "first_mux_proof": {
+    "metadata": "projects/aircraft-atlas/versions/v002.4/provenance/first-mux-metadata.json",
+    "sha256": "d35ef46c3a5ebcfc90753cdec028d67835c33425907f1f07c8377937459070c7",
+    "method": "Identical mdat payload. Recheck both file hashes via versions/v002.4/provenance/verify-first-mux.mjs."
+  },
+  "dependency_note": "v002.2 和 v002.3 的旧拼接依赖上一版 720p 影片。4K 成片和三份对比视频可以直接播放。历史双文件封装校验改用只读元数据核对。"
+}

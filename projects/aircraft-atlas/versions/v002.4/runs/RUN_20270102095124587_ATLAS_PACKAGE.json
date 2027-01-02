@@ -1,0 +1,584 @@
+{
+  "id": "RUN_20270102095124587_ATLAS_PACKAGE",
+  "project_id": "AIRCRAFT_ATLAS",
+  "version": "v002.4",
+  "variant": "main",
+  "purpose": "full-render",
+  "status": "failed",
+  "started_at": "2027-01-02T09:33:24.333Z",
+  "inputs": {
+    "audio": {
+      "source_id": "AIRCRAFT_ATLAS_MUSIC_V001",
+      "path": "sources/audio/AIRCRAFT_ATLAS_MUSIC_v001.m4a",
+      "sha256": "907c858fe988ef9ad33a4a0172f4db9d38fa2ecb138dbcf4f2ffd098373704c3"
+    },
+    "aircraft_1": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_01_V001",
+      "path": "sources/models/north-american-p-51d_v001.glb",
+      "sha256": "d1f51bddf5605bf8d99ddd0e07f07e6f0bcf6db6e6695b497f03a199a762cbf2"
+    },
+    "aircraft_2": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_02_V001",
+      "path": "sources/models/comac-c919_v001.glb",
+      "sha256": "ff23f5b359fc849e9a4a7af5b651f55b3b1ac2ae86fdfc0d29dc7c650f75cc22"
+    },
+    "aircraft_3": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_03_V001",
+      "path": "sources/models/boeing-787-9_v001.glb",
+      "sha256": "8f10da3842dd622859e29e3e7f786aa10db03d860e1c4931d270b825ceda686b"
+    },
+    "aircraft_4": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_04_V001",
+      "path": "sources/models/airbus-a350-1000_v001.glb",
+      "sha256": "650e184f73e3b7e9b0ddcf7fcb9a9547a59170ef8ef2c150f56ac29d1af09421"
+    },
+    "aircraft_5": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_05_V001",
+      "path": "sources/models/boeing-747-8i_v001.glb",
+      "sha256": "50582c7443ef0e1362d35c7064a8e511303ba701a28640ba34551abe85e3e9d3"
+    },
+    "aircraft_6": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_06_V001",
+      "path": "sources/models/airbus-a380-800_v001.glb",
+      "sha256": "01faf7c75bce3f089ba3af1b2d8604daee5ebbcdb88951fcaa19e914bbd442fa"
+    },
+    "aircraft_7": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_07_V001",
+      "path": "sources/models/airbus-belugaxl_v001.glb",
+      "sha256": "459569a2a3aa3701c17c32bdaca64572a5e844db54f75031796f2323054ef57b"
+    },
+    "aircraft_8": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_08_V001",
+      "path": "sources/models/antonov-an-225_v001.glb",
+      "sha256": "e5fa76d6868ebec5442b6cb704e1b8e7f1859a34538e0bbacca0af75cc13d726"
+    },
+    "aircraft_9": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_09_V001",
+      "path": "sources/models/xian-y-20_v001.glb",
+      "sha256": "24137fbbea66be6d137d7d38429e9106f4f022a48ea5962706ee13535c0e5771"
+    },
+    "aircraft_10": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_10_V001",
+      "path": "sources/models/avic-ag600_v001.glb",
+      "sha256": "a93428a3a77c5d4668feccd56d78e0f8a7d14e44e0649e7d724a32ca13070a6f"
+    },
+    "aircraft_11": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_11_V001",
+      "path": "sources/models/bell-boeing-v-22_v001.glb",
+      "sha256": "14626f3bada2b2c5dd331f2aea0cc7ad481cf80a4bc876aec46e297bdae572a9"
+    },
+    "aircraft_12": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_12_V001",
+      "path": "sources/models/lockheed-f-35b_v001.glb",
+      "sha256": "8722afde61b5ad0fc40748f5cf2793364e1b63f6a209134d1ac51276bfbf8f42"
+    },
+    "aircraft_13": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_13_V001",
+      "path": "sources/models/lockheed-f-22a_v001.glb",
+      "sha256": "a20de5e62ae32ec36dc55abac8a06f84405b4495d79af15c96cd03aebd64b10f"
+    },
+    "aircraft_14": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_14_V001",
+      "path": "sources/models/sukhoi-su-57_v001.glb",
+      "sha256": "f9708e0050d80f79c3137ceb6f6914d05915ea995140fbc5b70ea97556cc1ac5"
+    },
+    "aircraft_15": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_15_V001",
+      "path": "sources/models/shenyang-j-35a_v001.glb",
+      "sha256": "8b94fdeace2b2c3b054b129817aa49f7324614a7b8ac3b82fb3ff3dec1fd6eea"
+    },
+    "aircraft_16": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_16_V001",
+      "path": "sources/models/chengdu-j-20_v001.glb",
+      "sha256": "026e1f25e730c7bd759ceaf322e7babd634601d7d6704f13f7f473e37b255860"
+    },
+    "aircraft_17": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_17_V001",
+      "path": "sources/models/grumman-f-14d_v001.glb",
+      "sha256": "ca111ed610055c9f1e6c92f9abc51bd4a4086a2d10615e8aac86e3c07d30e18c"
+    },
+    "aircraft_18": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_18_V001",
+      "path": "sources/models/concorde_v001.glb",
+      "sha256": "25dbd023e053e7d1ae72bb10defa36c83ed831d80ac991d0f5c7f73bdebc6335"
+    },
+    "aircraft_19": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_19_V001",
+      "path": "sources/models/lockheed-sr-71a_v001.glb",
+      "sha256": "adf44693257529465f0a7d2af7674179809cb2bdd92aab71420904128cf1af32"
+    },
+    "aircraft_20": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_20_V001",
+      "path": "sources/models/northrop-b-2a_v001.glb",
+      "sha256": "f2bd7eae667cdc901911f9b76d6d607e3c8872ec693d195a9ae5a2f3a6504367"
+    }
+  },
+  "audio_sha256": "907c858fe988ef9ad33a4a0172f4db9d38fa2ecb138dbcf4f2ffd098373704c3",
+  "audio_packet_hash": "SHA256=5c1f7250dcd7bc7f01c99c5e06f59deb665f7e2e0ebbe4a2777e237452c345f9",
+  "renderer_sha256": "59f0ddaa65d61595bc8bba53f89d9f2365674651c1b1cbfdc18f0bf8f8483799",
+  "renderer_files": {
+    "production/export.mjs": "59f0ddaa65d61595bc8bba53f89d9f2365674651c1b1cbfdc18f0bf8f8483799"
+  },
+  "data_hashes": {
+    "inventory": "367b48ba2f666c857a71c4b18f9083d51943b7ed6f3dbc79917e06f123ff9661",
+    "storyboard": "e0121a8e61a53a441fe15231fde0c3ae400215d54b8906844df30cc3a192730b",
+    "beats": "55181fa859d28d568c12ff255dd4764d35063697aa230ac060d49534582e2680",
+    "features": "d1017ad5c9217f9888ec90bd89b5cdd486717334a0117c95fd5d040e97ae9365",
+    "materials": "29e7ca2ff43dd29d7cc367b38e6eef64c1a957095597d9439f32f7a4409ac15d",
+    "production_metalexposure_h": "4cff0145319379a0e1d4d55b4d2defd1af04224bb9c439837de3b212879e3586",
+    "production_metalguides_metal": "8afdd045d1abb51af222b862d1aa9a822b220318648e163b0abe6ef65df5d142",
+    "production_metalhistory_h": "c6086a4f9244e74dc50635602b4477c260ab8cf2fd05b2334e9e4e0f12964aa1",
+    "production_metalshutter_metal": "238e121f94fa28be0f9a40107518c2c46309b9a6a9f21396cf9464ad4c176069",
+    "production_airfield_metal": "3918e926e304fe28e1f3bf55c2b783fc69cf153119c84a96339656bc2e46840b",
+    "production_atlas_mm": "6c073f0c38a1efe84cdf604b3211a007d903c0c93a86b8938207fd48ff676a5f",
+    "production_audit_mjs": "40f3e7da50cf14ed9efcc4e62307fb6a3bd080d45b113637f1dfcb5263fe0be1",
+    "production_build_sh": "f593a4afecee290e437128e99d73b9cfa95921686ec8f363c4c8f2d4c4c3f3e3",
+    "production_flow_mjs": "87c4e3ee81a760bc4c82109cb27ab29ff0eb16fb00afca83c9a0418bdb8936a2",
+    "production_lens_mjs": "6cc166411674e688cd515f49220c6f088a5363596038913097ecd0c5fb7acd84",
+    "production_playback_swift": "1a09b83e865982ffe82656857b6697ce3911c4edf4d22395cfe0dfad357ff19e",
+    "production_prepare_mjs": "534cdda2b7994badb013fe8610c1975f1082dfd062d2c1a4eaf680c07ca8dff5",
+    "production_rig_mjs": "87a4dfae2f5031257c38370eb0df461ba823ca0773d8d144ec649019bd729d55",
+    "production_score_mjs": "e01f4bce5c9950f14a9aea5e5b2e0159c11f25f9c1d0b2b61ba0a2c82e108a1f",
+    "production_stream_metal": "b52af38924a987d740e7b4cb1b853d51fd8a47f037a9ebb7b248f49c0511e82c",
+    "production_surface_metal": "64e44f0aacb6967fbc89e8025cc11fcf0aac891e30e14471b7de6b1d56dc6831",
+    "production_type_h": "a0d9aba733c1fe41b2ab21f173b91e18d66c5059aa7828f584bd1caecfcf1790",
+    "production_weather_metal": "af1b3dedbbd2e5acf38ad764ac1a518e3b4ed59f8dcbffbfd044fc5bc41a50a4",
+    "production_world_metal": "22c0ff3f50cca798de458e6e385c251d85f9a46ccdbca48eb18d948e2a82fc85"
+  },
+  "treatment_sha256": "02c7c66b8a11cd5c5e5f9b047d43ee0b19b15f9c61e228cf468388df28937340",
+  "settings": {
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "duration_seconds": 97.268163,
+    "target_frames": 5837,
+    "profile": "production",
+    "render_mode": "fast",
+    "sampling": {
+      "mode": "fixed",
+      "samples": 1,
+      "shutter": 0.4
+    },
+    "spatial_msaa": 4,
+    "seed": 147,
+    "audio": "Full AAC packet copy",
+    "video": "H.264 High 5.2 / BT.709 / 4:2:0",
+    "native_metalfx": true,
+    "temporal_upscaling": false,
+    "ray_tracing": true
+  },
+  "request": [
+    "以天空为主，保留停机坪。去掉铜色背景，参考 SpaceX 最后一期的画面及拆解效果，独立放在 projects 下。",
+    "沿用上一部视频的配乐。",
+    "整体的节奏可以比 SpaceX 那一期稍微放缓一些些。",
+    "把每架飞机的辨识特征放得更大，让观众一眼看到。先看调整后的样片。",
+    "加上发动机气流，特别是涡扇和 F-35B 向下喷流，让观众看明白方向。",
+    "特点优先、型号小字。主屏幕用可见的具体特点，去掉目录里介绍展示手法的词。",
+    "最终版式以本次补充为准。下面的目录栏仍然和原来一样，可以看到所有机型，方便前后滑。特点放在主画面，例如左上角。",
+    "进气排气字不要写上去。保留流线和动态箭头，去掉这两处文字、底板、引线和锚点。",
+    "先升级视频渲染器，把 Blender 里面已经有的材质效果都用上，先拿 C919 和 F35 做个前后对比给我看一下。",
+    "现在全面升级，升级完以后直接出 4K 60帧版本。记住用快速版光追渲染。"
+  ],
+  "method": "原生 3840 × 2160，60 fps。全部 20 架从登记的 GLB 提取材质与网格。Metal 硬件光追、分层高光、玻璃透视、天空和机体动态反射、自发光。fast 单次中心求值、4× 空间 MSAA、同分辨率 MetalFX 时序降噪和 0.40 帧运动矢量快门。原 AAC 完整复制。",
+  "model": "3D Studio · 20 架外观重建模型，未调用生成模型",
+  "tools": {
+    "node": "v25.8.2",
+    "three": "0.186.1",
+    "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+    "macOS": "27.3",
+    "gpu": "Apple M5 Pro",
+    "clang": "Apple clang version 21.0.0 (clang-2100.5.3.3)",
+    "sdk": "27.3"
+  },
+  "rights": {
+    "status": "TBD"
+  },
+  "outputs": [],
+  "command": "node runs/finalize-colour.mjs --finalize",
+  "pipe": "ATLAS_TIMINGS=\"$8\" \"$1/atlas\" \"$1\" \"$2\" film 2>>\"$3\" |\n ffmpeg -nostdin -hide_banner -loglevel error -xerror -n -f rawvideo -pixel_format rgba -video_size 3840x2160 -framerate 60 -i pipe:0 \\\n -i \"$5\" -f ffmetadata -i \"$6\" -map 0:v:0 -map 1:a:0 -map_metadata 2 -map_chapters 2 \\\n -vf \"scale=out_color_matrix=bt709:out_range=tv,format=yuv420p\" -c:v libx264 -profile:v high -level:v 5.2 -preset fast -crf 15 \\\n -colorspace bt709 -color_primaries bt709 -color_trc bt709 -video_track_timescale 90000 \\\n -force_key_frames \"$7\" -c:a copy -movflags +faststart \"$4\" 2>>\"$3\"",
+  "chapters": [
+    {
+      "title": "四叶螺旋桨 · P-51D 野马",
+      "frame": 0,
+      "end": 533
+    },
+    {
+      "title": "18片弯掠扇叶 · C919",
+      "frame": 533,
+      "end": 1109
+    },
+    {
+      "title": "锯齿形短舱后缘 · 787-9",
+      "frame": 1109,
+      "end": 1373
+    },
+    {
+      "title": "黑色风挡边框 · A350-1000",
+      "frame": 1373,
+      "end": 1757
+    },
+    {
+      "title": "前段双层客舱 · 747-8I",
+      "frame": 1757,
+      "end": 1949
+    },
+    {
+      "title": "全长双层客舱 · A380-800",
+      "frame": 1949,
+      "end": 2189
+    },
+    {
+      "title": "上翻式货舱门 · 白鲸 XL",
+      "frame": 2189,
+      "end": 2429
+    },
+    {
+      "title": "六台发动机 · 安-225 梦想号",
+      "frame": 2429,
+      "end": 2789
+    },
+    {
+      "title": "尾部装卸平台 · 运-20A 鲲鹏",
+      "frame": 2789,
+      "end": 3029
+    },
+    {
+      "title": "船形机腹 · AG600M 鲲龙",
+      "frame": 3029,
+      "end": 3293
+    },
+    {
+      "title": "倾转旋翼 · MV-22B 鱼鹰",
+      "frame": 3293,
+      "end": 3485
+    },
+    {
+      "title": "升力风扇与转向喷口 · F-35B",
+      "frame": 3485,
+      "end": 3773
+    },
+    {
+      "title": "矩形双喷口 · F-22A 猛禽",
+      "frame": 3773,
+      "end": 3941
+    },
+    {
+      "title": "圆形双喷口 · 苏-57",
+      "frame": 3941,
+      "end": 4133
+    },
+    {
+      "title": "外倾双垂尾 · 歼-35A",
+      "frame": 4133,
+      "end": 4254
+    },
+    {
+      "title": "主翼前的鸭翼 · 歼-20",
+      "frame": 4254,
+      "end": 4661
+    },
+    {
+      "title": "主翼可后掠 · F-14D 雄猫",
+      "frame": 4661,
+      "end": 4901
+    },
+    {
+      "title": "可下垂的机鼻 · 协和式客机",
+      "frame": 4901,
+      "end": 5141
+    },
+    {
+      "title": "内倾双垂尾 · SR-71A 黑鸟",
+      "frame": 5141,
+      "end": 5285
+    },
+    {
+      "title": "无尾飞翼 · B-2A 幽灵",
+      "frame": 5285,
+      "end": 5453
+    },
+    {
+      "title": "翼展 88.40 米与 11.28 米 · 安-225 和 P-51D",
+      "frame": 5453,
+      "end": 5837
+    }
+  ],
+  "keyframes": [
+    0,
+    77,
+    149,
+    437,
+    533,
+    629,
+    749,
+    821,
+    917,
+    1109,
+    1205,
+    1373,
+    1493,
+    1757,
+    1877,
+    1949,
+    2069,
+    2189,
+    2429,
+    2597,
+    2789,
+    2957,
+    3029,
+    3173,
+    3293,
+    3485,
+    3606,
+    3773,
+    3845,
+    3941,
+    4060,
+    4133,
+    4254,
+    4373,
+    4589,
+    4661,
+    4733,
+    4901,
+    4997,
+    5141,
+    5213,
+    5285,
+    5357,
+    5453,
+    5692
+  ],
+  "timing": {
+    "path": "runs/timing.csv",
+    "wall": "GPU submission and readback up to CPU ownership, before pipe write",
+    "sha256": "9aca3702060da2c3da4ec222723a3f4d5ee73bafcfb8d6078b62877c066cc4ff",
+    "size_bytes": 172188
+  },
+  "preparation": [
+    "node production/prepare.mjs",
+    "node production/audit.mjs",
+    "node production/lens.mjs",
+    "sh production/build.sh"
+  ],
+  "binary_sha256": "e27de2d500ec77fc3fbd8bdde4713efec8d7ccce7c86c16427ba4fb96c487fb5",
+  "shots_sha256": "a8acd55869ed766dc7f7352c119204dc2e7157a9fb43459df389d1fd7630d108",
+  "prepared": {
+    "film0.motion": "78991173bbe8bb151fe0e068cfd0febd838474786eb4f8db43b86c4897e2cc12",
+    "film0.motion.air": "4e433705bf7c93081101d6cc7075d37a1baa72ce4d33269ef24ab4b8deb4d955",
+    "1-air-none.pack": "431aac07a4d46726ab3e83c8f53e9d8d08c1d4bbb88c4c1afab00076443cd566",
+    "1.vertices": "fa6b7ea40eece687ebb20dbb21f0af40156e7c6b77d94d43d9b4fcc178d90961",
+    "film1.motion": "5ffa83eb12571818fc1905f7affe07d35115bd0dc0d52f21261a223564a05c9c",
+    "film1.motion.air": "af6d518b0bac1713ca04f5371814ff1c9c2d60bd30f679c1e4df3e3750861d44",
+    "film2.motion": "f5a19e1e52875bacd66ba1997920362c07a8ace7f093cadaf9ccd55fbdc68426",
+    "film2.motion.air": "90a7a5ffbdc4a0f7ab0e30fa27623ec15920b9bd45fd7a8eceb2855e3a936586",
+    "1-air-burst.pack": "6afdc5c8556abacb3705c370d460ac31213244ee1007558194d9f853cb80c166",
+    "film3.motion": "2a2a773b7b60c1a53fd8ab1405ee074bd545ad223658c4cdbaf0a42a77ecc882",
+    "film3.motion.air": "44072a703140dac649c90550cb4a05b09c0f6c865a9df8f9f48733081e611ef7",
+    "film4.motion": "b4cbf779c3f55517a36da2b1bde4ff7af36d503dcef75f7cd170f9ad8e27c61b",
+    "film4.motion.air": "5479dec2ccffe59e65b069d4f91cbdd26d9b3df9e73278c164ce30f118061cb2",
+    "2-fan-none.pack": "b6af4a5d91d8caa57bb376d5e2589940709ef01b29a1401b9ef588f5075af525",
+    "2.vertices": "e97865161518268161ce5b3be19ab8cb4984b4ad04701df15bc586e3257105a7",
+    "film5.motion": "658514c1e958a5e5f60c6145fedf40769afa7327542e39074e644beef175e301",
+    "film5.motion.air": "f04a98f6d9294ae7b7b8bde4c6ac1da6f6677fb9a0a64210d8f7c3c1eaf7a653",
+    "2-fan-burst.pack": "7700312aec97c4d8ac66111fccf4e6b602f0d9ecade977b3919ccbf4aaaa9391",
+    "film6.motion": "3be6914973edb238861373533da5767b0ce7472b324a3a1f0d65c0f1dd39c7e9",
+    "film6.motion.air": "39a732513c237419665d6f93424831508f73cffa67c1d945959f4cd9b31d5c50",
+    "film7.motion": "63683e7ee096c6a93c5b3b295fdf0c131376affda12f6dd6c2db7df8295443f1",
+    "film7.motion.air": "d124c194edc5372313d446744125ab7c151586d95fafa611a2b02e25ed1bf5d1",
+    "film8.motion": "74a229ac37b8b6649c670eab2c85571f8eb7727b886ff6bea8e8f4b7b3945e84",
+    "film8.motion.air": "0c584cd5f8e1da4ce79bb4b388c57ab4dbb9533a4d7c7d6cece350b0123e8a06",
+    "2-air-none.pack": "3b1f87f0d6569ec8dfe51c80da1fce814093a4c03dfec2b4e5231ccff88702d8",
+    "film9.motion": "beef7620483fdb713a51aada5806a5a71d81531c7f3a03af99925f8b8bb20aa1",
+    "film9.motion.air": "c4620075f206bb7e879546576f0c872f59f189d7d92a019a2ffa3b6df8601dcf",
+    "3-air-none.pack": "971da5e120e5fc29d6cc3cf1e198f9a85f67618033eceec8fea3e0b455f5304d",
+    "3.vertices": "d6b3bc302801e4412a25ab0f41c5b36f4bc20c09fd6bd05711dae11483200d05",
+    "film10.motion": "f2f7bdcec14231cc728572ced7312c788b9af7362dca1b395ba20a40f6e40a4e",
+    "film10.motion.air": "9ee008e9522d4a4067ce1619fc7b4e666cb1bd4a549f25dd6b80c1591123ded3",
+    "film11.motion": "a7051fad2ad519aaa7c0d14f488ad2d06386d93b0cfb2063b9b40bd34b834530",
+    "film11.motion.air": "f04a98f6d9294ae7b7b8bde4c6ac1da6f6677fb9a0a64210d8f7c3c1eaf7a653",
+    "4-air-none.pack": "6f2c88324351b268bf129ad00bc542522d9cf49a1e94fa286ab7600b44cb610c",
+    "4.vertices": "9b1bcf412f81b21341b2c2b061c8eac4ad6a4af2efec5f9cf1dcb642242f4dd6",
+    "film12.motion": "9e849b42f85802e84af51f934ba91288c122f3d9d2fa372ede67122df6529374",
+    "film12.motion.air": "32c8dbe08db229315e0fcaa11abf53aa61b552fb8efd97e582b9d030c556d357",
+    "4-air-burst.pack": "88f331c41af5f36f179317b24ac1b0644177dcd20e00c418ab11aa3e1d426c19",
+    "film13.motion": "86dee1ebae0752bda6ea0a3af3870ec5f5a1bc7dea22fa3ad91be8f00b2bf9d6",
+    "film13.motion.air": "f37ec27df6bc1c03aca2f2218493e08d15e385b4579b80633e730d8d88fdea5d",
+    "5-air-none.pack": "2c04ea4879df1a1c16ee77bf2eb8712c1e744f613b6d33f17b081890c4273d60",
+    "5.vertices": "7c0d1afa7e519a09ebf6ad2b32cb993c79f4b3947144842d0ed315e4bd65501e",
+    "film14.motion": "bfa2172cdad7d25b7976e33067e3a826a0adc6820e9c58d1c84da5971abf7a25",
+    "film14.motion.air": "39a732513c237419665d6f93424831508f73cffa67c1d945959f4cd9b31d5c50",
+    "film15.motion": "8eaa091afbed7e960aeb8f5eb12487bd74d22b4101a891e828e6a7cb6532f69c",
+    "film15.motion.air": "f04a98f6d9294ae7b7b8bde4c6ac1da6f6677fb9a0a64210d8f7c3c1eaf7a653",
+    "6-air-none.pack": "5d61f0d79c7beb9da9a2d28aa28d2b7e61fc98e89408a09f4a4962f31edc2e48",
+    "6.vertices": "2c2592d18e5dc20e8491b9df93e938b7125788ff52a219a23b38881e77378006",
+    "film16.motion": "fc1dc7e1e15f37f3d87bca08d6a9dc3fdef7a918203bf592502d1ef4049b912e",
+    "film16.motion.air": "0b0ce0d449a2e5598f3b245afa07e20b9b11715de279dde92a3d44442a14d22f",
+    "film17.motion": "7daf54daa4e93e8205f3a5bc70e10d3c3a38da8a7af01fc3b06d83863df426f4",
+    "film17.motion.air": "74452cbe2dfc55ab8f2857568206c0bdc87ab5e9a914447aca5878b495af1d7f",
+    "7-ground-whale.pack": "ad70a88a1512ff77b159125625d9bd65acc1d833738c293c6fd8125208d70ab5",
+    "7.vertices": "445faecbba4f62329c6a78a1f3a73c586f1c90c077613f59790adbbe982685b0",
+    "film18.motion": "9d33ccf743aec240fdfacdef86bc6450ac97970f2a4f7307a5ad77fc66f93090",
+    "film18.motion.air": "a820232bfd0d627e10fd383c679055bfa9b7882d8c6cc96e183aeee5abeff932",
+    "8-air-burst.pack": "1aa8391081d4804d50cf89a31053e9182c5a076be5641728a6713f3becdf0e1f",
+    "8.vertices": "8e019b153dbfa06b91a14c40633136fa4218dd3c31035002024d7bf41901b8ca",
+    "film19.motion": "3b19de117e8a9ba49c88a98c42e941bf4cb4c480c767441060cfc5e260343eb1",
+    "film19.motion.air": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773",
+    "8-ground-open.pack": "c2de842680063ab25c5c2d1984aa5bd574e7d25e67250a0748db3e8ad683fb22",
+    "film20.motion": "2db6d11c38c81e383b6b83a61ddea1c502d2d24200e233a4811838378a642009",
+    "film20.motion.air": "a820232bfd0d627e10fd383c679055bfa9b7882d8c6cc96e183aeee5abeff932",
+    "9-ground-ramp.pack": "fb8de942582e5f28a246658f5ad07a46f8a38be2c3f5fab92995c86aefc712be",
+    "9.vertices": "1e2b982f3d88ea5a0a45b2603a6ece827702d62a46ed1ac9216df44d44e9d3fc",
+    "film21.motion": "72a4374463d7cbbff75dfdf67d243091299ee59164201bb1bf56b6097c880a04",
+    "film21.motion.air": "39a732513c237419665d6f93424831508f73cffa67c1d945959f4cd9b31d5c50",
+    "film22.motion": "799f79875233c286ece285aec96bf7e6563b7c31bc5b9723e56f0297c0de781d",
+    "film22.motion.air": "223f1432cbcf660e7560b5dd36c4bf0c90b7a7ac0753d4a7d1123691699476dc",
+    "10-air-water.pack": "777c9304459ff5628cf0ca35b8eb04448d3bec11b3a24331d76004cb129dbdbe",
+    "10.vertices": "a5bfb4e9c43cc3c9dcc7482bcbcf5249e9559eedbc4159a944c550eba8044cb0",
+    "film23.motion": "852ecabb686f428f130d074692f602dccc62ad1b0679def52fdc8881c7ef9992",
+    "film23.motion.air": "f04a98f6d9294ae7b7b8bde4c6ac1da6f6677fb9a0a64210d8f7c3c1eaf7a653",
+    "film24.motion": "4432d9de8bddc1987fc6867f1465ec7284cfe41f966a7eebfd44fd634de4e20c",
+    "film24.motion.air": "ed7d2780f7a4ab1f4950a6844b5f911e93c6077383e63b047a0e8243ca9d5127",
+    "11-air-osprey.pack": "08e43de18b5c17649c860b05b903216033ba3675b3acd99669253710b9f072e1",
+    "11.vertices": "1962c5e7ef8847593a1ef146e1b4f31e9abf01338112c4db6773a97e296f8a9a",
+    "film25.motion": "a96d9764db7c40ac575d66b0212476b4089512e8ee7e60ab374b18ba976d48e7",
+    "film25.motion.air": "04013a09df27b348e91ecd3d820eddc4acfd0ccd85c0d53f458bb20ab30f02c7",
+    "12-air-lift.pack": "0cebe14cec0bcbaa3363663ea385218c51630e5c7b44433625b7d2b92ea30585",
+    "12.vertices": "bfab822448ae155cd76fc1bb1c1648f98ec072949fdcf77e26ca98320e5fa907",
+    "film26.motion": "7a491a32e0f9c675dfe5e170ebd261649e38ec8c8fdfb7327d8b64c7f019a95b",
+    "film26.motion.air": "e90426c8d783786549762aa37100d7323af56b7d7cc4201a3c2748f6d6701667",
+    "film27.motion": "f41914eec9d8bbc73698b7a0f44f5b97f288f6ef8aed3fafecfbcd3bce4a2aea",
+    "film27.motion.air": "39a732513c237419665d6f93424831508f73cffa67c1d945959f4cd9b31d5c50",
+    "13-air-nozzle.pack": "02b5ac2278785574bb56a52e30b25db006df9a0ca62d7f325acf671778bc81e6",
+    "13.vertices": "b581862b9deacab91f53424fc572a2856b615463351a35bbecdde19e10f18b9d",
+    "film28.motion": "2cadfa4cc3d9c98dc114fac91ee267ca8f92c6427dad2a5864ee99c94d57e448",
+    "film28.motion.air": "46c5b4d8c8ab5894330d87a02457de892f7ad0e4dd97114a67e27be0f69dce39",
+    "13-air-none.pack": "8537b2923f76bedd5333a7db9adac1e2be15fef15878a2234373a668a1108edc",
+    "film29.motion": "64ec15402ddb7eee4a637fa9964ac007f65480b88a207fe0387ad281c1831cff",
+    "film29.motion.air": "3f83e9a9ff30b147be711885f5537b381381f5f7836cde0da8366eae65578595",
+    "14-air-burst.pack": "98198abf13841501534cd81ceed97c044c93346336bd4583ecc334b5b84ec9c3",
+    "14.vertices": "f81a6f7c2e80a5675bc2c64ab1da1be25ea7d87adaf73a399ec9a02fe51a4780",
+    "film30.motion": "a0348f36a1422545db1d353e65f2a658d319c6aa4720c7cd2300ad642ae3e8fa",
+    "film30.motion.air": "a7bef8d5340a0e9801d1e0181daa3788ab9c0627ac989a66a99a557d4bb3ee3a",
+    "14-air-none.pack": "2b3bba0d4d4709d17ffb019c6c15c42be2dc3953d973613409aa309dcacc5dd6",
+    "film31.motion": "49973c4602c5a5bf35c2ac411bc7ecd8a44c150a5e36cb5196e3e8a5e90a387b",
+    "film31.motion.air": "44791e323249b7a22e8f41aae028e04f3efc42c19a35eb158f8c5494e0b8a3bf",
+    "15-air-none.pack": "14d54fcdc5ce91d254fa676a395b37bf35131cceed6bc540fd1622263e1f1e13",
+    "15.vertices": "eb6165b119aa98cdc56a3d2d03a10cb63b37407d856d0ef64e8d5fe1440f0a8f",
+    "film32.motion": "b58edce3f521746406054f805ad632ffca1293f944a53c24bad40561ff83afb7",
+    "film32.motion.air": "3f83e9a9ff30b147be711885f5537b381381f5f7836cde0da8366eae65578595",
+    "16-air-pitch.pack": "5c6f19e87eb09431ae03d52b47936180670604dbecf1b9480025b78dea0a9680",
+    "16.vertices": "3c1c02c5e9a93eb3d4428f4b23354cb22c30e10d8a3eaf261418f1cbc3cde082",
+    "film33.motion": "ad0b86b85ca7863c25bc875e68e1905db28d6e1a5cb3ce3a461d9a239c85c909",
+    "film33.motion.air": "cfc6436a3aa426d20d135e40160ca958f85d56a392e73b28145e270a4d8bae9f",
+    "16-air-burst.pack": "e03bf2571d32182566bf76ddee5b591dbdfc27ec335a5219436fc11d3924be70",
+    "film34.motion": "a5fa3dab923ee9b3e6d1b578de9c467b73a477199005d2f7f8321f1bfe03ecc2",
+    "film34.motion.air": "96a05f43e1b59ebaf5804376b1f5e36729f374166446a4be83f976419224a210",
+    "16-air-none.pack": "8997996e2de6efe0f1a3ea188e6ddaaa6ee3c5960fbe7711880e5271402f09b5",
+    "film35.motion": "4f8ee5169d305b409b0abd75ee03e909c2eee86242dd86223dda1c7c77c96e85",
+    "film35.motion.air": "b12a7914b858173646483629515ea9f71fdb793648a0f4bb6e068427a560ad7f",
+    "17-air-none.pack": "65606dbdf90c47df1b6df19d446712b227bacba93acb78126697f1f7a7393a66",
+    "17.vertices": "e11890563af91f98f48a18fd3dbde63fb62da411a18ea1bf189e0a0ed614456e",
+    "film36.motion": "4fa9c1508bc2aa468520adaaf3729920c023be5742f801cdf6ca91f9161802ea",
+    "film36.motion.air": "a820232bfd0d627e10fd383c679055bfa9b7882d8c6cc96e183aeee5abeff932",
+    "17-ground-sweep.pack": "9adf7ecb35383db4e0211b6b6dfb31192e50676c0b16317d556da58a36addb0b",
+    "film37.motion": "ab90f23f2e84d200a0a73079da55013d0f99e5475c1926a20ac0d6ecda9635a2",
+    "film37.motion.air": "d566304b91b7d0a870afddd096af2ad2dbe66924f287675b47d3584a130baa91",
+    "18-air-none.pack": "9f49e7602d921ea3976094c3b5edad11b4d97260e333697d0555601ad475b683",
+    "18.vertices": "406f24b39318b1f536bf6063d024dc0a699e7f049d82471144eb768d505ac8ff",
+    "film38.motion": "44dc639fba5f9f268cf33cfe44d41ba88676f2e79c2cf89fbf8a985151d4f96e",
+    "film38.motion.air": "86122304273e87e72c07f9681fe6a84610891c05955462bfd7cb32c6277d22db",
+    "18-ground-droop.pack": "0919589221c60686d3d0fbe508028ce6566157a74eea3fc3c6d369a2766b1cf2",
+    "film39.motion": "b8765b6d9bfa9dd7fa5400174196dd85a8cb3d3b39a7f9be088a40e0ec2c9d4f",
+    "film39.motion.air": "77733aed8a0f1a6f58e9d7a8fb8f8a7b4e7bbacb3caef66fe29a9fd178a61956",
+    "19-air-none.pack": "74bc6b8e247c3e815544bd0d4f4d235686efd39c19437e41a92fe7373491ac4b",
+    "19.vertices": "7ffc3d8f38307d1b2c63ea06e4ce7fe3cc960e7bf3df066384663ba63bd699f3",
+    "film40.motion": "c3c6857ca0e8cd33a359ac37292044050d7a2ca9636ee9aa5491e5de28875ef4",
+    "film40.motion.air": "95ae7a9ddf4c2e880cac116c23e44676ce1511a78a31a758d3a899c3a8b22b66",
+    "film41.motion": "ffd0eccd2035ee9831f065dee8f82e8ee0a9d670fb412a9cf72520cc3cbe2c4a",
+    "film41.motion.air": "39a732513c237419665d6f93424831508f73cffa67c1d945959f4cd9b31d5c50",
+    "20-air-none.pack": "2c9ea635deaf82397dcabf053c26d7ac3f4a78a3775182c90e8940a698414d7d",
+    "20.vertices": "8412401552a807d77efaab10b7a34ef8d7e5a0445f17b36e00f009fdfb103a70",
+    "film42.motion": "7dd5030bdf573a373eb70c9e42fd64f3a5dcf46259391e55de3b53a0a25b807a",
+    "film42.motion.air": "5479dec2ccffe59e65b069d4f91cbdd26d9b3df9e73278c164ce30f118061cb2",
+    "film43.motion": "468f4d3e8eef18a8d3826ef88292a5b116236c0653a4641cb3d93675cf88a026",
+    "film43.motion.air": "3e2bac85ac15b0e65aed54707cb0b91ecf3144da1732d7bbf96b16ab5d9691b6",
+    "8-air-none.pack": "623be48b50a7b84713287f37c048d36102ac57f452866b717032c56b93d52f08",
+    "film44.motion": "df95dabc35a8ead05049aa7fffad39047bf473cdf6dc74dc2a7dd24c57b2e702",
+    "film44.motion.air": "89820a2be5467a82632d08dc936a2d102f09b45d7c0864f51852ed3cd99f58bb"
+  },
+  "drawing_start": "2027-01-02T09:33:34.450Z",
+  "drawing_end": "2027-01-02T09:48:23.823Z",
+  "chapter_count": 21,
+  "log": {
+    "path": "runs/RUN_20270102093324332_ATLAS.log",
+    "sha256": "773cf8d666828635e52a8841ea91d6e2271593bc77e7870025befca8ae8a220e",
+    "size_bytes": 3324
+  },
+  "operation": "Native full film with separate bitstream metadata finalization",
+  "drawing_command": "node production/export.mjs --render",
+  "packaging": {
+    "started_at": "2027-01-02T09:51:24.587Z",
+    "operation": "BT.709 signalling only, stream copy, no new scene rendering or encoding",
+    "parent_run_id": "RUN_20270102093324332_ATLAS",
+    "parent_status": "failed",
+    "parent_receipt": "runs/RUN_20270102093324332_ATLAS.json",
+    "parent_sha256": "b2b909368fb7e37ccb4dadf4db23d53c5702112efe18289ba2cb8b3533176160",
+    "script": "runs/finalize-colour.mjs",
+    "script_sha256": "72707e04601b45023c3bcdf676203dffc103c1026b022809f55617dec84bafc8",
+    "input": {
+      "path": "outputs/AIRCRAFT_ATLAS_V002_R004_001_main_v002.4.mp4",
+      "sha256": "e82d2f5012d46b311e0c28057bd216c6aec76b98024141f40efb05d18d7d0a3a",
+      "size_bytes": 446603546
+    },
+    "before": [
+      "unknown",
+      "unknown",
+      "bt709",
+      "tv"
+    ],
+    "command": [
+      "ffmpeg",
+      "-nostdin",
+      "-hide_banner",
+      "-v",
+      "error",
+      "-xerror",
+      "-n",
+      "-i",
+      "outputs/AIRCRAFT_ATLAS_V002_R004_001_main_v002.4.mp4",
+      "-map",
+      "0:v:0",
+      "-map",
+      "0:a:0",
+      "-map_metadata",
+      "0",
+      "-map_chapters",
+      "0",
+      "-c",
+      "copy",
+      "-bsf:v",
+      "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1",
+      "-color_primaries:v",
+      "bt709",
+      "-color_trc:v",
+      "bt709",
+      "-colorspace:v",
+      "bt709",
+      "-video_track_timescale",
+      "90000",
+      "-movflags",
+      "+faststart",
+      "outputs/AIRCRAFT_ATLAS_V002_R004_001_main_v002.4.tagged.partial.mp4"
+    ],
+    "after": [
+      "bt709",
+      "bt709",
+      "bt709",
+      "tv"
+    ]
+  },
+  "error": "k is not defined",
+  "finished_at": "2027-01-02T09:51:26.950Z"
+}

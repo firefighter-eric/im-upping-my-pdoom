@@ -1,0 +1,192 @@
+schema_version: 1
+id: AIRCRAFT_ATLAS
+slug: aircraft-atlas
+title: 世界飞机图鉴｜一眼认出 20 架飞机
+created_at: 2027-01-02T05:02:48.780Z
+type: code-video
+sources:
+  - id: AIRCRAFT_ATLAS_MUSIC_V001
+    source: spacex-fleet/v001.11 · SPACEX_FLEET_TRAP_AUDIO_V001
+    source_url: https://www.bilibili.com/video/BV1T54y1F7YQ
+    title: Hip-hop Sports Rock Background Music For Videos
+    usage: 用户指定沿用上条片的完整配乐，原始授权未知，仅作本地审看。
+    duration_seconds: 97.268163
+    codec: aac
+    sample_rate: 44100
+    channels: 2
+    path: sources/audio/AIRCRAFT_ATLAS_MUSIC_v001.m4a
+    sha256: 907c858fe988ef9ad33a4a0172f4db9d38fa2ecb138dbcf4f2ffd098373704c3
+    size_bytes: 1434079
+    local_only: true
+    rights: TBD
+  - id: AIRCRAFT_ATLAS_MODEL_01_V001
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/aviation/north-american-p-51d.glb
+    format: GLB / metres
+    path: sources/models/north-american-p-51d_v001.glb
+    sha256: d1f51bddf5605bf8d99ddd0e07f07e6f0bcf6db6e6695b497f03a199a762cbf2
+    size_bytes: 21905944
+    local_only: true
+    rights: TBD
+  - id: AIRCRAFT_ATLAS_MODEL_02_V001
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/aviation/comac-c919.glb
+    format: GLB / metres
+    path: sources/models/comac-c919_v001.glb
+    sha256: ff23f5b359fc849e9a4a7af5b651f55b3b1ac2ae86fdfc0d29dc7c650f75cc22
+    size_bytes: 20663340
+    local_only: true
+    rights: TBD
+  - id: AIRCRAFT_ATLAS_MODEL_03_V001
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/aviation/boeing-787-9.glb
+    format: GLB / metres
+    path: sources/models/boeing-787-9_v001.glb
+    sha256: 8f10da3842dd622859e29e3e7f786aa10db03d860e1c4931d270b825ceda686b
+    size_bytes: 28905596
+    local_only: true
+    rights: TBD
+  - id: AIRCRAFT_ATLAS_MODEL_04_V001
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/aviation/airbus-a350-1000.glb
+    format: GLB / metres
+    path: sources/models/airbus-a350-1000_v001.glb
+    sha256: 650e184f73e3b7e9b0ddcf7fcb9a9547a59170ef8ef2c150f56ac29d1af09421
+    size_bytes: 36777000
+    local_only: true
+    rights: TBD
+  - id: AIRCRAFT_ATLAS_MODEL_05_V001
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/aviation/boeing-747-8i.glb
+    format: GLB / metres
+    path: sources/models/boeing-747-8i_v001.glb
+    sha256: 50582c7443ef0e1362d35c7064a8e511303ba701a28640ba34551abe85e3e9d3
+    size_bytes: 24443068
+    local_only: true
+    rights: TBD
+  - id: AIRCRAFT_ATLAS_MODEL_06_V001
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/aviation/airbus-a380-800.glb
+    format: GLB / metres
+    path: sources/models/airbus-a380-800_v001.glb
+    sha256: 01faf7c75bce3f089ba3af1b2d8604daee5ebbcdb88951fcaa19e914bbd442fa
+    size_bytes: 34299380
+    local_only: true
+    rights: TBD
+  - id: AIRCRAFT_ATLAS_MODEL_07_V001
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/aviation/airbus-belugaxl.glb
+    format: GLB / metres
+    path: sources/models/airbus-belugaxl_v001.glb
+    sha256: 459569a2a3aa3701c17c32bdaca64572a5e844db54f75031796f2323054ef57b
+    size_bytes: 25774600
+    local_only: true
+    rights: TBD
+  - id: AIRCRAFT_ATLAS_MODEL_08_V001
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/aviation/antonov-an-225.glb
+    format: GLB / metres
+    path: sources/models/antonov-an-225_v001.glb
+    sha256: e5fa76d6868ebec5442b6cb704e1b8e7f1859a34538e0bbacca0af75cc13d726
+    size_bytes: 22654340
+    local_only: true
+    rights: TBD
+  - id: AIRCRAFT_ATLAS_MODEL_09_V001
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/aviation/xian-y-20.glb
+    format: GLB / metres
+    path: sources/models/xian-y-20_v001.glb
+    sha256: 24137fbbea66be6d137d7d38429e9106f4f022a48ea5962706ee13535c0e5771
+    size_bytes: 28560864
+    local_only: true
+    rights: TBD
+  - id: AIRCRAFT_ATLAS_MODEL_10_V001
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/aviation/avic-ag600.glb
+    format: GLB / metres
+    path: sources/models/avic-ag600_v001.glb
+    sha256: a93428a3a77c5d4668feccd56d78e0f8a7d14e44e0649e7d724a32ca13070a6f
+    size_bytes: 19373888
+    local_only: true
+    rights: TBD
+  - id: AIRCRAFT_ATLAS_MODEL_11_V001
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/aviation/bell-boeing-v-22.glb
+    format: GLB / metres
+    path: sources/models/bell-boeing-v-22_v001.glb
+    sha256: 14626f3bada2b2c5dd331f2aea0cc7ad481cf80a4bc876aec46e297bdae572a9
+    size_bytes: 25154104
+    local_only: true
+    rights: TBD
+  - id: AIRCRAFT_ATLAS_MODEL_12_V001
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/aviation/lockheed-f-35b.glb
+    format: GLB / metres
+    path: sources/models/lockheed-f-35b_v001.glb
+    sha256: 8722afde61b5ad0fc40748f5cf2793364e1b63f6a209134d1ac51276bfbf8f42
+    size_bytes: 31746884
+    local_only: true
+    rights: TBD
+  - id: AIRCRAFT_ATLAS_MODEL_13_V001
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/aviation/lockheed-f-22a.glb
+    format: GLB / metres
+    path: sources/models/lockheed-f-22a_v001.glb
+    sha256: a20de5e62ae32ec36dc55abac8a06f84405b4495d79af15c96cd03aebd64b10f
+    size_bytes: 23244752
+    local_only: true
+    rights: TBD
+  - id: AIRCRAFT_ATLAS_MODEL_14_V001
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/aviation/sukhoi-su-57.glb
+    format: GLB / metres
+    path: sources/models/sukhoi-su-57_v001.glb
+    sha256: f9708e0050d80f79c3137ceb6f6914d05915ea995140fbc5b70ea97556cc1ac5
+    size_bytes: 31244152
+    local_only: true
+    rights: TBD
+  - id: AIRCRAFT_ATLAS_MODEL_15_V001
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/aviation/shenyang-j-35a.glb
+    format: GLB / metres
+    path: sources/models/shenyang-j-35a_v001.glb
+    sha256: 8b94fdeace2b2c3b054b129817aa49f7324614a7b8ac3b82fb3ff3dec1fd6eea
+    size_bytes: 26313988
+    local_only: true
+    rights: TBD
+  - id: AIRCRAFT_ATLAS_MODEL_16_V001
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/aviation/chengdu-j-20.glb
+    format: GLB / metres
+    path: sources/models/chengdu-j-20_v001.glb
+    sha256: 026e1f25e730c7bd759ceaf322e7babd634601d7d6704f13f7f473e37b255860
+    size_bytes: 17144648
+    local_only: true
+    rights: TBD
+  - id: AIRCRAFT_ATLAS_MODEL_17_V001
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/aviation/grumman-f-14d.glb
+    format: GLB / metres
+    path: sources/models/grumman-f-14d_v001.glb
+    sha256: ca111ed610055c9f1e6c92f9abc51bd4a4086a2d10615e8aac86e3c07d30e18c
+    size_bytes: 26762200
+    local_only: true
+    rights: TBD
+  - id: AIRCRAFT_ATLAS_MODEL_18_V001
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/aviation/concorde.glb
+    format: GLB / metres
+    path: sources/models/concorde_v001.glb
+    sha256: 25dbd023e053e7d1ae72bb10defa36c83ed831d80ac991d0f5c7f73bdebc6335
+    size_bytes: 38601992
+    local_only: true
+    rights: TBD
+  - id: AIRCRAFT_ATLAS_MODEL_19_V001
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/aviation/lockheed-sr-71a.glb
+    format: GLB / metres
+    path: sources/models/lockheed-sr-71a_v001.glb
+    sha256: adf44693257529465f0a7d2af7674179809cb2bdd92aab71420904128cf1af32
+    size_bytes: 26577588
+    local_only: true
+    rights: TBD
+  - id: AIRCRAFT_ATLAS_MODEL_20_V001
+    source: 3d-studio@6180e6766dd49867b7d8e09faf617a0bf782d04a/public/models/aviation/northrop-b-2a.glb
+    format: GLB / metres
+    path: sources/models/northrop-b-2a_v001.glb
+    sha256: f2bd7eae667cdc901911f9b76d6d607e3c8872ec693d195a9ae5a2f3a6504367
+    size_bytes: 19662848
+    local_only: true
+    rights: TBD
+rights:
+  status: TBD
+references:
+  - id: AIRCRAFT_ATLAS_STUDIO_REF_V001
+    project: 3d-studio
+    commit: 6180e6766dd49867b7d8e09faf617a0bf782d04a
+    catalog: src/aviation/published.json
+    sha256: 44a877800ff6dead84b11edf64bb27c93492e80b08a2f5be260cd3c9e5690428
+    inventory: versions/v001/data/inventory.json
+    usage: 20 架飞机的本地选型和 50 张图版的排版参考
+    rights: TBD

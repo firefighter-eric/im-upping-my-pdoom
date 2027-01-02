@@ -1,0 +1,123 @@
+{
+  "version": "v002.3",
+  "generation_id": "AIRCRAFT_ATLAS_V002_R003_001",
+  "output_sha256": "f52d7accc731398456cea23332fd551ae1364bc65261bec12461de6fca8f4b51",
+  "date": "2027-01-02T08:47:03.909Z",
+  "method": "Decoded RGB at y=682, centre of each of 21 equal cells for every frame. One red highlight matching the chapter interval where present. Account for the full-screen fade to black on frames 2917 and 2918.",
+  "tested_frames": 2919,
+  "visible_frames": 2917,
+  "black_tail_frames": [
+    2917,
+    2918
+  ],
+  "absolute_threshold_110_misses": 20,
+  "errors": 0,
+  "changes": [
+    {
+      "frame": 0,
+      "active": "P-51D"
+    },
+    {
+      "frame": 267,
+      "active": "C919"
+    },
+    {
+      "frame": 555,
+      "active": "787-9"
+    },
+    {
+      "frame": 687,
+      "active": "A350"
+    },
+    {
+      "frame": 879,
+      "active": "747-8I"
+    },
+    {
+      "frame": 975,
+      "active": "A380"
+    },
+    {
+      "frame": 1095,
+      "active": "白鲸"
+    },
+    {
+      "frame": 1215,
+      "active": "安-225"
+    },
+    {
+      "frame": 1395,
+      "active": "运-20"
+    },
+    {
+      "frame": 1515,
+      "active": "AG600"
+    },
+    {
+      "frame": 1647,
+      "active": "MV-22"
+    },
+    {
+      "frame": 1743,
+      "active": "F-35B"
+    },
+    {
+      "frame": 1887,
+      "active": "F-22A"
+    },
+    {
+      "frame": 1971,
+      "active": "苏-57"
+    },
+    {
+      "frame": 2067,
+      "active": "歼-35A"
+    },
+    {
+      "frame": 2127,
+      "active": "歼-20"
+    },
+    {
+      "frame": 2331,
+      "active": "F-14D"
+    },
+    {
+      "frame": 2451,
+      "active": "协和"
+    },
+    {
+      "frame": 2571,
+      "active": "SR-71"
+    },
+    {
+      "frame": 2643,
+      "active": "B-2A"
+    },
+    {
+      "frame": 2727,
+      "active": "翼展"
+    }
+  ],
+  "representative_frames": [
+    151,
+    509,
+    647,
+    718,
+    910,
+    1066,
+    1199,
+    1381,
+    1467,
+    1553,
+    1682,
+    1865,
+    1948,
+    2049,
+    2098,
+    2244,
+    2350,
+    2476,
+    2626,
+    2718
+  ]
+}
