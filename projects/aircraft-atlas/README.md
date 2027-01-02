@@ -72,6 +72,8 @@ v002.4 供本地审看。全片 1 分 37 秒，共 20 架飞机、45 个镜头�
 
 双机对比保留三份独立的静音短片，分别供特写对比、正片对比和下载。拖动分隔线可看清漆、玻璃、金属和航行灯。完整配乐收录在 v002.4 中。
 
+通过本地预览服务打开对比页，点「看完整样片」可从同一时间点转到 4K 正片。v002.1 至 v002.3 已移除的全长样片在各自的清理标记中指定了 `watch_redirect_version`。只有目标页面和登记大小相符的文件都存在时，旧播放链接才跳转。直接从文件系统打开旧 HTML 不会触发服务端跳转。
+
 [六组材质特写](versions/v002.3/compare.html) · [七个正片镜头对比](versions/v002.3/compare.html?film#shot=3) · [17.4 秒左右对比 MP4](versions/v002.3/runs/materials.mp4) · [风挡与座舱盖](versions/v002.3/runs/canopies.jpg)
 
 [20 架出场图](versions/v002.3/runs/lineup.jpg) · [精选画面](versions/v002.3/runs/highlights.jpg) · [镜头与配乐](versions/v002.3/TREATMENT.md)

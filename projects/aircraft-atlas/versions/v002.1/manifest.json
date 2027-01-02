@@ -239,7 +239,8 @@
         "retention": {
           "state": "removed-by-user",
           "record": "provenance/media-cleanup-2027-01-02.json",
-          "record_sha256": "c3054416e21fd19c79e824e56893555bbe36cf6321c94aa4e381f20fda13d880"
+          "record_sha256": "c3054416e21fd19c79e824e56893555bbe36cf6321c94aa4e381f20fda13d880",
+          "watch_redirect_version": "v002.4"
         }
       },
       "poster": null,
