@@ -1,0 +1,475 @@
+{
+  "project_id": "AIRCRAFT_ATLAS",
+  "version": "v002.3",
+  "variant": "main",
+  "generation_id": "AIRCRAFT_ATLAS_V002_R003_001",
+  "run_id": "RUN_20270102084511819_ATLAS",
+  "output_sha256": "f52d7accc731398456cea23332fd551ae1364bc65261bec12461de6fca8f4b51",
+  "checked_at": "2027-01-02T08:55:27.843Z",
+  "files": [
+    {
+      "path": "AIRCRAFT_ATLAS_V002_R003_001-ffprobe.json",
+      "sha256": "3b8867a677038f886df679a4e4d5a793df035485bab84a2c5f33312e80f6186b"
+    },
+    {
+      "path": "C919-light.png",
+      "sha256": "1f383565485beb2438fa30b9b23cd841516411479b891185019625419bcd1761"
+    },
+    {
+      "path": "C919.png",
+      "sha256": "ad7901900688d419d518c0c8d4a9061dd82c01cfe174779c2271b14af3f72c8d"
+    },
+    {
+      "path": "F-35B-light.png",
+      "sha256": "ca509facd3a8d35c15f5911542dbe0194784f8fdbe02a29e5d1ac5e35331e728"
+    },
+    {
+      "path": "F-35B.png",
+      "sha256": "5af57b8416797e9b21ac7fd2ef1fb05e9cc8d20d34997b0b4ec7759c4ef8fc4b"
+    },
+    {
+      "path": "RUN_20270102084511819_ATLAS.json",
+      "sha256": "9ad4b8f9e9b6d729ed7c010e15c0cfbba88dfdd72f0093151c6375a36e281500"
+    },
+    {
+      "path": "RUN_20270102084511819_ATLAS.log",
+      "sha256": "5a4409c0aed51eb9cc2956eb44ee2d95a6d28202d131613b57fe995685fcadb3"
+    },
+    {
+      "path": "airflow.jpg",
+      "sha256": "80c0ee1dd03a284544a8c9d18ebfb55eab2af4dcfd574e825f9627d7956013c3"
+    },
+    {
+      "path": "boundaries.jpg",
+      "sha256": "4155f49f4956b8d87406fc1642e7a5c53d69e2fb31d8a1daa6569766901f236c"
+    },
+    {
+      "path": "canopies.jpg",
+      "sha256": "c80b47a63354f4a81a9cce1d28df9f1ac9f6a3fa7d757a88bf341aec7ed96bbd"
+    },
+    {
+      "path": "close-0.jpg",
+      "sha256": "a33f2751e9d18bb9b5422d7567e7962da9d35e13ff6583f742147c5a2d500ac6"
+    },
+    {
+      "path": "close-1.jpg",
+      "sha256": "6051f3f5b97f94c0d22907aebf69bb29d199891972e818bb612f9c726205f726"
+    },
+    {
+      "path": "close-2.jpg",
+      "sha256": "09233295261cd1173e2b47570e31d85fd0758e829fae9d3c90c76be332adb2e1"
+    },
+    {
+      "path": "close-3.jpg",
+      "sha256": "6662f4b773b47de7ab71be8c7065128bec152c79355a8fa2b0c3a5ff3af78204"
+    },
+    {
+      "path": "close-4.jpg",
+      "sha256": "a64143a4904ecda2dd2358d9060336bc8da3d40acf36dd3b7793906c49c413e7"
+    },
+    {
+      "path": "close-5.jpg",
+      "sha256": "e6279598a26dd41812f4481cf810599baf3e6c4d881ce6e9228b14e2fdeb5ded"
+    },
+    {
+      "path": "comparison.json",
+      "sha256": "3c95fe249fb415038ddb9e373b115eccc0f747da1a9766bebc974a1eb3977658"
+    },
+    {
+      "path": "cover.jpg",
+      "sha256": "e8069923997f0c3ea9f43baddbdf7da4539d2879b8a5edb5bb327e018ebfa2f6"
+    },
+    {
+      "path": "cut-0.jpg",
+      "sha256": "835d0cc63dfb8986eadc72c7b872908967c2242a96bda2a5fbc64d976fcbb867"
+    },
+    {
+      "path": "cut-1.jpg",
+      "sha256": "7508e0eaa0704f853eea1fbdaa08f7209ee61f6281b2e8ea07a37c71e9b785fe"
+    },
+    {
+      "path": "cut-2.jpg",
+      "sha256": "bae21c47923280c0536d9f1bd04158d713c102068f87771133f9429768d759f0"
+    },
+    {
+      "path": "cut-3.jpg",
+      "sha256": "6d37d787a2cd7fafd18fa0ca1dc608c316ca7f412545d544da09c7757471c567"
+    },
+    {
+      "path": "cut-4.jpg",
+      "sha256": "28ad79a3005ecbb89370136c8e04f491adcb49915faaec31832878620378b0fc"
+    },
+    {
+      "path": "cut-5.jpg",
+      "sha256": "9620ba9f94e39b295ab4ba2d698348ce8af4ee433e5312764e6a255c6bbc7b95"
+    },
+    {
+      "path": "cut-6.jpg",
+      "sha256": "a3ee86793e7669f494afddfe1ea629f40c8fb7950802575e969898306efa22e9"
+    },
+    {
+      "path": "detail-0.png",
+      "sha256": "1345d10380962d030db4420b4a22e2f67b6b6754604f7da0f5c3a5a87168f3c0"
+    },
+    {
+      "path": "detail-1.png",
+      "sha256": "b25456a5ae5c999b3c298835034b8fef77d9f32d97b070cfcf2b120ce5f0e495"
+    },
+    {
+      "path": "detail-2.png",
+      "sha256": "76667fe6b30a92c8ef7e638df97f20f3eb7dc53a8fe93856a6f4c2152351143c"
+    },
+    {
+      "path": "directory.json",
+      "sha256": "823566c4cb51700fd35650b2067fc24b93340f20f7f6a8fcd327bc2d65f10300"
+    },
+    {
+      "path": "end.jpg",
+      "sha256": "23230aced03f7157b3c1bde0e4c40a37477a377366942fa56f57fdaf58d1d293"
+    },
+    {
+      "path": "engine.png",
+      "sha256": "ac313c3bdcc58e2e6a73ee999cb062e4deba63e644d9435fa6568957d54a0d8e"
+    },
+    {
+      "path": "frames.json",
+      "sha256": "cfcd22aef28c6b7e55bdb5e265fcf4652ecc8dbf1e78e40aa430d5a7bc43de1a"
+    },
+    {
+      "path": "highlights.jpg",
+      "sha256": "ef904e3658f1fc44edcf55ea1826e2768cdceab8d3a8c2f8a494aef35310d9e2"
+    },
+    {
+      "path": "inspection.json",
+      "sha256": "9bafa3d53a7c67d2e6e4814acd61461539bb939ab5824f6e99ab21f305c6f7bd"
+    },
+    {
+      "path": "lineup.jpg",
+      "sha256": "0ff7ae8f08bed1e85f58aeab69c02dca2d89c5553b08682176af54446af95e4e"
+    },
+    {
+      "path": "materials-playback.json",
+      "sha256": "7bdcf554318bc808aa384336ecd21fd4471d38e44fec571b09ac7b04f035eb5f"
+    },
+    {
+      "path": "nozzle.png",
+      "sha256": "6764989cd915ef8493a5d6beecefd0488e7d4a7151ae556fef7220365366eed1"
+    },
+    {
+      "path": "playback.json",
+      "sha256": "5cbd6428b4a16ea2061d926fa23379c70680ecb8452d62160fe37bf8fb38dafd"
+    },
+    {
+      "path": "seq-0.jpg",
+      "sha256": "67c88c11ff4249403acf4d6a619c4e8bb3a7c48e9b93c6947f997039d932b58e"
+    },
+    {
+      "path": "seq-1.jpg",
+      "sha256": "fb20ba401fc6e7bfafa004995ddc4ebcd6276e80797e79ce3e4cc96345db6a9a"
+    },
+    {
+      "path": "seq-2.jpg",
+      "sha256": "d30a56e485501d78d4bcaa2c094d9f4522d5ceb395c9ae6929f4bf589676d244"
+    },
+    {
+      "path": "seq-3.jpg",
+      "sha256": "b45cb2c38127568b6c6faf2f3c7357889e779e52b84eee1f16d4f4cfbbb48648"
+    },
+    {
+      "path": "seq-4.jpg",
+      "sha256": "5729aed62fc066a7d4227847f22851ffda7b93d9b12eef644ea1af8c5f525813"
+    },
+    {
+      "path": "seq-5.jpg",
+      "sha256": "a20c8dda36ebfb4d19475398a9ae6fe3657426ff96d7e90ef0aef6cad3482ca8"
+    },
+    {
+      "path": "seq-6.jpg",
+      "sha256": "ffdf05ab552071bb4e5bdd8f0180cd902fa43d295f571021dac07835186c9bf8"
+    },
+    {
+      "path": "sequence-playback.json",
+      "sha256": "01ad77a86c112573c1b7b11623fddb737c2727f47e80b707d556e9ef2d970d44"
+    },
+    {
+      "path": "sequence.json",
+      "sha256": "44676256d474272b77721c73d8b4995ec5692e2b702fcbaa35b5a31dab4d2b91"
+    },
+    {
+      "path": "sequence.mjs",
+      "sha256": "9dfb41e82e245ff4ab51b4e210adc44063621354943d1496dba52c2ef94f1a67"
+    },
+    {
+      "path": "studies.json",
+      "sha256": "10daa7d88ccfb1031ce7388bda95a0a0d71c659bc865a9c1bce02621c813186d"
+    },
+    {
+      "path": "sync-playback.json",
+      "sha256": "eda01537d4173a62ba276f0a7c6d9684bd940168e2bc7dbe9d4abb8fc4d4d06c"
+    }
+  ],
+  "inputs": {
+    "materialAudit": "2eb11ed950edbb5a87831befce7ab0dfb56aa4d1b6e4e6a6d1c1093961ad035c",
+    "counts": [
+      {
+        "source": "AIRCRAFT_ATLAS_MODEL_02_V001",
+        "counts": {
+          "materials": 46,
+          "clearcoat": 18,
+          "blend": 2,
+          "emissive": 3,
+          "doubleSided": 2,
+          "vertexColors": 0,
+          "primitives": 1004,
+          "vertices": 1199977,
+          "colorVertices": 0,
+          "images": 0
+        }
+      },
+      {
+        "source": "AIRCRAFT_ATLAS_MODEL_12_V001",
+        "counts": {
+          "materials": 51,
+          "clearcoat": 0,
+          "blend": 1,
+          "emissive": 3,
+          "doubleSided": 51,
+          "vertexColors": 5,
+          "primitives": 354,
+          "vertices": 1463183,
+          "colorVertices": 1048498,
+          "images": 0
+        }
+      }
+    ],
+    "oldGeometryMotionAndFlowMatch": {
+      "film4.motion": "d05005468ccad2aa56d2def7dcbc9e583a03212e1054107d7e1e3793e2ecd210",
+      "film4.motion.air": "064472034d4d30eef4b30d1f71db4d142ab7f646582e44e062fe897d0b5b7e23",
+      "2-fan-none.pack": "b6af4a5d91d8caa57bb376d5e2589940709ef01b29a1401b9ef588f5075af525",
+      "film5.motion": "8b0e0d4fc17540e2da86d423fb83976a3e87da4350c71367b93c4cc76e2fd5e2",
+      "film5.motion.air": "bbc9857af176a03424e3a077242af400cbd8f6a566fdd0c363e8c30671b07e65",
+      "2-fan-burst.pack": "7700312aec97c4d8ac66111fccf4e6b602f0d9ecade977b3919ccbf4aaaa9391",
+      "film6.motion": "c7f2e3370ab440549552f54d798bad11fe8dcbae098ff6bcb2171044448b20b6",
+      "film6.motion.air": "58addadd982be00456b092d551a587a0a25373b1465956ed31bafb61416471f3",
+      "film7.motion": "3227f8d761078f5c12813338dcff5d97dae28ec4ab93b1893361d3d0552671f3",
+      "film7.motion.air": "c2c5347989070afff447a6e672601840a1a0d3661d655fe2812771f61b199848",
+      "film8.motion": "42cd9b2866b27a4f766f0b57a5aaeb63ae67b2e9ee20717a6f63a076c1ee11c0",
+      "film8.motion.air": "c136114539a32e75b1c6af7e0a535728fae2c9f0a6fb8baa411cc64db01745d2",
+      "2-air-none.pack": "3b1f87f0d6569ec8dfe51c80da1fce814093a4c03dfec2b4e5231ccff88702d8",
+      "film25.motion": "589afa33295828ab47c6a6582e7c3b345f25161087bb7e32286fbbca2bbdf021",
+      "film25.motion.air": "a097fab747aa10b64ecdcff03820a52f5f4ffaeae58ef8f44414b90b4f1953ba",
+      "12-air-lift.pack": "0cebe14cec0bcbaa3363663ea385218c51630e5c7b44433625b7d2b92ea30585",
+      "film26.motion": "77905dbb5bbaff9a1cc1a817e869775a5c535f117670fa82e7e970662ef2ad71",
+      "film26.motion.air": "c84186bf2f7c3710f479883305271219ce25b5c6efbd35509bff6ad8163399a5",
+      "reference/2.vertices": "fedbe27faa53894fef737ba4d628780f74b967edffcdc04350413c9ae0305d60",
+      "reference/2.indices": "592aca00c79fb3d02015cfb7f55ece2f0d93a2aaf1ef88529bd2624a855acecc",
+      "reference/12.vertices": "ff50d99b07d08fa9b810617ec8c678b5dfa3767df457fbb3d78312944507a2e8",
+      "reference/12.indices": "12a78056d9211841bcfb35fc34f4fcc3af5e845dd9d62de47433df938cef9eaa"
+    }
+  },
+  "checks": [
+    {
+      "file": "outputs/AIRCRAFT_ATLAS_V002_R003_001_main_v002.3.mp4",
+      "sha256": "f52d7accc731398456cea23332fd551ae1364bc65261bec12461de6fca8f4b51",
+      "full_decode": "passed",
+      "frames": 2919,
+      "unique_decoded_frames": 2919,
+      "duration": 97.3,
+      "player": "macOS AVPlayer",
+      "muted": true,
+      "continuous_playback": "passed",
+      "seeks": 38,
+      "player_errors": 0,
+      "playback_checkpoints": 51
+    },
+    {
+      "file": "runs/materials.mp4",
+      "sha256": "89ad0ac2cf844b2cc7cb7a71558ae58d742476862aea997d2902b5baca58800e",
+      "full_decode": "passed",
+      "frames": 522,
+      "unique_decoded_frames": 522,
+      "duration": 17.4,
+      "player": "macOS AVPlayer",
+      "muted": true,
+      "continuous_playback": "passed",
+      "seeks": 13,
+      "player_errors": 0,
+      "playback_checkpoints": 11
+    },
+    {
+      "file": "runs/sync.mp4",
+      "sha256": "d617d5d730e217f550a0b4428a6abb5042a9485efe384fef0646ada996a73bc7",
+      "full_decode": "passed",
+      "frames": 522,
+      "unique_decoded_frames": 522,
+      "duration": 17.4,
+      "player": "macOS AVPlayer",
+      "muted": true,
+      "continuous_playback": "passed",
+      "seeks": 13,
+      "player_errors": 0,
+      "playback_checkpoints": 11
+    },
+    {
+      "file": "runs/sequence.mp4",
+      "sha256": "4d1e7b488f1864324d0aa0f74b23caa7caa95c6ccd3647124024e8053658a505",
+      "full_decode": "passed",
+      "frames": 432,
+      "unique_decoded_frames": 432,
+      "duration": 14.4,
+      "player": "macOS AVPlayer",
+      "muted": true,
+      "continuous_playback": "passed",
+      "seeks": 14,
+      "player_errors": 0,
+      "playback_checkpoints": 10
+    }
+  ],
+  "exact_splice": {
+    "parent": {
+      "project_id": "AIRCRAFT_ATLAS",
+      "version": "v002.2",
+      "variant": "main",
+      "generation_id": "AIRCRAFT_ATLAS_V002_R002_001",
+      "path": "versions/v002.2/outputs/AIRCRAFT_ATLAS_V002_R002_001_main_v002.2.mp4",
+      "sha256": "eb87c3e7281094d31d33bcc21fc7644ded76117e2efe5260e981b304301c110c",
+      "replace_intervals": [
+        [
+          267,
+          555
+        ],
+        [
+          1743,
+          1887
+        ]
+      ],
+      "end_exclusive": true
+    },
+    "verified_ranges": [
+      [
+        0,
+        267
+      ],
+      [
+        267,
+        555
+      ],
+      [
+        555,
+        1743
+      ],
+      [
+        1743,
+        1887
+      ],
+      [
+        1887,
+        2919
+      ]
+    ],
+    "rendered": 432,
+    "copied": 2487,
+    "payload_and_timestamps": "identical to corresponding source packets",
+    "encoded_patch_sha256": {
+      "c919.mp4": "7dbeb9a1739e6b551c523acd53585b8352f49ad904543e221cd4f1a6c37b2d7d",
+      "f35b.mp4": "8e5ac1eb254b81fa2e8c71294491c2779f0f51ee0378bd752998578f4114ea95"
+    },
+    "codec_configuration": "SHA256:d7c34f0f87a1691ab2e6f3ebdbe1ab9eb7de543a2039a2b16a6c6796e14ef64b",
+    "video_time_base": "1/90000"
+  },
+  "frame_comparison": {
+    "frames": 2919,
+    "changed": 432,
+    "changes_outside_target": [],
+    "matched_inside": [],
+    "verified_ranges": [
+      [
+        267,
+        555
+      ],
+      [
+        1743,
+        1887
+      ]
+    ]
+  },
+  "paired_playback": {
+    "method": "Compare both halves of each packed stream with the corresponding source, in presentation order. The study crops are compared to lossless RGB intermediates with the same BT.709 conversion. The film crops are compared with the two original H.264 streams.",
+    "results": [
+      {
+        "view": "study",
+        "side": "before",
+        "compared": 522,
+        "min_psnr_db": 47.21
+      },
+      {
+        "view": "study",
+        "side": "after",
+        "compared": 522,
+        "min_psnr_db": 47.5
+      },
+      {
+        "view": "cut",
+        "side": "before",
+        "compared": 432,
+        "min_psnr_db": 50.05
+      },
+      {
+        "view": "cut",
+        "side": "after",
+        "compared": 432,
+        "min_psnr_db": 49.77
+      }
+    ]
+  },
+  "chapters": 21,
+  "packet_count": 4189,
+  "audio": {
+    "original": true,
+    "spacex": true
+  },
+  "directory_errors": 0,
+  "visible_rail_frames": 2917,
+  "black_tail": [
+    2917,
+    2918
+  ],
+  "keyframes_at_cuts": 45,
+  "frame_timestamp_errors": 0,
+  "motion_review": "Short holds detected at 81.27 and 92.60 s are outside the two edited ranges, with identical decoded frames in the parent. No freeze detected within either replacement.",
+  "visual_review": "Compared the two sets of six detail cameras, inspected the seven actual shots and both transitions, plus the 21-cell directory. Airflow remains unlabelled on C919 and the two F-35B lift labels are present.",
+  "companion": {
+    "browser": "local Chrome, loopback HTTP",
+    "files": [
+      {
+        "path": "compare.html",
+        "sha256": "ba6575aaa766e11b61ec66285dc20d4f43f947fbcd0ae92fa10ee4d591f2d135"
+      },
+      {
+        "path": "watch.html",
+        "sha256": "03336798aa11048c5612a64c10bb4bfb8f8c9b827b7d65c985de91f7d8b1baef"
+      }
+    ],
+    "observed": [
+      "six detail buttons",
+      "seven original shot buttons",
+      "split drag to 40 percent",
+      "half speed",
+      "single frame",
+      "space after selection",
+      "full film at 12.8 s and F-35B navigation",
+      "end state at frame 431"
+    ],
+    "console_errors_or_warnings": 0
+  },
+  "project_checks": [
+    "npm run check",
+    "npm test (19/19)",
+    "npm run verify",
+    "npm run verify:media -- --project aircraft-atlas --version v002.3",
+    "npm run verify:source -- --project aircraft-atlas"
+  ],
+  "human_review": "pending",
+  "rights": "TBD",
+  "release": "local review only"
+}

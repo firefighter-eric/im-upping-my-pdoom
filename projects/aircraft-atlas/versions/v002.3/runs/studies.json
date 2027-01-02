@@ -1,0 +1,315 @@
+{
+  "project_id": "AIRCRAFT_ATLAS",
+  "version": "v002.3",
+  "variant": "main",
+  "started": "2027-01-02T08:41:20.845Z",
+  "status": "completed",
+  "purpose": "paired detail studies only",
+  "source_files": {
+    "../v002.2/production/MetalExposure.h": "4cff0145319379a0e1d4d55b4d2defd1af04224bb9c439837de3b212879e3586",
+    "../v002.2/production/MetalGuides.metal": "8afdd045d1abb51af222b862d1aa9a822b220318648e163b0abe6ef65df5d142",
+    "../v002.2/production/MetalHistory.h": "c6086a4f9244e74dc50635602b4477c260ab8cf2fd05b2334e9e4e0f12964aa1",
+    "../v002.2/production/MetalShutter.metal": "238e121f94fa28be0f9a40107518c2c46309b9a6a9f21396cf9464ad4c176069",
+    "../v002.2/production/airfield.metal": "3918e926e304fe28e1f3bf55c2b783fc69cf153119c84a96339656bc2e46840b",
+    "../v002.2/production/atlas.mm": "a8be4184aeac6e099b64c8adc7fea99bd37e1809f936bd029548dabc6d4272ac",
+    "../v002.2/production/build.sh": "5e78dcb6ef78b7bec4d4de75e70157ff7cfcd1378c46ed43ffc6213eaebf87c7",
+    "../v002.2/production/flow.mjs": "87c4e3ee81a760bc4c82109cb27ab29ff0eb16fb00afca83c9a0418bdb8936a2",
+    "../v002.2/production/lens.mjs": "b6681442474b0e6e2b8b084a19b7fb5dbf53c6c6b4d85f2dc7d0f752cdb96262",
+    "../v002.2/production/playback.swift": "f7e81490fa7c0098211e7298f1f77445bb174267d9ff7e1a611441de79f0c4be",
+    "../v002.2/production/prepare.mjs": "0fc98534c9aa72642c5e4e5ef807faac9772f6ab692f58145eab773344d2249c",
+    "../v002.2/production/rig.mjs": "4283f7d5c76aa3b955862df7ad81b3a65357459d94d306d58639a5389342e9d6",
+    "../v002.2/production/score.mjs": "7810cc036f700c62c703ca4913221221fd486efa127223df00e5f1b749d8eefd",
+    "../v002.2/production/stream.metal": "8969c638edb290976560ec4b8fcaca52cbf51217dc331adaa83493aac349df96",
+    "../v002.2/production/type.h": "46b28543341fa81aaea8379ce320623c58fd83f0e24ad3907c8b983f21385229",
+    "../v002.2/production/weather.metal": "af1b3dedbbd2e5acf38ad764ac1a518e3b4ed59f8dcbffbfd044fc5bc41a50a4",
+    "../v002.2/production/world.metal": "e137fa54d86b592486557461f20ec329470d2e80aba4f609f8756ea43cfc3318",
+    "../v002.2/production/splice.mjs": "633d53dd1539f8b9a9608e7053020b72313d40ac91b2d82bf80cc222e90cbe2f",
+    "production/atlas.mm": "b9e8ca1bb1d5a5a66cf3d1ab8997e0f4611b4582265e6f4d7de1fe719d955ac0",
+    "production/world.metal": "f115749dab6e97bf1a3a298f4535d3376728f9b78b75f8e9ad361132358c974b",
+    "production/surface.metal": "29c33f35bba405763adae42ecd7132021feebf1ea77c5f2e5b7bc9e6d45b1691",
+    "production/stream.metal": "8969c638edb290976560ec4b8fcaca52cbf51217dc331adaa83493aac349df96",
+    "production/weather.metal": "af1b3dedbbd2e5acf38ad764ac1a518e3b4ed59f8dcbffbfd044fc5bc41a50a4",
+    "production/airfield.metal": "3918e926e304fe28e1f3bf55c2b783fc69cf153119c84a96339656bc2e46840b",
+    "production/MetalGuides.metal": "8afdd045d1abb51af222b862d1aa9a822b220318648e163b0abe6ef65df5d142",
+    "production/MetalHistory.h": "c6086a4f9244e74dc50635602b4477c260ab8cf2fd05b2334e9e4e0f12964aa1",
+    "production/MetalShutter.metal": "238e121f94fa28be0f9a40107518c2c46309b9a6a9f21396cf9464ad4c176069",
+    "production/MetalExposure.h": "4cff0145319379a0e1d4d55b4d2defd1af04224bb9c439837de3b212879e3586",
+    "production/type.h": "46b28543341fa81aaea8379ce320623c58fd83f0e24ad3907c8b983f21385229",
+    "production/rig.mjs": "81eeb8208afb8c3b9a16d81448cef3a47c998344a6a5d5884d49dde9aebaa7b4",
+    "production/lens.mjs": "1d20425ae7df321ceae6a73a12307814387ebc7c0d60ea943d9b9f3f226470ac",
+    "production/details.mjs": "e941fa95b7a34f2e2d1e2b73bdfc94dcb36d61d06076db423ef0a90be10c7d98",
+    "production/flow.mjs": "87c4e3ee81a760bc4c82109cb27ab29ff0eb16fb00afca83c9a0418bdb8936a2",
+    "production/prepare.mjs": "0fbce3ea51d8c546ff6e095b613b5a21cdddf909a717bcc6245b7db1910b855f",
+    "production/audit.mjs": "c4c2856a907473accb3f30c2bb51b9118dd99a29da3240fa547eb8891fa1293c",
+    "production/studies.mjs": "3904bc5eaa6c21d81bf215cb180288d09ad77fc2c3f3824959bbe4243c6e179d",
+    "production/build.sh": "7cd665886783d3675b7ad98642e755809fd27f0a060dbc3096808e734c7a610c"
+  },
+  "inputs": [
+    {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_02_V001",
+      "path": "sources/models/comac-c919_v001.glb",
+      "sha256": "ff23f5b359fc849e9a4a7af5b651f55b3b1ac2ae86fdfc0d29dc7c650f75cc22"
+    },
+    {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_12_V001",
+      "path": "sources/models/lockheed-f-35b_v001.glb",
+      "sha256": "8722afde61b5ad0fc40748f5cf2793364e1b63f6a209134d1ac51276bfbf8f42"
+    }
+  ],
+  "settings": {
+    "fps": 30,
+    "width": 1280,
+    "height": 720,
+    "mode": "fast",
+    "seed": 147
+  },
+  "passes": [
+    {
+      "name": "before",
+      "engine": "../v002.2/production",
+      "cmd": "\"$1/atlas\" \"$1\" \"$2\" study | ffmpeg -nostdin -v error -xerror -n -f rawvideo -pix_fmt rgba -s 1280x720 -r 30 -i pipe:0 -an -pix_fmt bgr0 -c:v ffv1 -level 3 -slicecrc 1 \"$3\"",
+      "binary": "30339700470190de1307124e7e06de124e8e71be32289dfcf2c5131f93f9875f",
+      "vertices": [
+        "fedbe27faa53894fef737ba4d628780f74b967edffcdc04350413c9ae0305d60",
+        "ff50d99b07d08fa9b810617ec8c678b5dfa3767df457fbb3d78312944507a2e8"
+      ],
+      "start": "2027-01-02T08:41:24.068Z",
+      "frames": 522,
+      "finish": "2027-01-02T08:41:33.137Z",
+      "sha256": "b76fd2d4c4cd4617f388db74c0058ed0e19df0e3fd29f9e8f4ef41ab2ba6dc0d"
+    },
+    {
+      "name": "after",
+      "engine": "production",
+      "cmd": "\"$1/atlas\" \"$1\" \"$2\" study | ffmpeg -nostdin -v error -xerror -n -f rawvideo -pix_fmt rgba -s 1280x720 -r 30 -i pipe:0 -an -pix_fmt bgr0 -c:v ffv1 -level 3 -slicecrc 1 \"$3\"",
+      "binary": "cdd7a3008262f7ba4eeeb1a9469654612fe9e9b27fd0eaeb883cca5048445332",
+      "vertices": [
+        "e97865161518268161ce5b3be19ab8cb4984b4ad04701df15bc586e3257105a7",
+        "bfab822448ae155cd76fc1bb1c1648f98ec072949fdcf77e26ca98320e5fa907"
+      ],
+      "start": "2027-01-02T08:41:33.353Z",
+      "frames": 522,
+      "finish": "2027-01-02T08:42:51.213Z",
+      "sha256": "3e7399810e3640d1e3e80d0e60d601181c629d00c6ce648e70e98d680dadf1cb"
+    }
+  ],
+  "shared": {
+    "study.json": "4718844e5ed77b18ca81be8ae9d65d99de5ce7d131131d313f8aff37c35cadac",
+    "study0.motion": "7de5068b41003cb6391e174b865134b53a89bb44f87f8837dd5bf56e88db9a68",
+    "study0.motion.air": "267ada766002da210c27a09f48ba2e6a9a35f065391fd8147ea951cbe55d673e",
+    "2-air-none.pack": "3b1f87f0d6569ec8dfe51c80da1fce814093a4c03dfec2b4e5231ccff88702d8",
+    "study1.motion": "d5f7f5db44f49801cdf4e199b2d71c8ce25989768ae8e91fd90861d863665f3c",
+    "study1.motion.air": "02607efec461e90244f5e92910fd9e08ee09893c0f27f374cf0b0e92bc99500a",
+    "study2.motion": "6f043ceb5b844d9901ad49f12e0704d5f765ff5d392c720e562e62a277d3c1c0",
+    "study2.motion.air": "f9a7c6a0710dca9d18aa64720dec1a6be919a8ade1bcc31a35a5b7db3833b6dd",
+    "study3.motion": "200cc12cf29ffb6303467ced12a3883105bebb6c3e53fbca35da26662e51cfca",
+    "study3.motion.air": "267ada766002da210c27a09f48ba2e6a9a35f065391fd8147ea951cbe55d673e",
+    "12-air-none.pack": "2c2f9117231ef235426650b7659ab5b31dbd73b87345bf283a5c706faca13317",
+    "study4.motion": "da9e5fdbdd6bc96aef8af972369b859bc21aaa2c34e1be736632e58b30ca0c48",
+    "study4.motion.air": "02607efec461e90244f5e92910fd9e08ee09893c0f27f374cf0b0e92bc99500a",
+    "study5.motion": "7f5f9ae637561fe600aafe70b1a6ab4425b0c49c7a7cfe84e2fd5000da237f72",
+    "study5.motion.air": "f9a7c6a0710dca9d18aa64720dec1a6be919a8ade1bcc31a35a5b7db3833b6dd"
+  },
+  "shots": [
+    {
+      "index": 0,
+      "id": 2,
+      "desc": "驾驶舱风挡",
+      "from": 456,
+      "to": 564,
+      "cam": [
+        33,
+        9,
+        6.77,
+        0.62,
+        4.47,
+        17.49,
+        0,
+        0,
+        0,
+        0
+      ],
+      "end": [
+        61,
+        10,
+        6.2284,
+        0.62,
+        4.47,
+        17.49,
+        0,
+        0,
+        0,
+        0
+      ],
+      "light": 1.15,
+      "focal": 2.37
+    },
+    {
+      "index": 1,
+      "id": 2,
+      "desc": "发动机唇口",
+      "from": 337,
+      "to": 427,
+      "cam": [
+        12,
+        0,
+        6.82,
+        6.13,
+        1.87,
+        6.3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "end": [
+        42,
+        5,
+        6.4108,
+        6.13,
+        1.87,
+        6.3,
+        0,
+        0,
+        0,
+        0
+      ],
+      "light": 1.35,
+      "focal": 2.37
+    },
+    {
+      "index": 2,
+      "id": 2,
+      "desc": "翼尖航行灯",
+      "from": 458,
+      "to": 521,
+      "cam": [
+        65,
+        13,
+        1.13,
+        16.29,
+        4.39,
+        -1.63,
+        0,
+        0,
+        0,
+        0
+      ],
+      "end": [
+        99,
+        24,
+        0.9378999999999998,
+        16.29,
+        4.39,
+        -1.63,
+        0,
+        0,
+        0,
+        0
+      ],
+      "light": 1.15,
+      "focal": 2.37
+    },
+    {
+      "index": 3,
+      "id": 12,
+      "desc": "座舱盖",
+      "from": 1743,
+      "to": 1851,
+      "cam": [
+        -57,
+        13,
+        6.23,
+        -0.14,
+        2.96,
+        4.8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "end": [
+        -96,
+        11,
+        6.4792000000000005,
+        -0.14,
+        2.96,
+        4.8,
+        0,
+        0,
+        0,
+        0
+      ],
+      "light": -0.68,
+      "focal": 2.37
+    },
+    {
+      "index": 4,
+      "id": 12,
+      "desc": "尾喷口",
+      "from": 1803,
+      "to": 1893,
+      "cam": [
+        -132,
+        12,
+        4.03,
+        -0.2,
+        2.03,
+        -6.39,
+        0,
+        0,
+        0,
+        0
+      ],
+      "end": [
+        -171,
+        4,
+        3.6270000000000002,
+        -0.2,
+        2.03,
+        -6.39,
+        0,
+        0,
+        0,
+        0
+      ],
+      "light": -1.72,
+      "focal": 2.37
+    },
+    {
+      "index": 5,
+      "id": 12,
+      "desc": "翼尖航行灯",
+      "from": 1803,
+      "to": 1866,
+      "cam": [
+        -54,
+        12,
+        1.04,
+        -5.25,
+        2.26,
+        -2.77,
+        0,
+        0,
+        0,
+        0
+      ],
+      "end": [
+        -102,
+        28,
+        0.7488,
+        -5.25,
+        2.26,
+        -2.77,
+        0,
+        0,
+        0,
+        0
+      ],
+      "light": -0.95,
+      "focal": 2.37
+    }
+  ],
+  "frames": 522,
+  "finished": "2027-01-02T08:42:51.353Z"
+}

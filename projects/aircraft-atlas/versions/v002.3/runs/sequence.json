@@ -1,0 +1,96 @@
+{
+  "project_id": "AIRCRAFT_ATLAS",
+  "version": "v002.3",
+  "variant": "main",
+  "created_at": "2027-01-02T08:50:53.614Z",
+  "purpose": "review aid using original frames of both registered cuts",
+  "status": "passed",
+  "script_sha256": "9dfb41e82e245ff4ab51b4e210adc44063621354943d1496dba52c2ef94f1a67",
+  "source": [
+    "eb87c3e7281094d31d33bcc21fc7644ded76117e2efe5260e981b304301c110c",
+    "f52d7accc731398456cea23332fd551ae1364bc65261bec12461de6fca8f4b51"
+  ],
+  "graph": "[0:v]select='between(n,267,554)+between(n,1743,1886)',settb=1/30,setpts=N[old];[1:v]select='between(n,267,554)+between(n,1743,1886)',settb=1/30,setpts=N[next];[old][next]vstack=inputs=2:shortest=1[packed]",
+  "chapters": [
+    {
+      "plane": "C919",
+      "part": "风扇正面",
+      "frames": 48,
+      "start": 0,
+      "end": 48,
+      "poster": 24,
+      "sourceFrame": 267,
+      "posterPath": "runs/cut-0.jpg"
+    },
+    {
+      "plane": "C919",
+      "part": "短舱展开",
+      "frames": 60,
+      "start": 48,
+      "end": 108,
+      "poster": 31,
+      "sourceFrame": 315,
+      "posterPath": "runs/cut-1.jpg"
+    },
+    {
+      "plane": "C919",
+      "part": "扇叶拆解",
+      "frames": 36,
+      "start": 108,
+      "end": 144,
+      "poster": 19,
+      "sourceFrame": 375,
+      "posterPath": "runs/cut-2.jpg"
+    },
+    {
+      "plane": "C919",
+      "part": "发动机回装",
+      "frames": 47,
+      "start": 144,
+      "end": 191,
+      "poster": 24,
+      "sourceFrame": 411,
+      "posterPath": "runs/cut-3.jpg"
+    },
+    {
+      "plane": "C919",
+      "part": "翼下双涡扇",
+      "frames": 97,
+      "start": 191,
+      "end": 288,
+      "poster": 49,
+      "sourceFrame": 458,
+      "posterPath": "runs/cut-4.jpg"
+    },
+    {
+      "plane": "F-35B",
+      "part": "升力风扇",
+      "frames": 60,
+      "start": 288,
+      "end": 348,
+      "poster": 38,
+      "sourceFrame": 1743,
+      "posterPath": "runs/cut-5.jpg"
+    },
+    {
+      "plane": "F-35B",
+      "part": "转向喷口",
+      "frames": 84,
+      "start": 348,
+      "end": 432,
+      "poster": 57,
+      "sourceFrame": 1803,
+      "posterPath": "runs/cut-6.jpg"
+    }
+  ],
+  "file": {
+    "path": "runs/sequence.mp4",
+    "sha256": "4d1e7b488f1864324d0aa0f74b23caa7caa95c6ccd3647124024e8053658a505",
+    "frames": 432,
+    "width": 1280,
+    "height": 1440,
+    "duration": 14.4,
+    "frame_rate": "30/1"
+  },
+  "finished_at": "2027-01-02T08:51:00.761Z"
+}

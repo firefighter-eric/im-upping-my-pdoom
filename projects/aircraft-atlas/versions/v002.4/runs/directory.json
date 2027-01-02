@@ -1,0 +1,146 @@
+{
+  "method": "Average a 9 by 2-pixel patch in each of 21 cells after area sampling rows 2044 to 2049. Check strongest red against the active chapter. Separately record fades to near black.",
+  "output_sha256": "138291c8579a7f254fcd69a3ec9275f63229537fc90206c67ab12e14ed0c77cd",
+  "tested_frames": 5837,
+  "visible_frames": 5829,
+  "black_tail_frames": [
+    5829,
+    5830,
+    5831,
+    5832,
+    5833,
+    5834,
+    5835,
+    5836
+  ],
+  "errors": [],
+  "changes": [
+    {
+      "frame": 0,
+      "cell": 0,
+      "name": "P-51D"
+    },
+    {
+      "frame": 533,
+      "cell": 1,
+      "name": "C919"
+    },
+    {
+      "frame": 1109,
+      "cell": 2,
+      "name": "787-9"
+    },
+    {
+      "frame": 1373,
+      "cell": 3,
+      "name": "A350"
+    },
+    {
+      "frame": 1757,
+      "cell": 4,
+      "name": "747-8I"
+    },
+    {
+      "frame": 1949,
+      "cell": 5,
+      "name": "A380"
+    },
+    {
+      "frame": 2189,
+      "cell": 6,
+      "name": "白鲸"
+    },
+    {
+      "frame": 2429,
+      "cell": 7,
+      "name": "安-225"
+    },
+    {
+      "frame": 2789,
+      "cell": 8,
+      "name": "运-20"
+    },
+    {
+      "frame": 3029,
+      "cell": 9,
+      "name": "AG600"
+    },
+    {
+      "frame": 3293,
+      "cell": 10,
+      "name": "MV-22"
+    },
+    {
+      "frame": 3485,
+      "cell": 11,
+      "name": "F-35B"
+    },
+    {
+      "frame": 3773,
+      "cell": 12,
+      "name": "F-22A"
+    },
+    {
+      "frame": 3941,
+      "cell": 13,
+      "name": "苏-57"
+    },
+    {
+      "frame": 4133,
+      "cell": 14,
+      "name": "歼-35A"
+    },
+    {
+      "frame": 4254,
+      "cell": 15,
+      "name": "歼-20"
+    },
+    {
+      "frame": 4661,
+      "cell": 16,
+      "name": "F-14D"
+    },
+    {
+      "frame": 4901,
+      "cell": 17,
+      "name": "协和"
+    },
+    {
+      "frame": 5141,
+      "cell": 18,
+      "name": "SR-71"
+    },
+    {
+      "frame": 5285,
+      "cell": 19,
+      "name": "B-2A"
+    },
+    {
+      "frame": 5453,
+      "cell": 20,
+      "name": "翼展"
+    }
+  ],
+  "representative_frames": [
+    278,
+    1036,
+    1315,
+    1439,
+    1820,
+    2139,
+    2395,
+    2756,
+    2920,
+    3101,
+    3367,
+    3729,
+    3907,
+    4101,
+    4189,
+    4481,
+    4697,
+    4949,
+    5249,
+    5432
+  ]
+}

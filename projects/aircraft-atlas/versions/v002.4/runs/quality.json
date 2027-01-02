@@ -1,0 +1,334 @@
+{
+  "project_id": "AIRCRAFT_ATLAS",
+  "version": "v002.4",
+  "variant": "main",
+  "generation_id": "AIRCRAFT_ATLAS_V002_R004_001",
+  "run_id": "RUN_20270102095231596_ATLAS_VERIFIED",
+  "output_sha256": "138291c8579a7f254fcd69a3ec9275f63229537fc90206c67ab12e14ed0c77cd",
+  "size_bytes": 446603565,
+  "files": {
+    "watch.html": {
+      "sha256": "8772a25f14c9823eaebc273a171c0df04b4a2506a46421f1854e0a8e74566ce0",
+      "size_bytes": 11387
+    },
+    "QA.md": {
+      "sha256": "7e4fcc0f55d6abd7487528bf7a0c42fe37c12d4bca20112c1e9f058c91b74017",
+      "size_bytes": 5275
+    },
+    "runs/AIRCRAFT_ATLAS_V002_R004_001-ffprobe.json": {
+      "sha256": "29ab4ecd224eb326dd4ec7c092ddff78c8d283dfe3c7cbd733578dd4184ed38c",
+      "size_bytes": 4849
+    },
+    "runs/RUN_20270102093324332_ATLAS.json": {
+      "sha256": "b2b909368fb7e37ccb4dadf4db23d53c5702112efe18289ba2cb8b3533176160",
+      "size_bytes": 27114
+    },
+    "runs/RUN_20270102095124587_ATLAS_PACKAGE.json": {
+      "sha256": "2309d317c850a81621590dfc3288a513221a17080b8c4f2a56b4763dcae125bd",
+      "size_bytes": 28839
+    },
+    "runs/RUN_20270102095231596_ATLAS_VERIFIED.json": {
+      "sha256": "dc3a7bcd86a729eb53ffd537c2dc08ce44148455c7723b03e203aef319dac817",
+      "size_bytes": 30389
+    },
+    "runs/airflow.jpg": {
+      "sha256": "1a9bad52b45e730e2e921f8e2ac690dc10144fdb9aa6d9c51968b39e9ae7e4c9",
+      "size_bytes": 254777
+    },
+    "runs/c919-fan.jpg": {
+      "sha256": "f468f8e5225197634ab03d6a08f39007292f7dfda2fd17963330e902dcc8b38e",
+      "size_bytes": 535697
+    },
+    "runs/c919.jpg": {
+      "sha256": "586727b36aa3292e7d3cca99042840f162f8e953049ff7f1deb9f623de98e9b9",
+      "size_bytes": 438783
+    },
+    "runs/cover.jpg": {
+      "sha256": "f4fa9c9db126b975837f75b6a9e43637696535f97135131e5cff471276024b60",
+      "size_bytes": 217669
+    },
+    "runs/cuts.jpg": {
+      "sha256": "f57789ec09aed2d4ea84a2a58698b6d3e78a8bed47179919ca6ae66c1f0db774",
+      "size_bytes": 776387
+    },
+    "runs/directory.json": {
+      "sha256": "95416496ff859d05d516cad9c17f39f7e6f9309cc4c86807e7168e1a81a7b535",
+      "size_bytes": 2254
+    },
+    "runs/end.jpg": {
+      "sha256": "a0880b60fb10bf86164eca4d05f35e0db9b0ae540811cd22f123c9d78d3e36e3",
+      "size_bytes": 164402
+    },
+    "runs/f22a.jpg": {
+      "sha256": "c7b4a87b79dabd037e49d3bebfbcb43a92b2b26b765442ac0163c63ffd63e29b",
+      "size_bytes": 438027
+    },
+    "runs/f35b-canopy.jpg": {
+      "sha256": "f9225a33b117201097bd6f297da58718e819e3ea4fc4c3eeddbafb3711bfd7d7",
+      "size_bytes": 467152
+    },
+    "runs/f35b.jpg": {
+      "sha256": "d34274e8dccb60c03e7870f50608bb1ebd0da74f5876ed08075a753fd2d3d72b",
+      "size_bytes": 429449
+    },
+    "runs/finalize-colour.mjs": {
+      "sha256": "72707e04601b45023c3bcdf676203dffc103c1026b022809f55617dec84bafc8",
+      "size_bytes": 7070
+    },
+    "runs/highlights.jpg": {
+      "sha256": "48ba290d303e8002206c98b1b47403cdeb827c2756bb38837e57eee3f74a9a84",
+      "size_bytes": 495012
+    },
+    "runs/inputs-verified.json": {
+      "sha256": "82902f9eabaf710ba02c936c5d501131d43477c83f80fbfe0141f94023c4035b",
+      "size_bytes": 12525
+    },
+    "runs/inspect.mjs": {
+      "sha256": "29ae28677a15db06c6e0e98cd45d9c4534c5d650b652674a2c6f04b2837b3960",
+      "size_bytes": 10852
+    },
+    "runs/inspection.json": {
+      "sha256": "d93c536b616001be076cf569549fd348069d0a98c4074336f7e853e7d3a09416",
+      "size_bytes": 5502
+    },
+    "runs/j20.jpg": {
+      "sha256": "b1273171979a049f37ac5152ee0f78deebce84cee4b7d8f157703641ad63bff1",
+      "size_bytes": 448132
+    },
+    "runs/lineup.jpg": {
+      "sha256": "1e4adddeaa429ec24e8db176fed72e9a42e86e5db7b4fb0f04e1832dc6990799",
+      "size_bytes": 583550
+    },
+    "runs/playback.json": {
+      "sha256": "26b946d140ee47cafd15177e048ff7afce39044a9b625f11365a0049d96ee271",
+      "size_bytes": 5001
+    },
+    "runs/stress-stats.json": {
+      "sha256": "1004fa649e7ec120c9c7ef299e6f4530364ef3ceeff17c441ea3d321129fc258",
+      "size_bytes": 4489
+    },
+    "runs/stress.csv": {
+      "sha256": "ba04a4cfd00cc440e9d02f25a26922ca602f1de2964c43beae1f749a5d903619",
+      "size_bytes": 5662
+    },
+    "runs/stress.jpg": {
+      "sha256": "5ee80a701d4b60378228ac4b3ad09ab3363c0919dce10a2bccfbd761c729b240",
+      "size_bytes": 351392
+    },
+    "runs/stress.md5": {
+      "sha256": "2fc1ff5195b5e71906cafc24052fd387555047e30c8c11e7162ef847e403afe8",
+      "size_bytes": 15575
+    },
+    "runs/timing-stats.json": {
+      "sha256": "78c5e39a60d878d8e052a0bac7d4c792bb94e9c1c77f8f0c4b5b395e29d9fd76",
+      "size_bytes": 21693
+    },
+    "runs/timing.csv": {
+      "sha256": "9aca3702060da2c3da4ec222723a3f4d5ee73bafcfb8d6078b62877c066cc4ff",
+      "size_bytes": 172188
+    },
+    "runs/verify-delivery.mjs": {
+      "sha256": "7b5513a343c4f2d174ce5743e2afa4893767e148725425beef37358636bcab08",
+      "size_bytes": 8965
+    },
+    "runs/verify-inputs.mjs": {
+      "sha256": "073b9bb16b195260567d4f74408c4464dcf1bd55ccb0d75d2d6aad6a8f0094bd",
+      "size_bytes": 5840
+    },
+    "runs/verify-package.mjs": {
+      "sha256": "c779942d8aa2b7342961843685631b7ee12f764e866c21a2359ebe2f3d366445",
+      "size_bytes": 6761
+    },
+    "runs/wing-and-end.sha256": {
+      "sha256": "e41e29e5fbb46554edd07be46ab6f4a2d82e70802bc85eb86b892bae646bcf5a",
+      "size_bytes": 43228
+    }
+  },
+  "initial_render_run_id": "RUN_20270102093324332_ATLAS",
+  "colour_tags": [
+    "bt709",
+    "bt709",
+    "bt709",
+    "tv"
+  ],
+  "retained_first_mux": {
+    "path": "provenance/first-mux.mp4",
+    "sha256": "e82d2f5012d46b311e0c28057bd216c6aec76b98024141f40efb05d18d7d0a3a"
+  },
+  "film": {
+    "width": 3840,
+    "height": 2160,
+    "fps": 60,
+    "duration_seconds": 97.268163,
+    "target_frames": 5837,
+    "profile": "production",
+    "render_mode": "fast",
+    "sampling": {
+      "mode": "fixed",
+      "samples": 1,
+      "shutter": 0.4
+    },
+    "spatial_msaa": 4,
+    "seed": 147,
+    "audio": "Full AAC packet copy",
+    "video": "H.264 High 5.2 / BT.709 / 4:2:0",
+    "native_metalfx": true,
+    "temporal_upscaling": false,
+    "ray_tracing": true
+  },
+  "media": {
+    "duration": 97.283333,
+    "audio_duration": 97.268163,
+    "delta_ms": 15.169999999997685,
+    "bytes": 446603565,
+    "bitrate": 36596336,
+    "audio_rate": 44100,
+    "channels": 2,
+    "width": 3840,
+    "height": 2160,
+    "frame_rate": "60/1",
+    "codec": "h264",
+    "profile": "High",
+    "level": 52,
+    "color": "bt709"
+  },
+  "models": 20,
+  "attributes": {
+    "materials": 1169,
+    "clearcoat": 362,
+    "blend": 34,
+    "emissive": 73,
+    "doubleSided": 654,
+    "vertexColors": 210,
+    "primitives": 15760,
+    "vertices": 30950751,
+    "colorVertices": 5964962,
+    "images": 0
+  },
+  "out_of_range_source_colors": [
+    {
+      "id": 13,
+      "part": "exhaust_cheeks",
+      "material": "lockheed-f-22a / smoke",
+      "values": 33,
+      "least": -0.014684219844639301,
+      "greatest": -0.000013154258340364322
+    }
+  ],
+  "airflow_shots": [
+    1,
+    3,
+    7,
+    8,
+    9,
+    10,
+    13,
+    16,
+    22,
+    24,
+    25,
+    26,
+    28,
+    30,
+    34,
+    35,
+    37,
+    39,
+    40
+  ],
+  "measured": {
+    "stress": {
+      "frames": 192,
+      "gpu": {
+        "mean_ms": 137.907,
+        "p95_ms": 169.062,
+        "max_ms": 215.959,
+        "over_budget": 192
+      },
+      "wall": {
+        "mean_ms": 140.131,
+        "p95_ms": 170.717,
+        "max_ms": 217.399,
+        "over_budget": 192
+      },
+      "measured_fps": 7.14
+    },
+    "render": {
+      "frames": 5837,
+      "gpu": {
+        "mean_ms": 144.229,
+        "p95_ms": 185.453,
+        "max_ms": 500.804,
+        "over_budget": 5837
+      },
+      "wall": {
+        "mean_ms": 145.893,
+        "p95_ms": 188.667,
+        "max_ms": 509.299,
+        "over_budget": 5837
+      },
+      "measured_fps": 6.85
+    },
+    "history_resets": 45,
+    "draw_and_encode_s": 889.373,
+    "run_including_validation_s": 1155.948
+  },
+  "frame_count": 5837,
+  "chapters": 21,
+  "cuts_at_keyframes": 45,
+  "full_decode": "passed",
+  "motion": {
+    "filter": "blackdetect=d=0.17:pic_th=0.95:pix_th=0.1,freezedetect=n=-48dB:d=0.33",
+    "detected": [
+      "lavfi.freezedetect.freeze_start: 92.583333",
+      "lavfi.freezedetect.freeze_duration: 2.183333",
+      "lavfi.freezedetect.freeze_end: 94.766667"
+    ],
+    "size": "384 x 216 luma",
+    "distinct_downsampled_images": 5836,
+    "nonunique_downsampled_frames": [
+      5836
+    ],
+    "decoded_luma_sha256": "282d5fc8b0efb9c8ea44fb23f1e2e941fc86027efcdb9e186085c53446c7d56a"
+  },
+  "packet_count": 4189,
+  "motion_review": {
+    "shot": 43,
+    "first": 5555,
+    "last": 5686,
+    "full_resolution_distinct_frames": 132,
+    "design": "Wingspan comparison, camera rests after the zoom",
+    "duplicates_in_final_fade": [
+      5836
+    ]
+  },
+  "audio": {
+    "original": true,
+    "spacex": true
+  },
+  "frame_timestamp_errors": 0,
+  "visible_rail_frames": 5829,
+  "directory_errors": 0,
+  "black_tail": [
+    5829,
+    5830,
+    5831,
+    5832,
+    5833,
+    5834,
+    5835,
+    5836
+  ],
+  "playback": {
+    "engine": "macOS AVPlayer",
+    "muted": true,
+    "full_playback": "passed",
+    "checkpoints": 51,
+    "seeks": 38,
+    "errors": 0
+  },
+  "human_review": "pending",
+  "rights": "TBD",
+  "release": "local review only",
+  "checked_at": "2027-01-02T09:56:34.792Z"
+}

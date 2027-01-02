@@ -1,0 +1,425 @@
+{
+  "id": "RUN_20270102081757996_ATLAS",
+  "project_id": "AIRCRAFT_ATLAS",
+  "version": "v002.2",
+  "variant": "main",
+  "purpose": "full-render",
+  "status": "completed",
+  "started_at": "2027-01-02T08:17:57.997Z",
+  "inputs": {
+    "audio": {
+      "source_id": "AIRCRAFT_ATLAS_MUSIC_V001",
+      "path": "sources/audio/AIRCRAFT_ATLAS_MUSIC_v001.m4a",
+      "sha256": "907c858fe988ef9ad33a4a0172f4db9d38fa2ecb138dbcf4f2ffd098373704c3"
+    },
+    "aircraft_1": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_01_V001",
+      "path": "sources/models/north-american-p-51d_v001.glb",
+      "sha256": "d1f51bddf5605bf8d99ddd0e07f07e6f0bcf6db6e6695b497f03a199a762cbf2"
+    },
+    "aircraft_2": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_02_V001",
+      "path": "sources/models/comac-c919_v001.glb",
+      "sha256": "ff23f5b359fc849e9a4a7af5b651f55b3b1ac2ae86fdfc0d29dc7c650f75cc22"
+    },
+    "aircraft_3": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_03_V001",
+      "path": "sources/models/boeing-787-9_v001.glb",
+      "sha256": "8f10da3842dd622859e29e3e7f786aa10db03d860e1c4931d270b825ceda686b"
+    },
+    "aircraft_4": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_04_V001",
+      "path": "sources/models/airbus-a350-1000_v001.glb",
+      "sha256": "650e184f73e3b7e9b0ddcf7fcb9a9547a59170ef8ef2c150f56ac29d1af09421"
+    },
+    "aircraft_5": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_05_V001",
+      "path": "sources/models/boeing-747-8i_v001.glb",
+      "sha256": "50582c7443ef0e1362d35c7064a8e511303ba701a28640ba34551abe85e3e9d3"
+    },
+    "aircraft_6": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_06_V001",
+      "path": "sources/models/airbus-a380-800_v001.glb",
+      "sha256": "01faf7c75bce3f089ba3af1b2d8604daee5ebbcdb88951fcaa19e914bbd442fa"
+    },
+    "aircraft_7": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_07_V001",
+      "path": "sources/models/airbus-belugaxl_v001.glb",
+      "sha256": "459569a2a3aa3701c17c32bdaca64572a5e844db54f75031796f2323054ef57b"
+    },
+    "aircraft_8": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_08_V001",
+      "path": "sources/models/antonov-an-225_v001.glb",
+      "sha256": "e5fa76d6868ebec5442b6cb704e1b8e7f1859a34538e0bbacca0af75cc13d726"
+    },
+    "aircraft_9": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_09_V001",
+      "path": "sources/models/xian-y-20_v001.glb",
+      "sha256": "24137fbbea66be6d137d7d38429e9106f4f022a48ea5962706ee13535c0e5771"
+    },
+    "aircraft_10": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_10_V001",
+      "path": "sources/models/avic-ag600_v001.glb",
+      "sha256": "a93428a3a77c5d4668feccd56d78e0f8a7d14e44e0649e7d724a32ca13070a6f"
+    },
+    "aircraft_11": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_11_V001",
+      "path": "sources/models/bell-boeing-v-22_v001.glb",
+      "sha256": "14626f3bada2b2c5dd331f2aea0cc7ad481cf80a4bc876aec46e297bdae572a9"
+    },
+    "aircraft_12": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_12_V001",
+      "path": "sources/models/lockheed-f-35b_v001.glb",
+      "sha256": "8722afde61b5ad0fc40748f5cf2793364e1b63f6a209134d1ac51276bfbf8f42"
+    },
+    "aircraft_13": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_13_V001",
+      "path": "sources/models/lockheed-f-22a_v001.glb",
+      "sha256": "a20de5e62ae32ec36dc55abac8a06f84405b4495d79af15c96cd03aebd64b10f"
+    },
+    "aircraft_14": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_14_V001",
+      "path": "sources/models/sukhoi-su-57_v001.glb",
+      "sha256": "f9708e0050d80f79c3137ceb6f6914d05915ea995140fbc5b70ea97556cc1ac5"
+    },
+    "aircraft_15": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_15_V001",
+      "path": "sources/models/shenyang-j-35a_v001.glb",
+      "sha256": "8b94fdeace2b2c3b054b129817aa49f7324614a7b8ac3b82fb3ff3dec1fd6eea"
+    },
+    "aircraft_16": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_16_V001",
+      "path": "sources/models/chengdu-j-20_v001.glb",
+      "sha256": "026e1f25e730c7bd759ceaf322e7babd634601d7d6704f13f7f473e37b255860"
+    },
+    "aircraft_17": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_17_V001",
+      "path": "sources/models/grumman-f-14d_v001.glb",
+      "sha256": "ca111ed610055c9f1e6c92f9abc51bd4a4086a2d10615e8aac86e3c07d30e18c"
+    },
+    "aircraft_18": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_18_V001",
+      "path": "sources/models/concorde_v001.glb",
+      "sha256": "25dbd023e053e7d1ae72bb10defa36c83ed831d80ac991d0f5c7f73bdebc6335"
+    },
+    "aircraft_19": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_19_V001",
+      "path": "sources/models/lockheed-sr-71a_v001.glb",
+      "sha256": "adf44693257529465f0a7d2af7674179809cb2bdd92aab71420904128cf1af32"
+    },
+    "aircraft_20": {
+      "source_id": "AIRCRAFT_ATLAS_MODEL_20_V001",
+      "path": "sources/models/northrop-b-2a_v001.glb",
+      "sha256": "f2bd7eae667cdc901911f9b76d6d607e3c8872ec693d195a9ae5a2f3a6504367"
+    }
+  },
+  "audio_sha256": "907c858fe988ef9ad33a4a0172f4db9d38fa2ecb138dbcf4f2ffd098373704c3",
+  "audio_packet_hash": "SHA256=5c1f7250dcd7bc7f01c99c5e06f59deb665f7e2e0ebbe4a2777e237452c345f9",
+  "renderer_sha256": "f7675d452135be62198a903468494f473f5740ae952da879e6705f44d250da40",
+  "renderer_files": {
+    "production/export.mjs": "f7675d452135be62198a903468494f473f5740ae952da879e6705f44d250da40"
+  },
+  "data_hashes": {
+    "inventory": "4d7167675b586a802294f8faeed75edc87956e510f27b95ef65fa075537f288f",
+    "storyboard": "44ea1d0f2ea7e71f9c617e1733a9b4bd46cc27d4ec2f992241bd57f615af1c56",
+    "beats": "f2d9a6802bfa7e397304af470ef04c60771c7c3c3582942c5da766de47185762",
+    "features": "525acde0c484b813ceb9fece8897a902fa5a86cabdcd3dd97d3dae3514b311c5",
+    "study_main": "c546b2fd3d2c37c67f5913c694f4452dc3d557c6a146210140906c02ca23b1b2",
+    "study_lift": "af6723bce640530e73359eca9aaf80b50cd182952e06e50e4878a0c9562d7e40",
+    "production_metalexposure_h": "4cff0145319379a0e1d4d55b4d2defd1af04224bb9c439837de3b212879e3586",
+    "production_metalguides_metal": "8afdd045d1abb51af222b862d1aa9a822b220318648e163b0abe6ef65df5d142",
+    "production_metalhistory_h": "c6086a4f9244e74dc50635602b4477c260ab8cf2fd05b2334e9e4e0f12964aa1",
+    "production_metalshutter_metal": "238e121f94fa28be0f9a40107518c2c46309b9a6a9f21396cf9464ad4c176069",
+    "production_airfield_metal": "3918e926e304fe28e1f3bf55c2b783fc69cf153119c84a96339656bc2e46840b",
+    "production_atlas_mm": "a8be4184aeac6e099b64c8adc7fea99bd37e1809f936bd029548dabc6d4272ac",
+    "production_build_sh": "5e78dcb6ef78b7bec4d4de75e70157ff7cfcd1378c46ed43ffc6213eaebf87c7",
+    "production_flow_mjs": "87c4e3ee81a760bc4c82109cb27ab29ff0eb16fb00afca83c9a0418bdb8936a2",
+    "production_lens_mjs": "b6681442474b0e6e2b8b084a19b7fb5dbf53c6c6b4d85f2dc7d0f752cdb96262",
+    "production_playback_swift": "f7e81490fa7c0098211e7298f1f77445bb174267d9ff7e1a611441de79f0c4be",
+    "production_prepare_mjs": "0fc98534c9aa72642c5e4e5ef807faac9772f6ab692f58145eab773344d2249c",
+    "production_rig_mjs": "4283f7d5c76aa3b955862df7ad81b3a65357459d94d306d58639a5389342e9d6",
+    "production_score_mjs": "7810cc036f700c62c703ca4913221221fd486efa127223df00e5f1b749d8eefd",
+    "production_stream_metal": "8969c638edb290976560ec4b8fcaca52cbf51217dc331adaa83493aac349df96",
+    "production_type_h": "46b28543341fa81aaea8379ce320623c58fd83f0e24ad3907c8b983f21385229",
+    "production_weather_metal": "af1b3dedbbd2e5acf38ad764ac1a518e3b4ed59f8dcbffbfd044fc5bc41a50a4",
+    "production_world_metal": "e137fa54d86b592486557461f20ec329470d2e80aba4f609f8756ea43cfc3318",
+    "production_splice_mjs": "633d53dd1539f8b9a9608e7053020b72313d40ac91b2d82bf80cc222e90cbe2f"
+  },
+  "treatment_sha256": "73ec1f72903aa35e47c259f3910a8cf97f844f5cf15528a1706d0e98999161e7",
+  "settings": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "duration_seconds": 97.268163,
+    "target_frames": 2919,
+    "profile": "visual-development",
+    "render_mode": "fast",
+    "sampling": {
+      "mode": "fixed",
+      "samples": 1,
+      "shutter": 0.4
+    },
+    "spatial_msaa": 4,
+    "seed": 147,
+    "audio": "Full AAC packet copy"
+  },
+  "request": [
+    "以天空为主，保留停机坪。去掉铜色背景，参考 SpaceX 最后一期的画面及拆解效果，独立放在 projects 下。",
+    "沿用上一部视频的配乐。",
+    "整体的节奏可以比 SpaceX 那一期稍微放缓一些些。",
+    "把每架飞机的辨识特征放得更大，让观众一眼看到。先看调整后的样片。",
+    "加上发动机气流，特别是涡扇和 F-35B 向下喷流，让观众看明白方向。",
+    "特点优先、型号小字。主屏幕用可见的具体特点，去掉目录里介绍展示手法的词。",
+    "最终版式以本次补充为准。下面的目录栏仍然和原来一样，可以看到所有机型，方便前后滑。特点放在主画面，例如左上角。",
+    "进气排气字不要写上去。保留流线和动态箭头，去掉这两处文字、底板、引线和锚点。"
+  ],
+  "method": "沿用 v002.1 原镜头与音频。以 Metal fast 在绝对帧 458 至 554 重绘 C919 整机镜头，前后画面逐包复制。",
+  "model": "3D Studio · 20 架外观重建模型，未调用生成模型",
+  "tools": {
+    "node": "v25.8.2",
+    "three": "0.186.1",
+    "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers",
+    "macOS": "27.3",
+    "gpu": "Apple M5 Pro",
+    "clang": "Apple clang version 21.0.0 (clang-2100.5.3.3)",
+    "sdk": "27.3"
+  },
+  "rights": {
+    "status": "TBD"
+  },
+  "outputs": [
+    {
+      "variant": "main",
+      "generation_id": "AIRCRAFT_ATLAS_V002_R002_001",
+      "path": "outputs/AIRCRAFT_ATLAS_V002_R002_001_main_v002.2.mp4",
+      "sha256": "eb87c3e7281094d31d33bcc21fc7644ded76117e2efe5260e981b304301c110c",
+      "size_bytes": 58699330
+    }
+  ],
+  "command": "node production/export.mjs --render",
+  "pipe": "\"$1/atlas\" \"$1\" \"$2\" film 2>\"$3\" |\n ffmpeg -nostdin -hide_banner -loglevel error -xerror -n -f rawvideo -pixel_format rgba -video_size 1280x720 -framerate 30 -i pipe:0 \\\n -vf \"scale=out_color_matrix=bt709:out_range=tv,format=yuv420p\" -c:v libx264 -preset fast -crf 15 \\\n -colorspace bt709 -color_primaries bt709 -color_trc bt709 -video_track_timescale 90000 \\\n -an -movflags +faststart \"$4\"",
+  "chapters": [
+    {
+      "title": "四叶螺旋桨 · P-51D 野马",
+      "frame": 0,
+      "end": 267
+    },
+    {
+      "title": "18片弯掠扇叶 · C919",
+      "frame": 267,
+      "end": 555
+    },
+    {
+      "title": "锯齿形短舱后缘 · 787-9",
+      "frame": 555,
+      "end": 687
+    },
+    {
+      "title": "黑色风挡边框 · A350-1000",
+      "frame": 687,
+      "end": 879
+    },
+    {
+      "title": "前段双层客舱 · 747-8I",
+      "frame": 879,
+      "end": 975
+    },
+    {
+      "title": "全长双层客舱 · A380-800",
+      "frame": 975,
+      "end": 1095
+    },
+    {
+      "title": "上翻式货舱门 · 白鲸 XL",
+      "frame": 1095,
+      "end": 1215
+    },
+    {
+      "title": "六台发动机 · 安-225 梦想号",
+      "frame": 1215,
+      "end": 1395
+    },
+    {
+      "title": "尾部装卸平台 · 运-20A 鲲鹏",
+      "frame": 1395,
+      "end": 1515
+    },
+    {
+      "title": "船形机腹 · AG600M 鲲龙",
+      "frame": 1515,
+      "end": 1647
+    },
+    {
+      "title": "倾转旋翼 · MV-22B 鱼鹰",
+      "frame": 1647,
+      "end": 1743
+    },
+    {
+      "title": "升力风扇与转向喷口 · F-35B",
+      "frame": 1743,
+      "end": 1887
+    },
+    {
+      "title": "矩形双喷口 · F-22A 猛禽",
+      "frame": 1887,
+      "end": 1971
+    },
+    {
+      "title": "圆形双喷口 · 苏-57",
+      "frame": 1971,
+      "end": 2067
+    },
+    {
+      "title": "外倾双垂尾 · 歼-35A",
+      "frame": 2067,
+      "end": 2127
+    },
+    {
+      "title": "主翼前的鸭翼 · 歼-20",
+      "frame": 2127,
+      "end": 2331
+    },
+    {
+      "title": "主翼可后掠 · F-14D 雄猫",
+      "frame": 2331,
+      "end": 2451
+    },
+    {
+      "title": "可下垂的机鼻 · 协和式客机",
+      "frame": 2451,
+      "end": 2571
+    },
+    {
+      "title": "内倾双垂尾 · SR-71A 黑鸟",
+      "frame": 2571,
+      "end": 2643
+    },
+    {
+      "title": "无尾飞翼 · B-2A 幽灵",
+      "frame": 2643,
+      "end": 2727
+    },
+    {
+      "title": "翼展 88.40 米与 11.28 米 · 安-225 和 P-51D",
+      "frame": 2727,
+      "end": 2919
+    }
+  ],
+  "keyframes": [
+    0,
+    39,
+    75,
+    219,
+    267,
+    315,
+    375,
+    411,
+    458,
+    555,
+    603,
+    687,
+    747,
+    879,
+    939,
+    975,
+    1035,
+    1095,
+    1215,
+    1298,
+    1395,
+    1479,
+    1515,
+    1587,
+    1647,
+    1743,
+    1803,
+    1887,
+    1923,
+    1971,
+    2030,
+    2067,
+    2127,
+    2187,
+    2295,
+    2331,
+    2367,
+    2451,
+    2499,
+    2571,
+    2607,
+    2643,
+    2679,
+    2727,
+    2846
+  ],
+  "parent_media": {
+    "project_id": "AIRCRAFT_ATLAS",
+    "version": "v002.1",
+    "variant": "main",
+    "generation_id": "AIRCRAFT_ATLAS_V002_R001_001",
+    "path": "versions/v002.1/outputs/AIRCRAFT_ATLAS_V002_R001_001_main_v002.1.mp4",
+    "sha256": "c1c7163880ca738f2b40f4e5fae18d6c0f6623a6c8a4acdcb7400823b5ee8b71",
+    "replace_interval": [
+      458,
+      555
+    ],
+    "end_exclusive": true
+  },
+  "preparation": [
+    "node production/prepare.mjs 2",
+    "node production/lens.mjs",
+    "sh production/build.sh"
+  ],
+  "binary_sha256": "30339700470190de1307124e7e06de124e8e71be32289dfcf2c5131f93f9875f",
+  "shots_sha256": "79067c5343ed921eddb1d4f3a5a748242584e074dff93207e5bb24a4993688c5",
+  "splice": {
+    "parent": {
+      "project_id": "AIRCRAFT_ATLAS",
+      "version": "v002.1",
+      "variant": "main",
+      "generation_id": "AIRCRAFT_ATLAS_V002_R001_001",
+      "path": "versions/v002.1/outputs/AIRCRAFT_ATLAS_V002_R001_001_main_v002.1.mp4",
+      "sha256": "c1c7163880ca738f2b40f4e5fae18d6c0f6623a6c8a4acdcb7400823b5ee8b71",
+      "replace_interval": [
+        458,
+        555
+      ],
+      "end_exclusive": true
+    },
+    "verified_ranges": [
+      [
+        0,
+        458
+      ],
+      [
+        458,
+        555
+      ],
+      [
+        555,
+        2919
+      ]
+    ],
+    "rendered": 97,
+    "copied": 2822,
+    "payload_and_timestamps": "identical to corresponding source packets",
+    "encoded_patch_sha256": "43499c7d32aecc4ab8d116a26970c7558f29581167679960de4c751e050b27be",
+    "codec_configuration": "SHA256:d7c34f0f87a1691ab2e6f3ebdbe1ab9eb7de543a2039a2b16a6c6796e14ef64b",
+    "video_time_base": "1/90000"
+  },
+  "chapter_count": 21,
+  "validation": {
+    "frame_count": 2919,
+    "video_duration": 97.3,
+    "audio_duration": 97.268163,
+    "full_decode": "passed",
+    "source_audio_packets": "identical",
+    "human_review": "pending"
+  },
+  "finished_at": "2027-01-02T08:18:11.181Z",
+  "log": {
+    "path": "runs/RUN_20270102081757996_ATLAS.log",
+    "sha256": "02c698452f00cca7e1d2dd92bba42ae0229cdba30d39625fb706ded8197a76cd",
+    "size_bytes": 71
+  }
+}

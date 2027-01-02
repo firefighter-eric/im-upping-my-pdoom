@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>材质对比 · C919 与 F-35B · 飞机图鉴</title>
+<style>
+:root{--ink:#edf4fd;--sub:#9caec4;--pop:#ff5260;--edge:#283849;--deep:#080f19}
+*{box-sizing:border-box}
+body{margin:0;background:var(--deep);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+button,a,input{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button{border:0;background:transparent;cursor:pointer;padding:0}
+a{text-decoration:none}
+a:hover,button:hover{color:white}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #98d4ff;outline-offset:3px}
+svg{width:21px;height:21px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+[hidden]{display:none!important}
+main{margin:auto;padding:0 0 20px;width:min(94%,1280px,max(760px,calc(200svh - 660px)))}
+header,.line,.views,nav,.controls,.actions,nav a,.bar,.label{display:flex;align-items:center}
+header,.line,.controls,.bar{justify-content:space-between}
+header{height:58px;border-bottom:1px solid var(--edge);margin-bottom:16px}
+header div{display:flex;align-items:center;font-weight:630;gap:11px}
+header div svg{width:24px;height:24px;color:var(--pop)}
+header span,nav,.views{color:var(--sub);font-size:14px}
+header i{height:16px;width:1px;background:#435163;margin:0 2px}
+nav{gap:24px}nav svg{width:16px;margin-left:6px}
+nav a:last-child{color:var(--ink)}
+h1{font-size:clamp(22px,2.1vw,32px);line-height:1.2;letter-spacing:-.6px;margin:0;font-weight:660;display:flex;align-items:baseline;gap:14px}
+#part{letter-spacing:0;font-weight:550;font-size:.8em}
+.line{min-height:40px;gap:14px;margin:0 0 14px}
+.views{border:1px solid var(--edge);padding:3px;border-radius:8px;gap:2px;background:#0c1522}
+.views button{display:flex;align-items:center;gap:6px;font-size:14px;padding:6px 14px;border-radius:5px}
+.views button[aria-pressed=true]{background:#29394e;color:white}
+.views svg{width:16px;height:16px}
+#stage{background:#132235;position:relative;aspect-ratio:2;overflow:hidden;isolation:isolate;border-radius:5px}
+#stage.drag{user-select:none;touch-action:none;cursor:ew-resize}
+canvas{display:block;width:100%;height:100%}
+video{pointer-events:none;position:absolute;opacity:0;width:1px;height:1px;top:0;left:0}
+#loading{position:absolute;top:44%;left:0;width:100%;text-align:center;padding:10px;color:#d6e5f4}
+.label{position:absolute;top:14px;height:30px;padding:0 12px;border-radius:4px;color:#fff;background:#091322dc;z-index:3;font-weight:590;font-size:14px;gap:7px;pointer-events:none}
+#prev{left:16px}#next{right:16px}
+.label:before{content:"";width:6px;height:6px;border-radius:50%;background:#adbdce}
+#next:before{background:var(--pop)}
+#divider{position:absolute;z-index:2;top:0;bottom:0;width:2px;background:#fff;box-shadow:0 0 4px #00152a77;transform:translateX(-1px)}
+#handle{position:absolute;border-radius:100%;left:1px;top:50%;background:white;color:#132236;display:grid;place-items:center;width:38px;height:38px;transform:translate(-50%,-50%);box-shadow:0 1px 10px #04162742}
+#handle svg{width:24px;height:24px;stroke-width:2}
+#divider:focus-visible #handle{outline:4px solid #80cbff}
+#desc{background:#101c2b;color:#c7d5e5;display:flex;position:absolute;bottom:0;left:0;width:100%;height:13.75%;font-size:clamp(13px,1.4vw,19px);font-weight:500;line-height:1.25;align-items:center}
+#desc span{display:block;text-align:center;width:50%;padding:0 6px}
+#desc span+span{color:#fff;border-left:1px solid #38485c}
+.controls{font-variant-numeric:tabular-nums;height:55px;gap:16px}
+.controls button{height:36px;min-width:29px;display:grid;place-items:center}
+.controls button svg{width:21px}
+#play svg{width:24px;height:24px;fill:currentColor;stroke-width:0}
+#time{white-space:nowrap;font-size:13px;min-width:99px}
+#time small{font-size:inherit;color:#8195ad}
+input[type=range]{cursor:pointer;flex:1;min-width:10%;height:26px;background:none;margin:0;appearance:none;--pos:0%}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:4px;background:linear-gradient(90deg,var(--pop) var(--pos),#334255 var(--pos))}
+input[type=range]::-webkit-slider-thumb{height:13px;width:13px;-webkit-appearance:none;border-radius:50%;margin-top:-4.5px;background:#fff;box-shadow:0 1px 3px #09203070}
+input[type=range]::-moz-range-track{height:4px;background:#334255}
+input[type=range]::-moz-range-progress{background:var(--pop)}
+#rate{font-size:14px;font-weight:600;min-width:40px}
+#player:fullscreen{display:flex;flex-direction:column;justify-content:center;background:#060d16;padding:0 1.8vw}
+#player:fullscreen #stage{max-height:calc(100svh - 62px);margin:0 auto;width:min(100%,calc(200svh - 124px))}
+#strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.shot{text-align:left;min-width:0;color:#b5c4d7}
+.thumb{position:relative;aspect-ratio:2.5;display:block;background:#192c42;border-radius:4px;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;opacity:.76}
+.thumb:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px #ffffff16;border-radius:4px}
+.shot[aria-current=true] .thumb:after{box-shadow:inset 0 0 0 2.5px var(--pop)}
+.shot:hover img,.shot[aria-current=true] img{opacity:1}
+.thumb b{position:absolute;left:6px;bottom:5px;padding:0 6px;font-size:11px;line-height:19px;border-radius:3px;font-weight:580;background:#091421df;color:#eef6ff}
+.shot em{display:block;font-size:14px;padding:7px 0 0;font-weight:510;font-style:normal}
+.shot[aria-current=true]{color:white}
+.shot[aria-current=true] em:before{content:"";display:inline-block;width:5px;height:5px;border-radius:100%;margin:0 7px 3px 1px;background:var(--pop)}
+.bar{color:var(--sub);font-size:13px;margin-top:16px;gap:10px}
+.bar a{white-space:nowrap}
+#tip{margin:0}
+@media(max-height:800px) and (min-width:781px){header{height:46px;margin-bottom:10px}.line{margin-bottom:10px}.controls{height:46px}.bar{margin-top:10px}main{width:min(93%,max(720px,calc(200svh - 560px)))}}
+@media(max-width:780px){main{width:94%;max-width:700px}header{height:50px;margin-bottom:14px}nav{gap:14px}nav,header span{font-size:12px}header div{gap:7px;font-size:14px}.views button{padding:5px 8px;font-size:13px}.line{gap:10px}.controls{gap:10px;height:49px}#time{min-width:87px;font-size:12px}.label{top:7px;font-size:12px;height:24px;padding:0 8px}#prev{left:8px}#next{right:8px}#strip{gap:9px;grid-template-columns:repeat(3,minmax(0,1fr))}.shot em{font-size:13px}.bar{font-size:12px}#desc{font-size:12px}.thumb{aspect-ratio:2.15}}
+@media(max-width:600px){header div svg,header i,header span,.views svg{display:none}.line{align-items:flex-start;flex-direction:column}.views{display:grid;grid-template-columns:repeat(4,1fr);width:100%}.views button{justify-content:center;padding:6px 1px}.bar{align-items:start}#stage.pair{aspect-ratio:1.6}#stage.pair canvas{height:80%}#desc{height:30%;font-size:12px}#desc span{padding:0 12px;text-wrap:balance}.controls{gap:6px}#handle{width:32px;height:32px}#stage .label{font-size:10px;height:19px;top:5px}#player:fullscreen #stage{width:min(100%,calc(160svh - 100px))}}
+header .sections{display:flex;align-self:stretch;align-items:stretch;margin-left:3px;gap:18px}
+.sections a{display:flex;align-items:center;position:relative;color:var(--sub);font-weight:550;font-size:14px}
+.sections a[aria-current=page]{color:white}
+.sections a[aria-current=page]::after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:2px;background:var(--pop)}
+#time{min-width:110px}
+.original #stage{aspect-ratio:16/9}
+.original #stage.pair{aspect-ratio:1280/430}
+.original #stage.pair canvas{height:100%}
+.original #stage.pair #desc{height:16.28%}
+.original #stage.pair #prev,.original #stage.pair #next{display:none}
+.original #stage .label{top:44%;font-size:12px;height:26px}
+.original #stage #prev{left:8px}.original #stage #next{right:8px}
+.original #strip{grid-template-columns:repeat(7,minmax(0,1fr));gap:9px}
+.original .thumb{aspect-ratio:2.12}
+.original main{width:min(94%,1280px,max(760px,calc(177.7778svh - 588px)))}
+.original #player:fullscreen #stage{width:min(100%,calc(177.7778svh - 114px))}
+.original #player:fullscreen #stage.pair{width:min(100%,calc(297.6744svh - 190px))}
+@media(max-height:800px) and (min-width:781px){.original main{width:min(93%,max(720px,calc(177.7778svh - 495px)))}}
+@media(max-width:860px){.original #strip{grid-template-columns:repeat(4,minmax(0,1fr))}.original .shot em{font-size:13px}}
+@media(max-width:680px){header .sections{gap:13px}.sections a{font-size:13px}#download{display:none}header div svg,header i{display:none}header div{font-size:13px}#time{min-width:94px}.original #stage.pair #desc{font-size:11px}.original #stage .label{font-size:11px;height:21px;top:45%}.original #strip{gap:7px}.original .shot em{font-size:12px}.original .thumb{aspect-ratio:1.6}.original .thumb b{font-size:9px;left:3px;bottom:3px;padding:0 3px}.original main{width:94%}.original #stage.pair #desc span{padding:0}}
+@media(max-width:374px){.sections a{font-size:12px}header div{gap:4px}header .sections{gap:8px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 14 19-10-7 17-3-7-9 0Zm9 0 10-10" /></svg>飞机图鉴<i></i></div><div class="sections"><a id="macroTab" href="compare.html">材质特写</a><a id="cutTab" href="compare.html?film">正片对比</a></div>
+<nav>
+<a id="download" href="runs/materials.mp4" download="C919-F35B-材质对比.mp4">下载对比短片<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg></a>
+<a id="film" href="watch.html#t=17">看完整样片<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5H7m12 0v12"/></svg></a>
+</nav>
+</header>
+<div class="line">
+<h1><span id="plane">C919</span><span id="part">驾驶舱风挡</span></h1>
+<div class="views" role="group" aria-label="对比方式">
+<button type="button" data-mode="pair" aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="3" width="16" height="14" rx="1.5"/><path d="M10 3v14"/></svg>左右并排</button>
+<button type="button" data-mode="wipe" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v16M6 7l-3 3 3 3m8-6 3 3-3 3"/></svg>拖动对比</button>
+<button type="button" data-mode="before" aria-pressed="false">升级前</button>
+<button type="button" data-mode="after" aria-pressed="false">升级后</button>
+</div>
+</div>
+<section id="player" aria-label="两版材质同机位对比">
+<div id="stage" class="pair">
+<video id="sync" playsinline muted preload="auto" aria-hidden="true"></video>
+<canvas id="screen" width="1280" height="640" aria-label="两版渲染画面"></canvas>
+<div id="loading">正在载入两版画面…</div>
+<span class="label" id="prev">升级前</span><span class="label" id="next">升级后</span>
+<div id="divider" hidden role="slider" tabindex="0" aria-label="升级前的可见比例" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"><span id="handle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 7-5 5 5 5m6-10 5 5-5 5"/></svg></span></div>
+<div id="desc"><span id="left">深色风挡遮住座舱</span><span id="right">透过风挡能看到座椅轮廓</span></div>
+</div>
+<div class="controls">
+<button id="play" aria-label="播放" title="播放或暂停（空格）"><svg viewBox="0 0 24 24"><path id="playIcon" d="M6 3v18l15-9z"/></svg></button>
+<div id="time"><span id="clock">00:00.0</span> <small id="total">/ 00:17.4</small></div>
+<input id="seek" type="range" min="0" max="521" step="1" value="0" aria-label="逐帧定位">
+<button id="rate" aria-label="切换播放速度" title="切换原速和半速">1×</button>
+<button id="full" aria-label="全屏" title="全屏（F）"><svg viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M4 15v5h5m6 0h5v-5"/></svg></button>
+</div>
+</section>
+<div id="strip" role="group" aria-label="特写镜头"></div>
+<div class="bar"><p id="tip">两侧使用相同机位和光照。空格播放，左右键逐帧查看。</p><a id="still" href="runs/C919.png" target="_blank" rel="noopener">查看对比原图 ↗</a></div>
+</main>
+<script>
+'use strict'
+const original=new URLSearchParams(location.search).has('film')
+const chapters=original?[{"plane":"C919","part":"风扇正面","frames":48,"start":0,"end":48,"poster":24,"sourceFrame":267,"posterPath":"runs/cut-0.jpg"},{"plane":"C919","part":"短舱展开","frames":60,"start":48,"end":108,"poster":31,"sourceFrame":315,"posterPath":"runs/cut-1.jpg"},{"plane":"C919","part":"扇叶拆解","frames":36,"start":108,"end":144,"poster":19,"sourceFrame":375,"posterPath":"runs/cut-2.jpg"},{"plane":"C919","part":"发动机回装","frames":47,"start":144,"end":191,"poster":24,"sourceFrame":411,"posterPath":"runs/cut-3.jpg"},{"plane":"C919","part":"翼下双涡扇","frames":97,"start":191,"end":288,"poster":49,"sourceFrame":458,"posterPath":"runs/cut-4.jpg"},{"plane":"F-35B","part":"升力风扇","frames":60,"start":288,"end":348,"poster":38,"sourceFrame":1743,"posterPath":"runs/cut-5.jpg"},{"plane":"F-35B","part":"转向喷口","frames":84,"start":348,"end":432,"poster":57,"sourceFrame":1803,"posterPath":"runs/cut-6.jpg"}]:[{"plane":"C919","part":"驾驶舱风挡","frames":108,"before":"深色风挡遮住座舱","after":"透过风挡能看到座椅轮廓","poster":55,"start":0,"end":108,"posterPath":"runs/C919.png"},{"plane":"C919","part":"发动机唇口","frames":90,"before":"金属边缘大面积泛白","after":"弧面映出天空和下方云层","poster":52,"start":108,"end":198,"posterPath":"runs/engine.png"},{"plane":"C919","part":"翼尖航行灯","frames":63,"before":"灯罩靠外部光照显色","after":"灯芯发光，翼缘映出云层","poster":29,"start":198,"end":261,"posterPath":"runs/C919-light.png"},{"plane":"F-35B","part":"座舱盖","frames":108,"before":"金紫色反光遮住座舱","after":"保留镀膜色，能看到座椅和仪表","poster":51,"start":261,"end":369,"posterPath":"runs/F-35B.png"},{"plane":"F-35B","part":"尾喷口","frames":90,"before":"喷口内壁的明暗较均匀","after":"金属瓣片之间的遮挡更清晰","poster":54,"start":369,"end":459,"posterPath":"runs/nozzle.png"},{"plane":"F-35B","part":"翼尖航行灯","frames":63,"before":"灯罩只有表面反光","after":"绿灯和白灯分别发光","poster":46,"start":459,"end":522,"posterPath":"runs/F-35B-light.png"}]
+const el=id=>document.getElementById(id)
+const video=el('sync'),stage=el('stage'),divider=el('divider'),track=el('seek'),ctx=el('screen').getContext('2d',{alpha:false})
+const modes=Array.from(document.querySelectorAll('[data-mode]'))
+const count=chapters.at(-1).end
+const height=original?720:640
+track.max=count-1
+el('total').textContent='/ 00:'+(count/30).toFixed(1)
+el(original?'cutTab':'macroTab').setAttribute('aria-current','page')
+if(original){
+ document.body.classList.add('original')
+ el('strip').setAttribute('aria-label','正片镜头')
+ document.title='正片对比 · C919 与 F-35B · 飞机图鉴'
+ el('still').textContent='查看上下对比原图 ↗'
+}
+const query=new URLSearchParams(location.hash.slice(1))
+const entry=Math.max(0,Math.min(chapters.length-1,(parseInt(query.get('shot'))||1)-1))
+let mode='pair',cut=0.5,active=-1,frame=0,dragging=false,continuePlay=false,ready=false
+const clamp=f=>Math.max(0,Math.min((count-1),Math.round(f)))
+const views=chapters.map((c,i)=>{
+ const b=document.createElement('button')
+ b.className='shot'
+ b.setAttribute('aria-label',c.plane+' '+c.part)
+ b.innerHTML='<span class="thumb"><img alt="" src="runs/'+(original?'seq-':'close-')+i+'.jpg"><b>'+c.plane+'</b></span><em>'+c.part+'</em>'
+ b.onclick=()=>jump(c.start+(video.paused?c.poster:0))
+ el('strip').appendChild(b)
+ return b
+})
+function update(f){
+ frame=clamp(f)
+ const i=chapters.findIndex(c=>c.start<=frame&&frame<c.end)
+ if(i>=0&&i!==active){
+  active=i
+  const c=chapters[i]
+  views.forEach((b,j)=>b.setAttribute('aria-current',String(j===i)))
+  el('plane').textContent=c.plane
+  el('part').textContent=c.part
+  el('left').textContent=original?'升级前':c.before
+  el('right').textContent=original?'升级后':c.after
+  el('still').href=c.posterPath
+  el('film').href='watch.html#t='+(original?((c.sourceFrame+c.poster)/30).toFixed(4):[17,12.8,17.4,59.1,61.9,60.8][i])
+  if(original)el('macroTab').href='compare.html#shot='+(i<4?2:i===4?1:i===5?4:5)
+  else el('cutTab').href='compare.html?film#shot='+[5,3,5,6,7,7][i]
+ }
+ if(!dragging)track.value=frame
+ const t=video.ended?count/30:frame/30
+ el('clock').textContent='00:'+t.toFixed(1).padStart(4,'0')
+ track.style.setProperty('--pos',(100*frame/(count-1))+'%')
+ track.setAttribute('aria-valuetext',chapters[active].part+' 第 '+(frame+1)+' 帧')
+}
+function paint(){
+ if(!ready||video.readyState<2)return
+ el('loading').hidden=true
+ ctx.imageSmoothingEnabled=true
+ ctx.imageSmoothingQuality='high'
+ if(mode==='pair'&&original){
+  for(let i=0;i<2;i++)ctx.drawImage(video,0,i*height,1280,height,i*640,0,640,360)
+  ctx.fillStyle='#0c1929'
+  ctx.fillRect(639,0,2,360)
+ }else if(mode==='pair'){
+  for(let i=0;i<2;i++)ctx.drawImage(video,269,i*640,742,640,i*640,0,640,552)
+  ctx.fillStyle='#0c1929'
+  ctx.fillRect(639,0,2,552)
+ }else if(mode==='wipe'){
+  const x=Math.round(1280*cut)
+  if(x>0)ctx.drawImage(video,0,0,x,height,0,0,x,height)
+  if(x<1280)ctx.drawImage(video,x,height,1280-x,height,x,0,1280-x,height)
+ }else ctx.drawImage(video,0,mode==='after'?height:0,1280,height,0,0,1280,height)
+}
+function setCut(value){
+ cut=Math.min(1,Math.max(0,value))
+ divider.style.left=cut*100+'%'
+ divider.setAttribute('aria-valuenow',Math.round(cut*100))
+ el('prev').hidden=mode==='after'||(mode==='wipe'&&cut<.17)
+ el('next').hidden=mode==='before'||(mode==='wipe'&&cut>.83)
+ paint()
+}
+function show(next){
+ mode=next
+ if(original)ctx.canvas.height=mode==='pair'?430:height
+ modes.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===next)))
+ stage.className=mode==='wipe'?'drag':mode
+ divider.hidden=mode!=='wipe'
+ el('desc').hidden=mode!=='pair'
+ el('tip').textContent=mode==='wipe'?'拖动白线比较同一位置。双击画面让分界线回到中间。':'两侧使用相同机位和光照。空格播放，左右键逐帧查看。'
+ if(mode==='before'||mode==='after')el('tip').textContent='点击画面播放或暂停，左右键逐帧查看。'
+ setCut(cut)
+}
+function jump(f){
+ f=clamp(f)
+ update(f)
+ if(video.readyState>=1)video.currentTime=(f+.1)/30
+}
+function play(){
+ if(video.ended||frame>=(count-1))jump(0)
+ video.play().catch(e=>{if(e.name!=='AbortError')fail()})
+}
+function toggle(){if(video.paused)play();else video.pause()}
+function fail(){
+ ready=false
+ el('loading').hidden=false
+ el('loading').innerHTML='未能载入画面。<a href="runs/materials.mp4">直接播放对比短片 ↗</a>'
+}
+function reflect(){
+ el('playIcon').setAttribute('d',video.paused?'M6 3v18l15-9z':'M5 4h5v16H5zm9 0h5v16h-5z')
+ el('play').setAttribute('aria-label',video.paused?'播放':'暂停')
+}
+function follow(t,meta){
+ if(!video.seeking&&!video.paused){
+  update(meta?meta.mediaTime*30:Math.floor(video.currentTime*30))
+  paint()
+ }
+ if(video.requestVideoFrameCallback)video.requestVideoFrameCallback(follow)
+ else requestAnimationFrame(follow)
+}
+modes.forEach(b=>b.onclick=()=>show(b.dataset.mode))
+el('play').onclick=toggle
+el('rate').onclick=()=>{
+ video.playbackRate=video.playbackRate===1?.5:1
+ el('rate').textContent=video.playbackRate+'×'
+}
+el('full').onclick=()=>document.fullscreenElement?document.exitFullscreen():el('player').requestFullscreen()
+document.onfullscreenchange=()=>el('full').setAttribute('aria-label',document.fullscreenElement?'退出全屏':'全屏')
+track.onpointerdown=()=>{dragging=true;continuePlay=!video.paused;video.pause()}
+track.oninput=()=>jump(+track.value)
+function release(){
+ if(!dragging)return
+ dragging=false
+ if(continuePlay)play()
+ continuePlay=false
+}
+track.onpointerup=track.onpointercancel=track.onlostpointercapture=release
+function fromPointer(e){
+ const r=stage.getBoundingClientRect()
+ setCut((e.clientX-r.left)/r.width)
+}
+stage.onpointerdown=e=>{
+ if(mode!=='wipe'||e.button!==0)return
+ stage.setPointerCapture(e.pointerId)
+ fromPointer(e)
+}
+stage.onpointermove=e=>{if(mode==='wipe'&&stage.hasPointerCapture(e.pointerId))fromPointer(e)}
+stage.ondblclick=()=>{if(mode==='wipe')setCut(.5)}
+stage.onclick=e=>{if(mode!=='wipe'&&e.target.tagName!=='A')toggle()}
+divider.onkeydown=e=>{
+ const keys={ArrowLeft:cut-.02,ArrowRight:cut+.02,Home:0,End:1}
+ if(e.key in keys){e.preventDefault();e.stopPropagation();setCut(keys[e.key])}
+}
+document.onkeydown=e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey)return
+ if(e.code==='Space'){if(!e.repeat)toggle()}
+ else if((e.key==='ArrowLeft'||e.key==='ArrowRight')&&e.target!==track){video.pause();jump(frame+(e.key==='ArrowLeft'?-1:1))}
+ else if(e.code==='KeyF')el('full').click()
+ else if(e.code==='KeyD')show(mode==='wipe'?'pair':'wipe')
+ else if(/^[1-6]$/.test(e.key))views[+e.key-1].click()
+ else return
+ e.preventDefault()
+}
+video.onplay=video.onpause=reflect
+video.onerror=fail
+video.onended=()=>{reflect();update((count-1));paint()}
+video.onseeked=()=>{ready=true;update(Math.floor(video.currentTime*30+.001));paint()}
+video.onloadeddata=()=>{if(!video.seeking){ready=true;paint()}}
+const start=chapters[entry]
+function init(){
+ if(video.videoWidth!==1280||video.videoHeight!==height*2){fail();return}
+ jump(start.start+start.poster)
+}
+update(start.start+start.poster)
+show(modes.find(b=>b.dataset.mode===query.get('view'))?.dataset.mode||(original?'wipe':'pair'))
+video.src=original?'runs/sequence.mp4':'runs/sync.mp4'
+if(video.error)fail()
+else if(video.readyState>=1)init()
+else video.onloadedmetadata=init
+follow()
+</script>
+</body>
+</html>

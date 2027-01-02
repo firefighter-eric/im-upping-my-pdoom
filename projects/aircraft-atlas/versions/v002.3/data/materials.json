@@ -1,0 +1,2868 @@
+{
+  "project_id": "AIRCRAFT_ATLAS",
+  "version": "v002.3",
+  "variant": "main",
+  "layout": "Linear RGB. The 80-byte vertex retains material, vertex tint, coat, opacity, sidedness and emission.",
+  "models": [
+    {
+      "id": 2,
+      "source": "AIRCRAFT_ATLAS_MODEL_02_V001",
+      "sha256": "ff23f5b359fc849e9a4a7af5b651f55b3b1ac2ae86fdfc0d29dc7c650f75cc22",
+      "extensions": [
+        "KHR_materials_clearcoat",
+        "KHR_materials_emissive_strength",
+        "EXT_meshopt_compression"
+      ],
+      "counts": {
+        "materials": 46,
+        "clearcoat": 18,
+        "blend": 2,
+        "emissive": 3,
+        "doubleSided": 2,
+        "vertexColors": 0,
+        "primitives": 1004,
+        "vertices": 1199977,
+        "colorVertices": 0,
+        "images": 0
+      },
+      "table": [
+        {
+          "name": "Carmine.001",
+          "color": [
+            0.6104955673217773,
+            0.006048833020031452,
+            0.017641954123973846
+          ],
+          "rough": 0.25600001215934753,
+          "metal": 0.0949999988079071,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0.3700000047683716,
+          "coatRough": 0.16128000617027283,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 1740,
+          "primitives": 4,
+          "colored": 0
+        },
+        {
+          "name": "Indigo.001",
+          "color": [
+            0.020288562402129173,
+            0.024157632142305374,
+            0.12213877588510513
+          ],
+          "rough": 0.2549999952316284,
+          "metal": 0.07999999821186066,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0.3700000047683716,
+          "coatRough": 0.16064999997615814,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 14164,
+          "primitives": 12,
+          "colored": 0
+        },
+        {
+          "name": "Ink.001",
+          "color": [
+            0.01599629409611225,
+            0.016807375475764275,
+            0.024157632142305374
+          ],
+          "rough": 0.3149999976158142,
+          "metal": 0.10999999940395355,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 26386,
+          "primitives": 89,
+          "colored": 0
+        },
+        {
+          "name": "Wine.001",
+          "color": [
+            0.38132601976394653,
+            0.014443843625485897,
+            0.02518685907125473
+          ],
+          "rough": 0.3149999976158142,
+          "metal": 0.10000000149011612,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 6768,
+          "primitives": 22,
+          "colored": 0
+        },
+        {
+          "name": "Lamp.001",
+          "color": [
+            1,
+            0.8631572127342224,
+            0.6172065734863281
+          ],
+          "rough": 0.1899999976158142,
+          "metal": 0.15000000596046448,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0.3400000035762787,
+          "coatRough": 0.11969999969005585,
+          "light": [
+            1.0499999523162842,
+            0.9063150322123903,
+            0.6480668727299417
+          ],
+          "emissiveFactor": [
+            1,
+            0.8631572127342224,
+            0.6172065734863281
+          ],
+          "emissiveStrength": 1.0499999523162842,
+          "vertices": 2552,
+          "primitives": 6,
+          "colored": 0
+        },
+        {
+          "name": "Dark.001",
+          "color": [
+            0.009134058840572834,
+            0.012286487966775894,
+            0.017641954123973846
+          ],
+          "rough": 0.5099999904632568,
+          "metal": 0.1899999976158142,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 14500,
+          "primitives": 22,
+          "colored": 0
+        },
+        {
+          "name": "Fairing.001",
+          "color": [
+            0.8148465752601624,
+            0.838798999786377,
+            0.8631572127342224
+          ],
+          "rough": 0.29100000858306885,
+          "metal": 0.10499999672174454,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0.36500000953674316,
+          "coatRough": 0.1833299994468689,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 61358,
+          "primitives": 27,
+          "colored": 0
+        },
+        {
+          "name": "Edge.001",
+          "color": [
+            0.5028864741325378,
+            0.5394794940948486,
+            0.5840784311294556
+          ],
+          "rough": 0.3199999928474426,
+          "metal": 0.5199999809265137,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 74888,
+          "primitives": 132,
+          "colored": 0
+        },
+        {
+          "name": "Flap.001",
+          "color": [
+            0.6795424818992615,
+            0.715693473815918,
+            0.7605245113372803
+          ],
+          "rough": 0.33000001311302185,
+          "metal": 0.30000001192092896,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0.18000000715255737,
+          "coatRough": 0.2079000025987625,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 54876,
+          "primitives": 28,
+          "colored": 0
+        },
+        {
+          "name": "Seam.001",
+          "color": [
+            0.14126329123973846,
+            0.177888423204422,
+            0.2158605009317398
+          ],
+          "rough": 0.46000000834465027,
+          "metal": 0.3100000023841858,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 54848,
+          "primitives": 42,
+          "colored": 0
+        },
+        {
+          "name": "Porcelain.001",
+          "color": [
+            0.9046611785888672,
+            0.9130986332893372,
+            0.9215818643569946
+          ],
+          "rough": 0.24699999392032623,
+          "metal": 0.10999999940395355,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0.4399999976158142,
+          "coatRough": 0.15560999512672424,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 238715,
+          "primitives": 15,
+          "colored": 0
+        },
+        {
+          "name": "Vermilion.001",
+          "color": [
+            0.8307698965072632,
+            0.012286487966775894,
+            0.022173885256052017
+          ],
+          "rough": 0.2549999952316284,
+          "metal": 0.0949999988079071,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0.33000001311302185,
+          "coatRough": 0.16064999997615814,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 8034,
+          "primitives": 3,
+          "colored": 0
+        },
+        {
+          "name": "Sapphire.001",
+          "color": [
+            0.022173885256052017,
+            0.028426039963960648,
+            0.16202937066555023
+          ],
+          "rough": 0.22499999403953552,
+          "metal": 0.10999999940395355,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0.38999998569488525,
+          "coatRough": 0.14174999296665192,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 9212,
+          "primitives": 3,
+          "colored": 0
+        },
+        {
+          "name": "Silver.001",
+          "color": [
+            0.5840784311294556,
+            0.6239603757858276,
+            0.6653872728347778
+          ],
+          "rough": 0.23399999737739563,
+          "metal": 0.8149999976158142,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 43630,
+          "primitives": 73,
+          "colored": 0
+        },
+        {
+          "name": "Score.001",
+          "color": [
+            0.35153260827064514,
+            0.38642942905426025,
+            0.42869049310684204
+          ],
+          "rough": 0.36000001430511475,
+          "metal": 0.25,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 88084,
+          "primitives": 98,
+          "colored": 0
+        },
+        {
+          "name": "Steel.001",
+          "color": [
+            0.14126329123973846,
+            0.15592646598815918,
+            0.18116424977779388
+          ],
+          "rough": 0.28999999165534973,
+          "metal": 0.7900000214576721,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 113332,
+          "primitives": 38,
+          "colored": 0
+        },
+        {
+          "name": "Gasket.001",
+          "color": [
+            0.016807375475764275,
+            0.020288562402129173,
+            0.02518685907125473
+          ],
+          "rough": 0.5699999928474426,
+          "metal": 0.05999999865889549,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 28524,
+          "primitives": 99,
+          "colored": 0
+        },
+        {
+          "name": "Window.001",
+          "color": [
+            0.00802319310605526,
+            0.019382361322641373,
+            0.03688944876194
+          ],
+          "rough": 0.1420000046491623,
+          "metal": 0.33000001311302185,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0.5799999833106995,
+          "coatRough": 0.08946000039577484,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 18844,
+          "primitives": 62,
+          "colored": 0
+        },
+        {
+          "name": "Cabin.001",
+          "color": [
+            0.024157632142305374,
+            0.03433980792760849,
+            0.05126945674419403
+          ],
+          "rough": 0.5299999713897705,
+          "metal": 0.1599999964237213,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 2100,
+          "primitives": 1,
+          "colored": 0
+        },
+        {
+          "name": "Silk.001",
+          "color": [
+            0.05951123684644699,
+            0.05780543014407158,
+            0.04970656707882881
+          ],
+          "rough": 0.32499998807907104,
+          "metal": 0.17000000178813934,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 1656,
+          "primitives": 1,
+          "colored": 0
+        },
+        {
+          "name": "Silence.001",
+          "color": [
+            0.017641954123973846,
+            0.019382361322641373,
+            0.02955683507025242
+          ],
+          "rough": 0.5450000166893005,
+          "metal": 0.20000000298023224,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 2368,
+          "primitives": 4,
+          "colored": 0
+        },
+        {
+          "name": "Liner.001",
+          "color": [
+            0.07227185368537903,
+            0.08865558356046677,
+            0.11443537473678589
+          ],
+          "rough": 0.4699999988079071,
+          "metal": 0.5400000214576721,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 2976,
+          "primitives": 6,
+          "colored": 0
+        },
+        {
+          "name": "Hot.001",
+          "color": [
+            0.18116424977779388,
+            0.14126329123973846,
+            0.11697066575288773
+          ],
+          "rough": 0.2849999964237213,
+          "metal": 0.8299999833106995,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 2432,
+          "primitives": 3,
+          "colored": 0
+        },
+        {
+          "name": "Titanium.001",
+          "color": [
+            0.3324515223503113,
+            0.3613067865371704,
+            0.3915724754333496
+          ],
+          "rough": 0.2800000011920929,
+          "metal": 0.8700000047683716,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 17698,
+          "primitives": 57,
+          "colored": 0
+        },
+        {
+          "name": "Chrome.001",
+          "color": [
+            0.9301108717918396,
+            0.9301108717918396,
+            0.9301108717918396
+          ],
+          "rough": 0.125,
+          "metal": 0.9700000286102295,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 1096,
+          "primitives": 5,
+          "colored": 0
+        },
+        {
+          "name": "Trail.001",
+          "color": [
+            0.08228270709514618,
+            0.07036009430885315,
+            0.07227185368537903
+          ],
+          "rough": 0.3799999952316284,
+          "metal": 0.8299999833106995,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 1568,
+          "primitives": 2,
+          "colored": 0
+        },
+        {
+          "name": "Mouth.001",
+          "color": [
+            0.005181516520678997,
+            0.006512090563774109,
+            0.009721217676997185
+          ],
+          "rough": 0.6200000047683716,
+          "metal": 0.08299999684095383,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 1312,
+          "primitives": 3,
+          "colored": 0
+        },
+        {
+          "name": "Rivet.001",
+          "color": [
+            0.26635560393333435,
+            0.2961382567882538,
+            0.3324515223503113
+          ],
+          "rough": 0.41999998688697815,
+          "metal": 0.699999988079071,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 35732,
+          "primitives": 10,
+          "colored": 0
+        },
+        {
+          "name": "Carbon.001",
+          "color": [
+            0.03433980792760849,
+            0.040915198624134064,
+            0.052860647439956665
+          ],
+          "rough": 0.25999999046325684,
+          "metal": 0.49000000953674316,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 48612,
+          "primitives": 44,
+          "colored": 0
+        },
+        {
+          "name": "Spinner.001",
+          "color": [
+            0.01850022003054619,
+            0.022173885256052017,
+            0.03688944876194
+          ],
+          "rough": 0.2800000011920929,
+          "metal": 0.36000001430511475,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0.2199999988079071,
+          "coatRough": 0.17640000581741333,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 9408,
+          "primitives": 2,
+          "colored": 0
+        },
+        {
+          "name": "Pylon.001",
+          "color": [
+            0.7835378050804138,
+            0.8069522380828857,
+            0.8307698965072632
+          ],
+          "rough": 0.3149999976158142,
+          "metal": 0.12999999523162842,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0.33000001311302185,
+          "coatRough": 0.1984499990940094,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 54480,
+          "primitives": 17,
+          "colored": 0
+        },
+        {
+          "name": "Hub.001",
+          "color": [
+            0.5972017645835876,
+            0.577580451965332,
+            0.5149176716804504
+          ],
+          "rough": 0.3799999952316284,
+          "metal": 0.4099999964237213,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 20448,
+          "primitives": 9,
+          "colored": 0
+        },
+        {
+          "name": "Rubber.001",
+          "color": [
+            0.019382361322641373,
+            0.01850022003054619,
+            0.023153366521000862
+          ],
+          "rough": 0.699999988079071,
+          "metal": 0.017999999225139618,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 22848,
+          "primitives": 6,
+          "colored": 0
+        },
+        {
+          "name": "Tread.001",
+          "color": [
+            0.03071344457566738,
+            0.02955683507025242,
+            0.03433980792760849
+          ],
+          "rough": 0.7300000190734863,
+          "metal": 0.024000000208616257,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 22032,
+          "primitives": 6,
+          "colored": 0
+        },
+        {
+          "name": "Grease.001",
+          "color": [
+            0.007499032188206911,
+            0.00802319310605526,
+            0.01032982300966978
+          ],
+          "rough": 0.6800000071525574,
+          "metal": 0.06700000166893005,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 19584,
+          "primitives": 6,
+          "colored": 0
+        },
+        {
+          "name": "Letter.001",
+          "color": [
+            0.040915198624134064,
+            0.040915198624134064,
+            0.04373503103852272
+          ],
+          "rough": 0.5899999737739563,
+          "metal": 0.09099999815225601,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 36384,
+          "primitives": 6,
+          "colored": 0
+        },
+        {
+          "name": "Brake.001",
+          "color": [
+            0.08865558356046677,
+            0.07618538290262222,
+            0.05951123684644699
+          ],
+          "rough": 0.49000000953674316,
+          "metal": 0.5199999809265137,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 2304,
+          "primitives": 4,
+          "colored": 0
+        },
+        {
+          "name": "Amber.001",
+          "color": [
+            0.5271151065826416,
+            0.2462013214826584,
+            0.04666508734226227
+          ],
+          "rough": 0.4099999964237213,
+          "metal": 0.6399999856948853,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 144,
+          "primitives": 6,
+          "colored": 0
+        },
+        {
+          "name": "Shade.001",
+          "color": [
+            0.3967552185058594,
+            0.44520118832588196,
+            0.48514994978904724
+          ],
+          "rough": 0.2199999988079071,
+          "metal": 0.1899999976158142,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0.4300000071525574,
+          "coatRough": 0.13860000669956207,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 1565,
+          "primitives": 5,
+          "colored": 0
+        },
+        {
+          "name": "Sheer.001",
+          "color": [
+            0.0666259378194809,
+            0.09989872574806213,
+            0.1384316086769104
+          ],
+          "rough": 0.18000000715255737,
+          "metal": 0.23999999463558197,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0.4000000059604645,
+          "coatRough": 0.11339999735355377,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 5947,
+          "primitives": 19,
+          "colored": 0
+        },
+        {
+          "name": "Mullion.001",
+          "color": [
+            0.7605245113372803,
+            0.7681511640548706,
+            0.7379103899002075
+          ],
+          "rough": 0.28999999165534973,
+          "metal": 0.6200000047683716,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 1700,
+          "primitives": 1,
+          "colored": 0
+        },
+        {
+          "name": "Radome.001",
+          "color": [
+            0.8631572127342224,
+            0.8713670969009399,
+            0.8796223998069763
+          ],
+          "rough": 0.26899999380111694,
+          "metal": 0.07500000298023224,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0.38999998569488525,
+          "coatRough": 0.16946999728679657,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 20288,
+          "primitives": 1,
+          "colored": 0
+        },
+        {
+          "name": "Cockpit.001",
+          "color": [
+            0.019382361322641373,
+            0.03433980792760849,
+            0.06301001459360123
+          ],
+          "rough": 0.08399999886751175,
+          "metal": 0.18000000715255737,
+          "alpha": 0.6000000238418579,
+          "blend": true,
+          "double": true,
+          "coat": 0.6700000166893005,
+          "coatRough": 0.05291999876499176,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 1600,
+          "primitives": 1,
+          "colored": 0
+        },
+        {
+          "name": "Heat.001",
+          "color": [
+            0.05951123684644699,
+            0.04373503103852272,
+            0.04970656707882881
+          ],
+          "rough": 0.11999999731779099,
+          "metal": 0.38999998569488525,
+          "alpha": 0.7099999785423279,
+          "blend": true,
+          "double": true,
+          "coat": 0.5799999833106995,
+          "coatRough": 0.07559999823570251,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 1800,
+          "primitives": 1,
+          "colored": 0
+        },
+        {
+          "name": "NavRed.001",
+          "color": [
+            0.9734452962875366,
+            0.009134058840572834,
+            0.011612244881689548
+          ],
+          "rough": 0.18000000715255737,
+          "metal": 0.1899999976158142,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0.25999999046325684,
+          "coatRough": 0.11339999735355377,
+          "light": [
+            0.7008806411775197,
+            0.00657652262653996,
+            0.008360816647045466
+          ],
+          "emissiveFactor": [
+            0.7008806411775197,
+            0.00657652262653996,
+            0.008360816647045466
+          ],
+          "emissiveStrength": 1,
+          "vertices": 1080,
+          "primitives": 2,
+          "colored": 0
+        },
+        {
+          "name": "NavGreen.001",
+          "color": [
+            0.006512090563774109,
+            0.672443151473999,
+            0.35640013217926025
+          ],
+          "rough": 0.15000000596046448,
+          "metal": 0.1899999976158142,
+          "alpha": 1,
+          "blend": false,
+          "double": false,
+          "coat": 0.28999999165534973,
+          "coatRough": 0.09449999779462814,
+          "light": [
+            0.004102617024125621,
+            0.42363918222216057,
+            0.2245320815734857
+          ],
+          "emissiveFactor": [
+            0.004102617024125621,
+            0.42363918222216057,
+            0.2245320815734857
+          ],
+          "emissiveStrength": 1,
+          "vertices": 360,
+          "primitives": 1,
+          "colored": 0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "source": "AIRCRAFT_ATLAS_MODEL_12_V001",
+      "sha256": "8722afde61b5ad0fc40748f5cf2793364e1b63f6a209134d1ac51276bfbf8f42",
+      "extensions": [
+        "KHR_materials_emissive_strength",
+        "EXT_meshopt_compression"
+      ],
+      "counts": {
+        "materials": 51,
+        "clearcoat": 0,
+        "blend": 1,
+        "emissive": 3,
+        "doubleSided": 51,
+        "vertexColors": 5,
+        "primitives": 354,
+        "vertices": 1463183,
+        "colorVertices": 1048498,
+        "images": 0
+      },
+      "table": [
+        {
+          "name": "lockheed-f-35b / mark",
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "rough": 0.5130000114440918,
+          "metal": 0.15600000321865082,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 718884,
+          "primitives": 56,
+          "colored": 718884
+        },
+        {
+          "name": "lockheed-f-35b / grey",
+          "color": [
+            0.09989872574806213,
+            0.10461648553609848,
+            0.11953842639923096
+          ],
+          "rough": 0.5199999809265137,
+          "metal": 0.12200000137090683,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 2120,
+          "primitives": 9,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / dark",
+          "color": [
+            0.052860647439956665,
+            0.05612849071621895,
+            0.0666259378194809
+          ],
+          "rough": 0.5199999809265137,
+          "metal": 0.12200000137090683,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 2966,
+          "primitives": 7,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / ext",
+          "color": [
+            0.12477181851863861,
+            0.13013647496700287,
+            0.14702726900577545
+          ],
+          "rough": 0.5199999809265137,
+          "metal": 0.12200000137090683,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 10232,
+          "primitives": 6,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / ext2",
+          "color": [
+            0.13286831974983215,
+            0.14126329123973846,
+            0.15896083414554596
+          ],
+          "rough": 0.5199999809265137,
+          "metal": 0.12200000137090683,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 400,
+          "primitives": 1,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / steel",
+          "color": [
+            0.09530746936798096,
+            0.11443537473678589,
+            0.1384316086769104
+          ],
+          "rough": 0.34299999475479126,
+          "metal": 0.7940000295639038,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 56084,
+          "primitives": 29,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / shadow",
+          "color": [
+            0.03433980792760849,
+            0.03688944876194,
+            0.04373503103852272
+          ],
+          "rough": 0.5199999809265137,
+          "metal": 0.12200000137090683,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 5200,
+          "primitives": 1,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / black",
+          "color": [
+            0.012983032502233982,
+            0.01599629409611225,
+            0.019382361322641373
+          ],
+          "rough": 0.5329999923706055,
+          "metal": 0.15800000727176666,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 2722,
+          "primitives": 6,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / primer",
+          "color": [
+            0.31854677200317383,
+            0.34191441535949707,
+            0.28314873576164246
+          ],
+          "rough": 0.5199999809265137,
+          "metal": 0.12200000137090683,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 12804,
+          "primitives": 8,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / slot",
+          "color": [
+            0.005181516520678997,
+            0.006048833020031452,
+            0.00802319310605526
+          ],
+          "rough": 0.5199999809265137,
+          "metal": 0.12200000137090683,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 228,
+          "primitives": 1,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / fastener",
+          "color": [
+            0.2541520893573761,
+            0.28744083642959595,
+            0.31854677200317383
+          ],
+          "rough": 0.3479999899864197,
+          "metal": 0.6890000104904175,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 23430,
+          "primitives": 14,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / silver",
+          "color": [
+            0.6239603757858276,
+            0.6444796919822693,
+            0.637596845626831
+          ],
+          "rough": 0.2630000114440918,
+          "metal": 0.7680000066757202,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 23952,
+          "primitives": 18,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / cable",
+          "color": [
+            0.006512090563774109,
+            0.00802319310605526,
+            0.009134058840572834
+          ],
+          "rough": 0.5199999809265137,
+          "metal": 0.12200000137090683,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 7204,
+          "primitives": 7,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / cast",
+          "color": [
+            0.5972017645835876,
+            0.6307571530342102,
+            0.5840784311294556
+          ],
+          "rough": 0.5199999809265137,
+          "metal": 0.12200000137090683,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 34994,
+          "primitives": 16,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / char",
+          "color": [
+            0.0666259378194809,
+            0.05951123684644699,
+            0.07036009430885315
+          ],
+          "rough": 0.41200000047683716,
+          "metal": 0.75,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 48015,
+          "primitives": 22,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / groove",
+          "color": [
+            0.022173885256052017,
+            0.024157632142305374,
+            0.02955683507025242
+          ],
+          "rough": 0.5199999809265137,
+          "metal": 0.12200000137090683,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 4448,
+          "primitives": 12,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / hub",
+          "color": [
+            0.715693473815918,
+            0.7083757519721985,
+            0.6583748459815979
+          ],
+          "rough": 0.5199999809265137,
+          "metal": 0.12200000137090683,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 16175,
+          "primitives": 14,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / coat",
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "rough": 0.4169999957084656,
+          "metal": 0.31299999356269836,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 237232,
+          "primitives": 15,
+          "colored": 237232
+        },
+        {
+          "name": "lockheed-f-35b / camera",
+          "color": [
+            0.021219009533524513,
+            0.015208514407277107,
+            0.019382361322641373
+          ],
+          "rough": 0.11800000071525574,
+          "metal": 0.6769999861717224,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 744,
+          "primitives": 2,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / visor",
+          "color": [
+            0.07227185368537903,
+            0.08228270709514618,
+            0.07818742096424103
+          ],
+          "rough": 0.15000000596046448,
+          "metal": 0.8330000042915344,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 1296,
+          "primitives": 2,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / optical",
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "rough": 0.13899999856948853,
+          "metal": 0.7210000157356262,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 624,
+          "primitives": 1,
+          "colored": 624
+        },
+        {
+          "name": "lockheed-f-35b / deep",
+          "color": [
+            0.09530746936798096,
+            0.09989872574806213,
+            0.1119324266910553
+          ],
+          "rough": 0.5199999809265137,
+          "metal": 0.12200000137090683,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 200,
+          "primitives": 2,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / window",
+          "color": [
+            0.13013647496700287,
+            0.08865558356046677,
+            0.13013647496700287
+          ],
+          "rough": 0.0949999988079071,
+          "metal": 0.8379999995231628,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 10,
+          "primitives": 1,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / cool",
+          "color": [
+            0.06480326503515244,
+            0.16202937066555023,
+            0.177888423204422
+          ],
+          "rough": 0.17599999904632568,
+          "metal": 0.8080000281333923,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 1448,
+          "primitives": 2,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / inside_lid",
+          "color": [
+            0.7529422044754028,
+            0.7379103899002075,
+            0.6938717365264893
+          ],
+          "rough": 0.5199999809265137,
+          "metal": 0.12200000137090683,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 7390,
+          "primitives": 4,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / inner_frame",
+          "color": [
+            0.5149176716804504,
+            0.5149176716804504,
+            0.47353148460388184
+          ],
+          "rough": 0.5199999809265137,
+          "metal": 0.12200000137090683,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 5614,
+          "primitives": 5,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / nickel",
+          "color": [
+            0.2345505803823471,
+            0.21952620148658752,
+            0.2015562504529953
+          ],
+          "rough": 0.36800000071525574,
+          "metal": 0.7649999856948853,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 51294,
+          "primitives": 36,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / smoked",
+          "color": [
+            0.14702726900577545,
+            0.13013647496700287,
+            0.12477181851863861
+          ],
+          "rough": 0.4830000102519989,
+          "metal": 0.5009999871253967,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 3292,
+          "primitives": 5,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / satin",
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "rough": 0.3490000069141388,
+          "metal": 0.7590000033378601,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 85308,
+          "primitives": 8,
+          "colored": 85308
+        },
+        {
+          "name": "lockheed-f-35b / deep_metal",
+          "color": [
+            0.017641954123973846,
+            0.017641954123973846,
+            0.020288562402129173
+          ],
+          "rough": 0.4560000002384186,
+          "metal": 0.6169999837875366,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 10578,
+          "primitives": 7,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / chrome",
+          "color": [
+            0.6653872728347778,
+            0.6444796919822693,
+            0.6307571530342102
+          ],
+          "rough": 0.1809999942779541,
+          "metal": 0.9200000166893005,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 740,
+          "primitives": 5,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / seal",
+          "color": [
+            0.024157632142305374,
+            0.028426039963960648,
+            0.03433980792760849
+          ],
+          "rough": 0.5199999809265137,
+          "metal": 0.12200000137090683,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 2346,
+          "primitives": 2,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / charcoal",
+          "color": [
+            0.00802319310605526,
+            0.012983032502233982,
+            0.01850022003054619
+          ],
+          "rough": 0.6840000152587891,
+          "metal": 0.11800000071525574,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 2247,
+          "primitives": 2,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / amber",
+          "color": [
+            0.7529422044754028,
+            0.3613067865371704,
+            0.04373503103852272
+          ],
+          "rough": 0.5199999809265137,
+          "metal": 0.12200000137090683,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 152,
+          "primitives": 1,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / rubber",
+          "color": [
+            0.008568125776946545,
+            0.01032982300966978,
+            0.012286487966775894
+          ],
+          "rough": 0.8140000104904175,
+          "metal": 0.0430000014603138,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 26220,
+          "primitives": 3,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / contact",
+          "color": [
+            0.01850022003054619,
+            0.020288562402129173,
+            0.021219009533524513
+          ],
+          "rough": 0.7390000224113464,
+          "metal": 0.06499999761581421,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 23328,
+          "primitives": 3,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / tyre_stamp",
+          "color": [
+            0.1119324266910553,
+            0.09084171056747437,
+            0.07036009430885315
+          ],
+          "rough": 0.5199999809265137,
+          "metal": 0.12200000137090683,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 3528,
+          "primitives": 3,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / coal",
+          "color": [
+            0.01850022003054619,
+            0.028426039963960648,
+            0.039546236395835876
+          ],
+          "rough": 0.5199999809265137,
+          "metal": 0.12200000137090683,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 2454,
+          "primitives": 1,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / glove",
+          "color": [
+            0.06847816705703735,
+            0.08650045841932297,
+            0.09530746936798096
+          ],
+          "rough": 0.5199999809265137,
+          "metal": 0.12200000137090683,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 3102,
+          "primitives": 1,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / bezel",
+          "color": [
+            0.03433980792760849,
+            0.05448027700185776,
+            0.06301001459360123
+          ],
+          "rough": 0.5199999809265137,
+          "metal": 0.12200000137090683,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 1418,
+          "primitives": 1,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / ink",
+          "color": [
+            0.006512090563774109,
+            0.01032982300966978,
+            0.01599629409611225
+          ],
+          "rough": 0.5199999809265137,
+          "metal": 0.12200000137090683,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 1952,
+          "primitives": 1,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / console",
+          "color": [
+            0.01032982300966978,
+            0.020288562402129173,
+            0.026241222396492958
+          ],
+          "rough": 0.5199999809265137,
+          "metal": 0.12200000137090683,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 512,
+          "primitives": 1,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / landing",
+          "color": [
+            0.838798999786377,
+            0.8148465752601624,
+            0.672443151473999
+          ],
+          "rough": 0.1120000034570694,
+          "metal": 0.5139999985694885,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 720,
+          "primitives": 1,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / aqua",
+          "color": [
+            0.9646862745285034,
+            0.9130986332893372,
+            0.8307698965072632
+          ],
+          "rough": 0.1720000058412552,
+          "metal": 0.5600000023841858,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            1.2444452573419085,
+            1.1778972021112963,
+            1.071693134803013
+          ],
+          "emissiveFactor": [
+            1,
+            0.9465239191213951,
+            0.8611814207819088
+          ],
+          "emissiveStrength": 1.2444452573419085,
+          "vertices": 2816,
+          "primitives": 2,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / liner",
+          "color": [
+            0.520995557308197,
+            0.4125426113605499,
+            0.2917706370353699
+          ],
+          "rough": 0.5370000004768372,
+          "metal": 0.3499999940395355,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 2056,
+          "primitives": 2,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / inside",
+          "color": [
+            0.30054378509521484,
+            0.25015828013420105,
+            0.1946178376674652
+          ],
+          "rough": 0.5609999895095825,
+          "metal": 0.3700000047683716,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 3262,
+          "primitives": 3,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / bronze",
+          "color": [
+            0.3762621283531189,
+            0.2462013214826584,
+            0.12743768095970154
+          ],
+          "rough": 0.35100001096725464,
+          "metal": 0.7360000014305115,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 544,
+          "primitives": 1,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / plum",
+          "color": [
+            0.16513219475746155,
+            0.05448027700185776,
+            0.039546236395835876
+          ],
+          "rough": 0.5199999809265137,
+          "metal": 0.12200000137090683,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 2400,
+          "primitives": 1,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / tinted",
+          "color": [
+            1,
+            1,
+            1
+          ],
+          "rough": 0.10899999737739563,
+          "metal": 0.40700000524520874,
+          "alpha": 0.36500000953674316,
+          "blend": true,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0,
+            0,
+            0
+          ],
+          "emissiveFactor": [
+            0,
+            0,
+            0
+          ],
+          "emissiveStrength": 1,
+          "vertices": 6450,
+          "primitives": 1,
+          "colored": 6450
+        },
+        {
+          "name": "lockheed-f-35b / red",
+          "color": [
+            0.7379103899002075,
+            0.01599629409611225,
+            0.039546236395835876
+          ],
+          "rough": 0.13300000131130219,
+          "metal": 0.4000000059604645,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            1.8078804904418178,
+            0.03919092129823776,
+            0.0968882810555094
+          ],
+          "emissiveFactor": [
+            1,
+            0.021677827436845733,
+            0.053592193492741004
+          ],
+          "emissiveStrength": 1.8078804904418178,
+          "vertices": 1024,
+          "primitives": 1,
+          "colored": 0
+        },
+        {
+          "name": "lockheed-f-35b / green",
+          "color": [
+            0.010960093699395657,
+            0.7991027235984802,
+            0.3049873113632202
+          ],
+          "rough": 0.13899999856948853,
+          "metal": 0.4000000059604645,
+          "alpha": 1,
+          "blend": false,
+          "double": true,
+          "coat": 0,
+          "coatRough": 0,
+          "light": [
+            0.0275098350809595,
+            2.005747828611348,
+            0.7655181486130971
+          ],
+          "emissiveFactor": [
+            0.013715500367763358,
+            1,
+            0.3816622098218065
+          ],
+          "emissiveStrength": 2.005747828611348,
+          "vertices": 1024,
+          "primitives": 1,
+          "colored": 0
+        }
+      ]
+    }
+  ]
+}

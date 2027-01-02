@@ -1,0 +1,16 @@
+{
+  "frames": 2919,
+  "changed": 432,
+  "changes_outside_target": [],
+  "matched_inside": [],
+  "verified_ranges": [
+    [
+      267,
+      555
+    ],
+    [
+      1743,
+      1887
+    ]
+  ]
+}

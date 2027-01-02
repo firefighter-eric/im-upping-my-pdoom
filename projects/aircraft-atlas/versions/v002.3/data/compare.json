@@ -1,0 +1,50 @@
+[
+  {
+    "plane": "C919",
+    "part": "驾驶舱风挡",
+    "frames": 108,
+    "before": "深色风挡遮住座舱",
+    "after": "透过风挡能看到座椅轮廓",
+    "poster": 55
+  },
+  {
+    "plane": "C919",
+    "part": "发动机唇口",
+    "frames": 90,
+    "before": "金属边缘大面积泛白",
+    "after": "弧面映出天空和下方云层",
+    "poster": 52
+  },
+  {
+    "plane": "C919",
+    "part": "翼尖航行灯",
+    "frames": 63,
+    "before": "灯罩靠外部光照显色",
+    "after": "灯芯发光，翼缘映出云层",
+    "poster": 29
+  },
+  {
+    "plane": "F-35B",
+    "part": "座舱盖",
+    "frames": 108,
+    "before": "金紫色反光遮住座舱",
+    "after": "保留镀膜色，能看到座椅和仪表",
+    "poster": 51
+  },
+  {
+    "plane": "F-35B",
+    "part": "尾喷口",
+    "frames": 90,
+    "before": "喷口内壁的明暗较均匀",
+    "after": "金属瓣片之间的遮挡更清晰",
+    "poster": 54
+  },
+  {
+    "plane": "F-35B",
+    "part": "翼尖航行灯",
+    "frames": 63,
+    "before": "灯罩只有表面反光",
+    "after": "绿灯和白灯分别发光",
+    "poster": 46
+  }
+]

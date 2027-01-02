@@ -1,0 +1,139 @@
+{
+  "project_id": "AIRCRAFT_ATLAS",
+  "version": "v002.2",
+  "variant": "main",
+  "generation_id": "AIRCRAFT_ATLAS_V002_R002_001",
+  "run_id": "RUN_20270102081757996_ATLAS",
+  "output_sha256": "eb87c3e7281094d31d33bcc21fc7644ded76117e2efe5260e981b304301c110c",
+  "checked_at": "2027-01-02T08:23:11.795Z",
+  "files": [
+    {
+      "path": "AIRCRAFT_ATLAS_V002_R002_001-ffprobe.json",
+      "sha256": "c20770fd487449f186313559e1b0e71c0138a2e995d27826aa9ae6a1d0f1e93a"
+    },
+    {
+      "path": "airflow.jpg",
+      "sha256": "a24957d15a4593835dd8897a588a471cc642d7fe7b46cbddcbd2e0e58411f837"
+    },
+    {
+      "path": "cover.jpg",
+      "sha256": "e8069923997f0c3ea9f43baddbdf7da4539d2879b8a5edb5bb327e018ebfa2f6"
+    },
+    {
+      "path": "directory.json",
+      "sha256": "9cffd5286899372b0082cb6b5deacd06e082e32e7d29a259420b8e595f24c44f"
+    },
+    {
+      "path": "end.jpg",
+      "sha256": "23230aced03f7157b3c1bde0e4c40a37477a377366942fa56f57fdaf58d1d293"
+    },
+    {
+      "path": "highlights.jpg",
+      "sha256": "a888ed64f062784fd3b9ae292b9deddfc958ee3a11d5eb450b0ff43284d317e3"
+    },
+    {
+      "path": "inspection.json",
+      "sha256": "0af3a0551426cddfb602bb0a3625c3f3d50c2b13b99ee80eaa9b3b114d5f77b2"
+    },
+    {
+      "path": "lineup.jpg",
+      "sha256": "39f40fba134acbf351f9cd7a7f24897e2a26853888e9a72bb654a0b5467e9436"
+    },
+    {
+      "path": "playback.json",
+      "sha256": "f37531221760e5f601a54b1affb284c44ea963e7a2e1b90af86fbe9dad3f30e4"
+    },
+    {
+      "path": "turbofan.png",
+      "sha256": "20ce3b35cb8a9b5e65fc6818e62554c55b71891fd3af751ff2e0219fa9b863f6"
+    }
+  ],
+  "proof": {
+    "splice": {
+      "parent": {
+        "project_id": "AIRCRAFT_ATLAS",
+        "version": "v002.1",
+        "variant": "main",
+        "generation_id": "AIRCRAFT_ATLAS_V002_R001_001",
+        "path": "versions/v002.1/outputs/AIRCRAFT_ATLAS_V002_R001_001_main_v002.1.mp4",
+        "sha256": "c1c7163880ca738f2b40f4e5fae18d6c0f6623a6c8a4acdcb7400823b5ee8b71",
+        "replace_interval": [
+          458,
+          555
+        ],
+        "end_exclusive": true
+      },
+      "verified_ranges": [
+        [
+          0,
+          458
+        ],
+        [
+          458,
+          555
+        ],
+        [
+          555,
+          2919
+        ]
+      ],
+      "rendered": 97,
+      "copied": 2822,
+      "payload_and_timestamps": "identical to corresponding source packets",
+      "encoded_patch_sha256": "43499c7d32aecc4ab8d116a26970c7558f29581167679960de4c751e050b27be",
+      "codec_configuration": "SHA256:d7c34f0f87a1691ab2e6f3ebdbe1ab9eb7de543a2039a2b16a6c6796e14ef64b",
+      "video_time_base": "1/90000"
+    },
+    "matching_motion_and_airflow": [
+      {
+        "file": "film8.motion",
+        "sha256": "42cd9b2866b27a4f766f0b57a5aaeb63ae67b2e9ee20717a6f63a076c1ee11c0"
+      },
+      {
+        "file": "film8.motion.air",
+        "sha256": "c136114539a32e75b1c6af7e0a535728fae2c9f0a6fb8baa411cc64db01745d2"
+      }
+    ],
+    "decoded_frame_md5": {
+      "changed_frames": 97,
+      "first": 458,
+      "last": 554,
+      "unchanged": 2822,
+      "unique": 2919
+    },
+    "full_decode": "passed",
+    "continuous_muted_playback": "passed",
+    "player_errors": 0,
+    "playback_checkpoints": 51,
+    "successful_seeks": 38,
+    "frame_count": 2919,
+    "chapters": 21,
+    "packet_count": 4189,
+    "audio": {
+      "original": true,
+      "spacex": true
+    },
+    "directory_errors": 0,
+    "codec_keyframes": 45,
+    "frame_timestamp_errors": 0,
+    "visual_sampling": "Viewed the 97-frame engine area and two frames on each side of the edit. Checked a full frame, and the C919 engine area at 17 seconds in Chrome. No text boxes, callout lines or dots. Animated flow and arrowheads retained.",
+    "project_checks": [
+      "npm run check",
+      "npm test (19/19, localhost allowed)",
+      "npm run verify",
+      "npm run verify:media -- --project aircraft-atlas --version v002.2",
+      "npm run verify:source -- --project aircraft-atlas"
+    ]
+  },
+  "companion": {
+    "path": "watch.html",
+    "sha256": "cac75134bfb0d0a44e0bbebb46e679aeb2e28c4b5ed03c72084a693743a95a44",
+    "browser": "Chrome, loopback HTTP",
+    "observed_frame": 510,
+    "buttons": 21,
+    "console_errors_or_warnings": 0
+  },
+  "human_review": "pending",
+  "rights": "TBD",
+  "release": "local review only"
+}
